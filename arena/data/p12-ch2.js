@@ -205,7 +205,7 @@ NFArena.register({
       { s: "Induced dipoles align and weaken the field inside.", o: ["Polarisation of a dielectric", "Conduction", "Shielding", "Equipotential"], a: 0, c: "diel", d: "M", why: "<b>Polarisation</b>." },
       { s: "C becomes K times when the gap is filled.", o: ["Dielectric", "Series combination", "Conductor", "Equipotential"], a: 0, c: "diel", d: "E", why: "<b>Dielectric</b>." },
       { s: "ε₀A/d.", o: ["Parallel-plate capacitance", "Energy", "Potential", "Field"], a: 0, c: "cap", d: "E", why: "<b>Capacitance</b>." },
-      { s: "Thinner paper gives a bigger C.", o: ["C ∝ 1/d", "C ∝ d", "U ∝ V²", "V = kq/r"], a: 0, c: "cap", d: "M", why: "<b>C ∝ 1/d</b>." },
+      { s: "Thinner paper gives a bigger C.", o: ["C ∝ 1/d", "C ∝ d", "U ∝ V²", "V = kq/r"], a: 0, c: "cap", d: "C", why: "<b>C ∝ 1/d</b>." },
       { s: "1/C = 1/C₁ + 1/C₂.", o: ["Series combination", "Parallel combination", "Energy", "Dielectric"], a: 0, c: "comb", d: "E", why: "<b>Series</b>." },
       { s: "Same voltage across each capacitor.", o: ["Parallel combination", "Series combination", "Dielectric", "Conductor"], a: 0, c: "comb", d: "M", why: "<b>Parallel</b>." },
       { s: "½CV².", o: ["Energy stored", "Capacitance", "Potential", "Charge"], a: 0, c: "energy", d: "E", why: "<b>Energy</b>." },
