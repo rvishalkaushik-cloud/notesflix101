@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
     const p = await b.newPage({ viewport: { width: 1280, height: 900 } }), errs = [];
     p.on('pageerror', e => errs.push(e.message)); await p.route(/googletagmanager|gstatic|firebase|googleapis/, r => r.abort());
     const out = [];
-    for (const m of ['hub','quick','cases','flash','practice','find','battle']) {
+    for (const m of ['hub','quick','cases','flash','practice','find','battle','paper','anim']) {
       await p.goto(`http://localhost:8820/arena/?ch=${id}#${m}`); await p.waitForTimeout(500);
       const txt = (await p.textContent('#app, main, body')).length; out.push(m + ':' + txt);
       if (m === 'practice') { const b1 = await p.$('button'); }

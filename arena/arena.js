@@ -80,7 +80,9 @@ function modPct(){
     cases: pct(Object.keys(P.cs).length, D.cases.length),
     practice: pct(Object.keys(P.qp).length, qp),
     find: pct(Object.keys(P.fd).length, findItems()),
-    battle: best
+    battle: best,
+    paper: (P.pp || []).reduce(function(m, b){ return Math.max(m, pct(b.s, b.m)); }, 0),
+    anim: D.anims && D.anims.length ? pct(Object.keys(P.an || {}).length, D.anims.length) : 0
   };
 }
 function streak(){
@@ -111,14 +113,19 @@ var MODS = [
   {k:"quick", n:"Quick Revision", e:"📖", d:"Revise the whole chapter: concept cards, mind map, tables and exam points."},
   {k:"cases", n:"Case Study Lab", e:"🧪", d:"Real-life case studies and competency questions. Find the concept, write the answer, check it against the marking scheme.", b:"Most important"},
   {k:"flash", n:"Flashcard Challenge", e:"🃏", d:"Flip cards for definitions, formulas, key facts and differences."},
-  {k:"practice", n:"Question Practice", e:"🎯", d:"MCQ, A&R, true/false, match, fill-ups and 1 to 6 mark answers with solutions."},
+  {k:"practice", n:"Question Practice", e:"🎯", d:"MCQ, A&R, Statement I/II, sequence, picture-based, match, fill-ups and 1 to 6 mark answers — written answers auto-marked with suggestions."},
   {k:"find", n:"Find the Concept", e:"🔍", d:"Read the situation, spot the concept. Five game modes against the clock."},
-  {k:"battle", n:"Chapter Battle", e:"🏆", d:"A timed, random chapter test with a full performance report."}
+  {k:"battle", n:"Chapter Battle", e:"🏆", d:"A timed, random chapter test with a full performance report."},
+  {k:"paper", n:"CBSE Pattern Test", e:"📝", d:"A board-style paper: MCQ, A&R, Statement I/II, sequence, picture and case-based questions plus 3, 4 and 6-mark answers, all auto-marked with suggestions.", b:"New", bi:"✨"},
+  {k:"anim", n:"Concept Animations", e:"🎬", d:"Short animated explainers of the most important concepts, with captions and voice."}
 ];
+function autoOn(){ return D.automark != null ? !!D.automark : !/Mathematics/i.test(D.subject); } // keyword marking does not suit worked maths solutions
+function mods(){ return MODS.filter(function(m){ return (m.k !== "anim" || (D.anims && D.anims.length)) && (m.k !== "paper" || autoOn()); }); }
 function route(){
   clearTimers();
   var h = (location.hash || "#hub").slice(1);
-  var fn = {hub:hub, quick:quick, cases:cases, flash:flash, practice:practice, find:find, battle:battle}[h] || hub;
+  var fn = {hub:hub, quick:quick, cases:cases, flash:flash, practice:practice, find:find, battle:battle, paper:autoOn() ? paper : hub, anim:anim}[h] || hub;
+  if(h !== "anim") hush();
   ROOT.innerHTML = "";
   ROOT.className = "wrap fade";
   void ROOT.offsetWidth;
@@ -135,7 +142,7 @@ function head(k, sub){
 
 /* ================= HUB ================= */
 function hub(){
-  var mp = modPct(), keys = Object.keys(mp), tot = Math.round(keys.reduce(function(s, k){ return s + mp[k]; }, 0) / keys.length);
+  var mp = modPct(), keys = mods().map(function(m){ return m.k; }), tot = Math.round(keys.reduce(function(s, k){ return s + mp[k]; }, 0) / keys.length);
   var wk = weakList().slice(0, 6), st = strongList().slice(0, 6), sk = streak();
   var last = P.last ? new Date(P.last).toLocaleDateString("en-IN", {day:"numeric", month:"short", year:"numeric"}) : "Not yet";
   var html = '<section class="hero">' + mascot() +
@@ -144,14 +151,14 @@ function hub(){
     '<div class="note">Revise<br>+ Practise<br>+ Case studies<br>+ Test</div></section>' +
     '<div class="journey" aria-label="Learning path">' + ["Understand","Revise","Identify","Apply","Practise","Test","Improve"].map(function(w, i){ return '<span class="' + (i < Math.ceil(tot / 15) ? "on" : "") + '">' + w + '</span>' + (i < 6 ? "→" : ""); }).join("") + '</div>' +
     '<div class="hubgrid"><div class="mods">' +
-    MODS.map(function(m){ return '<a class="mod m-' + m.k + '" href="#' + m.k + '" style="text-decoration:none">' + (m.b ? '<span class="badge">👑 ' + m.b + '</span>' : '') +
+    mods().map(function(m){ return '<a class="mod m-' + m.k + '" href="#' + m.k + '" style="text-decoration:none">' + (m.b ? '<span class="badge">' + (m.bi || "👑") + ' ' + m.b + '</span>' : '') +
       '<span class="ico" aria-hidden="true">' + m.e + '</span><h3>' + m.n + '</h3><p>' + m.d + '</p>' +
       '<span class="mpct"><span>Progress</span><span>' + mp[m.k] + '%</span></span><span class="mbar"><i style="width:0" data-w="' + mp[m.k] + '"></i></span></a>'; }).join("") +
     '</div><aside class="side">' +
     '<div class="card"><h4>Chapter Progress</h4><div class="ringrow"><div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#2b1d66" stroke-width="12"/>' +
     '<circle id="ringArc" cx="60" cy="60" r="50" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" style="transition:stroke-dashoffset 1.2s cubic-bezier(.23,1,.32,1)"/>' +
     '<defs><linearGradient id="rg"><stop offset="0" stop-color="#3ddc84"/><stop offset="1" stop-color="#3fe0ff"/></linearGradient></defs></svg><b id="ringNum">0</b><small>% done</small></div>' +
-    '<ul class="plist">' + MODS.map(function(m){ return '<li><span>' + m.n.replace(" Challenge","").replace(" Practice"," Practice") + '</span><em class="' + (mp[m.k] >= 80 ? "ok" : "") + '">' + (mp[m.k] >= 80 ? "✓ " : "") + mp[m.k] + '%</em></li>'; }).join("") + '</ul></div>' +
+    '<ul class="plist">' + mods().map(function(m){ return '<li><span>' + m.n.replace(" Challenge","").replace(" Practice"," Practice") + '</span><em class="' + (mp[m.k] >= 80 ? "ok" : "") + '">' + (mp[m.k] >= 80 ? "✓ " : "") + mp[m.k] + '%</em></li>'; }).join("") + '</ul></div>' +
     '<p class="muted" style="margin:10px 0 0;font-size:12.5px">Saved on this device only. Last revised: ' + esc(last) + '</p></div>' +
     '<div class="card streak"><span class="fire" aria-hidden="true">🔥</span><div><b>' + sk + ' day' + (sk === 1 ? "" : "s") + '</b><div class="muted" style="color:#ffd0e4">Revision streak. Revise every day to keep it going.</div></div></div>' +
     '<div class="card"><h4>Weak concepts</h4>' + (wk.length ? '<div class="chips">' + wk.map(function(c){ return '<a class="chip weak" href="#quick" data-sec="' + esc((D.concepts[c] || {}).s || "") + '">⚠ ' + esc(cname(c)) + '</a>'; }).join("") + '</div>' :
@@ -263,17 +270,157 @@ function rubricScore(box){ return $$('.rub input', box).reduce(function(s, c){ r
 /* does the answer name the expected concept? Used only for "Identify" parts. */
 function names(answer, keys){ var a = norm(answer); return (keys || []).some(function(k){ return a.indexOf(norm(k)) >= 0; }); }
 var AR_OPTS = ["Both Assertion (A) and Reason (R) are true, and R is the correct explanation of A.","Both A and R are true, but R is not the correct explanation of A.","A is true, but R is false.","A is false, but R is true."];
-function optsOf(q){ return q.t === "ar" ? AR_OPTS : q.t === "tf" ? ["True","False"] : q.o; }
-function correctIdx(q){ return q.t === "tf" ? (q.a ? 0 : 1) : q.a; }
+function optsOf(q){ if(q.t === "seq"){ seqPrep(q); return q._o; } return q.t === "ar" ? AR_OPTS : q.t === "st2" ? ST_OPTS : q.t === "tf" ? ["True","False"] : q.o; }
+function correctIdx(q){ if(q.t === "seq"){ seqPrep(q); return q._a; } return q.t === "tf" ? (q.a ? 0 : 1) : q.a; }
 function qBody(q){
-  var s = '';
-  if(q.t === "ar") s = '<p><b>Assertion (A):</b> ' + q.q + '</p><p><b>Reason (R):</b> ' + q.r + '</p>';
-  else if(q.passage) s = '<div class="passage" style="margin-bottom:10px">' + q.passage + '</div><p>' + q.q + '</p>';
-  else s = '<p>' + q.q + '</p>';
+  var s = figHTML(q);
+  if(q.t === "ar") s += '<p><b>Assertion (A):</b> ' + q.q + '</p><p><b>Reason (R):</b> ' + q.r + '</p>';
+  else if(q.t === "st2") s += (q.q ? '<p>' + q.q + '</p>' : '') + '<p><b>Statement I:</b> ' + q.s1 + '</p><p><b>Statement II:</b> ' + q.s2 + '</p>';
+  else if(q.t === "seq"){ seqPrep(q); s += (q.passage ? '<div class="passage" style="margin-bottom:10px">' + q.passage + '</div>' : '') + '<p>' + q.q + '</p>' + listHTML(q._disp.map(function(k){ return q.items[k]; })); }
+  else if(q.passage) s += '<div class="passage" style="margin-bottom:10px">' + q.passage + '</div><p>' + q.q + '</p>';
+  else s += '<p>' + q.q + '</p>';
+  if(q.list) s += listHTML(q.list);
   return s;
 }
-var TNAME = {mcq:"MCQ", ar:"Assertion–Reason", tf:"True / False", match:"Match the following", fill:"Fill in the blank", short:"1 mark", sa3:"3 marks", sa4:"4 marks", la6:"6 marks", comp:"Competency-based", case:"Case-based"};
+var TNAME = {mcq:"MCQ", ar:"Assertion–Reason", st2:"Statement I & II", seq:"Arrange in order", pic:"Picture-based", tf:"True / False", match:"Match the following", fill:"Fill in the blank", short:"1 mark", sa3:"3 marks", sa4:"4 marks", la6:"6 marks", comp:"Competency-based", case:"Case-based"};
 var DNAME = {E:"Easy", M:"Moderate", C:"Challenging"};
+/* ---------- extra CBSE objective formats ----------
+   st2  : Statement I / Statement II (fields s1, s2, a = 0..3 over ST_OPTS)
+   seq  : arrange in the correct order (field items = correct order; shown jumbled with (i)…(iv), options are sequences)
+   pic  : picture / cartoon based MCQ (field svg = inline drawing, plus o and a)
+   any MCQ may carry list:[…] (shown as (i)…(iv), for "select the combination" items) and svg:"…" */
+var ST_OPTS = ["Both Statement I and Statement II are true.","Both Statement I and Statement II are false.","Statement I is true, but Statement II is false.","Statement I is false, but Statement II is true."];
+var ROM = ["(i)","(ii)","(iii)","(iv)","(v)","(vi)","(vii)","(viii)"];
+function seeded(s){ var h = 7; s = String(s); for(var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return function(){ h = (h * 1103515245 + 12345) & 0x7fffffff; return h / 0x7fffffff; }; }
+function sshuf(a, r){ a = a.slice(); for(var i = a.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function seqPrep(q){
+  if(q._o) return;
+  var r = seeded(q.id || q.q), n = q.items.length, base = q.items.map(function(_, i){ return i; });
+  var disp = sshuf(base, r); if(disp.join() === base.join()) disp = base.slice(1).concat([0]);
+  q._disp = disp; // disp[pos] = correct-index of the item shown at pos
+  var label = function(order){ return order.map(function(k){ return ROM[disp.indexOf(k)]; }).join(", "); };
+  var right = label(base), seen = {}; seen[right] = 1;
+  var opts = [right], guard = 0;
+  while(opts.length < 4 && guard++ < 60){ var p = sshuf(base, r), l = label(p); if(!seen[l]){ seen[l] = 1; opts.push(l); } }
+  opts = sshuf(opts, r); q._o = opts; q._a = opts.indexOf(right);
+}
+function listHTML(l){ return '<ol class="roml">' + l.map(function(x, i){ return '<li><b>' + ROM[i] + '</b> ' + x + '</li>'; }).join("") + '</ol>'; }
+function figHTML(q){ return q.svg ? '<figure class="qfig">' + q.svg + (q.cap ? '<figcaption>' + q.cap + '</figcaption>' : '') + '</figure>' : ''; }
+/* ================= AUTO-MARKING (subjective answers) =================
+   Marks a written answer point by point, the way the CBSE marking scheme does:
+   a point earns its heading share (½) when the concept is named, and the rest when it is explained.
+   Explanation credit comes from (a) how much of the model answer's vocabulary for that point the student used
+   and (b) how fully the point is written. Totals are rounded to half marks.
+   It is an estimate: keyword-based, no AI. The student can adjust it with the tick list. */
+var STOP = " a an the and or of to in on for is are was were be been by with as at it its this that these those from into than then so such which who whom whose what when where why how not no can may will shall should would could do does did has have had their there they them he she his her our we you your i me my also any all each other one two three four five six more most very only just but if about over under between through during before after up down out off same own both few many much some per via etc ie eg like mark marks point points explain state give ".split(" ").reduce(function(o, w){ if(w) o[w] = 1; return o; }, {});
+function ukify(s){ return s.replace(/iz(e|es|ed|ing|ation|ations|ational)\b/g, "is$1"); }
+function stemW(w){ for(var i = 0; i < 3 && w.length > 4; i++){ var x = w.replace(/(ations?|itions?|ments?|nesses|ness|ings?|ities|ity|ives?|ies|ied|ers?|ed|es|ly|al|s)$/, ""); if(x === w || x.length < 3) break; w = x; } return w; }
+function toks(s){ return ukify(norm(String(s || "").replace(/<[^>]+>/g, " "))).split(" ").filter(function(w){ return w && !STOP[w]; }); }
+function stems(s){ return toks(s).map(stemW); }
+function lev1(a, b){ // edit distance <= 1 ?
+  if(Math.abs(a.length - b.length) > 1) return false;
+  var i = 0, j = 0, e = 0;
+  while(i < a.length && j < b.length){ if(a[i] === b[j]){ i++; j++; continue; } if(++e > 1) return false; if(a.length > b.length) i++; else if(b.length > a.length) j++; else { i++; j++; } }
+  return e + (a.length - i) + (b.length - j) <= 1;
+}
+function stemHit(k, list){ // one key stem against a list of answer stems
+  return list.some(function(w){ return w === k || (k.length >= 4 && w.indexOf(k) === 0) || (w.length >= 5 && k.indexOf(w) === 0) || (k.length >= 6 && lev1(k, w)); });
+}
+function keyHit(key, seg){ // seg = {raw, st}
+  var kn = ukify(norm(key)); if(!kn) return false;
+  if((" " + seg.raw + " ").indexOf(" " + kn) >= 0) return true;
+  var ks = toks(key).map(stemW); if(!ks.length) return false;
+  var neg = /\bnot\b|\bno\b|\bwithout\b/.test(kn);
+  if(neg && !/\bnot\b|\bno\b|\bwithout\b|n t\b/.test(seg.raw)) return false;
+  var hit = ks.filter(function(k){ return stemHit(k, seg.st); }).length;
+  return hit === ks.length || (ks.length >= 3 && hit >= ks.length - 1);
+}
+function segsOf(text){ // answer split into points/sentences
+  return String(text || "").replace(/([.;!?])\s+/g, "$1\n").replace(/\s(\(?(?:[ivx]+|[a-f]|\d)\)\s)/gi, "\n$1").split(/\n+/).map(function(r){ return r.trim(); }).filter(function(r){ return r.length > 1; })
+    .map(function(r){ return {txt:r, raw:ukify(norm(r)), st:stems(r), w:words(r)}; });
+}
+function modelSegs(q){ return segsOf(String(q.model || "").replace(/<\/p>|<br\s*\/?>|<\/li>/gi, "\n").replace(/<[^>]+>/g, " ")); }
+function pointKeys(p){ var k = (p.k || []).slice(); if(!k.length) k = toks(p.p).filter(function(w){ return w.length > 3; }).slice(0, 3); return k; }
+var ID_RE = /identif|name the|which (principle|function|level|concept|type|step)|is (he|she) (effective|efficient)/i;
+function autoGrade(q, text, ctx){
+  ctx = ctx || {};
+  var segs = segsOf(text), all = {raw:ukify(norm(text)), st:stems(text)}, ms = modelSegs(q), tw = words(text);
+  var pts = q.points || [];
+  var rows = pts.map(function(p, i){
+    var keys = pointKeys(p), m = p.m;
+    var hitKey = keys.filter(function(k){ return keyHit(k, all); })[0];
+    var r = {i:i, p:p, m:m, got:0, state:"miss", key:hitKey || null, keys:keys};
+    if(!hitKey) return r;
+    // vocabulary the model answer uses for this point
+    var pst = stems(p.p), best = null, bs = 0;
+    ms.forEach(function(s){ var o = pst.filter(function(k){ return stemHit(k, s.st); }).length + keys.filter(function(k){ return keyHit(k, s); }).length * 2; if(o > bs){ bs = o; best = s; } });
+    var keySt = [].concat.apply([], keys.map(function(k){ return toks(k).map(stemW); }));
+    var vocab = (best ? best.st : pst).concat(pst).filter(function(w, j, a){ return w.length > 3 && a.indexOf(w) === j && !stemHit(w, keySt); });
+    // where did they write it? try every place the point is named and keep the best-explained one
+    var winW = 0, ov = 0, bestF = -1;
+    segs.forEach(function(sg, at){
+      if(!keys.some(function(k){ return keyHit(k, sg); })) return;
+      var win = [sg];
+      if(segs[at + 1] && !pts.some(function(p2, i2){ return i2 !== i && pointKeys(p2).some(function(k){ return keyHit(k, segs[at + 1]); }); })) win.push(segs[at + 1]);
+      var w2 = win.reduce(function(s, x){ return s + x.w; }, 0), st2 = [].concat.apply([], win.map(function(x){ return x.st; }));
+      var o2 = vocab.length ? vocab.filter(function(w){ return stemHit(w, st2); }).length / Math.min(5, Math.max(2, vocab.length)) : 1;
+      var f = 0.55 * Math.min(1, w2 / (6 + 6 * Math.max(0.5, m - 0.5))) + 0.45 * Math.min(1, o2);
+      if(f > bestF){ bestF = f; winW = w2; ov = o2; }
+    });
+    var isId = p.id || ID_RE.test(p.p) || (i === 0 && ctx.identify);
+    if(isId || m <= 0.5){ r.got = m; r.state = "full"; return r; }
+    var head = 0.5, rest = m - head, need = 6 + 6 * rest;
+    var pw = words(String(p.p).replace(/<[^>]+>/g, " ").split(/[:(]/)[0]) + 2; // a bare heading is not an explanation
+    if(vocab.length < 2) ov = Math.min(1, Math.max(0, winW - pw) / need);
+    var lenF = Math.min(1, winW / need), ovF = Math.min(1, ov);
+    if(winW - pw < 3){ lenF = 0; ovF = 0; }
+    var expl = rest * Math.min(1, 0.55 * lenF + 0.45 * ovF + (lenF >= 1 && ovF >= 0.4 ? 0.2 : 0));
+    r.got = Math.min(m, Math.round((head + expl) * 2) / 2); if(r.got < head) r.got = head;
+    r.state = r.got >= m ? "full" : "part"; r.lenF = lenF; r.ovF = ovF; r.winW = winW;
+    return r;
+  });
+  var total;
+  if(q.any){ // "any N" questions: best N points from a larger pool
+    var sorted = rows.slice().sort(function(a, b){ return b.got - a.got; });
+    sorted.forEach(function(r, j){ if(j >= q.any){ r.extra = true; } });
+    total = sorted.slice(0, q.any).reduce(function(s, r){ return s + r.got; }, 0);
+  } else total = rows.reduce(function(s, r){ return s + r.got; }, 0);
+  total = Math.min(q.m, Math.round(total * 2) / 2);
+  // keyword dumping: lots of headings, almost no writing
+  var hits = rows.filter(function(r){ return r.state !== "miss"; }).length;
+  if(hits >= 2 && tw < hits * 4){ total = Math.min(total, hits * 0.5); rows.forEach(function(r){ if(r.state !== "miss" && r.m > 0.5){ r.got = Math.min(r.got, 0.5); r.state = "part"; r.thin = true; } }); }
+  var named = q.keys ? q.keys.some(function(k){ return keyHit(k, all); }) || names(text, q.keys) : null;
+  if(named === false && q.keys){ // wrong concept: CBSE usually gives nothing for the explanation either
+    total = Math.min(total, Math.floor(q.m / 3 * 2) / 2);
+  }
+  return {total:total, max:q.m, rows:rows, words:tw, named:named, segs:segs.length, sugg:suggest(q, rows, tw, named, text, ctx)};
+}
+function wordTarget(m){ return m >= 6 ? [150, 200, 260] : m >= 4 ? [100, 150, 200] : m >= 3 ? [50, 75, 110] : m >= 2 ? [30, 45, 80] : [5, 25, 50]; }
+function suggest(q, rows, tw, named, text, ctx){
+  var s = [], tg = wordTarget(q.m);
+  if(named === false) s.push({k:"no", t:"Name the concept first: the expected answer is <b>" + esc(String(q.ans || "").replace(/<[^>]+>/g, "")) + "</b>. In CBSE marking, a wrong or missing identification usually costs the explanation marks too."});
+  var miss = rows.filter(function(r){ return r.state === "miss" && !r.extra; });
+  if(rows.length && miss.length === rows.length && named !== false) s.push({k:"no", t:"Your answer does not match what this question asks. Re-read it: the marking points are about <b>" + rows.slice(0, 3).map(function(r){ return r.p.p.replace(/<[^>]+>/g, ""); }).join(", ") + "</b>" + (rows.length > 3 ? " …" : "") + "."});
+  if(q.any){ var got = rows.filter(function(r){ return r.state !== "miss"; }).length; if(got < q.any) s.push({k:"no", t:"This is an \"any " + q.any + "\" question: you covered " + got + ". Add " + (q.any - got) + " more point" + (q.any - got > 1 ? "s" : "") + ", e.g. " + rows.filter(function(r){ return r.state === "miss"; }).slice(0, q.any - got).map(function(r){ return "<b>" + r.p.p.replace(/<[^>]+>/g, "") + "</b>"; }).join(", ") + "."}); }
+  else miss.slice(0, 4).forEach(function(r){ s.push({k:"no", t:"Missing point (" + r.m + " mark" + (r.m === 1 ? "" : "s") + "): <b>" + r.p.p.replace(/<[^>]+>/g, "") + "</b>. Use the term \"" + esc(r.keys[0]) + "\" and add one line explaining it."}); });
+  rows.filter(function(r){ return r.state === "part"; }).slice(0, 3).forEach(function(r){
+    s.push({k:"part", t:(r.thin ? "You only listed " : "You named ") + "<b>" + r.p.p.replace(/<[^>]+>/g, "") + "</b>" + (r.thin ? " without explaining it" : " but the explanation is thin") + ". Add a line on what it means and how it applies" + (ctx.passage ? " to the case" : "") + " (½ mark heading, the rest for explanation)."});
+  });
+  if(tw < tg[0] * 0.6) s.push({k:"part", t:"Too short for " + q.m + " marks: you wrote " + tw + " words. CBSE suggests " + (q.m >= 6 ? "about 200" : q.m >= 4 ? "about 150" : q.m >= 3 ? "50 to 75" : "a short") + " words."});
+  else if(tw > tg[2]) s.push({k:"info", t:"Long answer (" + tw + " words). Examiners mark points, not length; " + (q.m >= 6 ? "about 200" : q.m >= 4 ? "about 150" : "50 to 75") + " words saves time for other questions."});
+  if((q.m >= 4 || tw > 70) && tw > 40 && !/\n|^\s*(\(?[ivx]+\)|\d+[.)]|[-•*])/im.test(text)) s.push({k:"info", t:"Write point-wise: start each point on a new line with a <b>heading</b> (CBSE gives ½ mark per heading), then explain it."});
+  if(ctx.passage && q.m >= 3 && !/["“”']/.test(text) && /quote|lines|case/i.test(q.q)) s.push({k:"info", t:"For case-based questions, quote the line from the case that supports each concept."});
+  if(!s.length) s.push({k:"ok", t:"Well covered. To make it board-perfect, keep headings bold/underlined and give one example per point."});
+  return s;
+}
+function gradeHTML(q, g, idp){
+  var pctv = pct(g.total, g.max), band = pctv >= 80 ? "ok" : pctv >= 50 ? "part" : "no";
+  return '<div class="ag"><div class="aghead"><div class="agscore ' + band + '"><b>' + g.total + '</b><span>/ ' + g.max + '</span></div><div><h5>🤖 Auto-marked</h5><p class="muted">Point-by-point estimate using the CBSE marking scheme (½ for the heading, the rest for the explanation). ' + g.words + ' words.</p></div></div>' +
+    (g.named === null ? '' : '<div class="fb ' + (g.named ? "ok" : "no") + '" style="margin:8px 0"><b>' + (g.named ? "✅ Concept identified correctly." : "❌ Concept not identified.") + '</b></div>') +
+    '<ul class="agrows">' + g.rows.map(function(r){ return '<li class="' + r.state + (r.extra ? " extra" : "") + '"><span class="ic">' + (r.state === "full" ? "✔" : r.state === "part" ? "◐" : "✗") + '</span><span class="tx">' + r.p.p + '</span><span class="mk">' + (r.extra ? "not counted" : r.got + " / " + r.m) + '</span></li>'; }).join("") + '</ul>' +
+    '<h5 style="margin:12px 0 6px">💡 How to score more</h5><ul class="sugg">' + g.sugg.map(function(x){ return '<li class="' + x.k + '">' + x.t + '</li>'; }).join("") + '</ul>' +
+    '<details class="adj"><summary>Think the auto-mark is unfair? Mark yourself</summary>' + rubric(q.points, "", idp) + '<div class="btns"><button class="btn go sm" data-a="score">Use my marks</button><span class="score" aria-live="polite"></span></div></details></div>';
+}
 
 /* ================= MODULE 2: CASE STUDY LAB ================= */
 var csIdx = 0;
@@ -310,28 +457,26 @@ function cases(){
       if(a === "scheme"){ out.innerHTML = '<div class="fb info"><h5>📋 Marking scheme</h5><ul>' + q.points.map(function(p){ return '<li>' + p.p + ' <b style="color:var(--yel)">(' + p.m + ')</b></li>'; }).join("") + '</ul><p class="muted">Write first, then check. Peeking costs you the practice.</p></div>'; }
       if(a === "sub"){
         if(words(ta.value) < 2){ toast("Write your answer first, even a few lines."); ta.focus(); return; }
-        var named = q.keys ? names(ta.value, q.keys) : null;
-        out.innerHTML = '<div class="fb ' + (named === false ? "no" : "info") + '">' +
-          (named === null ? '' : named ? '<h5>✅ Concept check</h5><p>You named <b>' + q.ans + '</b>. That is the concept examiners look for.</p>' :
-            '<h5>❌ Concept check</h5><p>Your answer does not name <b>' + q.ans + '</b>' + (q.alt ? ' (or ' + q.alt + ')' : '') + '. In the board exam, a wrong or missing concept name usually means the explanation marks are lost too.</p>') +
-          '<h5 style="margin-top:10px">📝 Mark yourself against the scheme</h5><p class="muted" style="margin:0">Tick each point your answer really covers. This is self-assessment: a computer cannot fairly judge a written answer.</p>' +
-          rubric(q.points, ta.value, "r" + c.id + box.dataset.j) +
-          '<div class="btns"><button class="btn go" data-a="score">Total my marks</button><span class="score" aria-live="polite"></span></div></div>' +
+        var g = autoGrade(q, ta.value, {passage:c.text, identify:!!q.keys});
+        out.innerHTML = (autoOn() ? gradeHTML(q, g, "r" + c.id + box.dataset.j) : '<div class="fb info"><h5>📝 Mark yourself against the scheme</h5>' + rubric(q.points, ta.value, "r" + c.id + box.dataset.j) + '<div class="btns"><button class="btn go" data-a="score">Total my marks</button><span class="score" aria-live="polite"></span></div></div>') +
           '<div class="fb ok"><h5>🧱 Suggested answer structure</h5><ol>' + q.structure.map(function(s){ return '<li>' + s + '</li>'; }).join("") + '</ol></div>' +
           '<div class="fb info"><h5>⭐ Model CBSE-style answer</h5>' + q.model + '</div>';
         if(q.mis) out.innerHTML += '<div class="mis"><b>Common mistake:</b> ' + q.mis + '</div>';
-        if(q.keys) mark(q.c, !!named);
+        if(q.keys) mark(q.c, !!g.named);
+        if(autoOn()){ box.dataset.s = g.total; tally(ev.target); }
         save();
       }
       if(a === "score"){
         var s = rubricScore(box), m = q.m; s = Math.min(s, m);
         $(".score", box).textContent = s + " / " + m;
-        box.dataset.s = s;
-        var all = $$("#csQs .stepq"), tot = 0, max = 0, doneAll = true;
-        all.forEach(function(b2){ var q2 = c.qs[+b2.dataset.j]; max += q2.m; if(b2.dataset.s == null) doneAll = false; else tot += +b2.dataset.s; });
-        if(doneAll){ P.cs[c.id] = {s:tot, m:max, at:Date.now()}; save(); xpPop(ev.target, "+" + (10 + tot * 2) + " XP"); toast("Case scored " + tot + "/" + max + ". Saved."); }
+        box.dataset.s = s; tally(ev.target);
       }
     });
+    function tally(btn){
+        var all = $$("#csQs .stepq"), tot = 0, max = 0, doneAll = true;
+        all.forEach(function(b2){ var q2 = c.qs[+b2.dataset.j]; max += q2.m; if(b2.dataset.s == null) doneAll = false; else tot += +b2.dataset.s; });
+        if(doneAll){ P.cs[c.id] = {s:tot, m:max, at:Date.now()}; save(); xpPop(btn, "+" + (10 + tot * 2) + " XP"); toast("Case scored " + tot + "/" + max + ". Saved."); }
+    }
   });
 }
 
@@ -398,7 +543,7 @@ function bindFcTabs(){
 var qpF = {t:"all", d:"all", i:0};
 function practice(){
   var Q = D.questions.filter(function(q){ return (qpF.t === "all" || q.t === qpF.t || (qpF.t === "long" && /sa3|sa4|la6/.test(q.t))) && (qpF.d === "all" || q.d === qpF.d); });
-  var types = ["mcq","ar","tf","match","fill","short","sa3","sa4","la6","comp","case"].filter(function(t){ return D.questions.some(function(q){ return q.t === t; }); });
+  var types = ["mcq","ar","st2","seq","pic","tf","match","fill","short","sa3","sa4","la6","comp","case"].filter(function(t){ return D.questions.some(function(q){ return q.t === t; }); });
   var att = Object.keys(P.qp).length, cor = Object.keys(P.qp).filter(function(k){ return P.qp[k] === 1; }).length;
   var html = head("practice") +
     '<div class="filters"><select id="fT" aria-label="Question type"><option value="all">All question types</option>' + types.map(function(t){ return '<option value="' + t + '"' + (qpF.t === t ? " selected" : "") + '>' + TNAME[t] + ' (' + D.questions.filter(function(q){ return q.t === t; }).length + ')</option>'; }).join("") + '</select>' +
@@ -421,10 +566,19 @@ function practice(){
   $("#qCheck").addEventListener("click", function(e){
     var r = checkQ(q, box, sel);
     if(r === "empty"){ toast("Answer first, then check."); return; }
-    if(r === "self"){
-      out.innerHTML = '<div class="fb info"><h5>📝 Mark yourself</h5><p class="muted" style="margin:0">Tick each point your answer covers. Self-assessment against the marking points: a computer cannot fairly judge a written answer.</p>' +
+    if(r === "self" && !autoOn()){
+      out.innerHTML = '<div class="fb info"><h5>📝 Mark yourself</h5><p class="muted" style="margin:0">Tick each point your answer covers.</p>' +
         rubric(q.points, (ta || {}).value, "p" + q.id) + '<div class="btns"><button class="btn go" id="qScore">Total my marks</button><span class="score" aria-live="polite"></span></div></div>' + solution(q, true);
       $("#qScore").addEventListener("click", function(){ var s = Math.min(q.m, rubricScore(out)); $(".score", out).textContent = s + " / " + q.m; P.qp[q.id] = s >= q.m * 0.6 ? 1 : 0; mark(q.c, s >= q.m * 0.6); save(); });
+      return;
+    }
+    if(r === "self"){
+      var g = autoGrade(q, ta.value, {});
+      out.innerHTML = gradeHTML(q, g, "p" + q.id) + solution(q, true);
+      P.qp[q.id] = g.total >= q.m * 0.6 ? 1 : 0; mark(q.c, g.total >= q.m * 0.6); save();
+      if(g.total) xpPop(e.target, "+" + Math.round(g.total * 5) + " XP");
+      var sb = $('[data-a="score"]', out);
+      if(sb) sb.addEventListener("click", function(){ var s2 = Math.min(q.m, rubricScore(out)); $(".score", out).textContent = s2 + " / " + q.m; P.qp[q.id] = s2 >= q.m * 0.6 ? 1 : 0; save(); });
       return;
     }
     P.qp[q.id] = r ? 1 : 0; mark(q.c, r); save();
@@ -438,7 +592,7 @@ function bindQpF(){
   $("#fD").addEventListener("change", function(e){ qpF.d = e.target.value; qpF.i = 0; practice(); });
 }
 function answerUI(q){
-  if(/mcq|ar|tf|comp|case/.test(q.t)) return '<div class="opts">' + optsOf(q).map(function(o, i){ return '<button class="opt" aria-pressed="false" data-i="' + i + '"><span class="k">' + "ABCD"[i] + '</span><span>' + o + '</span></button>'; }).join("") + '</div>';
+  if(/^(mcq|ar|tf|comp|case|st2|seq|pic)$/.test(q.t)) return '<div class="opts">' + optsOf(q).map(function(o, i){ return '<button class="opt" aria-pressed="false" data-i="' + i + '"><span class="k">' + "ABCD"[i] + '</span><span>' + o + '</span></button>'; }).join("") + '</div>';
   if(q.t === "match"){
     var right = shuffle(q.pairs.map(function(p){ return p[1]; }));
     return '<div class="match">' + q.pairs.map(function(p, i){ return '<div class="mr" data-i="' + i + '"><span>' + p[0] + '</span><select aria-label="Match for ' + esc(p[0]) + '"><option value="">— choose —</option>' + right.map(function(r){ return '<option>' + esc(r) + '</option>'; }).join("") + '</select></div>'; }).join("") + '</div>';
@@ -448,7 +602,7 @@ function answerUI(q){
 }
 /* returns true / false / "empty" / "self" */
 function checkQ(q, box, sel){
-  if(/mcq|ar|tf|comp|case/.test(q.t)){
+  if(/^(mcq|ar|tf|comp|case|st2|seq|pic)$/.test(q.t)){
     if(sel == null) return "empty";
     var ok = sel === correctIdx(q);
     $$(".opt", box).forEach(function(o){ o.disabled = true; var i = +o.dataset.i; if(i === correctIdx(q)) o.classList.add("right"); else if(i === sel) o.classList.add("wrong"); });
@@ -667,7 +821,7 @@ function gExplain(){
 /* ================= MODULE 6: CHAPTER BATTLE ================= */
 var bt = null;
 function battlePool(){
-  var pool = D.questions.filter(function(q){ return /mcq|ar|tf|fill|comp|case/.test(q.t); }).map(function(q){ return q; });
+  var pool = D.questions.filter(function(q){ return /^(mcq|ar|tf|fill|comp|case|st2|seq|pic)$/.test(q.t); }).map(function(q){ return q; });
   D.find.mcq.forEach(function(it, i){ pool.push({id:"f" + i, t:"mcq", d:it.d || "M", m:1, c:it.c, q:'<b>Situation:</b> ' + it.s + '<br>' + (it.ask || "Identify the concept."), o:it.o, a:it.a, why:it.why}); });
   return pool;
 }
@@ -773,6 +927,260 @@ function battleEnd(){
   ROOT.innerHTML = html; window.scrollTo(0, 0);
   countUp($("#bsN"), cor);
   $("#bAgain").addEventListener("click", function(){ bt = null; battle(); });
+}
+
+/* ================= MODULE 7: CBSE PATTERN TEST =================
+   A board-style chapter paper: Section A objective (MCQ, A&R, Statement I/II, sequence, picture, case-based MCQ),
+   Sections B–D 3, 4 and 6 mark answers (some case-based). Everything is auto-marked; the report gives
+   section-wise marks, concept-wise weak areas and answer-writing suggestions. */
+var PP = null;
+var OBJ_RE = /^(mcq|ar|st2|seq|pic|comp|case|match)$/;
+var PLANS = {
+  mini:{n:"Chapter test", A:12, B:[3], C:[4], D:[6], min:45},
+  full:{n:"Full chapter paper", A:14, B:[3,3], C:[4,4], D:[6,6], min:80}
+};
+function paperUnits(){
+  var u = [];
+  D.questions.filter(function(q){ return /sa3|sa4|la6/.test(q.t); }).forEach(function(q){ u.push({kind:"q", q:q, m:q.m, d:q.d, c:q.c}); });
+  D.cases.forEach(function(c){ var m = c.qs.reduce(function(s, q){ return s + q.m; }, 0); u.push({kind:"case", c:c, m:m, d:["","E","M","C"][c.lvl], cs:true}); });
+  return u;
+}
+function pickUnit(units, m, used, preferCase){
+  var free = units.filter(function(x){ return used.indexOf(x) < 0; });
+  var exact = shuffle(free.filter(function(x){ return x.m === m; }));
+  if(preferCase){ var ec = exact.filter(function(x){ return x.cs; }); if(ec.length) return ec[0]; }
+  if(exact.length) return exact[0];
+  free.sort(function(a, b){ return Math.abs(a.m - m) - Math.abs(b.m - m) || (b.m - a.m); });
+  return free[0] || null;
+}
+function buildPaper(kind){
+  var pl = PLANS[kind], objPool = D.questions.filter(function(q){ return OBJ_RE.test(q.t); });
+  // Section A: keep the CBSE mix — at least one of each special format the chapter has
+  var A = [], want = ["ar","st2","seq","pic","case","comp","match"];
+  want.forEach(function(t){ var c = shuffle(objPool.filter(function(q){ return q.t === t && A.indexOf(q) < 0; })); if(c.length && A.length < pl.A) A.push(c[0]); });
+  var rest = shuffle(objPool.filter(function(q){ return A.indexOf(q) < 0; }));
+  var byD = {E:0, M:0, C:0}; A.forEach(function(q){ byD[q.d]++; });
+  rest.sort(function(a, b){ return byD[a.d] - byD[b.d]; });
+  while(A.length < pl.A && rest.length){ var q = rest.shift(); A.push(q); byD[q.d]++; rest.sort(function(a, b){ return byD[a.d] - byD[b.d]; }); }
+  // keep CBSE order: plain MCQs first, case-based MCQs later, A&R near the end
+  var ord = {mcq:0, match:1, st2:2, seq:3, pic:4, ar:5, comp:6, case:7};
+  A.sort(function(a, b){ return ord[a.t] - ord[b.t]; });
+  var units = paperUnits(), used = [], secs = [];
+  ["B","C","D"].forEach(function(S, si){
+    var list = [];
+    pl[S].forEach(function(m, k){ var u = pickUnit(units, m, used, k === 1 || S === "C"); if(u){ used.push(u); list.push(u); } });
+    secs.push({id:S, units:list});
+  });
+  return {kind:kind, plan:pl, A:A, secs:secs, start:Date.now(), end:Date.now() + pl.min * 60000, secsMax:pl.min * 60};
+}
+function paperMax(pp){ return pp.A.length + pp.secs.reduce(function(s, x){ return s + x.units.reduce(function(t, u){ return t + u.m; }, 0); }, 0); }
+function paper(){
+  var hist = P.pp || [];
+  var best = hist.reduce(function(m, b){ return Math.max(m, pct(b.s, b.m)); }, 0);
+  ROOT.innerHTML = head("paper") +
+    '<div class="card"><h4>📋 How this test matches the CBSE board paper (2026-27)</h4>' +
+    '<div class="tblw"><table class="cmp"><thead><tr><th>Section</th><th>Question types</th><th>Marks each</th><th>CBSE word limit</th></tr></thead><tbody>' +
+    '<tr><td>A</td><td>MCQ · Assertion–Reason · Statement I &amp; II · Arrange in order · Picture-based · Case-based MCQ · Match</td><td>1</td><td>—</td></tr>' +
+    '<tr><td>B</td><td>Short answer / case-based</td><td>3</td><td>50–75 words</td></tr>' +
+    '<tr><td>C</td><td>Short answer / case-based (identify + explain)</td><td>4</td><td>about 150 words</td></tr>' +
+    '<tr><td>D</td><td>Long answer / case-based</td><td>6</td><td>about 200 words</td></tr></tbody></table></div>' +
+    '<p class="muted" style="margin:8px 0 0;font-size:13.5px">Like the real paper: answers should be brief and to the point. Written answers are auto-marked point by point (½ mark per heading, the rest for explanation) and you get suggestions for every answer.</p></div>' +
+    '<div class="bset" style="margin-top:14px">' + Object.keys(PLANS).map(function(k, i){ var pl = PLANS[k], m = pl.A + [].concat(pl.B, pl.C, pl.D).reduce(function(s, x){ return s + x; }, 0);
+      return '<label class="card plan"><input type="radio" name="pk" value="' + k + '"' + (i ? "" : " checked") + '> <b>' + pl.n + '</b><br><span class="muted">' + m + ' marks · ' + pl.min + ' minutes · ' + (pl.A + pl.B.length + pl.C.length + pl.D.length) + ' questions</span></label>'; }).join("") +
+    '<div class="card"><h4>Your record</h4>' + (hist.length ? '<p style="margin:0">Attempts: <b>' + hist.length + '</b><br>Best: <b style="color:var(--yel)">' + best + '%</b><br>Last: ' + hist[hist.length - 1].s + ' / ' + hist[hist.length - 1].m + '</p>' + spark(hist) : '<p class="muted" style="margin:0">No attempts yet. Each attempt draws a fresh paper.</p>') + '</div></div>' +
+    '<div class="btns" style="margin-top:16px;justify-content:center"><button class="btn red" id="ppGo" style="font-size:20px;padding:14px 30px">📝 Start the test</button></div>';
+  $("#ppGo").addEventListener("click", function(){ PP = buildPaper($('input[name=pk]:checked').value); paperRun(); });
+}
+function spark(h){
+  var pts = h.slice(-10).map(function(b){ return pct(b.s, b.m); }), w = 200, hgt = 44;
+  if(pts.length < 2) return '';
+  var d = pts.map(function(v, i){ return (i ? "L" : "M") + Math.round(i * w / (pts.length - 1)) + " " + Math.round(hgt - v * hgt / 100); }).join(" ");
+  return '<svg class="spark" viewBox="-4 -4 ' + (w + 8) + ' ' + (hgt + 8) + '" aria-label="Score trend"><path d="' + d + '" fill="none" stroke="var(--cyan)" stroke-width="3" stroke-linecap="round"/></svg><div class="muted" style="font-size:12px">Last ' + pts.length + ' scores (%)</div>';
+}
+function objUI(q, key){
+  if(q.t === "match"){
+    var right = shuffle(q.pairs.map(function(p){ return p[1]; }));
+    return '<div class="match" data-k="' + key + '">' + q.pairs.map(function(p, i){ return '<div class="mr" data-i="' + i + '"><span>' + p[0] + '</span><select aria-label="Match for ' + esc(p[0]) + '"><option value="">— choose —</option>' + right.map(function(r){ return '<option>' + esc(r) + '</option>'; }).join("") + '</select></div>'; }).join("") + '</div>';
+  }
+  return '<div class="opts" data-k="' + key + '">' + optsOf(q).map(function(o, i){ return '<button class="opt" aria-pressed="false" data-i="' + i + '"><span class="k">' + "ABCD"[i] + '</span><span>' + o + '</span></button>'; }).join("") + '</div>';
+}
+function wtHint(m){ return m >= 6 ? "about 200 words" : m >= 4 ? "about 150 words" : m >= 3 ? "50–75 words" : m >= 2 ? "30–45 words" : "one or two lines"; }
+function txtUI(key, m){ return '<textarea class="ans" data-k="' + key + '" aria-label="Your answer" placeholder="Write point-wise: heading, then explanation (' + wtHint(m) + ')"></textarea><div class="wc">0 words · aim for ' + wtHint(m) + '</div>'; }
+function paperRun(){
+  var pp = PP, n = 0, max = paperMax(pp);
+  var html = '<div class="mhead"><span class="big">📝</span><div class="grow"><h2>CBSE Pattern Test</h2><p>' + esc(D.title) + ' · ' + pp.plan.n + ' · ' + max + ' marks</p></div><div class="clock ppclk" id="ppClk">--:--</div></div>' +
+    '<div class="card ppinst"><b>General instructions</b><ol><li>All questions are compulsory. Marks are shown against each question.</li><li>Answers to 3-mark questions may be 50–75 words, 4-mark about 150 words, 6-mark about 200 words.</li><li>Answers should be brief and to the point. Write each point on a new line with a heading.</li></ol></div>' +
+    '<h3 class="ppsec">Section A <span>Objective · 1 mark each</span></h3>' +
+    pp.A.map(function(q, i){ n++; return '<div class="qcard ppq" data-n="' + n + '"><div class="qmeta"><span class="m">Q' + n + '</span><span class="t">' + TNAME[q.t] + '</span><span class="muted" style="margin-left:auto">1 mark</span></div><div class="qtext">' + qBody(q) + '</div>' + objUI(q, "a" + i) + '</div>'; }).join("") +
+    pp.secs.map(function(S){
+      if(!S.units.length) return '';
+      return '<h3 class="ppsec">Section ' + S.id + ' <span>' + (S.id === "B" ? "3 marks" : S.id === "C" ? "4 marks" : "6 marks") + ' each</span></h3>' + S.units.map(function(u, ui){
+        n++;
+        if(u.kind === "q") return '<div class="qcard ppq" data-n="' + n + '"><div class="qmeta"><span class="m">Q' + n + '</span><span class="t">' + TNAME[u.q.t] + '</span><span class="muted" style="margin-left:auto">' + u.m + ' marks</span></div><div class="qtext">' + qBody(u.q) + '</div>' + txtUI(S.id + ui + "_0", u.m) + '</div>';
+        return '<div class="qcard ppq" data-n="' + n + '"><div class="qmeta"><span class="m">Q' + n + '</span><span class="t">Case-based</span><span class="muted" style="margin-left:auto">' + u.m + ' marks</span></div><div class="passage">' + u.c.text + '</div>' +
+          u.c.qs.map(function(cq, j){ return '<div class="subq"><p class="qtext"><b>(' + "abcdef"[j] + ')</b> ' + cq.q + ' <span class="muted">[' + cq.m + ']</span></p>' + txtUI(S.id + ui + "_" + j, cq.m) + '</div>'; }).join("") + '</div>';
+      }).join("");
+    }).join("") +
+    '<div class="btns" style="justify-content:center;margin:18px 0 40px"><button class="btn red" id="ppSub" style="font-size:19px;padding:13px 28px">Submit paper</button></div>';
+  ROOT.innerHTML = html;
+  $$(".opts").forEach(function(g){ $$(".opt", g).forEach(function(o){ o.addEventListener("click", function(){ $$(".opt", g).forEach(function(x){ x.classList.remove("sel"); x.setAttribute("aria-pressed","false"); }); o.classList.add("sel"); o.setAttribute("aria-pressed","true"); }); }); });
+  $$("textarea.ans").forEach(function(t){ var m = t.placeholder.match(/\(([^)]+)\)$/); t.addEventListener("input", function(){ t.nextElementSibling.textContent = words(t.value) + " words · aim for " + (m ? m[1] : ""); }); });
+  $("#ppSub").addEventListener("click", function(){
+    var blank = $$("textarea.ans").filter(function(t){ return words(t.value) < 2; }).length + $$(".opts").filter(function(g){ return !$(".opt.sel", g); }).length;
+    ask((blank ? blank + " answer" + (blank > 1 ? "s are" : " is") + " blank. " : "") + "Submit the paper for marking?", "Submit", paperEnd);
+  });
+  tick(); timers.push(setInterval(tick, 1000));
+  function tick(){ var left = (pp.end - Date.now()) / 1000, c = $("#ppClk"); if(!c) return; c.textContent = fmtTime(left); c.classList.toggle("low", left < 300); if(left <= 0){ clearTimers(); toast("⏰ Time up! Paper submitted."); paperEnd(); } }
+}
+function paperEnd(){
+  clearTimers();
+  var pp = PP, used = Math.min(pp.secsMax, Math.round((Date.now() - pp.start) / 1000)), max = paperMax(pp), rev = [], got = 0, per = {}, sec = {A:[0, 0]}, typ = {}, tips = {short:0, nohead:0, noid:0, miss:0};
+  function tag(c, ok){ if(!c) return; per[c] = per[c] || [0, 0]; per[c][ok ? 0 : 1]++; mark(c, ok); }
+  pp.A.forEach(function(q, i){
+    var ok = false, yours = "Not attempted";
+    if(q.t === "match"){
+      var box = $('.match[data-k="a' + i + '"]'), any = false; ok = true;
+      $$(".mr", box).forEach(function(r){ var v = $("select", r).value; if(v) any = true; if(v !== q.pairs[+r.dataset.i][1]) ok = false; });
+      if(!any) ok = false; yours = any ? "Matched (" + (ok ? "all correct" : "some wrong") + ")" : yours;
+    } else {
+      var s = $('.opts[data-k="a' + i + '"] .opt.sel'); if(s){ var si = +s.dataset.i; ok = si === correctIdx(q); yours = "ABCD"[si] + ". " + optsOf(q)[si]; }
+    }
+    got += ok ? 1 : 0; sec.A[0] += ok ? 1 : 0; sec.A[1] += 1; tag(q.c, ok);
+    typ[q.t] = typ[q.t] || [0, 0]; typ[q.t][ok ? 0 : 1]++;
+    rev.push({n:i + 1, kind:"obj", q:q, ok:ok, yours:yours, got:ok ? 1 : 0, m:1});
+  });
+  var n = pp.A.length;
+  pp.secs.forEach(function(S){
+    sec[S.id] = [0, 0];
+    S.units.forEach(function(u, ui){
+      n++;
+      var parts = u.kind === "q" ? [{q:u.q, ctx:{}}] : u.c.qs.map(function(cq){ return {q:cq, ctx:{passage:u.c.text, identify:!!cq.keys}}; });
+      var r = {n:n, kind:u.kind, u:u, parts:[], got:0, m:u.m};
+      parts.forEach(function(pt, j){
+        var t = $('textarea[data-k="' + S.id + ui + "_" + j + '"]'), txt = t ? t.value : "";
+        var g = words(txt) < 2 ? {total:0, max:pt.q.m, rows:(pt.q.points || []).map(function(p){ return {p:p, m:p.m, got:0, state:"miss", keys:pointKeys(p)}; }), words:0, named:null, sugg:[{k:"no", t:"Not attempted. Even a partly correct answer earns the heading marks."}]} : autoGrade(pt.q, txt, pt.ctx);
+        r.parts.push({q:pt.q, txt:txt, g:g}); r.got += g.total;
+        tag(pt.q.c || u.c && u.c.qs[0].c, g.total >= g.max * 0.6);
+        g.sugg.forEach(function(s){ if(/Too short/.test(s.t)) tips.short++; if(/point-wise/.test(s.t)) tips.nohead++; if(/Name the concept/.test(s.t)) tips.noid++; if(/Missing point|any \d/.test(s.t)) tips.miss++; });
+      });
+      r.got = Math.round(r.got * 2) / 2; got += r.got; sec[S.id][0] += r.got; sec[S.id][1] += u.m;
+      rev.push(r);
+    });
+  });
+  got = Math.round(got * 2) / 2;
+  var p = pct(got, max);
+  P.pp = P.pp || []; P.pp.push({s:got, m:max, t:used, at:Date.now(), k:pp.kind}); if(P.pp.length > 20) P.pp.shift(); save();
+  // overall advice
+  var adv = [];
+  var objAcc = pct(sec.A[0], sec.A[1]);
+  if(objAcc < 70) adv.push("Section A accuracy is " + objAcc + "%. Revise key terms with <a href=\"#flash\">Flashcards</a>; in Assertion–Reason first judge A and R separately, then check the link.");
+  if(typ.ar && typ.ar[1]) adv.push("You lost marks on Assertion–Reason. Remember: option A only when R actually explains A.");
+  if(typ.st2 && typ.st2[1]) adv.push("Statement I/II: test each statement on its own before choosing.");
+  if(typ.case && typ.case[1] || typ.comp && typ.comp[1]) adv.push("Case-based MCQs need you to spot the concept behind the situation — play <a href=\"#find\">Find the Concept</a>.");
+  if(tips.noid) adv.push("In " + tips.noid + " case answer" + (tips.noid > 1 ? "s" : "") + " the concept was not named. Always begin with: <i>“The concept is … .”</i>");
+  if(tips.miss) adv.push("Some answers missed marking points. Learn each list as <b>heading + one-line meaning</b> (see Quick Revision).");
+  if(tips.short) adv.push("Several answers were too short for their marks. Use the CBSE limits: 3 marks ≈ 50–75 words, 4 ≈ 150, 6 ≈ 200.");
+  if(tips.nohead) adv.push("Write point-wise with headings; CBSE gives ½ mark for each correct heading.");
+  if(used >= pp.secsMax - 5) adv.push("You ran out of time. Budget about 2 minutes per mark and leave 5 minutes to revise.");
+  else if(used < pp.secsMax * 0.5 && p < 70) adv.push("You finished with more than half the time left. Use the extra time to explain each point more fully.");
+  if(!adv.length) adv.push("Excellent paper. Keep practising full papers under time to stay sharp.");
+  var weak = Object.keys(per).filter(function(c){ return per[c][1] > 0; }).sort(function(a, b){ return per[b][1] - per[a][1]; }), strong = Object.keys(per).filter(function(c){ return per[c][0] && !per[c][1]; });
+  var band = p >= 90 ? ["🏆","Outstanding — board-ready."] : p >= 75 ? ["🥇","Very good. Polish the weak spots below."] : p >= 60 ? ["🥈","Good. Fix the missing points and you will cross 75%."] : p >= 40 ? ["🛡️","Needs work. Revise the weak concepts, then retake."] : ["💪","Start with Quick Revision, then try again."];
+  var html = '<div class="mhead"><span class="big">📊</span><div class="grow"><h2>Result Report</h2><p>' + esc(D.title) + ' · ' + pp.plan.n + '</p></div><a class="btn" href="#hub">← Arena</a></div>' +
+    '<div class="rgrid"><div class="card trophy"><div style="font-size:50px">' + band[0] + '</div><div class="big"><span id="ppN">0</span><span style="font-size:.4em;color:var(--dim)"> / ' + max + '</span></div><p style="margin:4px 0 0;font-weight:700">' + p + '% · ' + band[1] + '</p><p class="muted" style="margin:4px 0 0">Time taken ' + fmtTime(used) + ' of ' + pp.plan.min + ':00</p></div>' +
+    '<div class="card"><h4>Section-wise marks</h4><table class="cmp sect"><tbody>' + ["A","B","C","D"].filter(function(k){ return sec[k] && sec[k][1]; }).map(function(k){ var v = sec[k]; return '<tr><td>Section ' + k + '</td><td><span class="sbar"><i style="width:' + pct(v[0], v[1]) + '%"></i></span></td><td><b>' + v[0] + '</b> / ' + v[1] + '</td></tr>'; }).join("") + '</tbody></table>' +
+    '<p class="muted" style="font-size:12.5px;margin:8px 0 0">Objective answers are exact. Written answers are an automatic estimate from the CBSE marking points — your teacher\'s check is final.</p></div></div>' +
+    '<div class="card" style="margin-top:14px"><h4>🎯 Suggestions to improve</h4><ul class="sugg big">' + adv.map(function(a){ return '<li class="info">' + a + '</li>'; }).join("") + '</ul></div>' +
+    '<div class="bset" style="margin-top:14px"><div class="card"><h4>💪 Strong concepts</h4>' + (strong.length ? '<div class="chips">' + strong.map(function(c){ return '<span class="chip strong">' + esc(cname(c)) + '</span>'; }).join("") + '</div>' : '<p class="muted" style="margin:0">None fully correct yet.</p>') + '</div>' +
+    '<div class="card"><h4>⚠️ Revise these</h4>' + (weak.length ? '<div class="chips">' + weak.map(function(c){ return '<a class="chip weak" href="#quick" data-sec="' + esc((D.concepts[c] || {}).s || "") + '">' + esc(cname(c)) + '</a>'; }).join("") + '</div>' : '<p class="muted" style="margin:0">No weak concepts. Excellent!</p>') + '</div></div>' +
+    '<div class="btns" style="justify-content:center;margin:16px 0"><button class="btn red" id="ppAgain">📝 New paper</button><button class="btn" id="ppPrint">🖨️ Print / save report</button></div>' +
+    '<h3 style="font-family:var(--head);font-weight:400;font-size:24px">Question-wise review</h3>' +
+    rev.map(function(r){
+      if(r.kind === "obj") return '<div class="qcard rv ' + (r.ok ? "ok" : r.yours === "Not attempted" ? "sk" : "no") + '"><div class="qmeta"><span class="m">Q' + r.n + '</span><span class="t">' + TNAME[r.q.t] + '</span><span style="margin-left:auto"><b>' + r.got + '</b> / 1</span></div><div class="qtext" style="font-size:15px">' + qBody(r.q) + '</div><p style="margin:4px 0"><b>Your answer:</b> ' + r.yours + '</p>' + (r.ok ? '' : '<p style="margin:4px 0"><b>Correct:</b> ' + rightText(r.q) + '</p>') + '<p class="muted" style="margin:4px 0">' + (r.q.why || "") + '</p></div>';
+      return '<div class="qcard rv ' + (r.got >= r.m * 0.75 ? "ok" : r.got > 0 ? "pt" : "no") + '"><div class="qmeta"><span class="m">Q' + r.n + '</span><span class="t">' + (r.kind === "case" ? "Case-based" : TNAME[r.u.q.t]) + '</span><span style="margin-left:auto"><b>' + r.got + '</b> / ' + r.m + '</span></div>' +
+        (r.kind === "case" ? '<details><summary>Show the case</summary><div class="passage">' + r.u.c.text + '</div></details>' : '<div class="qtext" style="font-size:15px">' + qBody(r.u.q) + '</div>') +
+        r.parts.map(function(pt, j){ return (r.kind === "case" ? '<p class="qtext" style="margin-top:10px"><b>(' + "abcdef"[j] + ')</b> ' + pt.q.q + '</p>' : '') +
+          '<div class="yours"><b>Your answer:</b> ' + (pt.txt.trim() ? esc(pt.txt).replace(/\n/g, "<br>") : '<i>Not attempted</i>') + '</div>' + gradeHTML(pt.q, pt.g, "pp" + r.n + j).replace(/<details class="adj">[\s\S]*<\/details>/, "") +
+          '<details><summary>⭐ Model CBSE-style answer</summary><div class="fb ok">' + pt.q.model + '</div></details>'; }).join("") + '</div>';
+    }).join("");
+  ROOT.innerHTML = html; window.scrollTo(0, 0);
+  countUp($("#ppN"), Math.floor(got));
+  $$(".chip.weak").forEach(function(a){ a.addEventListener("click", function(){ sessionStorage.setItem("nf.arena.open", a.dataset.sec); }); });
+  $("#ppAgain").addEventListener("click", function(){ PP = null; paper(); });
+  $("#ppPrint").addEventListener("click", function(){ $$("details").forEach(function(d){ d.open = true; }); window.print(); });
+}
+/* ================= MODULE 8: CONCEPT ANIMATIONS =================
+   Short animated explainers, drawn in code (no video files): D.anims = [{id, t, d, icon, scenes:[…]}]
+   Scene kinds: title · bullets · pyramid · cycle · flow · compare · hub · bars · quote
+   Each scene has say: (caption + optional voice). Play / pause / back / next / voice / speed. */
+var AN = {i:0, s:0, play:true, voice:false, rate:1, tm:null};
+function anim(){
+  var L = D.anims || [];
+  if(!L.length){ ROOT.innerHTML = head("anim") + '<p class="muted">Animations for this chapter are coming soon.</p>'; return; }
+  P.an = P.an || {};
+  ROOT.innerHTML = head("anim") +
+    '<div class="anlist">' + L.map(function(a, i){ return '<button class="anpill' + (i === AN.i ? " on" : "") + (P.an[a.id] ? " done" : "") + '" data-i="' + i + '"><span class="ai">' + (a.icon || "🎬") + '</span><b>' + esc(a.t) + '</b><span class="muted">' + a.scenes.length + ' scenes' + (P.an[a.id] ? ' · ✓ watched' : '') + '</span></button>'; }).join("") + '</div>' +
+    '<div class="anbox"><div class="anstage" id="anStage" aria-live="polite"></div><div class="ancap" id="anCap"></div>' +
+    '<div class="anbar"><span class="andots" id="anDots"></span><span class="btns"><button class="btn sm" id="anPrev" aria-label="Previous scene">⏮</button><button class="btn pri sm" id="anPlay" aria-label="Play or pause">⏸</button><button class="btn sm" id="anNext" aria-label="Next scene">⏭</button><button class="btn sm" id="anRe" aria-label="Replay">↺</button>' +
+    ('speechSynthesis' in window ? '<button class="btn sm" id="anVoice" aria-pressed="' + AN.voice + '">' + (AN.voice ? "🔊 Voice on" : "🔈 Voice off") + '</button>' : '') +
+    '<button class="btn sm" id="anRate">' + AN.rate + '×</button></span></div></div>' +
+    '<p class="muted" style="font-size:13px">Watch, then test yourself in <a href="#practice">Question Practice</a> or the <a href="#paper">CBSE Pattern Test</a>.</p>';
+  $$(".anpill").forEach(function(b){ b.addEventListener("click", function(){ AN.i = +b.dataset.i; AN.s = 0; AN.play = true; anim(); }); });
+  $("#anPrev").addEventListener("click", function(){ if(AN.s){ AN.s--; scene(); } });
+  $("#anNext").addEventListener("click", function(){ nextScene(true); });
+  $("#anRe").addEventListener("click", function(){ AN.s = 0; AN.play = true; scene(); });
+  $("#anPlay").addEventListener("click", function(){ AN.play = !AN.play; $("#anPlay").textContent = AN.play ? "⏸" : "▶"; $("#anStage").classList.toggle("paused", !AN.play); if(AN.play) scene(); else { clearTimeout(AN.tm); hush(); } });
+  var v = $("#anVoice"); if(v) v.addEventListener("click", function(){ AN.voice = !AN.voice; v.textContent = AN.voice ? "🔊 Voice on" : "🔈 Voice off"; v.setAttribute("aria-pressed", AN.voice); if(!AN.voice) hush(); else scene(); });
+  $("#anRate").addEventListener("click", function(){ AN.rate = AN.rate === 1 ? 1.25 : AN.rate === 1.25 ? 0.8 : 1; $("#anRate").textContent = AN.rate + "×"; });
+  scene();
+}
+function hush(){ try{ window.speechSynthesis && speechSynthesis.cancel(); }catch(e){} }
+function nextScene(user){
+  var a = D.anims[AN.i];
+  if(AN.s < a.scenes.length - 1){ AN.s++; scene(); }
+  else { P.an = P.an || {}; if(!P.an[a.id]){ P.an[a.id] = 1; save(); toast("🎬 Animation complete!"); } AN.play = false; var b = $("#anPlay"); if(b) b.textContent = "▶"; if(user && AN.i < D.anims.length - 1){ AN.i++; AN.s = 0; AN.play = true; anim(); } }
+}
+function scene(){
+  clearTimeout(AN.tm); hush();
+  var a = D.anims[AN.i], sc = a.scenes[AN.s], st = $("#anStage"); if(!st) return;
+  st.className = "anstage k-" + sc.k + (AN.play ? "" : " paused");
+  st.innerHTML = sceneHTML(sc, a);
+  $("#anCap").innerHTML = '<b>' + (AN.s + 1) + '/' + a.scenes.length + '</b> ' + (sc.say || "");
+  $("#anDots").innerHTML = a.scenes.map(function(_, i){ return '<i class="' + (i < AN.s ? "d" : i === AN.s ? "c" : "") + '"></i>'; }).join("");
+  if(!AN.play) return;
+  var n = (sc.items || []).length + ((sc.left || {}).items || []).length, plain = String(sc.say || "").replace(/<[^>]+>/g, "");
+  var ms = Math.max(4500, 1800 + n * 700, plain.length * 62) / AN.rate;
+  if(AN.voice && window.speechSynthesis){
+    try{
+      var u = new SpeechSynthesisUtterance(plain), vs = speechSynthesis.getVoices();
+      var pick = vs.filter(function(v){ return /en[-_]IN/i.test(v.lang); })[0] || vs.filter(function(v){ return /^en/i.test(v.lang); })[0];
+      if(pick) u.voice = pick; u.lang = pick ? pick.lang : "en-IN"; u.rate = 0.98 * AN.rate;
+      u.onend = function(){ if(AN.play && $("#anStage")) AN.tm = setTimeout(function(){ nextScene(); }, 900); };
+      speechSynthesis.speak(u);
+      AN.tm = setTimeout(function(){ nextScene(); }, ms + 8000); // safety net if onend never fires
+      return;
+    }catch(e){}
+  }
+  AN.tm = setTimeout(function(){ if($("#anStage")) nextScene(); }, ms);
+}
+function dl(i, base){ return ' style="--d:' + ((base || 0.25) + i * 0.55).toFixed(2) + 's"'; }
+function itemT(x){ return typeof x === "string" ? {t:x} : x; }
+function sceneHTML(sc, a){
+  var h = sc.h ? '<h3 class="anh">' + sc.h + '</h3>' : '', it = (sc.items || []).map(itemT);
+  switch(sc.k){
+    case "title": return '<div class="antitle"><div class="anico pop">' + (sc.icon || a.icon || "🎬") + '</div><h2 class="rise"' + dl(1, 0) + '>' + (sc.h || a.t) + '</h2>' + (sc.sub ? '<p class="rise"' + dl(2, 0) + '>' + sc.sub + '</p>' : '') + '</div>';
+    case "bullets": return h + '<ul class="anbul">' + it.map(function(x, i){ return '<li class="rise"' + dl(i) + '><span class="bi">' + (x.i || "▸") + '</span><span><b>' + x.t + '</b>' + (x.s ? '<small>' + x.s + '</small>' : '') + '</span></li>'; }).join("") + '</ul>';
+    case "pyramid": return h + '<div class="anpyr">' + it.map(function(x, i){ return '<div class="lv rise" style="--w:' + (40 + i * (60 / Math.max(1, it.length - 1))) + '%;--d:' + (0.3 + i * 0.7) + 's;--c:' + (x.c || ["#ff5fa2","#8f6bff","#3fe0ff","#3ddc84","#ffd84d"][i % 5]) + '"><b>' + x.t + '</b>' + (x.s ? '<small>' + x.s + '</small>' : '') + '</div>'; }).join("") + '</div>';
+    case "cycle": var N = it.length; return h + '<div class="ancyc"><div class="crg spin"></div><div class="core pop">' + (sc.center || "") + '</div>' + it.map(function(x, i){ var ang = -90 + i * 360 / N; var rr = ang * Math.PI / 180; return '<div class="node pop" style="left:' + (50 + 39 * Math.cos(rr)).toFixed(1) + '%;top:' + (50 + 39 * Math.sin(rr)).toFixed(1) + '%;--d:' + (0.3 + i * 0.6) + 's"><span>' + (x.i || (i + 1)) + '</span><b>' + x.t + '</b></div>'; }).join("") + '</div>';
+    case "flow": return h + '<div class="anflow">' + it.map(function(x, i){ return (i ? '<span class="arw rise"' + dl(i, 0.05) + '>➜</span>' : '') + '<div class="st rise"' + dl(i) + '><em>' + (i + 1) + '</em><b>' + x.t + '</b>' + (x.s ? '<small>' + x.s + '</small>' : '') + '</div>'; }).join("") + '</div>';
+    case "compare": var Lf = sc.left, Rt = sc.right, n2 = Math.max(Lf.items.length, Rt.items.length);
+      return h + '<div class="ancmp"><div class="col l"><h4 class="pop">' + Lf.h + '</h4>' + Lf.items.map(function(x, i){ return '<p class="sl"' + dl(i, 0.4) + '>' + x + '</p>'; }).join("") + '</div><div class="vs pop">VS</div><div class="col r"><h4 class="pop">' + Rt.h + '</h4>' + Rt.items.map(function(x, i){ return '<p class="sr2"' + dl(i, 0.65) + '>' + x + '</p>'; }).join("") + '</div></div>';
+    case "hub": var M = it.length; return h + '<div class="anhub"><svg viewBox="-100 -100 200 200" aria-hidden="true">' + it.map(function(_, i){ var t = (-90 + i * 360 / M) * Math.PI / 180; return '<line class="draw" x1="0" y1="0" x2="' + (78 * Math.cos(t)).toFixed(1) + '" y2="' + (78 * Math.sin(t)).toFixed(1) + '" style="--d:' + (0.4 + i * 0.45) + 's"/>'; }).join("") + '</svg><div class="core pop">' + (sc.center || "") + '</div>' +
+      it.map(function(x, i){ var rr = (-90 + i * 360 / M) * Math.PI / 180; return '<div class="node pop" style="left:' + (50 + 39 * Math.cos(rr)).toFixed(1) + '%;top:' + (50 + 39 * Math.sin(rr)).toFixed(1) + '%;--d:' + (0.6 + i * 0.45) + 's"><b>' + x.t + '</b></div>'; }).join("") + '</div>';
+    case "bars": return h + '<div class="anbars">' + it.map(function(x, i){ return '<div class="br"><span>' + x.t + '</span><span class="trk"><i class="grow" style="--v:' + (x.v || 50) + '%;--d:' + (0.3 + i * 0.5) + 's;--c:' + (x.c || "var(--cyan)") + '"></i></span><b class="rise"' + dl(i, 0.9) + '>' + (x.l || "") + '</b></div>'; }).join("") + '</div>';
+    case "quote": return '<div class="anquote"><div class="anico pop">' + (sc.icon || "💬") + '</div><blockquote class="rise"' + dl(1, 0) + '>' + sc.h + '</blockquote>' + (sc.sub ? '<p class="rise"' + dl(2, 0) + '>' + sc.sub + '</p>' : '') + '</div>';
+  }
+  return h;
 }
 
 /* ================= boot ================= */
