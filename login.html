@@ -107,12 +107,16 @@ a{color:var(--gold)}
   $('out').addEventListener('click', () => auth.signOut().then(() => location.reload()));
 
   async function saveStudent(user){
-    await db.collection('students').doc(user.uid).set({
-      name: user.displayName || '',
-      email: user.email || '',
-      lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
-      joinedAt: firebase.firestore.FieldValue.serverTimestamp()
-    }, { merge: true });
+    // joinedAt decides "existing student" free access, so it is written only once (never on later sign-ins).
+    const ref = db.collection('students').doc(user.uid);
+    const data = { name: user.displayName || '', email: user.email || '', lastSeen: firebase.firestore.FieldValue.serverTimestamp() };
+    let has = false;
+    try { const d = await ref.get(); has = !!(d.exists && d.data().joinedAt); } catch (_) {}
+    if (!has) {
+      const c = user.metadata && user.metadata.creationTime ? new Date(user.metadata.creationTime) : null;
+      data.joinedAt = c && !isNaN(c) ? firebase.firestore.Timestamp.fromDate(c) : firebase.firestore.FieldValue.serverTimestamp();
+    }
+    await ref.set(data, { merge: true });
   }
 
   auth.onAuthStateChanged(user => {

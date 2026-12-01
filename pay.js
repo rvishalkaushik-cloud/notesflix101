@@ -19,6 +19,13 @@
       if (active()) { paintMenu(); fire(); return; }
       return firebase.firestore().collection("students").doc(user.uid).get().then(function (s) {
         var j = s.exists && s.data().joinedAt; var jd = j && j.toDate ? j.toDate() : null;
+        // Repair: until 1 Dec 2026 every sign-in overwrote joinedAt with "now", so existing students lost free access.
+        // The Google account's creation time on this site is the real join date; put it back when it is clearly earlier.
+        var made = user.metadata && user.metadata.creationTime ? new Date(user.metadata.creationTime) : null;
+        if (made && !isNaN(made) && (!jd || made.getTime() < jd.getTime() - 3600000)) {
+          jd = made;
+          firebase.firestore().collection("students").doc(user.uid).set({ joinedAt: firebase.firestore.Timestamp.fromDate(made) }, { merge: true }).catch(function () {});
+        }
         grand = !!(jd && jd < GRANDFATHER_BEFORE);
         if (grand) until = new Date("2100-01-01T00:00:00Z");
         paintMenu(); fire();

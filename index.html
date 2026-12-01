@@ -6164,12 +6164,17 @@ CHAPTERS.forEach(function(c){
     }
   }
   async function saveStudent(u){
+    // joinedAt decides "existing student" free access, so it is written only once (never on later sign-ins).
     try {
-      await db.collection('students').doc(u.uid).set({
-        name: u.displayName || '', email: u.email || '',
-        lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
-        joinedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true });
+      const ref = db.collection('students').doc(u.uid);
+      const data = { name: u.displayName || '', email: u.email || '', lastSeen: firebase.firestore.FieldValue.serverTimestamp() };
+      let has = false;
+      try { const d = await ref.get(); has = !!(d.exists && d.data().joinedAt); } catch (_) {}
+      if (!has) {
+        const c = u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime) : null;
+        data.joinedAt = c && !isNaN(c) ? firebase.firestore.Timestamp.fromDate(c) : firebase.firestore.FieldValue.serverTimestamp();
+      }
+      await ref.set(data, { merge: true });
     } catch (e) { /* signing in still worked */ }
   }
   // progress: the home page reads and writes the student's own record once signed in
