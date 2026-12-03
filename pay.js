@@ -74,13 +74,25 @@
     show('<h2 id="nfpTitle">Get the Notesflix Pass</h2>' +
       (note ? "<p>“" + esc(note.title || "This part") + "” is part of the Pass.</p>" : "<p>Unlock every part of every chapter.</p>") +
       '<ul class="nfp-pts"><li>All locked parts, all subjects and classes</li><li>New chapters added every week</li><li>Pay once, no auto-renewal</li></ul>' +
-      (user ? plans + '<div class="nfp-msg" role="status"></div><p style="margin-top:10px;font-size:12px">Secure payment by Razorpay (UPI, cards, net banking). Signed in as ' + esc(user.email || "") + ".</p>" + '<p style="margin-top:6px;font-size:12px">By paying you agree to the <a href="terms.html" target="_blank" rel="noopener" style="color:#f5c518">Terms &amp; Refund Policy</a>. Payments are final once the Pass is active.</p>'
-            : '<p>Sign in with Google first, so the Pass is saved to your account on every device.</p><button class="nfp-btn" type="button" id="nfpSignin">Sign in with Google</button>'));
+      plans + '<div class="nfp-msg" role="status"></div>' +
+      '<p style="margin-top:10px;font-size:12px">' + (user ? "Signed in as " + esc(user.email || "") + ". " : "Pick a plan. You will sign in with Google first, so the Pass is saved to your account on every device. ") + "Secure payment by Razorpay (UPI, cards, net banking).</p>" +
+      '<p style="margin-top:6px;font-size:12px">By paying you agree to the <a href="terms.html" target="_blank" rel="noopener" style="color:#f5c518">Terms &amp; Refund Policy</a>. Payments are final once the Pass is active.</p>');
     box.querySelectorAll(".nfp-plan").forEach(function (b) { b.onclick = function () { buy(b.getAttribute("data-plan")); }; });
-    var si = document.getElementById("nfpSignin");
-    if (si) si.onclick = function () { close(); var a = document.getElementById("acct"); if (a) a.click(); else location.href = "login.html"; };
     return true;
   }
+
+  /* Google sign-in opened from the plans window. After signing in, the chosen plan opens straight away. */
+  function signIn(planId) {
+    if (!window.firebase || !firebase.auth) { msg("Sign-in is not available right now. Please refresh the page and try again."); return; }
+    var prov = new firebase.auth.GoogleAuthProvider();
+    prov.setCustomParameters({ prompt: "select_account" });
+    msg("Opening Google sign-in…", true);
+    firebase.auth().signInWithPopup(prov).then(function (res) {
+      user = res.user; loadPass();
+      if (planId) buy(planId); else openPlans(pendingNote, afterPay);
+    }).catch(function (e) { msg("Sign-in did not finish. Please try again. (" + ((e && e.code) || "error") + ")"); });
+  }
+
   function showActive() {
     show('<h2 id="nfpTitle">Your Pass is active ✅</h2><p>Valid till <b>' + fmtDate(until) + "</b>. Every locked part opens for you.</p>" +
       (pendingNote && afterPay ? '<button class="nfp-btn" type="button" id="nfpGo">Open “' + esc(pendingNote.title || "the note") + '” ▶</button>' : '<button class="nfp-btn" type="button" id="nfpGo">Start learning ▶</button>'));
@@ -102,7 +114,8 @@
   }
   function buy(planId) {
     var plan = (C.plans || []).filter(function (p) { return p.id === planId; })[0];
-    if (!plan || !user) return;
+    if (!plan) return;
+    if (!user) { signIn(planId); return; }
     box.querySelectorAll(".nfp-plan").forEach(function (b) { b.disabled = true; });
     msg("Opening secure payment…", true);
     var item = { item_id: plan.id, item_name: "Notesflix Pass " + plan.name, price: plan.rupees, quantity: 1 };
