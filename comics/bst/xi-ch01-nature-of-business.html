@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<title>Comic Mission · BST Class XI · Ch 1: Nature and Purpose of Business · Notesflix 101</title>
+<style>
+  :root { --ink:#1b1b1b; --teal:#1f8a84; --gold:#ffd23f; --navy:#120a2e; --purple:#5b2bd6; --cyan:#22d3ee; --pink:#ff5fa2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Trebuchet MS","Segoe UI",sans-serif; background:#f4ecdc; color:var(--ink); }
+  .wrap { max-width:980px; margin:0 auto; padding:22px 16px 60px; }
+  .back { font-size:14px; color:var(--purple); text-decoration:none; font-weight:bold; }
+  .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-top:8px; }
+  h1 { font-size:24px; margin:0; }
+  .sub { color:#555; margin:4px 0 14px; }
+  h2 { font-size:19px; margin:30px 0 10px; border-bottom:3px solid var(--ink); padding-bottom:4px; }
+  .tag { display:inline-block; background:var(--gold); border:2px solid var(--ink); padding:2px 10px; font-weight:bold; border-radius:20px; font-size:13px; }
+  .score { font-weight:bold; background:#fff; border:2px solid var(--ink); border-radius:20px; padding:6px 12px; }
+
+  .lang { display:inline-flex; border:2px solid var(--ink); border-radius:24px; overflow:hidden; }
+  .lang button { border:0; background:#fff; padding:8px 14px; font-size:14px; font-weight:bold; cursor:pointer; color:var(--ink); }
+  .lang button[aria-pressed="true"] { background:var(--ink); color:#fff; }
+  body.hi .en { display:none; }
+  body:not(.hi) .hi { display:none; }
+
+  .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .panel { position:relative; border:4px solid var(--ink); min-height:300px; overflow:hidden;
+           background-image:radial-gradient(rgba(0,0,0,.12) 1px, transparent 1.4px); background-size:9px 9px; }
+  .panel.p1 { background-color:#fff8ec; }
+  .panel.p2 { background-color:#e8f0ff; }
+  .panel.p3 { background-color:#fff0f5; }
+  .panel svg { position:absolute; left:50%; bottom:0; transform:translateX(-50%); width:58%; height:auto; }
+  .panel.action::before { content:""; position:absolute; inset:0;
+           background:repeating-conic-gradient(from 0deg at 50% 45%, rgba(255,210,63,.55) 0 4deg, transparent 4deg 12deg); }
+  .bubble { position:absolute; background:#fff; border:3px solid var(--ink); border-radius:18px; padding:8px 10px;
+            font-size:14px; line-height:1.3; max-width:78%; z-index:2; }
+  .b1 { top:12px; left:10px; }
+  .b2 { top:12px; right:10px; }
+  .caption { position:absolute; left:0; right:0; bottom:0; background:var(--ink); color:#fff; font-size:13px; padding:6px 10px; z-index:2; }
+  .burst { position:absolute; top:70px; right:14px; background:var(--gold); border:3px solid var(--ink);
+           font-weight:bold; font-size:22px; padding:2px 10px; transform:rotate(8deg); z-index:2; }
+
+  .box { border-radius:12px; padding:14px 16px; margin-top:12px; }
+  .riddle { background:#fff; border:3px dashed var(--teal); }
+  .riddle p { margin:0 0 10px; font-size:16px; }
+  .opts button { display:block; width:100%; text-align:left; margin:6px 0; padding:10px 12px; font-size:15px;
+           border:2px solid var(--ink); background:#fff; border-radius:8px; cursor:pointer; }
+  .opts button:disabled { cursor:default; }
+  .opts button.right { background:#d9f5df; border-color:#137a2b; }
+  .opts button.wrong { background:#fde0de; border-color:#b3261e; }
+  .fb { margin-top:8px; font-weight:bold; min-height:22px; }
+  .ok { color:#137a2b; } .no { color:#b3261e; }
+  .joke { background:var(--gold); border:2px solid var(--ink); font-size:15px; }
+  .joke b { display:block; margin-bottom:4px; }
+  .progress { height:10px; background:#fff; border:2px solid var(--ink); border-radius:8px; overflow:hidden; margin-top:10px; }
+  .progress div { height:100%; width:0; background:var(--teal); transition:width .3s; }
+  .final-box { background:#fff; border:3px solid var(--ink); border-radius:12px; padding:16px; margin-top:12px; text-align:center; }
+  .final-box h3 { margin:4px 0 8px; font-size:22px; }
+  .btn { display:inline-block; margin-top:10px; padding:10px 16px; border:2px solid var(--ink); background:var(--teal); color:#fff;
+         font-weight:bold; border-radius:8px; cursor:pointer; font-size:15px; }
+  .next { margin-top:26px; display:flex; flex-wrap:wrap; gap:10px; }
+  .next a { background:var(--navy); color:#fff; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:bold; font-size:14px; }
+  @media (max-width:700px) { .strip { grid-template-columns:1fr; } .panel { min-height:320px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">← Business Studies comics</a>
+  <div class="top" style="margin-top:10px">
+    <h1>Comic Mission <span class="tag">BST · Class XI · Ch 1</span></h1>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <span class="score" id="score">Score: 0 / 0</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="btn-en" aria-pressed="true">English</button>
+        <button type="button" id="btn-hi" aria-pressed="false">Hindi (Roman)</button>
+      </div>
+    </div>
+  </div>
+  <p class="sub">Nature and Purpose of Business · Kabir’s Sunrise Bakery mission · about 15 minutes</p>
+  <div class="progress"><div id="bar"></div></div>
+  <div id="episodes"></div>
+
+  <h2>Chapter Boss: Final Quiz</h2>
+  <p>Answer 5 questions. Quiz is in English.</p>
+  <div id="quiz"></div>
+  <div class="final-box" id="final" hidden>
+    <h3 id="final-title"></h3>
+    <p id="final-text"></p>
+    <button type="button" class="btn" id="restart">Play again</button>
+  </div>
+
+  <div class="next">
+    <a href="./">All BST comics</a>
+    <a href="../../index.html#nxClasses">Chapter notes</a>
+  </div>
+</div>
+
+<script>
+function character(c) {
+  const ink = '#1b1b1b';
+  const brows = {
+    happy:    '<path d="M64 108 Q78 100 92 108" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M108 108 Q122 100 136 108" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    confused: '<path d="M64 104 Q78 110 92 102" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M108 102 Q122 110 136 104" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    shock:    '<path d="M64 98 Q78 90 92 98" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M108 98 Q122 90 136 98" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/>'
+  }[c.mood];
+  const mouth = {
+    happy:    '<path d="M82 150 Q100 166 118 150" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    confused: '<path d="M84 152 Q92 146 100 152 T116 152" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    shock:    '<ellipse cx="100" cy="154" rx="7" ry="9" fill="#7a1f1f" stroke="'+ink+'" stroke-width="2"/>'
+  }[c.mood];
+  const extra = c.mood === 'confused'
+    ? '<path d="M160 92 Q168 106 160 114 Q152 106 160 92Z" fill="#5ec8ff" stroke="'+ink+'" stroke-width="2"/>'
+    : (c.mood === 'shock' ? '<text x="150" y="70" font-size="34" font-weight="bold" fill="#b3261e" font-family="Arial">!</text>' : '');
+  const eye = (cx) =>
+    '<ellipse cx="'+cx+'" cy="128" rx="14" ry="18" fill="#fff" stroke="'+ink+'" stroke-width="3"/>' +
+    '<circle cx="'+(cx+2)+'" cy="131" r="9" fill="'+c.eye+'"/>' +
+    '<circle cx="'+(cx+5)+'" cy="126" r="3" fill="#fff"/>';
+  const hairBack = {
+    long:  '<path d="M46 130 Q40 40 100 36 Q160 40 154 130 L150 205 L50 205 Z" fill="'+c.hair+'" stroke="'+ink+'" stroke-width="4"/>',
+    spiky: '',
+    bun:   '<circle cx="100" cy="40" r="22" fill="'+c.hair+'" stroke="'+ink+'" stroke-width="4"/>'
+  }[c.style];
+  const hairFront = {
+    long:  '<path d="M52 112 Q46 46 100 40 Q154 46 148 112 Q140 78 100 76 Q60 78 52 112 Z" fill="'+c.hair+'" stroke="'+ink+'" stroke-width="4"/>',
+    spiky: '<path d="M52 110 L56 56 L74 70 L86 40 L100 66 L114 40 L126 70 L144 56 L148 110 Q126 84 100 84 Q74 84 52 110 Z" fill="'+c.hair+'" stroke="'+ink+'" stroke-width="4"/>',
+    bun:   '<path d="M52 116 Q50 60 100 56 Q150 60 148 116 Q130 86 100 84 Q70 86 52 116 Z" fill="'+c.hair+'" stroke="'+ink+'" stroke-width="4"/>'
+  }[c.style];
+  const glasses = c.glasses
+    ? '<circle cx="78" cy="128" r="19" fill="none" stroke="'+ink+'" stroke-width="3"/><circle cx="122" cy="128" r="19" fill="none" stroke="'+ink+'" stroke-width="3"/><path d="M97 128 L103 128" stroke="'+ink+'" stroke-width="3"/>'
+    : '';
+  return '<svg viewBox="0 0 200 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+c.name+' character">' +
+    hairBack +
+    '<path d="M55 185 Q100 172 145 185 L156 270 L44 270 Z" fill="'+c.outfit+'" stroke="'+ink+'" stroke-width="4"/>' +
+    '<ellipse cx="100" cy="122" rx="50" ry="56" fill="'+c.skin+'" stroke="'+ink+'" stroke-width="4"/>' +
+    '<path d="M60 150 Q100 182 140 150 Q128 176 100 178 Q72 176 60 150Z" fill="rgba(0,0,0,.12)"/>' +
+    hairFront + brows + eye(78) + eye(122) + glasses +
+    '<path d="M96 140 Q100 146 104 140" stroke="#c77b5a" stroke-width="2" fill="none"/>' +
+    mouth + extra + '</svg>';
+}
+
+// Cast for this chapter: Kabir (bakery owner), Tara (clerk), Dev (chartered accountant)
+const KABIR = { name:'Kabir', style:'spiky', hair:'#2a1a0e', skin:'#e8b58a', outfit:'#d9822b', eye:'#3b2f2f' };
+const TARA  = { name:'Tara',  style:'long',  hair:'#1d1b3a', skin:'#ffe0c2', outfit:'#2e8b57', eye:'#2b4c7e' };
+const DEV   = { name:'Dev',   style:'bun',   hair:'#2a2a2a', skin:'#f1c9a0', outfit:'#3f51b5', eye:'#3b2f2f', glasses:true };
+const who = (base, mood) => Object.assign({}, base, { mood: mood });
+
+// Speech and captions are bilingual. Riddles, options and feedback are English only.
+const episodes = [
+  {
+    panels: [
+      { c: who(KABIR,'happy'), bg:'p1', bubble:{ en:'Kabir: “I opened Sunrise Bakery to sell bread every day and earn a profit.”', hi:'Kabir: “Main Sunrise Bakery roz bread bechne aur profit kamaane ke liye chalata hoon.”' }, cap:{ en:'Panel 1: Business means regular dealing for profit', hi:'Panel 1: Business matlab profit ke liye regular kaam' } },
+      { c: who(TARA,'confused'), bg:'p2', bubble:{ en:'Tara: “If I bake one cake for my birthday, is that a business?”', hi:'Tara: “Agar main birthday ke liye ek cake banaun, to kya wo business hai?”' }, cap:{ en:'Panel 2: One-time work is not business', hi:'Panel 2: Ek baar ka kaam business nahi hota' } },
+      { c: who(KABIR,'shock'), bg:'p3', action:true, bubble:{ en:'Kabir: “No! Business is regular, for profit, and always has some risk!”', hi:'Kabir: “Nahi! Business regular hota hai, profit ke liye hota hai, aur usme risk hamesha rehta hai!”' }, cap:{ en:'Panel 3: Regular, profit, risk', hi:'Panel 3: Regular, profit, risk' } }
+    ],
+    riddle: { q:'Riddle: Which feature of business means the dealings happen again and again, not as a one-time sale?', opts:['Economic activity','Regular and continuous','Charity'], ok:1, why:'Regular and continuous: business repeats its dealings, it is not a single sale.' },
+    joke: { en:'Tara: “My bakery business plan is simple.” Dev: “What is it?” Tara: “Eat the profit before the risk comes!”', hi:'Tara: “Meri bakery ka business plan simple hai.” Dev: “Kya hai?” Tara: “Risk aane se pehle profit kha jaao!”' }
+  },
+  {
+    panels: [
+      { c: who(DEV,'happy'), bg:'p3', bubble:{ en:'Dev: “Wheat comes from farms. That is extractive, we take it from nature.”', hi:'Dev: “Gehu kheton se aata hai. Ye extractive hai, hum prakriti se lete hain.”' }, cap:{ en:'Panel 1: Extractive industry', hi:'Panel 1: Extractive industry' } },
+      { c: who(KABIR,'happy'), bg:'p1', bubble:{ en:'Kabir: “My team turns that flour into bread. That is manufacturing!”', hi:'Kabir: “Meri team uss atte se bread banati hai. Ye manufacturing hai!”' }, cap:{ en:'Panel 2: Manufacturing industry', hi:'Panel 2: Manufacturing industry' } },
+      { c: who(TARA,'happy'), bg:'p2', action:true, bubble:{ en:'Tara: “And I deliver it to shops. Delivering is commerce, so we MOVE goods!”', hi:'Tara: “Aur main shops tak pahunchati hoon. Delivery commerce hai, yani hum goods MOVE karte hain!”' }, cap:{ en:'Panel 3: Commerce moves goods', hi:'Panel 3: Commerce goods ko move karta hai' } }
+    ],
+    riddle: { q:'Riddle: Which activity takes resources directly from nature, like farming, mining or fishing?', opts:['Extractive','Manufacturing','Commerce'], ok:0, why:'Extractive industry takes goods from nature: mining, farming and fishing.' },
+    joke: { en:'Dev: “How many bread loaves did you sell today?” Kabir: “All of them, except the one I ate for quality checking!”', hi:'Dev: “Aaj kitni bread bechi?” Kabir: “Sab, bas ek nahi bechi, wo quality check ke liye meine kha li!”' }
+  },
+  {
+    panels: [
+      { c: who(KABIR,'confused'), bg:'p2', bubble:{ en:'Kabir: “I need money for a new oven. Who can help me?”', hi:'Kabir: “Naye oven ke liye paise chahiye. Kaun madad karega?”' }, cap:{ en:'Panel 1: A need for money', hi:'Panel 1: Paise ki zaroorat' } },
+      { c: who(DEV,'happy'), bg:'p1', bubble:{ en:'Dev: “Banks give loans and keep your money safe. Insurance protects you from losses.”', hi:'Dev: “Bank loan deta hai aur paise safe rakhta hai. Insurance nuksan se bachata hai.”' }, cap:{ en:'Panel 2: Banking and insurance', hi:'Panel 2: Banking aur insurance' } },
+      { c: who(TARA,'shock'), bg:'p3', action:true, bubble:{ en:'Tara: “And a warehouse stores the flour, while advertising brings customers!”', hi:'Tara: “Aur warehouse atta store karta hai, advertising customers laati hai!”' }, cap:{ en:'Panel 3: More aids to trade', hi:'Panel 3: Trade ki aur madad' } }
+    ],
+    riddle: { q:'Riddle: Which aid to trade protects a business against losses from fire, theft or accidents?', opts:['Warehousing','Insurance','Transport'], ok:1, why:'Insurance protects against losses. Warehousing stores goods, transport moves them.' },
+    joke: { en:'Kabir: “Why did the loan officer like me?” Dev: “Because you always bring your interest!”', hi:'Kabir: “Loan officer mujhe kyon pasand karta hai?” Dev: “Kyunki tum hamesha interest lekar aate ho!”' }
+  },
+  {
+    panels: [
+      { c: who(TARA,'happy'), bg:'p2', bubble:{ en:'Tara: “I get a fixed salary every month from Sunrise Bakery. That is employment.”', hi:'Tara: “Sunrise Bakery se har mahine fixed salary milti hai. Ye employment hai.”' }, cap:{ en:'Panel 1: Employment', hi:'Panel 1: Employment' } },
+      { c: who(DEV,'happy'), bg:'p3', bubble:{ en:'Dev: “I am a chartered accountant. I use my expert skill and earn fees. That is a profession.”', hi:'Dev: “Main chartered accountant hoon. Expert skill se fees kamata hoon. Ye profession hai.”' }, cap:{ en:'Panel 2: Profession', hi:'Panel 2: Profession' } },
+      { c: who(KABIR,'happy'), bg:'p1', action:true, bubble:{ en:'Kabir: “I own the bakery, take the risk, and keep the profit. That is business!”', hi:'Kabir: “Bakery meri hai, risk main leta hoon, aur profit main rakhta hoon. Ye business hai!”' }, cap:{ en:'Panel 3: Business, profession, employment', hi:'Panel 3: Business, profession, employment' } }
+    ],
+    riddle: { q:'Riddle: Who takes the risk and keeps the profit, and invests their own capital?', opts:['An employee','A professional','A business owner'], ok:2, why:'The business owner invests own capital, takes the risk and keeps the profit.' },
+    joke: { en:'Tara: “Dev, is being an accountant a profession?” Dev: “Yes, and you get paid for counting on me!”', hi:'Tara: “Dev, accountant hona profession hai?” Dev: “Haan, aur mujhe ginne ke paise milte hain!”' }
+  }
+];
+
+const finalQuiz = [
+  { q:'Kabir bakes bread every day for sale. Which feature of business is this?', opts:['Regular and continuous','Charity','One-time sale'], ok:0, why:'Business repeats its dealings regularly.' },
+  { q:'Farmers grow wheat. Which industry is this?', opts:['Extractive industry','Manufacturing industry','Commerce'], ok:0, why:'Farming takes goods from nature.' },
+  { q:'A bank gives Kabir a loan for an oven. Which is this?', opts:['Aid to trade (banking)','Profession','Employment'], ok:0, why:'Banking is one of the aids to trade.' },
+  { q:'Tara works for a fixed monthly salary under an employer. Which is this?', opts:['Employment','Business','Profession'], ok:0, why:'Employment means working for an employer on a salary.' },
+  { q:'Dev uses expert skill as a chartered accountant and earns fees. Which is this?', opts:['Profession','Business','Employment'], ok:0, why:'Profession needs special skill and qualification, and earns fees.' }
+];
+
+// ---------- Rendering ----------
+const total = episodes.length + finalQuiz.length;
+let answered = 0, correct = 0, quizDone = 0;
+const doneRiddles = {};
+
+function panelHTML(p) {
+  const burst = p.action ? '<div class="burst">!!!</div>' : '';
+  return '<div class="panel ' + p.bg + (p.action ? ' action' : '') + '">' + burst +
+    '<div class="bubble ' + (p.action ? 'b2' : 'b1') + '"><span class="en">' + p.bubble.en + '</span><span class="hi">' + p.bubble.hi + '</span></div>' +
+    '<div class="caption"><span class="en">' + p.cap.en + '</span><span class="hi">' + p.cap.hi + '</span></div>' +
+    character(p.c) + '</div>';
+}
+function riddleHTML(id, r) {
+  return '<div class="box riddle"><p>' + r.q + '</p><div class="opts" data-group="' + id + '">' +
+    r.opts.map(function (o, i) { return '<button type="button" data-idx="' + i + '">' + o + '</button>'; }).join('') +
+    '</div><div class="fb" id="fb-' + id + '"></div></div>';
+}
+function render() {
+  document.getElementById('episodes').innerHTML = episodes.map(function (ep, i) {
+    return '<h2>Episode ' + (i + 1) + '</h2><div class="strip">' + ep.panels.map(panelHTML).join('') + '</div>' +
+      riddleHTML('ep' + i, ep.riddle) +
+      '<div class="box joke"><b>Joke</b><span class="en">' + ep.joke.en + '</span><span class="hi">' + ep.joke.hi + '</span></div>';
+  }).join('');
+  document.getElementById('quiz').innerHTML = finalQuiz.map(function (q, i) {
+    return '<h3 style="font-size:16px;margin:14px 0 4px">Question ' + (i + 1) + '</h3>' + riddleHTML('q' + i, q);
+  }).join('');
+  document.getElementById('episodes').addEventListener('click', onAnswer);
+  document.getElementById('quiz').addEventListener('click', onAnswer);
+}
+function updateScore() {
+  document.getElementById('score').textContent = 'Score: ' + correct + ' / ' + answered;
+  document.getElementById('bar').style.width = Math.round((answered / total) * 100) + '%';
+}
+function onAnswer(e) {
+  const btn = e.target.closest('button[data-idx]');
+  if (!btn) return;
+  const group = btn.parentElement.dataset.group;
+  if (doneRiddles[group]) return;
+  doneRiddles[group] = true;
+  const idx = Number(btn.dataset.idx);
+  const isEp = group.indexOf('ep') === 0;
+  const item = isEp ? episodes[Number(group.slice(2))].riddle : finalQuiz[Number(group.slice(1))];
+  const buttons = btn.parentElement.querySelectorAll('button');
+  buttons.forEach(function (b) { b.disabled = true; });
+  buttons[item.ok].classList.add('right');
+  const fb = document.getElementById('fb-' + group);
+  answered++;
+  if (idx === item.ok) { correct++; fb.className = 'fb ok'; fb.textContent = 'Correct! ' + item.why; }
+  else { btn.classList.add('wrong'); fb.className = 'fb no'; fb.textContent = 'Not quite. ' + item.why; }
+  updateScore();
+  if (!isEp) { quizDone++; if (quizDone === finalQuiz.length) showFinal(); }
+}
+function showFinal() {
+  let title, text;
+  if (correct >= 8) { title = 'Business Master: Sunrise Edition'; text = 'Score ' + correct + ' / ' + total + '. Excellent work.'; }
+  else if (correct >= 5) { title = 'Good Effort'; text = 'Score ' + correct + ' / ' + total + '. Revise the episodes where you missed a riddle.'; }
+  else { title = 'Keep Practising'; text = 'Score ' + correct + ' / ' + total + '. Read the notes for this chapter and try again.'; }
+  document.getElementById('final-title').textContent = title;
+  document.getElementById('final-text').textContent = text;
+  document.getElementById('final').hidden = false;
+}
+document.getElementById('restart').addEventListener('click', function () { location.reload(); });
+
+const btnEn = document.getElementById('btn-en'), btnHi = document.getElementById('btn-hi');
+function setLang(hi) {
+  document.body.classList.toggle('hi', hi);
+  document.documentElement.lang = hi ? 'hi-Latn' : 'en';
+  btnEn.setAttribute('aria-pressed', String(!hi));
+  btnHi.setAttribute('aria-pressed', String(hi));
+}
+btnEn.addEventListener('click', function () { setLang(false); });
+btnHi.addEventListener('click', function () { setLang(true); });
+
+render();
+updateScore();
+</script>
+</body>
+</html>
