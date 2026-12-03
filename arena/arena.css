@@ -354,6 +354,7 @@ table.cmp tr:nth-child(even) td{background:rgba(255,255,255,.025)}
 /* ===== v5: new modules (CBSE Pattern Test, Concept Animations), auto-marking, extra MCQ formats ===== */
 .m-paper{background:linear-gradient(135deg,#fff3a8,#ffcf3f)}
 .m-anim{background:linear-gradient(135deg,#b8ffd0,#3ddc84)}
+.m-print{background:linear-gradient(135deg,#ffe0c2,#ff9f5a)}
 .roml{margin:6px 0 4px;padding-left:4px;list-style:none}.roml li{margin:3px 0}.roml b{display:inline-block;min-width:38px;color:var(--yel)}
 .qfig{margin:0 0 10px;background:#fff;border-radius:14px;padding:8px;max-width:520px}.qfig svg{display:block;width:100%;height:auto}
 .qfig figcaption{color:#333;font-size:13px;text-align:center;margin-top:4px}

@@ -7,6 +7,7 @@ NFArena.register({
 id:"xi-u7", cls:"XI", subject:"Business Studies", unit:"Unit", num:"7", title:"Sources of Business Finance",
 tagline:"Where the money comes from: owners' funds, borrowed funds, short-term tools and international sources.",
 notesLink:"../#xi-u7",
+printables:[{n:"Class Test · 25 Marks", d:"A 60-minute case-based class test on Sources of Business Finance and Business Services, with a full answer key. Free to view, print and download as PDF.", url:"print/xi-u7-class-test.html", meta:"6 questions · 60 min · answer key"}],
 concepts:{
   meaning:{n:"Meaning and significance of business finance", s:"meaning"}, classify:{n:"Classification of sources", s:"meaning"},
   equity:{n:"Equity shares", s:"owners"}, pref:{n:"Preference shares", s:"owners"}, retained:{n:"Retained earnings", s:"owners"},

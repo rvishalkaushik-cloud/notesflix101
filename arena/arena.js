@@ -154,6 +154,8 @@ function hub(){
     mods().map(function(m){ return '<a class="mod m-' + m.k + '" href="#' + m.k + '" style="text-decoration:none">' + (m.b ? '<span class="badge">' + (m.bi || "👑") + ' ' + m.b + '</span>' : '') +
       '<span class="ico" aria-hidden="true">' + m.e + '</span><h3>' + m.n + '</h3><p>' + m.d + '</p>' +
       '<span class="mpct"><span>Progress</span><span>' + mp[m.k] + '%</span></span><span class="mbar"><i style="width:0" data-w="' + mp[m.k] + '"></i></span></a>'; }).join("") +
+    (D.printables || []).map(function(t){ return '<a class="mod m-print" href="' + esc(t.url) + '" style="text-decoration:none"><span class="badge">🆓 Free · Printable</span>' +
+      '<span class="ico" aria-hidden="true">🖨️</span><h3>' + esc(t.n) + '</h3><p>' + esc(t.d) + '</p><span class="mpct"><span>' + esc(t.meta || "View · Print · Download PDF") + '</span><span>⬇</span></span></a>'; }).join("") +
     '</div><aside class="side">' +
     '<div class="card"><h4>Chapter Progress</h4><div class="ringrow"><div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#2b1d66" stroke-width="12"/>' +
     '<circle id="ringArc" cx="60" cy="60" r="50" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" style="transition:stroke-dashoffset 1.2s cubic-bezier(.23,1,.32,1)"/>' +
