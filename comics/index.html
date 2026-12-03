@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<title>Comic Mission · Subject-wise Comics · Notesflix 101</title>
+<style>
+  :root { --navy:#120a2e; --panel:#1d1148; --purple:#5b2bd6; --yellow:#ffd23f; --cyan:#22d3ee; --pink:#ff5fa2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Trebuchet MS","Segoe UI",sans-serif; background:var(--navy); color:#fff; }
+  .wrap { max-width:960px; margin:0 auto; padding:22px 16px 60px; }
+  .back { color:var(--cyan); text-decoration:none; font-weight:bold; font-size:14px; }
+  h1 { color:var(--yellow); font-size:30px; margin:12px 0 4px; }
+  .sub { color:#d6cff5; margin:0 0 20px; line-height:1.5; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
+  .sub-card { display:block; background:linear-gradient(160deg, var(--purple), var(--panel)); border:2px solid var(--purple); border-radius:16px; padding:18px; color:#fff; text-decoration:none; min-height:150px; }
+  .sub-card:hover { border-color:var(--yellow); }
+  .emoji { font-size:30px; }
+  .sub-title { font-size:19px; font-weight:bold; margin:8px 0 4px; }
+  .sub-meta { font-size:13px; color:#d6cff5; }
+  .badge { display:inline-block; margin-top:10px; background:var(--yellow); color:var(--navy); font-weight:bold; font-size:12px; padding:4px 10px; border-radius:999px; }
+  .locked { opacity:.5; background:var(--panel); }
+  .locked .badge { background:#3a3260; color:#c9c2ea; }
+  .note { margin-top:22px; font-size:13px; color:#b9b0e6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">← Notesflix 101</a>
+  <h1>Comic Mission</h1>
+  <p class="sub">Every subject has its own comic section, separate from the regular notes. Pick a subject to start the comic missions. Each comic chapter has a story, riddles, jokes and a final boss quiz.</p>
+
+  <div class="grid">
+    <a class="sub-card" href="bst/">
+      <div class="emoji">🏪</div>
+      <div class="sub-title">Business Studies</div>
+      <div class="sub-meta">Class XI · Chapter comics</div>
+      <span class="badge">Open</span>
+    </a>
+    <div class="sub-card locked">
+      <div class="emoji">📒</div>
+      <div class="sub-title">Accountancy</div>
+      <div class="sub-meta">Coming soon</div>
+      <span class="badge">Soon</span>
+    </div>
+    <div class="sub-card locked">
+      <div class="emoji">📈</div>
+      <div class="sub-title">Economics</div>
+      <div class="sub-meta">Coming soon</div>
+      <span class="badge">Soon</span>
+    </div>
+    <div class="sub-card locked">
+      <div class="emoji">🚀</div>
+      <div class="sub-title">Entrepreneurship</div>
+      <div class="sub-meta">Coming soon</div>
+      <span class="badge">Soon</span>
+    </div>
+  </div>
+
+  <p class="note">Regular notes stay in their own section and are not changed by this page.</p>
+</div>
+</body>
+</html>
