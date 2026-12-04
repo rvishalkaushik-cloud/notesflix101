@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch10", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"10", title:"Financial Markets",
 tagline:"Where savings meet investment: money market instruments, primary and secondary markets, the stock exchange and SEBI.",
 notesLink:"../#ch10",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. SEBI functions, money vs capital market, stock exchange functions and primary vs secondary market as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch10-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, SEBI functions sorted, money market instruments, trading procedure, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch10-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   fm:{n:"Financial market: concept and functions", s:"fm"},
   mm:{n:"Money market", s:"money"}, tbill:{n:"Treasury bill", s:"money"}, cp:{n:"Commercial paper", s:"money"}, call:{n:"Call money", s:"money"}, cd:{n:"Certificate of deposit", s:"money"}, cbill:{n:"Commercial bill", s:"money"},

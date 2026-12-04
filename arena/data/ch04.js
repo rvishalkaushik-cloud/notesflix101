@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch04", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"4", title:"Planning",
 tagline:"Deciding in advance what to do: features, importance, limits, the S DIES IF process and every type of plan.",
 notesLink:"../#ch04",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Types of plans, importance, limitations and the planning process (S DIES IF) as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch04-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, policy vs procedure vs rule vs method, single-use vs standing plans, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch04-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept of planning", s:"meaning"}, feat:{n:"Features of planning", s:"meaning"},
   imp:{n:"Importance of planning", s:"imp"}, lim:{n:"Limitations of planning", s:"lim"},

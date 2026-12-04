@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch08", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"8", title:"Controlling",
 tagline:"Checking that work goes as planned: importance, limits, the planning link and the five-step control process.",
 notesLink:"../#ch08",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Importance, steps of controlling, management by exception, critical point control and planning-controlling as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch08-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, steps in order, CPC vs MBE, planning-controlling relationship, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch08-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept and features of controlling", s:"meaning"}, imp:{n:"Importance of controlling", s:"imp"}, lim:{n:"Limitations of controlling", s:"lim"},
   rel:{n:"Planning and controlling relationship", s:"rel"},
