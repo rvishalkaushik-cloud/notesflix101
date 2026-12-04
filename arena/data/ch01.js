@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch01", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"1", title:"Nature and Significance of Management",
 tagline:"What management is, why it matters, art vs science vs profession, the three levels, five functions and coordination.",
 notesLink:"../#ch01",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. The 4 most-asked topics as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch01-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, 1-mark trap sheet, art/science/profession and levels decoded, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch01-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept: effectiveness and efficiency", s:"concept"}, chars:{n:"Characteristics of management", s:"concept"},
   obj:{n:"Objectives of management", s:"objimp"}, imp:{n:"Importance of management", s:"objimp"},

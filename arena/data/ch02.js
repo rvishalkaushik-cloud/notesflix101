@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch02", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"2", title:"Principles of Management",
 tagline:"Fayol's 14 principles and Taylor's scientific management, applied to real workplaces.",
 notesLink:"../#ch02",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Fayol's 14 principles and Taylor's techniques as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch02-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, violation consequences, differential piece wage sums, Fayol vs Taylor, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch02-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept of principles", s:"nature"}, nature:{n:"Nature of principles", s:"nature"}, sig:{n:"Significance of principles", s:"sig"},
   dow:{n:"Division of work", s:"fayol1"}, ar:{n:"Authority and responsibility", s:"fayol1"}, disc:{n:"Discipline", s:"fayol1"},

@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch03", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"3", title:"Business Environment",
 tagline:"The forces outside the firm: spot the feature, the importance or the dimension in every news-style case.",
 notesLink:"../#ch03",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Dimensions, importance and features of business environment as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch03-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, dimension traps, importance vs features, demonetisation, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch03-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Meaning of business environment", s:"meaning"}, specgen:{n:"Specific and general forces", s:"meaning"},
   total:{n:"Totality of external forces", s:"features"}, interrel:{n:"Inter-relatedness", s:"features"}, dynamic:{n:"Dynamic nature", s:"features"},

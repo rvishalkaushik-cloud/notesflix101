@@ -6,6 +6,8 @@ NFArena.register({
 id:"ch05", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"5", title:"Organising",
 tagline:"Who does what and who reports to whom: process, structures, formal vs informal, delegation and decentralisation.",
 notesLink:"../#ch05",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Functional vs divisional structure, delegation, formal vs informal organisation and decentralisation as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch05-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, functional vs divisional and delegation vs decentralisation tables, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch05-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept of organising", s:"process"}, steps:{n:"Steps in organising", s:"process"}, imp:{n:"Importance of organising", s:"process"},
   span:{n:"Span of management / structure", s:"struct"}, func:{n:"Functional structure", s:"struct"}, div:{n:"Divisional structure", s:"struct"},
