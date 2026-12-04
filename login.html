@@ -82,7 +82,7 @@ a{color:var(--gold)}
     </div>
 
     <div class="msg" id="msg" role="alert"></div>
-    <div class="note">Need help? Write to <a href="mailto:support@notflix101.com">support@notflix101.com</a></div>
+    <div class="note">Need help? Write to <a href="mailto:support@notesflix101.com">support@notesflix101.com</a></div>
   </div>
 </main>
 
@@ -119,6 +119,10 @@ a{color:var(--gold)}
     await ref.set(data, { merge: true });
   }
 
+  // ?next=notes/<id>.html: after signing in, go straight back to the note the student came from (same site only).
+  const next = (() => { try { const n = new URLSearchParams(location.search).get('next') || ''; return /^notes\/[A-Za-z0-9._-]+\.html$/.test(n) ? n : ''; } catch (e) { return ''; } })();
+  if (next) { const a = document.querySelector('#done a.btn'); if (a) { a.href = next; a.textContent = 'Back to your note'; } }
+
   auth.onAuthStateChanged(user => {
     if (window.gtag) gtag('set', { user_id: user ? user.uid : undefined });
     if (user) {
@@ -138,6 +142,7 @@ a{color:var(--gold)}
       const res = await auth.signInWithPopup(provider);
       try { if (window.gtag) gtag('event', (res.additionalUserInfo && res.additionalUserInfo.isNewUser) ? 'sign_up' : 'login', { method: 'Google', page: 'login' }); } catch (_) {}
       await saveStudent(res.user);
+      if (next) { location.replace(next); return; }
     } catch (e) {
       fail('Sign-in did not work. Try again, and allow pop-ups for this site.');
     } finally {
