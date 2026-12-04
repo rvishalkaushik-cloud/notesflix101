@@ -55,3 +55,10 @@ Before approval: publish the built page as a private Artifact preview, say in 3�
 
 ## Files
 `engine/` page shell, motion engine, 3D board, renderer, lock page · `tools/` build, test, lock, thumbs, site, publish · `palettes.json` 10 colour themes · `roadmap.json` every part with status · `casts.json` casts used per chapter · `example/` sample content.
+
+## SEO pages (run after adding or unlocking notes)
+
+`node _factory/tools/seo.js` from the repo root rebuilds `learn/` (one page per subject and one per chapter),
+`llms.txt`, `llms-full.txt`, `sitemap.xml`, the home-page subject list and FAQ, and the SEO tags on free notes.
+Pass prices come from `pay-config.js`; board questions from `pyq/data/`; sample MCQs from `marathon/*.free.json`.
+Run it whenever CHAPTERS in index.html changes, or the new notes stay invisible to Google and AI search.
