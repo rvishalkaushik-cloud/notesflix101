@@ -328,8 +328,8 @@ main{padding-block:clamp(26px,5vw,42px) 10px}
 .ch-scrim.in .ch-sheet,.scrim.in .modal{transform:scale(1)}
 
 /* the grid lands in sequence rather than all at once */
-.chapters .card{animation:cardIn .34s var(--ease-out) both}
-@keyframes cardIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.chapters .card{animation:cardIn .5s var(--ease-out) backwards}
+@keyframes cardIn{from{opacity:0;transform:perspective(900px) translateY(26px) rotateX(-24deg)}to{opacity:1;transform:none}}
 .chapters .card:nth-child(1){animation-delay:0ms}
 .chapters .card:nth-child(2){animation-delay:40ms}
 .chapters .card:nth-child(3){animation-delay:80ms}
@@ -1141,6 +1141,30 @@ body.nz-landing .premium h2,body.nz-landing .access .row-head h2,body.nz-landing
   .hx-home .nx-card,.hx-sc,.hx-btn,.upd{transition:none !important}
   .hx-home .nx-card:hover,.hx-sc:hover,.hx-btn:hover,.upd:hover{transform:none !important}
 }
+
+/* ---------- motion pack: 3D tilt posters, poster-to-page morph, scroll-in rows ----------
+   Everything here switches off under .nf-lite (reduce motion, Save-Data or a 2 GB phone). */
+.nf-tilt{transform-style:preserve-3d}
+.rcard.nf-tilt,.hx-sc.nf-tilt{position:relative}
+.nf-tilt.nf-tilting{transition:transform .12s linear,box-shadow .22s ease,border-color .22s ease !important}
+.nf-tilt.nf-settle{transition:transform .45s cubic-bezier(.23,1,.32,1),box-shadow .22s ease,border-color .22s ease !important}
+.nf-glare{position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .3s ease;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.3),rgba(255,255,255,.06) 35%,transparent 60%)}
+.nf-tilting>.nf-glare{opacity:1}
+.card.nf-tilting{box-shadow:0 22px 48px rgba(0,0,0,.7),0 0 0 1px rgba(229,9,20,.3);z-index:3}
+.card.nf-tilting .thumb .art{transform:scale(1.06);transition:transform .3s ease}
+.thumb .art{transition:transform .45s cubic-bezier(.23,1,.32,1)}
+/* poster grows into the chapter page */
+::view-transition-group(nf-poster){animation-duration:.48s;animation-timing-function:cubic-bezier(.23,1,.32,1)}
+::view-transition-old(nf-poster),::view-transition-new(nf-poster){height:100%;object-fit:cover;overflow:hidden}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.nf-vt .ch-scrim,.nf-vt .ch-sheet{transition:none !important}
+/* rows wait below the fold, then swing in as they scroll into view */
+.nf-sr .sr-wait .chapters .card{animation-play-state:paused}
+.nf-rise{transition:opacity .55s ease,transform .7s cubic-bezier(.23,1,.32,1)}
+.nf-rise.sr-wait{opacity:0;transform:perspective(1000px) translateY(34px) rotateX(-10deg)}
+.nf-lite .chapters .card{animation:none !important;opacity:1}
+.nf-lite .nf-rise{opacity:1 !important;transform:none !important;transition:none !important}
+.nf-lite .nf-glare{display:none}
 </style>
 </head>
 <body>
@@ -4372,10 +4396,12 @@ CHAPTERS.forEach(function(c){
     return hay.toLowerCase().indexOf(filter) > -1;
   }
 
+  var nfFromThumb = null;
   function chapterCard(c){
     var card = document.createElement("button");
     card.type = "button";
     card.className = "card";
+    card.dataset.ch = c.id;
     card.setAttribute("aria-label", "Chapter " + (c.num || "") + " " + c.title + ", " + c.episodes.length + " notes");
 
     var empty = !c.episodes.length;
@@ -4449,19 +4475,8 @@ CHAPTERS.forEach(function(c){
     go.className = "go"; go.textContent = "▶"; go.setAttribute("aria-hidden","true");
     card.appendChild(go);
 
-    card.addEventListener("click", function(){ openChapter(c); });
+    card.addEventListener("click", function(){ nfFromThumb = thumb; openChapter(c); });
 
-    if(window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-      card.addEventListener("pointermove", function(ev){
-        if(ev.pointerType === "touch") return;
-        var r = card.getBoundingClientRect();
-        var px = (ev.clientX - r.left) / r.width - 0.5;
-        var py = (ev.clientY - r.top) / r.height - 0.5;
-        card.style.transform = "perspective(820px) rotateY(" + (px*7).toFixed(2) + "deg) rotateX(" + (-py*7).toFixed(2) + "deg) scale(1.04)";
-      });
-      card.addEventListener("pointerleave", function(){ card.style.transform = ""; });
-      card.addEventListener("blur", function(){ card.style.transform = ""; });
-    }
     return card;
   }
 
@@ -4858,16 +4873,33 @@ CHAPTERS.forEach(function(c){
     }
 
     chBack = document.activeElement;
-    chScrim.hidden = false;
-    requestAnimationFrame(function(){ chScrim.classList.add("in"); });
+    var from = nfFromThumb; nfFromThumb = null;
+    if(from) chFrom = c.id; else if(chScrim.hidden) chFrom = null;
+    var morphed = window.nfMorph && from && from.isConnected && window.nfMorph(from, function(){ return chBody.querySelector(".ch-banner"); }, function(){
+      chScrim.hidden = false;
+      chScrim.classList.add("in");
+    });
+    if(!morphed){
+      chScrim.hidden = false;
+      requestAnimationFrame(function(){ chScrim.classList.add("in"); });
+    }
     document.body.style.overflow = "hidden";
     chBody.parentNode.scrollTop = 0;
     setTimeout(function(){ document.getElementById("chClose").focus(); }, 30);
   }
 
+  var chFrom = null;
   function closeChapter(){
-    chScrim.classList.remove("in");
-    setTimeout(function(){ if(!chScrim.classList.contains("in")) chScrim.hidden = true; }, 200);
+    var to = chFrom ? document.querySelector('.card[data-ch="' + chFrom + '"] .thumb') : null; chFrom = null;
+    var banner = chBody.querySelector(".ch-banner");
+    var morphed = window.nfMorph && to && to.isConnected && banner && window.nfMorph(banner, function(){ return to; }, function(){
+      chScrim.classList.remove("in");
+      chScrim.hidden = true;
+    });
+    if(!morphed){
+      chScrim.classList.remove("in");
+      setTimeout(function(){ if(!chScrim.classList.contains("in")) chScrim.hidden = true; }, 200);
+    }
     if(document.getElementById("scrim").hidden) document.body.style.overflow = "";
     if(chBack && chBack.focus) chBack.focus();
   }
@@ -6411,6 +6443,136 @@ CHAPTERS.forEach(function(c){
   b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.volume=0.8;var p=v.play();if(p&&p.catch)p.catch(function(){})}paint()});
   if('IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.2}).observe(v)}
   paint();
+})();
+</script>
+<script>
+/* motion pack: 3D tilt posters (A), poster-to-page morph (C), scroll-in rows (D).
+   Lite mode: students with "reduce motion" on, Data Saver on, or a phone with 2 GB of memory or less
+   get the plain site. Add ?lite=1 to the address to preview it. */
+(function(){
+  var root = document.documentElement;
+  var mq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  var conn = navigator.connection || {};
+  var forced = /[?&]lite=1\b/.test(location.search);
+  function isLite(){
+    return forced || (mq && mq.matches) || conn.saveData === true || (navigator.deviceMemory && navigator.deviceMemory <= 2);
+  }
+  function paintLite(){ root.classList.toggle("nf-lite", !!isLite()); }
+  paintLite();
+  if(mq && mq.addEventListener) mq.addEventListener("change", paintLite);
+  function lite(){ return root.classList.contains("nf-lite"); }
+
+  /* ---------- A: 3D tilt with a moving shine ---------- */
+  var SEL = ".card, .rcard, .hx-sc, .nx-card";
+  var cur = null;
+  function glare(el){
+    if(el.classList.contains("nx-card")) return null;    // class cards already carry their own shine
+    var g = el.querySelector(":scope > .nf-glare");
+    if(!g){ g = document.createElement("span"); g.className = "nf-glare"; g.setAttribute("aria-hidden", "true"); el.appendChild(g); }
+    return g;
+  }
+  function tilt(el, x, y, amt){
+    if(el.classList.contains("nx-card")){                // reuse its own --ry/--rx/--mx hooks
+      el.style.setProperty("--ry", ((x - .5) * 16) + "deg");
+      el.style.setProperty("--rx", ((.5 - y) * 12) + "deg");
+      el.style.setProperty("--mx", (x * 100) + "%");
+      return;
+    }
+    glare(el);
+    el.classList.add("nf-tilt", "nf-tilting");
+    el.classList.remove("nf-settle");
+    el.style.setProperty("--gx", (x * 100) + "%");
+    el.style.setProperty("--gy", (y * 100) + "%");
+    el.style.transform = "perspective(820px) rotateY(" + ((x - .5) * amt).toFixed(2) + "deg) rotateX(" + ((.5 - y) * amt).toFixed(2) + "deg) scale(1.04)";
+  }
+  function untilt(el){
+    if(!el) return;
+    if(el.classList.contains("nx-card")){ ["--ry","--rx","--mx"].forEach(function(k){ el.style.removeProperty(k); }); return; }
+    el.classList.remove("nf-tilting");
+    el.classList.add("nf-settle");
+    el.style.transform = "";
+  }
+  function pos(el, ev){
+    var r = el.getBoundingClientRect();
+    return [Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height))];
+  }
+  document.addEventListener("pointermove", function(ev){
+    if(lite() || ev.pointerType === "touch") return;
+    var el = ev.target.closest ? ev.target.closest(SEL) : null;
+    if(el && el.disabled) el = null;
+    if(cur && cur !== el) untilt(cur);
+    cur = el;
+    if(!el) return;
+    var p = pos(el, ev);
+    tilt(el, p[0], p[1], el.classList.contains("hx-sc") ? 16 : 12);
+  }, { passive: true });
+  document.addEventListener("pointerleave", function(){ untilt(cur); cur = null; });
+  /* phones: the poster leans toward the finger while it is pressed, and springs back on release or scroll */
+  document.addEventListener("pointerdown", function(ev){
+    if(lite() || ev.pointerType !== "touch") return;
+    var el = ev.target.closest ? ev.target.closest(SEL) : null;
+    if(!el || el.disabled) return;
+    if(cur && cur !== el) untilt(cur);
+    cur = el;
+    var p = pos(el, ev);
+    tilt(el, p[0], p[1], 10);
+  }, { passive: true });
+  ["pointerup", "pointercancel"].forEach(function(t){
+    document.addEventListener(t, function(ev){
+      if(ev.pointerType !== "touch" || !cur) return;
+      var el = cur; cur = null;
+      setTimeout(function(){ untilt(el); }, t === "pointerup" ? 120 : 0);
+    }, { passive: true });
+  });
+  document.addEventListener("scroll", function(){ if(cur && !matchMedia("(pointer:fine)").matches){ untilt(cur); cur = null; } }, { passive: true, capture: true });
+
+  /* ---------- C: one element grows into another (View Transitions; older browsers just switch) ---------- */
+  window.nfMorph = function(fromEl, getTo, update){
+    if(lite() || !document.startViewTransition || !fromEl) return false;
+    if(cur){ untilt(cur); cur = null; }
+    fromEl.style.viewTransitionName = "nf-poster";
+    root.classList.add("nf-vt");
+    var toEl = null;
+    var t;
+    try{
+      t = document.startViewTransition(function(){
+        fromEl.style.viewTransitionName = "";
+        update();
+        toEl = getTo();
+        if(toEl) toEl.style.viewTransitionName = "nf-poster";
+      });
+    }catch(e){ fromEl.style.viewTransitionName = ""; root.classList.remove("nf-vt"); return false; }
+    var done = function(){ if(toEl) toEl.style.viewTransitionName = ""; root.classList.remove("nf-vt"); };
+    t.finished.then(done, done);
+    return true;
+  };
+
+  /* ---------- D: rows below the fold wait, then swing in when scrolled to ---------- */
+  var host = document.getElementById("shelves");
+  if(!host || !("IntersectionObserver" in window)) return;
+  root.classList.add("nf-sr");
+  var io = new IntersectionObserver(function(list){
+    list.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.classList.remove("sr-wait");
+      io.unobserve(en.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  var RISE = ".hx-sec, .nx-login, .row";
+  function scan(){
+    if(lite()) return;
+    var vh = window.innerHeight || 700;
+    host.querySelectorAll(RISE).forEach(function(el){
+      if(el.dataset.sr) return;
+      el.dataset.sr = "1";
+      if(!el.querySelector(".chapters")) el.classList.add("nf-rise");
+      if(el.getBoundingClientRect().top < vh * 0.92) return;   // already on screen: leave it alone
+      el.classList.add("sr-wait");
+      io.observe(el);
+    });
+  }
+  scan();
+  new MutationObserver(scan).observe(host, { childList: true, subtree: true });
 })();
 </script>
 </body>
