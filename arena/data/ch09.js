@@ -7,6 +7,8 @@ NFArena.register({
 id:"ch09", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"9", title:"Financial Management",
 tagline:"Raise it, use it, share it: the three decisions, financial planning, capital structure and fixed vs working capital.",
 notesLink:"../#ch09",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: only the most-asked topics, clue words to spot factors in a case, 6 solved case studies and 8 practice cases with 10 MCQs. Free to view, print and download as PDF.", url:"print/ch09-foundation-pack.html", meta:"13 A4 pages · solved + practice cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, 1-mark trap sheet, trading on equity numericals done the board way, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch09-topper-pack.html", meta:"8 A4 pages · HOTS cases · answer key"}],
 concepts:{
   bf:{n:"Business finance and financial management", s:"intro"}, obj:{n:"Objective: wealth maximisation", s:"intro"},
   inv:{n:"Investment decision", s:"decisions"}, fin:{n:"Financing decision", s:"decisions"}, div:{n:"Dividend decision", s:"decisions"},
