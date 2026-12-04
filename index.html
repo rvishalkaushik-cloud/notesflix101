@@ -3955,6 +3955,33 @@ CHAPTERS.forEach(function(c){
   function saveStudent(o){ try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){} }
   function unlocked(){ return !!student || !!cloudUid; }
   function hasClassPw(){ try{ return !!localStorage.getItem("nf101.pass"); }catch(err){ return false; } }
+  /* what a part's badge says: Free, Unlocked, With Pass (payments on) or Password */
+  function needsKey(e){
+    if(e.tier === "free" || hasClassPw()) return false;
+    try{ if(window.NFPay && NFPay.enabled() && NFPay.active()) return false; }catch(err){}
+    return true;
+  }
+  function tierLabel(e){
+    if(e.tier === "free") return "Free";
+    if(!needsKey(e)) return "Unlocked";
+    try{ if(window.NFPay && NFPay.enabled()) return "With Pass"; }catch(err){}
+    return "Password";
+  }
+  /* pay.js loads after this script: repaint the badges once it is ready and whenever the Pass changes */
+  function refreshTierLabels(){
+    var byId = {};
+    NOTES.forEach(function(n){ byId[n.id] = n; });
+    document.querySelectorAll("[data-tier-for]").forEach(function(el){
+      var n = byId[el.getAttribute("data-tier-for")];
+      if(n) el.textContent = tierLabel(n);
+    });
+    document.querySelectorAll("[data-lock-for]").forEach(function(el){
+      var n = byId[el.getAttribute("data-lock-for")];
+      if(n) el.hidden = !needsKey(n);
+    });
+  }
+  window.addEventListener("load", refreshTierLabels);
+  document.addEventListener("nf:pass", refreshTierLabels);
   /* ---------- funnel analytics (no personal details are sent) ---------- */
   function nfTrack(ev, p){ try{ if(window.gtag) gtag("event", ev, p || {}); }catch(err){} }
   function noteInfo(n){
@@ -4678,7 +4705,7 @@ CHAPTERS.forEach(function(c){
     var list = document.createElement("div");
     list.className = "eps";
     c.episodes.forEach(function(e){
-      var locked = e.tier === "locked" && !unlocked();
+      var locked = needsKey(e);
       var row = document.createElement("button");
       row.type = "button";
       row.className = "ep";
@@ -4694,7 +4721,7 @@ CHAPTERS.forEach(function(c){
       th.innerHTML = poster("img/ep/" + e.id + ".jpg", e.art);
       if(locked){
         var lk = document.createElement("span");
-        lk.className = "ep-lock"; lk.textContent = "🔒"; lk.setAttribute("aria-hidden","true");
+        lk.className = "ep-lock"; lk.textContent = "🔒"; lk.setAttribute("aria-hidden","true"); lk.setAttribute("data-lock-for", e.id);
         th.appendChild(lk);
       }
       row.appendChild(th);
@@ -4706,7 +4733,7 @@ CHAPTERS.forEach(function(c){
       var t3 = document.createElement("span");
       t3.className = "ep-foot";
       t3.innerHTML = (isDone(e.id) ? '<span class="ep-seen">✓ Read</span>'
-          : (e.tier === "free" ? '<span class="free">Free</span>' : '<span class="locked">Password</span>'))
+          : (e.tier === "free" ? '<span class="free">Free</span>' : '<span class="locked" data-tier-for="' + esc(e.id) + '">' + tierLabel(e) + '</span>'))
         + '<span class="dot"></span><span>' + e.mins + ' min</span>';
       txt.appendChild(t1); txt.appendChild(t2); txt.appendChild(t3);
       row.appendChild(txt);
@@ -4886,7 +4913,7 @@ CHAPTERS.forEach(function(c){
       + '<h4 class="nz-title">' + esc(e.title) + '</h4>'
       + '<span class="nz-foot"><span>Note ' + esc(e.no) + '</span>'
       + '<span>' + (opens ? 'Reopened ' + opens + '×' : 'New') + '</span>'
-      + '<span class="' + (free ? 'nz-free' : 'nz-lock') + '">' + (free ? 'Free' : 'Password') + '</span></span>';
+      + '<span class="' + (free ? 'nz-free' : 'nz-lock') + '"' + (free ? '' : ' data-tier-for="' + esc(e.id) + '"') + '>' + tierLabel(e) + '</span></span>';
     card.addEventListener("click", function(){ openNote(e); });
     return card;
   }
