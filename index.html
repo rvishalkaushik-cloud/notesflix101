@@ -997,6 +997,53 @@ body.nz-landing::after{display:none}
 .hx-sc.is-soon{cursor:default;opacity:.55}
 .hx-sc.is-soon small{color:#7d7d7d}
 
+/* revision arena hub: every chapter's Revision Arena, by class and subject (the chapter buttons stay too) */
+.ra-hub{scroll-margin-top:84px}
+.ra-hub .hx-head h2::after{background:linear-gradient(90deg,#ffd84d,#ff9f43)}
+.hx-head > .ra-tag{font:800 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:#1a103d;background:linear-gradient(135deg,#ffd84d,#ff9f43);border-radius:999px;padding:4px 10px}
+.ra-card{position:relative;border-radius:20px;padding:20px clamp(14px,2vw,24px) 22px;overflow:hidden;
+  background:radial-gradient(120% 140% at 100% 0,rgba(255,159,67,.16),transparent 55%),radial-gradient(90% 120% at 0 100%,rgba(242,13,25,.14),transparent 60%),var(--hx-bg2);
+  border:1px solid rgba(255,190,70,.35);box-shadow:0 0 60px -28px rgba(255,170,60,.9),inset 0 1px 0 rgba(255,255,255,.05)}
+.ra-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 16px}
+.ra-badge{width:52px;height:52px;flex:0 0 52px;border-radius:14px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,#ffd84d,#ff9f43);box-shadow:0 10px 26px -10px rgba(255,170,60,.9)}
+.ra-intro{flex:1 1 260px;min-width:0}
+.ra-intro b{display:block;font:800 19px var(--hx-display);letter-spacing:-.01em;color:#fff}
+.ra-intro small{display:block;font:500 13.5px/1.45 var(--body);color:#cfcfcf;margin-top:3px}
+.ra-cls{display:flex;gap:6px;padding:4px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid var(--hx-line)}
+.ra-cls button{font:700 13.5px var(--body);color:#cfcfcf;background:none;border:0;border-radius:9px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.ra-cls button:hover{color:#fff}
+.ra-cls button[aria-selected="true"]{color:#1a103d;background:linear-gradient(135deg,#ffd84d,#ff9f43)}
+.ra-cls button:focus-visible,.ra-sub button:focus-visible,.ra-ch:focus-visible{outline:2px solid #ffd84d;outline-offset:2px}
+.ra-sub{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 0 6px;scrollbar-width:thin}
+.ra-sub button{display:flex;align-items:center;gap:8px;flex:0 0 auto;font:700 13.5px var(--body);color:#fff;background:var(--hx-card);border:1px solid var(--hx-line);border-radius:999px;padding:7px 14px 7px 9px;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.ra-sub button i{width:22px;height:22px;color:var(--c);display:inline-block}
+.ra-sub button i svg{width:100%;height:100%}
+.ra-sub button em{font-style:normal;font-weight:600;font-size:11.5px;color:var(--hx-dim)}
+.ra-sub button:hover{border-color:color-mix(in srgb,var(--c) 55%,transparent)}
+.ra-sub button[aria-pressed="true"]{border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,#19191c)}
+.ra-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.ra-grp{grid-column:1/-1;font:800 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:#ffb84d;margin:6px 0 -2px}
+.ra-grp:first-child{margin-top:0}
+.ra-ch{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--hx-line);color:#fff;text-decoration:none;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.ra-ch:hover{transform:translateY(-2px);border-color:rgba(255,190,70,.6);background:rgba(255,190,70,.07)}
+.ra-n{flex:0 0 34px;height:34px;border-radius:9px;display:grid;place-items:center;font:800 14px var(--hx-display);color:#1a103d;background:linear-gradient(135deg,#ffd84d,#ff9f43)}
+.ra-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ra-t b{font:700 14px/1.25 var(--body);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ra-t small{font:600 11.5px var(--body);color:var(--hx-dim)}
+.ra-ch.is-done small{color:#46d369}
+.ra-go{margin-left:auto;flex:0 0 auto;color:#ffb84d;font-weight:800}
+@media (max-width:640px){
+  .ra-cls{width:100%;overflow-x:auto}
+  .ra-cls button{flex:1 0 auto;padding:8px 10px}
+  .ra-list{grid-template-columns:1fr}
+  .ra-list:not(.is-open) .ra-late{display:none}
+}
+.ra-more{display:none}
+@media (max-width:640px){
+  .ra-more:not([hidden]){display:block;width:100%;margin-top:12px;font:700 14px var(--body);color:#ffd84d;background:rgba(255,190,70,.08);border:1px solid rgba(255,190,70,.4);border-radius:12px;padding:11px;cursor:pointer}
+}
+@media (prefers-reduced-motion:reduce){ .ra-ch{transition:none} .ra-ch:hover{transform:none} }
+
 /* updates banner and cards */
 .hx-upd{display:flex;align-items:center;gap:16px 22px;flex-wrap:wrap;padding:18px 24px;border-radius:18px;text-decoration:none;color:#fff;margin:0 0 10px;
   background:linear-gradient(90deg,rgba(242,13,25,.32),rgba(242,13,25,.08) 55%,rgba(242,13,25,.18)),var(--hx-bg2);border:1px solid rgba(242,13,25,.45);box-shadow:0 0 50px -24px rgba(242,13,25,.9)}
@@ -5378,6 +5425,93 @@ CHAPTERS.forEach(function(c){
     a.addEventListener("click", function(ev){ ev.preventDefault(); var u = document.getElementById("updates"); if(u && !u.hidden) u.scrollIntoView({ behavior:"smooth", block:"start" }); });
     return a;
   }
+  /* REVISION ARENA HUB on the home page: every chapter that has a Revision Arena, by class and subject.
+     It only adds a shortcut; the chapter panel's "Revision Arena" button and row stay as they are. */
+  var RA_PHONE_N = 6;
+  var RA_CLS = [["XII","Class 12"],["XI","Class 11"],["X","Class 10"],["IX","Class 9"]];
+  var RA_LOOK = { "Social Science (SST)":["globe","#34d399"], "Science":["flask","#22d3ee"], "Entrepreneurship":["target","#fb923c"], "History":["pillar","#d6a77a"], "Political Science":["people","#93c5fd"], "Geography":["globe","#34d399"], "Psychology":["bulb","#f0abfc"] };
+  function raLook(sub){
+    for(var i = 0; i < HX_SUBJECTS.length; i++){ if(HX_SUBJECTS[i][0] === sub) return [HX_SUBJECTS[i][1], HX_SUBJECTS[i][2]]; }
+    if(/^English/.test(sub)) return ["abook","#f472b6"];
+    return RA_LOOK[sub] || ["book","#ffb84d"];
+  }
+  var RA_SUB_ORDER = ["Business Studies","Accountancy","Economics","Entrepreneurship","Legal Studies","Physics","Chemistry","Biology","Mathematics","Science","Social Science (SST)"];
+  var RA_GRP_ORDER = ["History","Geography","Political Science","Economics"];
+  function raGroup(c){ var u = c.unit || ""; return u.indexOf(" · ") > 0 ? u.split(" · ")[0] : ""; }
+  function raRank(list, v){ var i = list.indexOf(v); return i < 0 ? 99 : i; }
+  function raChapters(cl, sub){
+    var out = CHAPTERS.filter(function(c){ return ARENA[c.id] && c.cls === cl && (!sub || c.subject === sub); });
+    if(sub) out.sort(function(a, b){
+      return (raRank(RA_GRP_ORDER, raGroup(a)) - raRank(RA_GRP_ORDER, raGroup(b))) || ((parseFloat(a.num) || 0) - (parseFloat(b.num) || 0));
+    });
+    return out;
+  }
+  function raSubjects(cl){
+    var out = [];
+    raChapters(cl).forEach(function(c){ if(out.indexOf(c.subject) < 0) out.push(c.subject); });
+    return out.sort(function(a, b){ return raRank(RA_SUB_ORDER, a) - raRank(RA_SUB_ORDER, b); });
+  }
+  function hxArena(){
+    var classes = RA_CLS.filter(function(k){ return raChapters(k[0]).length; });
+    if(!classes.length) return document.createDocumentFragment();
+    var total = CHAPTERS.filter(function(c){ return ARENA[c.id]; }).length;
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem("notesflix101.raHub") || "{}") || {}; } catch(e){ st = {}; }
+    var cl = st.cl, sub = st.sub;
+    if(!raChapters(cl).length) cl = (pickedClass && raChapters(pickedClass).length) ? pickedClass : classes[0][0];
+    var sec = document.createElement("section");
+    sec.className = "hx-sec ra-hub"; sec.id = "revisionArena"; sec.setAttribute("aria-label", "Revision Arena by subject");
+    sec.innerHTML = '<div class="hx-head"><h2>Revision Arena</h2><span>Every chapter\u2019s revision ground, subject-wise</span><span class="ra-tag">Free</span></div>'
+      + '<div class="ra-card"><div class="ra-top"><span class="ra-badge" aria-hidden="true">🎯</span>'
+      + '<div class="ra-intro"><b>' + total + ' chapters ready to revise</b><small>Quick revision, case study lab, flashcards, practice questions, find the concept and a timed chapter battle.</small></div>'
+      + '<div class="ra-cls" role="tablist" aria-label="Class"></div></div>'
+      + '<div class="ra-sub" aria-label="Subject"></div><div class="ra-list"></div></div>';
+    var clsBox = sec.querySelector(".ra-cls"), subBox = sec.querySelector(".ra-sub"), list = sec.querySelector(".ra-list");
+    function save(){ try { localStorage.setItem("notesflix101.raHub", JSON.stringify({ cl:cl, sub:sub })); } catch(e){} }
+    function paint(){
+      var subs = raSubjects(cl);
+      if(subs.indexOf(sub) < 0) sub = subs[0];
+      clsBox.textContent = "";
+      classes.forEach(function(k){
+        var b = document.createElement("button");
+        b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", k[0] === cl ? "true" : "false");
+        b.textContent = k[1];
+        b.addEventListener("click", function(){ cl = k[0]; sub = ""; save(); paint(); });
+        clsBox.appendChild(b);
+      });
+      subBox.textContent = "";
+      subs.forEach(function(s){
+        var lk = raLook(s), n = raChapters(cl, s).length, b = document.createElement("button");
+        b.type = "button"; b.style.setProperty("--c", lk[1]); b.setAttribute("aria-pressed", s === sub ? "true" : "false");
+        b.innerHTML = '<i>' + nxIco(lk[0]) + '</i>' + esc(s) + ' <em>' + n + '</em>';
+        b.addEventListener("click", function(){ sub = s; save(); paint(); });
+        subBox.appendChild(b);
+      });
+      list.textContent = "";
+      var lastGrp = "";
+      raChapters(cl, sub).forEach(function(c, i){
+        var g = raGroup(c);
+        if(g && g !== lastGrp){ var gh = document.createElement("div"); gh.className = "ra-grp" + (i >= RA_PHONE_N ? " ra-late" : ""); gh.textContent = g; list.appendChild(gh); lastGrp = g; }
+        var a = document.createElement("a"), pct = arenaPct(c.id);
+        a.className = "ra-ch" + (/^Last/.test(pct) ? " is-done" : "") + (i >= RA_PHONE_N ? " ra-late" : "");
+        a.href = arenaUrl(c.id);
+        a.setAttribute("aria-label", "Revision Arena: " + c.title + ", Class " + c.cls + " " + c.subject);
+        a.innerHTML = '<span class="ra-n">' + esc(String(c.num || (i + 1))) + '</span><span class="ra-t"><b>' + esc(c.title) + '</b><small>' + esc(pct) + '</small></span><span class="ra-go" aria-hidden="true">›</span>';
+        list.appendChild(a);
+      });
+      /* phones show the first few chapters, then a button for the rest */
+      var n = raChapters(cl, sub).length;
+      list.classList.remove("is-open");
+      more.hidden = n <= RA_PHONE_N;
+      more.textContent = "Show all " + n + " chapters";
+    }
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "ra-more";
+    more.addEventListener("click", function(){ list.classList.add("is-open"); more.hidden = true; });
+    sec.querySelector(".ra-card").appendChild(more);
+    paint();
+    return sec;
+  }
   function homeView(){
     var wrap = document.createElement("div");
     wrap.className = "nx-home hx-home";
@@ -5391,6 +5525,7 @@ CHAPTERS.forEach(function(c){
     CLASS_CARDS.forEach(function(c){ row.appendChild(classCard(c)); });
     wrap.appendChild(row);
     if(!cloudUid) wrap.appendChild(loginCard());
+    wrap.appendChild(hxArena());
     wrap.appendChild(hxSubjects());
     wrap.appendChild(hxUpdates());
     return wrap;
