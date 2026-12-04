@@ -7,6 +7,8 @@ NFArena.register({
 id:"ch06", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"6", title:"Staffing",
 tagline:"Finding, choosing and growing the right people: staffing process, sources, selection steps and training methods.",
 notesLink:"../#ch06",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Sources of recruitment, selection steps, training methods and the staffing process as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch06-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, selection tests decoded, training vs development, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch06-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept and importance of staffing", s:"meaning"}, hrm:{n:"Staffing as part of HRM", s:"meaning"},
   process:{n:"Staffing process", s:"process"}, estimate:{n:"Estimating manpower requirements", s:"process"}, place:{n:"Placement and orientation", s:"process"}, appraise:{n:"Performance appraisal, promotion, compensation", s:"process"},

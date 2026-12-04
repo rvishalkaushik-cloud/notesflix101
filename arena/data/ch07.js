@@ -7,6 +7,8 @@ NFArena.register({
 id:"ch07", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"7", title:"Directing",
 tagline:"Getting work done through people: supervision, motivation, leadership and communication, case by case.",
 notesLink:"../#ch07",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Communication barriers, incentives, leadership styles and Maslow's needs as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch07-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, barrier classification, incentives decoded, leadership and motivation, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch07-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept and features of directing", s:"meaning"}, imp:{n:"Importance of directing", s:"meaning"},
   sup:{n:"Supervision and role of a supervisor", s:"sup"},

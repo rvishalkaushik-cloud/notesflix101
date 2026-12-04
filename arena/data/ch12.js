@@ -9,6 +9,8 @@ NFArena.register({
 id:"ch12", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"12", title:"Consumer Protection",
 tagline:"Rights, responsibilities and where to complain: spot the right, the forum and the relief in every case.",
 notesLink:"../#ch12",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Consumer rights, responsibilities, redressal machinery (with appeals) and reliefs as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch12-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, rights vs responsibilities, appeal routes and limits, reliefs, quality marks, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch12-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   imp:{n:"Importance of consumer protection", s:"imp"}, consumer:{n:"Meaning of consumer (CPA 2019)", s:"imp"},
   safety:{n:"Right to safety", s:"rights"}, inform:{n:"Right to be informed", s:"rights"}, choose:{n:"Right to choose", s:"rights"}, heard:{n:"Right to be heard", s:"rights"}, redress:{n:"Right to seek redressal", s:"rights"}, aware:{n:"Right to consumer education", s:"rights"},

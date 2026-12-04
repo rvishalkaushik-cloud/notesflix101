@@ -7,6 +7,8 @@ NFArena.register({
 id:"ch11", cls:"XII", subject:"Business Studies", unit:"Chapter", num:"11", title:"Marketing Management",
 tagline:"From philosophy to the 4 Ps: spot the marketing concept, branding term, pricing factor, channel or promotion tool.",
 notesLink:"../#ch11",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Marketing philosophies, marketing mix and physical distribution, price factors, and branding/packaging/labelling as clue-word tables, solved case studies (incl. a 6-mark case), practice cases and MCQs. Free to view, print and download as PDF.", url:"print/ch11-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: marking-scheme keywords, philosophies compared, promotion mix, packaging levels and labelling functions, trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch11-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Concept and features of marketing", s:"meaning"}, func:{n:"Functions of marketing", s:"meaning"},
   prodc:{n:"Production concept", s:"phil"}, productc:{n:"Product concept", s:"phil"}, sellc:{n:"Selling concept", s:"phil"}, mktc:{n:"Marketing concept", s:"phil"}, socc:{n:"Societal marketing concept", s:"phil"},

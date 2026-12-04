@@ -48,7 +48,7 @@ function passBody(D) {
     P.topics.map((t, i) => '  <h2>Topic ' + (i + 1) + ' · ' + t.h + ' <span class="tag">' + (t.stars || "★★★") + '</span></h2>\n  ' + t.html + '\n').join("\n") +
     '\n  <div class="box grey">\n    <b>' + P.facts.length + ' one-mark facts</b> (these come as MCQs):\n    <ol>\n' + P.facts.map((f) => '      <li>' + f + '</li>').join("\n") + '\n    </ol>\n  </div>\n\n' +
     '  <div class="box">\n    <b>How to write any case answer (3 steps):</b> ① <b>Name</b> the concept. ② <b>Quote</b> the line from the case. ③ <b>Explain</b> it in 2 lines' + (P.explainTail || '') + '.\n  </div>\n\n' +
-    '  <h2' + (P.solvedBreak === false ? '' : ' class="pb"') + '>Solved case studies</h2>\n\n' + P.solved.map((x) => caseBlock(x, true)).join("\n") +
+    '  <h2' + (P.solvedBreak ? ' class="pb"' : '') + '>Solved case studies</h2>\n\n' + P.solved.map((x) => caseBlock(x, true)).join("\n") +
     '\n  <h3>Quick MCQs (1 mark each, circle the answer)</h3>\n  <ol style="font-size:14.5px">\n' + P.mcq.map((q) => '    <li>' + q + '</li>').join("\n") + '\n  </ol>\n\n' +
     '  <h2' + (P.practiceBreak ? ' class="pb"' : '') + '>Practice (try yourself, no answers given)</h2>\n\n' + P.practice.map((x) => caseBlock(x, false)).join("\n") +
     '\n  <section class="key" aria-label="Teacher\'s key">\n    <h2>Teacher\'s key (short)</h2>\n' + P.key.map((k) => '    <p>' + k + '</p>').join("\n") + '\n  </section>\n';
