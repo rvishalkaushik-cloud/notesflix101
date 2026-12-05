@@ -4,6 +4,8 @@ NFArena.register({
   title: "Biodiversity and Conservation",
   tagline: "Levels and numbers of biodiversity, latitudinal gradients and the species–area relationship, why diversity matters, causes of loss (the Evil Quartet), and in situ and ex situ conservation.",
   notesLink: "../#b12-ch13",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Levels, patterns, losses and conservation as tables, solved questions (incl. a 5-mark Evil Quartet question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch13-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: species–area relationship, tropics, Evil Quartet, rivet popper, in-situ and ex-situ conservation, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch13-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     levels: { n: "Levels of biodiversity", s: "what" },
     count: { n: "Global and Indian species counts", s: "what" },

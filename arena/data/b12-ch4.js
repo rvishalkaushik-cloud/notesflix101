@@ -4,6 +4,8 @@ NFArena.register({
   title: "Principles of Inheritance and Variation",
   tagline: "Mendel's laws, monohybrid and dihybrid crosses, incomplete dominance, codominance and multiple alleles, chromosomal theory and linkage, sex determination, mutation, pedigree analysis and genetic disorders.",
   notesLink: "../#b12-ch4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Mendel's ratios, dominance types, sex determination and disorders as tables, solved crosses (incl. a 5-mark dihybrid), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch4-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Punnett squares, X-linked crosses, pedigrees, linkage, disorders, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch4-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     mono: { n: "Monohybrid cross and Mendel's first two laws", s: "mendel" },
     di: { n: "Dihybrid cross and independent assortment", s: "mendel" },

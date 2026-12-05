@@ -4,6 +4,8 @@ NFArena.register({
   title: "Microbes in Human Welfare",
   tagline: "Microbes in household food, industrial products (beverages, antibiotics, acids, enzymes, bioactive molecules), sewage treatment and BOD, biogas, biocontrol agents and biofertilisers.",
   notesLink: "../#b12-ch8",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Microbe–product tables, sewage treatment, biogas and biocontrol, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch8-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: microbe–product matching, sewage treatment steps, biogas, IPM and biofertilisers, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch8-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     house: { n: "Microbes in household products", s: "home" },
     bev: { n: "Fermented beverages and antibiotics", s: "industry" },

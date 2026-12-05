@@ -4,6 +4,8 @@ NFArena.register({
   title: "Biotechnology: Principles and Processes",
   tagline: "Principles of genetic engineering, restriction enzymes, gel electrophoresis, cloning vectors and selection, competent hosts and gene transfer, DNA isolation, PCR, bioreactors and downstream processing.",
   notesLink: "../#b12-ch9",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Tools, vectors, gel electrophoresis and PCR as tables, solved questions (incl. a 5-mark pBR322 question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch9-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: pBR322, insertional inactivation, rDNA steps, PCR and downstream processing, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch9-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     princ: { n: "Principles of biotechnology and recombinant DNA", s: "tools" },
     re: { n: "Restriction enzymes and ligase", s: "tools" },

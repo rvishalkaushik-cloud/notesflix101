@@ -4,6 +4,8 @@ NFArena.register({
   title: "Reproductive Health",
   tagline: "Meaning of reproductive health, population and birth control, medical termination of pregnancy, sexually transmitted infections, infertility and assisted reproductive technologies.",
   notesLink: "../#b12-ch3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Contraceptives, STIs and ART as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch3-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: how contraceptives act, ART comparisons, STI prevention, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch3-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     rh: { n: "Reproductive health and its programmes", s: "health" },
     pop: { n: "Population stabilisation", s: "health" },

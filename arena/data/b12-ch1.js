@@ -4,6 +4,8 @@ NFArena.register({
   title: "Sexual Reproduction in Flowering Plants",
   tagline: "Stamen and pistil, formation of pollen and embryo sac, pollination and outbreeding devices, double fertilisation, endosperm, embryo, seed and fruit, apomixis and polyembryony.",
   notesLink: "../#b12-ch1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Anther, pollen, embryo sac, pollination and double fertilisation as tables, solved questions (incl. a 5-mark diagram question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch1-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: labelled diagrams, ploidy questions, double fertilisation, outbreeding devices, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch1-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     stamen: { n: "Stamen, microsporogenesis and pollen", s: "male" },
     pistil: { n: "Pistil, ovule and megasporogenesis", s: "female" },
