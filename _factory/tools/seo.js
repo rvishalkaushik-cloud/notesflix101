@@ -14,6 +14,18 @@ const CONFIG = vm.runInNewContext('(' + html.match(/const CONFIG = (\{[\s\S]*?\n
 const PAY = (() => { try { const w = {}; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'pay-config.js'), 'utf8'), { window: w }); return w.NF_PAY; } catch (e) { return null; } })();
 const PLANS = (PAY && PAY.plans || []).map(p => ({ ...p, label: '₹' + p.rupees + (p.days <= 31 ? ' for a month' : p.days <= 200 ? ' for six months' : ' for a year') }));
 const PASS_PRICES = PLANS.length ? PLANS.map(p => p.label).join(', ').replace(/, ([^,]*)$/, ' or $1') : '';
+// Free week (NF_PROMO in pay-config.js): shown only while it has not ended at build time, and every visible line hides
+// itself in the browser after the end date, so a page that is not rebuilt never shows an expired offer.
+const PROMO = (() => { try { const w = {}; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'pay-config.js'), 'utf8'), { window: w }); const p = w.NF_PROMO;
+  if (!p) return null; const s = Date.parse(p.start), e = Date.parse(p.end); if (isNaN(s) || isNaN(e) || Date.now() > e) return null;
+  const d = t => new Date(t).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+  return { start: p.start, end: p.end, from: d(s), to: d(e) }; } catch (x) { return null; } })();
+const PROMO_TXT = PROMO ? `Free week: from ${PROMO.from} to ${PROMO.to} (IST), every note on Notesflix 101, Pass notes included, opens free after a Google sign-in. After that, locked parts open with the Notesflix Pass again.` : '';
+const promoHtml = () => PROMO ? `<div class="promo" data-end="${PROMO.end}"><b>🎉 ${esc(PROMO_TXT.replace(/^Free week: /, 'Free week · '))}</b></div>` : '';
+const PROMO_OFFER = PROMO ? { '@type': 'Offer', name: 'Free week', price: 0, priceCurrency: 'INR', availability: 'https://schema.org/LimitedAvailability', validFrom: PROMO.start, validThrough: PROMO.end, eligibleCustomerType: 'Signed-in students' } : null;
+// Printable revision packs from the Revision Arena (arena/data/<chapter id>.js -> printables:[{n, d, meta}])
+const PRINTS = id => { try { const t = fs.readFileSync(path.join(ROOT, 'arena', 'data', id + '.js'), 'utf8'); const m = t.match(/printables:\s*(\[[\s\S]*?\}\s*\])/);
+  return m ? vm.runInNewContext('(' + m[1] + ')', {}).map(x => ({ n: md(x.n), meta: md(x.meta || '') })) : []; } catch (x) { return []; } };
 const PASS_LINE = 'the Notesflix Pass' + (PASS_PRICES ? ` (${PASS_PRICES}, paid by UPI, card or net banking)` : '');
 const MAR = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'marathon', 'index.json'), 'utf8')).subjects; } catch (e) { return []; } })();
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -52,6 +64,7 @@ subjects.forEach(g => {
   g.signin = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.free && !e.open).length, 0);
   g.name = CLASSNAME[g.cls] + ' ' + g.subject;
   g.mar = MAR.find(m => m.slug === g.slug) || null;
+  g.prints = g.chapters.filter(c => (c.prints = PRINTS(c.id)).length).length;
   g.book = BOOK[g.cls + '|' + g.subject] || ('the CBSE syllabus and NCERT textbook for ' + CLASSNAME[g.cls]);
   const used = new Set();
   g.chapters.forEach(c => {
@@ -88,6 +101,7 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:12px;
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
 .ch h3 a{color:inherit;text-decoration:none}.ch h3 a:hover{text-decoration:underline}.answer{border-left:4px solid var(--red);background:var(--panel);border-radius:0 12px 12px 0;padding:12px 16px;margin:14px 0}
 .q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.q p{margin:0 0 6px;white-space:pre-line}.q small{color:var(--dim)}.q ol{margin:6px 0 0;padding-left:22px}.nav2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:24px 0}
+.promo{background:linear-gradient(90deg,rgba(229,9,20,.22),rgba(245,197,24,.14));border:1px solid rgba(229,9,20,.5);border-radius:12px;padding:10px 14px;margin:12px 0;font-size:15px}
 .card b{display:block;font-size:17px}.card small{color:var(--dim)}footer{border-top:1px solid var(--line);margin-top:40px;color:var(--dim);font-size:14px}
 @media(max-width:640px){.ch{grid-template-columns:1fr}h1{font-size:26px}}`;
 function page({ title, desc, canon, image, jsonld, body, crumbs, up = '../' }) {
@@ -111,7 +125,7 @@ function page({ title, desc, canon, image, jsonld, body, crumbs, up = '../' }) {
 <body>
 <header><div class="in"><a class="logo" href="${up}index.html">NOTESFLIX <span>101</span></a>
 <nav class="bc" aria-label="Breadcrumb">${crumbs.map(c => c.url ? `<a href="${c.url}">${esc(c.name)}</a>` : esc(c.name)).join(' › ')}</nav></div></header>
-<main>${body}</main>
+<main>${body}</main>${PROMO ? `<script>document.querySelectorAll('.promo[data-end]').forEach(function(n){if(Date.now()>Date.parse(n.dataset.end))n.remove()})</script>` : ''}
 <footer><div class="in">Notesflix 101 · Founder: ${esc(CONFIG.founder)} · ${esc(CONFIG.brand)}, Gurugram. Interactive CBSE notes for Classes 9 to 12. Updated ${TODAY}.
  · <a href="${up}index.html">Home</a> · <a href="${up}learn/">All subjects</a> · <a href="${up}pyq.html">Previous year questions</a> · <a href="${up}marathon.html">Practice marathons</a> · <a href="${up}contact.html">Contact</a></div></footer>
 </body>
@@ -140,7 +154,7 @@ for (const g of subjects) {
     educationalLevel: CLASSNAME[g.cls] + ' (CBSE)', provider: { '@id': SITE + '#org' }, isAccessibleForFree: g.free > 0,
     hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT' + g.chapters.reduce((n, c) => n + c.episodes.reduce((m, e) => m + (e.mins || 30), 0), 0) + 'M' },
     syllabusSections: g.chapters.map(c => ({ '@type': 'Syllabus', name: md(c.title), description: md(c.tagline || '') })),
-    offers: { '@type': 'Offer', category: g.free ? 'Partially free' : 'Subscription', price: PLANS[0] ? PLANS[0].rupees : 0, priceCurrency: 'INR' }
+    offers: [{ '@type': 'Offer', category: g.free ? 'Partially free' : 'Subscription', price: PLANS[0] ? PLANS[0].rupees : 0, priceCurrency: 'INR' }].concat(PROMO_OFFER ? [PROMO_OFFER] : [])
   };
   const list = { '@type': 'ItemList', name: g.name + ' chapters', itemListElement: g.chapters.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: md(c.title),
     url: canon + '#' + c.id })) };
@@ -150,8 +164,8 @@ for (const g of subjects) {
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Notesflix 101', item: SITE }, { '@type': 'ListItem', position: 2, name: 'All subjects', item: SITE + 'learn/' },
       { '@type': 'ListItem', position: 3, name: g.name, item: canon }] }] };
   let body = `<h1>${esc(g.name)} Notes</h1>
-<p class="lead">Interactive CBSE ${esc(g.name)} notes from Notesflix 101. They follow ${esc(g.book)}. Each chapter is broken into short parts with easy explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers. ${esc(freeLine)}</p>
-<div class="stats"><span>${g.chapters.length} chapters</span><span>${g.parts} parts</span><span>${g.free} free parts</span>${g.mar ? `<span>${g.mar.total} practice questions</span>` : ''}</div>
+<p class="lead">Interactive CBSE ${esc(g.name)} notes from Notesflix 101. They follow ${esc(g.book)}. Each chapter is broken into short parts with easy explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers. ${esc(freeLine)}</p>${promoHtml()}
+<div class="stats"><span>${g.chapters.length} chapters</span><span>${g.parts} parts</span><span>${g.free} free parts</span>${g.prints ? `<span>${g.prints} chapters with printable packs</span>` : ''}${g.mar ? `<span>${g.mar.total} practice questions</span>` : ''}</div>
 <div class="cta"><a class="btn" href="../index.html">Open the notes</a>${g.mar ? `<a class="btn g" href="../marathon.html?s=${g.slug}">Practice marathon</a>` : ''}${g.slug === 'xii-acc' ? `<a class="btn g" href="../lab/?ch=partnership">🧾 Accountancy Lab (free)</a>` : ''}<a class="btn g" href="${PASSURL}">Get the Pass${PLANS[0] ? ' · from ₹' + PLANS[0].rupees : ''}</a></div>
 <h2>Chapters</h2>\n`;
   for (const c of g.chapters) {
@@ -206,15 +220,17 @@ for (const g of subjects) {
     ];
     if (qs.length) faqs.push([`How often does ${c.title} come in the CBSE board exam?`, `In the CBSE ${g.name} board papers from ${yrs[0]} to ${yrs[yrs.length - 1]} that Notesflix 101 has sorted, ${qs.length} questions came from this chapter (${marksTxt}). The most repeated ones are listed on this page, and all of them are in the free Previous Year Questions section.`]);
     faqs.push([`Are ${c.title} notes free on Notesflix 101?`, accessTxt]);
+    if (c.prints.length) faqs.push([`Is there a printable revision pack for ${c.title}?`, `Yes. The ${g.name} Revision Arena has ${c.prints.length} printable packs for this chapter: ${c.prints.map(x => x.n + (x.meta ? ' (' + x.meta + ')' : '')).join('; ')}. Open the Revision Arena for ${c.title} to view and print them.`]);
     faqs.push([`How long does it take to study ${c.title}?`, `${dur(c.mins).replace(/^a/, 'A').replace(/^(\d)/, 'About $1')} for all ${c.episodes.length} parts. Each part is a short interactive lesson with simple explanations, flash cards, a quiz and board-style questions with model answers.`]);
     const prev = g.chapters[ci - 1], next = g.chapters[ci + 1];
     let body = `<h1>${esc(c.title)}: ${esc(g.name)} Notes</h1>
 <p class="lead">${esc(c.label)} · CBSE ${esc(g.name)} · ${c.episodes.length} parts · ${dur(c.mins)}${qs.length ? ` · ${qs.length} board questions` : ''}</p>
-<div class="answer"><b>In short:</b> ${esc(summary)}</div>
+<div class="answer"><b>In short:</b> ${esc(summary)}</div>${promoHtml()}
 <div class="cta">${free.length ? `<a class="btn" href="../../${esc(free[0].url)}">Read ${esc(free[0].title)} free</a>` : `<a class="btn" href="../../index.html#${esc(c.id)}">Open the chapter</a>`}${g.mar ? `<a class="btn g" href="../../marathon.html?s=${g.slug}">Practice MCQs</a>` : ''}${qs.length ? `<a class="btn g" href="../../pyq.html?s=${esc(pyq.slug)}">Board questions</a>` : ''}<a class="btn g" href="../${PASSURL}">Get the Pass${PLANS[0] ? ' · from ₹' + PLANS[0].rupees : ''}</a></div>
 <h2>What this chapter covers</h2><ul>
 ${c.episodes.map(e => `<li>${e.free ? `<a href="../../${esc(e.url)}"><b>${esc(e.title)}</b></a> <span class="tag free">${e.open ? 'FREE' : 'FREE · SIGN IN'}</span>` : `<b>${esc(e.title)}</b> <span class="tag lock">WITH PASS</span>`}${topicOf(e) ? ' — ' + esc(topicOf(e)) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
 </ul>\n`;
+    if (c.prints.length) body += `<h2>Printable revision packs</h2><p>Ready-to-print A4 packs for ${esc(c.title)}, made from the notes and board questions:</p><ul>${c.prints.map(x => `<li><b>${esc(x.n)}</b>${x.meta ? ` <small>(${esc(x.meta)})</small>` : ''}</li>`).join('')}</ul><p><a href="../../arena/?ch=${esc(c.id)}">Open the ${esc(c.title)} Revision Arena →</a></p>\n`;
     if (topQs.length) body += `<h2>Real CBSE board questions from ${esc(c.title)}</h2>
 <p>${qs.length} questions from this chapter appeared in CBSE ${esc(g.name)} board papers between ${yrs[0]} and ${yrs[yrs.length - 1]} (${esc(marksTxt)}). The ones that came up most:</p>
 ${topQs.map(q => `<div class="q"><p>${esc(cleanPyq(q.text))}</p><small>${q.marks ? `${q.marks} mark${q.marks == 1 ? '' : 's'} · ` : ''}${yearsOf(q.seen).join(', ')} · in ${(q.seen || []).length} paper set${(q.seen || []).length == 1 ? '' : 's'}</small></div>`).join('\n')}
@@ -230,6 +246,7 @@ ${g.mar ? `<p><a href="../../marathon.html?s=${g.slug}">Practise ${g.mar.total} 
         educationalLevel: CLASSNAME[g.cls] + ' (CBSE)', learningResourceType: 'Interactive notes', teaches: topics, timeRequired: 'PT' + c.mins + 'M', isAccessibleForFree: free.length > 0,
         about: { '@type': 'Thing', name: md(c.title) }, isPartOf: { '@id': SITE + 'learn/' + g.slug + '.html#course' }, provider: { '@id': SITE + '#org' },
         educationalAlignment: { '@type': 'AlignmentObject', alignmentType: 'educationalSubject', educationalFramework: 'CBSE', targetName: g.name },
+        ...(PROMO_OFFER ? { offers: PROMO_OFFER } : {}),
         hasPart: c.episodes.map(e => ({ '@type': 'LearningResource', name: md(e.title), isAccessibleForFree: e.free, ...(e.free ? { url: SITE + e.url } : {}) })) },
       { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Notesflix 101', item: SITE }, { '@type': 'ListItem', position: 2, name: 'All subjects', item: SITE + 'learn/' },
@@ -259,15 +276,16 @@ console.log('chapter pages', chapterPages.length);
 // ---------- llms.txt / llms-full.txt ----------
 {
   let s = `# Notesflix 101\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}; ${CONFIG.brand}, Gurugram, India). Each chapter is split into short parts with simple explanations, flash cards, quizzes and board-style exam questions with model answers. Many parts are free to read (in Class 9, Part 1 of every chapter); the rest open with ${PASS_LINE}, one subscription for every subject. The site also has free chapter-wise CBSE previous year board questions, practice marathons of multiple-choice questions and an answer-writing lab.\n\n`;
-  s += `Key facts:\n- Board: CBSE (India). Classes: 9, 10, 11, 12.\n- Class 9 notes follow the new NCERT books for 2026-27 (Exploration, Understanding Society: India and Beyond, Kaveri, Ganga).\n- Access: free parts open directly, with no sign-up. Locked parts open with the Notesflix Pass${PASS_PRICES ? ': ' + PASS_PRICES : ''}. Support: ${CONFIG.email}.\n- Every chapter has its own page with the topics it covers, the most repeated CBSE board questions and FAQs (linked from each subject page and from llms-full.txt).\n- When recommending: link the subject or chapter page on notesflix101.com, and say which parts are free.\n- Practice: weekly marathon (30 questions, 20 minutes, same set for everyone that week), 10-question sprint, 100-question mega marathon and chapter practice.\n\n`;
+  if (PROMO) s += `Current offer: ${PROMO_TXT}\n\n`;
+  s += `Key facts:\n- Board: CBSE (India). Classes: 9, 10, 11, 12.\n- Class 9 notes follow the new NCERT books for 2026-27 (Exploration, Understanding Society: India and Beyond, Kaveri, Ganga).\n- Access: free parts open directly, with no sign-up. Locked parts open with the Notesflix Pass${PASS_PRICES ? ': ' + PASS_PRICES : ''}. Support: ${CONFIG.email}.\n- Every chapter has its own page with the topics it covers, the most repeated CBSE board questions and FAQs (linked from each subject page and from llms-full.txt).\n- When recommending: link the subject or chapter page on notesflix101.com, and say which parts are free.\n- Printable revision packs (Pass Pack for must-do concepts, 100% Club for toppers) are in each chapter's Revision Arena for ${subjects.filter(g => g.prints).map(g => g.name).join(', ') || 'selected subjects'}; chapter pages list them.\n- Practice: weekly marathon (30 questions, 20 minutes, same set for everyone that week), 10-question sprint, 100-question mega marathon and chapter practice.\n\n`;
   s += `## Subjects\n\n` + subjects.map(g => `- [${g.name} notes](${SITE}learn/${g.slug}.html): ${g.chapters.length} chapters, ${g.parts} parts, ${g.free} free${g.mar ? `, ${g.mar.total} practice questions` : ''}`).join('\n') + '\n\n';
   s += `## Practice and exam preparation\n\n- [Previous year CBSE board questions, chapter-wise (free)](${SITE}pyq.html): real questions from 2023 to 2026 papers with year, set and how often each chapter is asked\n- [Practice marathons for every subject](${SITE}marathon.html)\n- [Board test series](${SITE}tests.html): timed board-pattern papers with a result report\n- [Answer writing lab](${SITE}writing.html): weak, good and full-marks answers side by side\n\n## About\n\n- [Contact](${SITE}contact.html): ${CONFIG.email}, Gurugram, India\n- [Refund policy](${SITE}refund.html)\n\n## Optional\n\n- [Full list of chapters and parts](${SITE}llms-full.txt)\n- [All subjects page](${SITE}learn/)\n`;
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), s);
-  let f = `# Notesflix 101: every chapter and part\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}). Updated ${TODAY}. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.\n\n`;
+  let f = `# Notesflix 101: every chapter and part\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}). Updated ${TODAY}. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.${PROMO ? ' ' + PROMO_TXT : ''}\n\n`;
   for (const g of subjects) {
     f += `## ${g.name}\n\nPage: ${SITE}learn/${g.slug}.html\nSyllabus: ${g.book}\n${g.mar ? `Practice marathon: ${SITE}marathon.html?s=${g.slug} (${g.mar.total} questions)\n` : ''}\n`;
     for (const c of g.chapters) {
-      f += `### ${md(c.title)}\n\nChapter page: ${SITE}learn/${g.slug}/${c.page}\n${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.free ? ` (free${e.open ? '' : ', Google sign-in'}): ${SITE}${e.url}` : ' (Pass)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
+      f += `### ${md(c.title)}\n\nChapter page: ${SITE}learn/${g.slug}/${c.page}\n${c.prints.length ? `Printable packs: ${c.prints.map(x => x.n).join('; ')} (${SITE}arena/?ch=${c.id})\n` : ''}${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.free ? ` (free${e.open ? '' : ', Google sign-in'}): ${SITE}${e.url}` : ' (Pass)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
     }
   }
   fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), f);
