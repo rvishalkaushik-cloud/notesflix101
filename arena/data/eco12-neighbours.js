@@ -4,6 +4,8 @@ NFArena.register({
   title: "India, Pakistan and China Compared",
   tagline: "Development paths, growth, population, sectoral shares and human development across three neighbours.",
   notesLink: "../#eco12-neighbours",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Dates, China's and Pakistan's paths and the comparison tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-neighbours-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: dates and reforms, Great Leap Forward, one-child policy, sectoral growth, indicators, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-neighbours-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     path: { n: "Similar starting points and planning", s: "paths" },
     china: { n: "China's path: GLF, Cultural Revolution, 1978 reforms", s: "paths" },

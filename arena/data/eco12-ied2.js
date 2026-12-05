@@ -4,6 +4,8 @@ NFArena.register({
   title: "Current Challenges facing the Indian Economy",
   tagline: "Human capital formation, rural development, employment, and sustainable economic development.",
   notesLink: "../#eco12-ied2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Human capital, rural development, employment and environment as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-ied2-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: human vs physical capital, rural credit and marketing, informalisation and jobless growth, sustainable development strategies, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-ied2-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     hc: { n: "Human capital and its sources", s: "human" },
     hcpc: { n: "Human capital vs physical capital; human development", s: "human" },

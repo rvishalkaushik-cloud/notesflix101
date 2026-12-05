@@ -4,6 +4,8 @@ NFArena.register({
   title: "Development Experience 1947-90",
   tagline: "The economy India inherited, the goals of planning, land reforms and the Green Revolution, industrial policy and import substitution.",
   notesLink: "../#eco12-ied1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Colonial agriculture and industry, goals of planning, land reforms, Green Revolution and industrial policy as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-ied1-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: colonial legacy, goals of planning, Green Revolution and the subsidies debate, import substitution, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-ied1-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     agri: { n: "Colonial agriculture: stagnation and its causes", s: "colonial" },
     ind: { n: "De-industrialisation under colonial rule", s: "colonial" },

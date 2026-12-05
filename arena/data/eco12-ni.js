@@ -4,6 +4,8 @@ NFArena.register({
   title: "National Income and Related Aggregates",
   tagline: "Macro basics, circular flow, GDP to NNP, three methods of measurement, real vs nominal GDP and welfare.",
   notesLink: "../#eco12-ni",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. The aggregates ladder, three methods, what to include or exclude, real GDP, solved numericals (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-ni-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: precautions for each method, NFIA and NIT traps, GDP and welfare, the deflator, a trap sheet, HOTS numericals and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-ni-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     macro: { n: "Macroeconomics vs microeconomics", s: "basics" },
     goods: { n: "Final, intermediate, consumption and capital goods", s: "basics" },

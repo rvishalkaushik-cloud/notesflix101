@@ -4,6 +4,8 @@ NFArena.register({
   title: "Balance of Payments",
   tagline: "The BoP account, current and capital account, trade balance, and how exchange rates are fixed or float.",
   notesLink: "../#eco12-bop",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Where each transaction goes, BoT vs BoP, autonomous vs accommodating, exchange rate systems, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-bop-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: classification with debit and credit, BoP deficit, flexible exchange rate, depreciation vs devaluation, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-bop-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     bopm: { n: "Meaning of balance of payments", s: "bop" },
     ca: { n: "Current account (visibles and invisibles)", s: "bop" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Liberalisation, Privatisation and Globalisation",
   tagline: "The 1991 crisis, the LPG reforms and their appraisal, demonetisation (2016) and GST.",
   notesLink: "../#eco12-lpg",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. The 1991 crisis, L, P and G measures as clue tables, WTO, and the plus and minus of reforms, with solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-lpg-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: reform measures sector by sector, Navratnas, outsourcing, WTO, GST and demonetisation, appraisal of reforms, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-lpg-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     crisis: { n: "The 1991 economic crisis", s: "crisis" },
     lib: { n: "Liberalisation", s: "lpg" },

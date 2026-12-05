@@ -87,9 +87,9 @@ function register(D) {
   fs.writeFileSync(f, s.replace(line, line + add));
 }
 
-async function pdfs(ids) {
+async function pdfs(ids, only) {
   const { chromium } = require("playwright");
-  const b = await chromium.launch(), pg = await b.newPage();
+  const b = await chromium.launch(), pg = await b.newPage(), counts = {};
   for (const id of ids) for (const k of ["foundation", "topper"]) for (const key of [false, true]) {
     const name = id + "-" + k + "-pack";
     await pg.goto("http://localhost:8820/arena/print/" + name + ".html", { waitUntil: "load" });
@@ -97,20 +97,36 @@ async function pdfs(ids) {
     const out = path.join(ROOT, "arena/print", name + (key ? "-with-key" : "") + ".pdf");
     await pg.pdf({ path: out, format: "A4", printBackground: true, preferCSSPageSize: true });
     const n = (fs.readFileSync(out, "latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
+    if (k === "foundation" && !key) counts[id] = n;
     console.log(path.basename(out) + "  " + n + " pages");
   }
   await b.close();
+  return counts;
+}
+
+function build(id, pages) {
+  const D = require(path.join(ROOT, "arena/print/src", id + ".js"))({ T, PR: require(path.join(ROOT, "arena/print/src/_presets.js")) });
+  D.id = id;
+  if (pages) {  /* keep the stated page count true to the real PDF */
+    D.pass.pages = pages;
+    D.passCard = D.passCard.replace(/(about|just) \d+ pages/, (pages <= 4 ? "just " : "about ") + pages + " pages");
+  }
+  fs.writeFileSync(path.join(ROOT, "arena/print", id + "-foundation-pack.html"), page(D, "pass", passBody(D)));
+  fs.writeFileSync(path.join(ROOT, "arena/print", id + "-topper-pack.html"), page(D, "top", topBody(D)));
+  register(D);
+  return D;
 }
 
 (async () => {
   const args = process.argv.slice(2), wantPdf = args.includes("--pdf"), ids = args.filter((a) => a !== "--pdf");
-  for (const id of ids) {
-    const D = require(path.join(ROOT, "arena/print/src", id + ".js"))({ T, PR: require(path.join(ROOT, "arena/print/src/_presets.js")) });
-    D.id = id;
-    fs.writeFileSync(path.join(ROOT, "arena/print", id + "-foundation-pack.html"), page(D, "pass", passBody(D)));
-    fs.writeFileSync(path.join(ROOT, "arena/print", id + "-topper-pack.html"), page(D, "top", topBody(D)));
-    register(D);
-    console.log("✓ " + id + " html");
+  const D = {};
+  for (const id of ids) { D[id] = build(id); console.log("✓ " + id + " html"); }
+  if (!wantPdf) return;
+  const counts = await pdfs(ids);
+  const redo = ids.filter((id) => counts[id] !== D[id].pass.pages);
+  if (redo.length) {
+    console.log("↻ page count corrected for: " + redo.map((id) => id + " (" + D[id].pass.pages + "→" + counts[id] + ")").join(", "));
+    for (const id of redo) build(id, counts[id]);
+    await pdfs(redo);
   }
-  if (wantPdf) await pdfs(ids);
 })().catch((e) => { console.error(e); process.exit(1); });
