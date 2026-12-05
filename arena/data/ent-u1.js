@@ -4,6 +4,8 @@ NFArena.register({
   title: "Entrepreneurial Opportunity",
   tagline: "Sensing opportunities, scanning the environment, generating and testing ideas, and checking feasibility.",
   notesLink: "../#ent-u1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. Sensing opportunities, environment scanning, idea sources and techniques, and feasibility as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u1-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: PESTEL scanning, idea generation techniques, the creativity process, types of feasibility, idea fields, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u1-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
   concepts: {
     sense: { n: "Sensing entrepreneurial opportunities", s: "sense" },
     envscan: { n: "Environment scanning", s: "sense" },

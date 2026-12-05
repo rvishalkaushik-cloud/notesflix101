@@ -4,6 +4,8 @@ NFArena.register({
   title: "Judiciary",
   tagline: "Structure of courts and Supreme Court jurisdiction, independence of the judiciary, appointment (collegium, NJAC) and removal of judges, judicial review and the basic structure (Kesavananda Bharati), law officers and tribunals.",
   notesLink: "../#legal12-judiciary",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Court structure, appointment and removal of judges, writs and tribunals as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-judiciary-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: collegium, impeachment, judicial independence, writs, courts vs tribunals, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-judiciary-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     struct: { n: "Structure of courts", s: "struct" },
     juris: { n: "Supreme Court jurisdiction", s: "struct" },

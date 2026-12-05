@@ -4,6 +4,8 @@ NFArena.register({
   title: "Law of Contract",
   tagline: "Agreement and contract, offer and acceptance, the Section 10 essentials, capacity, free consent and consideration, void and voidable agreements, discharge and remedies for breach.",
   notesLink: "../#legal12-contract",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Essentials of a contract, offer and acceptance, consideration, free consent and remedies as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-contract-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Contract Act sections, landmark cases, free consent, minor's agreements, breach and remedies, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-contract-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     agree: { n: "Agreement and contract", s: "form" },
     offer: { n: "Offer and invitation to offer", s: "form" },

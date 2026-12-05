@@ -4,6 +4,8 @@ NFArena.register({
   title: "Enterprise Growth Strategies",
   tagline: "Growing by franchising, by adding value along the value chain, and by mergers and acquisitions.",
   notesLink: "../#ent-u4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. Franchising, value addition, the value chain, and types of mergers as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u4-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: franchising merits and limits, value chain activities, types of mergers, acquisitions and takeovers, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u4-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
   concepts: {
     growth: { n: "Need for growth and expansion routes", s: "grow" },
     fran: { n: "Franchising: meaning and working", s: "grow" },

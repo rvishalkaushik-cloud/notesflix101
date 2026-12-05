@@ -4,6 +4,8 @@ NFArena.register({
   title: "Forms of Legal Entities",
   tagline: "Natural and legal persons, sole proprietorship and HUF, partnership, LLP, company (Salomon and lifting the corporate veil), and not-for-profit forms: trust, society, cooperative and Section 8 company.",
   notesLink: "../#legal12-entities",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Every form of legal entity with its Act and liability as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-entities-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: separate legal entity, lifting the corporate veil, partnership vs LLP vs company, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-entities-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     person: { n: "Natural and legal persons", s: "basics" },
     sole: { n: "Sole proprietorship and HUF", s: "firm" },

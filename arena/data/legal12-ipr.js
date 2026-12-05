@@ -4,6 +4,8 @@ NFArena.register({
   title: "Intellectual Property Rights",
   tagline: "Meaning of IP, copyright and fair dealing, patents and s.3(d) with the Novartis case, trademarks, designs and geographical indications, and remedies for infringement.",
   notesLink: "../#legal12-ipr",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Patents, copyright, trademarks, designs and GI as clue tables with terms and Acts, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-ipr-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: patentability and exclusions, patent procedure, fair dealing, passing off, GI and TRIPS, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-ipr-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     ip: { n: "Meaning of intellectual property", s: "ip" },
     copy: { n: "Copyright", s: "copy" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Enterprise Marketing",
   tagline: "Marketing goals and the mix, branding and packaging, pricing methods, distribution, and promotion.",
   notesLink: "../#ent-u3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. The marketing mix, branding and packaging, pricing methods, channels and promotion as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u3-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: segmentation, branding and packaging, pricing methods compared, channels, promotion tools, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u3-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
   concepts: {
     goals: { n: "Goals of a business and the marketing concept", s: "compass" },
     mix: { n: "Marketing mix (4Ps)", s: "compass" },

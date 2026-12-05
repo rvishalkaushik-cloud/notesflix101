@@ -4,6 +4,8 @@ NFArena.register({
   title: "Human Rights in India",
   tagline: "Meaning and features of human rights and the UDHR, protection in the Constitution and courts (Art 21, Art 32, D.K. Basu), the NHRC and State commissions, and the national commissions for women, children, minorities, SCs, STs and backward classes.",
   notesLink: "../#legal12-hr",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. UDHR, fundamental rights and duties, NHRC and protection of vulnerable groups as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-hr-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Protection of Human Rights Act 1993, NHRC composition and functions, Art 51A duties, landmark cases, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-hr-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     meaning: { n: "Meaning and features of human rights", s: "meaning" },
     udhr: { n: "UDHR and international covenants", s: "meaning" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Alternative Dispute Resolution",
   tagline: "Adversarial and inquisitorial systems, meaning and advantages of ADR, arbitration under the 1996 Act, conciliation and mediation (Mediation Act, 2023 partly in force), Lok Adalats, the Ombudsman and the Lokpal.",
   notesLink: "../#legal12-adr",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Arbitration, mediation, conciliation, negotiation and Lok Adalat as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-adr-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: arbitration vs mediation vs conciliation, the 1996 Act, Mediation Act 2023, Lok Adalats, Section 89 CPC, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-adr-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     systems: { n: "Adversarial and inquisitorial systems", s: "sys" },
     adr: { n: "Meaning and advantages of ADR", s: "sys" },

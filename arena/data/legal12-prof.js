@@ -4,6 +4,8 @@ NFArena.register({
   title: "Legal Profession in India",
   tagline: "The Advocates Act, 1961 and Bar Councils, enrolment and the right to practise, senior advocates and Advocates-on-Record, professional ethics and misconduct, legal education, women in law and foreign lawyers.",
   notesLink: "../#legal12-prof",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. The Advocates Act, Bar Councils, enrolment, ethics and women in law as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-prof-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Bar Council functions, AIBE, misconduct and discipline, advertising rules, foreign law firms, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-prof-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     act: { n: "Advocates Act and Bar Councils", s: "bar" },
     enrol: { n: "Enrolment and right to practise", s: "enrol" },
