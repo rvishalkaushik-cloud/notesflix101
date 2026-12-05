@@ -4,6 +4,8 @@ NFArena.register({
   title: "Solutions",
   tagline: "Concentration terms, solubility and Henry's law, Raoult's law, ideal and non-ideal solutions, colligative properties and the van't Hoff factor.",
   notesLink: "../#chem12-ch1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Concentration terms, Raoult's and Henry's laws and the four colligative formulas as tables, solved numericals (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch1-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: molar mass numericals, abnormal molar mass, vapour composition, reverse osmosis, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch1-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     types: { n: "Types of solutions", s: "conc" },
     conc: { n: "Concentration terms", s: "conc" },

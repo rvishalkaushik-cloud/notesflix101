@@ -4,6 +4,8 @@ NFArena.register({
   title: "The d- and f-Block Elements",
   tagline: "Transition metals and their trends, magnetic moment and colour, K₂Cr₂O₇ and KMnO₄, lanthanoids, lanthanoid contraction and actinoids.",
   notesLink: "../#chem12-ch4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Transition metal properties with reasons, magnetic moment, key ionic equations and lanthanoids vs actinoids as tables, solved questions, MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch4-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: 'give reasons' answers, magnetic moment, E° trends, ionic equations, lanthanoid contraction, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch4-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     config: { n: "Position and electronic configuration", s: "trends" },
     phys: { n: "Atomic size, atomisation and ionisation trends", s: "trends" },
