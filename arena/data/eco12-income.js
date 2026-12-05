@@ -4,6 +4,8 @@ NFArena.register({
   title: "Determination of Income and Employment",
   tagline: "Aggregate demand, propensities, equilibrium output, the investment multiplier, and excess and deficient demand.",
   notesLink: "../#eco12-income",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Propensities, equilibrium, multiplier and gaps as formula tables, solved numericals (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-income-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: propensity schedules, multiplier logic, inflationary and deflationary gaps, policy measures, a trap sheet, HOTS numericals and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-income-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     ad: { n: "Aggregate demand and its components", s: "ad" },
     cfun: { n: "Consumption and saving functions", s: "ad" },

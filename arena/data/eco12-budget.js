@@ -4,6 +4,8 @@ NFArena.register({
   title: "Government Budget and the Economy",
   tagline: "Objectives of the budget, revenue vs capital receipts and expenditure, and the three deficits.",
   notesLink: "../#eco12-budget",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Budget objectives as clue words, the receipt and expenditure tests, deficit formulas, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-budget-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: classification tests, deficit numericals and what each deficit means, objective cases, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-budget-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     mean: { n: "Meaning of government budget", s: "intro" },
     obj: { n: "Objectives of government budget", s: "intro" },

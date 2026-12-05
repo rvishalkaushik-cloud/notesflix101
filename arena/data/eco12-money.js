@@ -4,6 +4,8 @@ NFArena.register({
   title: "Money and Banking",
   tagline: "From barter to money, money supply, how banks create money, and how the RBI controls credit.",
   notesLink: "../#eco12-money",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Economics hard: just 4 pages. Functions of money, M1, credit creation, RBI functions and instruments as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/eco12-money-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: credit creation tables, repo vs reverse repo, CRR vs SLR, quantitative vs qualitative instruments, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/eco12-money-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     barter: { n: "Barter system and its problems", s: "money" },
     func: { n: "Functions of money", s: "money" },
