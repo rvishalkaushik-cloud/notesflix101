@@ -4,6 +4,8 @@ NFArena.register({
   title: "International Law",
   tagline: "Meaning, public and private international law, sources under Art 38(1) of the ICJ Statute, treaties and how India applies them, the UN and peaceful settlement, and the International Court of Justice.",
   notesLink: "../#legal12-intl",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Sources of international law, India's approach and dispute-settlement methods as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-intl-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Art 38 sources, monism vs dualism, Art 51 and 253, peaceful and coercive dispute settlement, the ICJ, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-intl-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     meaning: { n: "Meaning and branches", s: "meaning" },
     sources: { n: "Sources of international law", s: "meaning" },

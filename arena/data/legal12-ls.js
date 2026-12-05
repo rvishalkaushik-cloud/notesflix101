@@ -4,6 +4,8 @@ NFArena.register({
   title: "Legal Services",
   tagline: "Free legal aid as a constitutional right (Art 39A, Art 21) and landmark cases, the Legal Services Authorities Act, 1987 and NALSA–SLSA–DLSA, eligibility under s.12, and delivery through Lok Adalats, PLVs, LADCS and BNSS s.341.",
   notesLink: "../#legal12-ls",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Free legal aid, the LSA Act, NALSA to taluk committees, who is eligible and Lok Adalats as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-ls-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: constitutional basis of legal aid, s.12 eligibility, NALSA structure and functions, landmark cases, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-ls-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     why: { n: "Meaning and need for legal aid", s: "const" },
     const: { n: "Constitutional basis", s: "const" },

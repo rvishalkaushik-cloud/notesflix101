@@ -4,6 +4,8 @@ NFArena.register({
   title: "Law of Property",
   tagline: "Meaning and kinds of property, ownership and possession, transfer between living persons (ss.5–6 TPA), registration and the Suraj Lamp case, and the five modes: sale, mortgage, lease, exchange and gift.",
   notesLink: "../#legal12-property",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Kinds of property and the modes of transfer as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-property-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: kinds of property, sale, mortgage, lease, gift and exchange with sections, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-property-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     prop: { n: "Meaning of property", s: "kinds" },
     kinds: { n: "Kinds of property", s: "kinds" },

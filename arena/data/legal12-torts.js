@@ -4,6 +4,8 @@ NFArena.register({
   title: "Law of Torts",
   tagline: "What a tort is and how it differs from crime and contract, injuria sine damno and damnum sine injuria, intentional torts, defamation, negligence, strict and absolute liability, general defences and remedies.",
   notesLink: "../#legal12-torts",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. Negligence, strict and absolute liability, vicarious liability and defences as clue tables with landmark cases, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-torts-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: landmark tort cases, strict vs absolute liability, damnum sine injuria, general defences, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-torts-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     tort: { n: "Meaning and essentials of a tort", s: "tort" },
     maxim: { n: "Injuria sine damno and damnum sine injuria", s: "tort" },

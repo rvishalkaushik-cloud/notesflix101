@@ -4,6 +4,8 @@ NFArena.register({
   title: "Criminal Laws in India",
   tagline: "Crime as a public wrong, the new BNS, BNSS and BSA (1 July 2024), elements and stages of crime, general exceptions, FIR to trial with Lalita Kumari, and key changes and landmark rulings.",
   notesLink: "../#legal12-criminal",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Legal Studies hard: about 4 pages. The new criminal laws, elements and stages of crime, FIR, bail and rights of the accused as clue tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/legal12-criminal-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: BNS, BNSS and BSA, actus reus and mens rea, cognizable vs non-cognizable, Zero FIR, rights of the accused, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/legal12-criminal-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     crime: { n: "Crime and the new codes", s: "codes" },
     elem: { n: "Elements of crime", s: "elem" },
