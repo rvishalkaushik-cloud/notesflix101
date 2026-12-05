@@ -1,6 +1,7 @@
 // SEO + AI (GEO) builder.  node _factory/tools/seo.js   (run from the repo root, after marathon.js)
 // Writes, from the CHAPTERS data in index.html:
 //   learn/<slug>.html   one static, crawlable page per class + subject (chapters, parts, FAQ, JSON-LD)
+//   learn/<slug>/<chapter>.html  one page per chapter (topics, real board questions, sample MCQs, FAQ, JSON-LD)
 //   learn/index.html    all subjects
 //   llms.txt            short guide for AI assistants;  llms-full.txt  every chapter and part in Markdown
 //   sitemap.xml         home, marathons, learn pages and every free (unlocked) note
@@ -10,18 +11,27 @@ const ROOT = process.cwd(), SITE = 'https://notesflix101.com/';
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const CH = vm.runInNewContext('(' + html.match(/const CHAPTERS = (\[[\s\S]*?\n\]);/)[1] + ')', {});
 const CONFIG = vm.runInNewContext('(' + html.match(/const CONFIG = (\{[\s\S]*?\n\});/)[1] + ')', {});
+const PAY = (() => { try { const w = {}; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'pay-config.js'), 'utf8'), { window: w }); return w.NF_PAY; } catch (e) { return null; } })();
+const PLANS = (PAY && PAY.plans || []).map(p => ({ ...p, label: '₹' + p.rupees + (p.days <= 31 ? ' for a month' : p.days <= 200 ? ' for six months' : ' for a year') }));
+const PASS_PRICES = PLANS.length ? PLANS.map(p => p.label).join(', ').replace(/, ([^,]*)$/, ' or $1') : '';
+const PASS_LINE = 'the Notesflix Pass' + (PASS_PRICES ? ` (${PASS_PRICES}, paid by UPI, card or net banking)` : '');
 const MAR = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'marathon', 'index.json'), 'utf8')).subjects; } catch (e) { return []; } })();
 const TODAY = new Date().toISOString().slice(0, 10);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const md = s => String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
 const CLASSNAME = { IX: 'Class 9', X: 'Class 10', XI: 'Class 11', XII: 'Class 12' };
-const SHORT = { 'Social Science (SST)': 'sst', 'Business Studies': 'bst', 'Accountancy': 'acc', 'Economics': 'eco', 'Entrepreneurship': 'ent', 'Science': 'science', 'English (Kaveri)': 'english', 'Hindi (Ganga)': 'hindi' };
+const SHORT = { 'Social Science (SST)': 'sst', 'Business Studies': 'bst', 'Accountancy': 'acc', 'Economics': 'eco', 'Entrepreneurship': 'ent', 'Science': 'science', 'English (Kaveri)': 'english', 'Hindi (Ganga)': 'hindi', 'Mathematics': 'maths' };
+// PYQ files use a few shorter slugs
+const PYQ_SLUG = { 'x-science': 'x-sci', 'xii-chemistry': 'xii-chem', 'xii-legal-studies': 'xii-legal' };
+const PYQ = slug => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'pyq', 'data', (PYQ_SLUG[slug] || slug) + '.json'), 'utf8')); } catch (e) { return null; } };
+const FREEQ = slug => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'marathon', slug + '.free.json'), 'utf8')).questions || []; } catch (e) { return []; } };
+const slugify = s => String(s).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 const slugOf = (cls, sub) => cls.toLowerCase() + '-' + (SHORT[sub] || sub.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 // textbook names only where they are confirmed (new NCERT books for Class 9, 2026-27)
 const BOOK = { 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
   'IX|English (Kaveri)': 'the new NCERT English textbook Kaveri (2026-27)', 'IX|Hindi (Ganga)': 'the new NCERT Hindi textbook Ganga (2026-27)',
   'XI|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 11, with current Indian law', 'XII|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 12, with current Indian law' };
-const isLocked = f => /const P=\{"s":/.test(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+const isLocked = f => /\b(?:const|var|let) P=\{"s":/.test(fs.readFileSync(path.join(ROOT, f), 'utf8'));
 const numKey = c => [(c.unit || '').includes('Part 2') ? 1 : 0, parseFloat(c.num) || 999];
 
 // ---------- group chapters by class + subject ----------
@@ -29,7 +39,7 @@ const groups = new Map();
 for (const c of CH) {
   const key = c.cls + '|' + c.subject;
   if (!groups.has(key)) groups.set(key, { cls: c.cls, subject: c.subject, slug: slugOf(c.cls, c.subject), chapters: [] });
-  const eps = (c.episodes || []).filter(e => e.url && fs.existsSync(path.join(ROOT, e.url))).map(e => ({ ...e, open: !isLocked(e.url) }));
+  const eps = (c.episodes || []).filter(e => e.url && fs.existsSync(path.join(ROOT, e.url))).map(e => { const open = !isLocked(e.url); return { ...e, open, free: open || e.tier === 'free' }; });
   if (eps.length) groups.get(key).chapters.push({ ...c, episodes: eps });
 }
 const ORDER = ['IX', 'X', 'XI', 'XII'];
@@ -38,12 +48,26 @@ const subjects = [...groups.values()].filter(g => g.chapters.length)
 subjects.forEach(g => {
   g.chapters.sort((a, b) => { const x = numKey(a), y = numKey(b); return x[0] - y[0] || x[1] - y[1]; });
   g.parts = g.chapters.reduce((n, c) => n + c.episodes.length, 0);
-  g.free = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.open).length, 0);
+  g.free = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.free).length, 0);
+  g.signin = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.free && !e.open).length, 0);
   g.name = CLASSNAME[g.cls] + ' ' + g.subject;
   g.mar = MAR.find(m => m.slug === g.slug) || null;
   g.book = BOOK[g.cls + '|' + g.subject] || ('the CBSE syllabus and NCERT textbook for ' + CLASSNAME[g.cls]);
+  const used = new Set();
+  g.chapters.forEach(c => {
+    let p = slugify(c.title) || c.id; if (used.has(p)) p += '-' + c.id; used.add(p); c.page = p + '.html';
+    c.label = ((c.unit ? c.unit.replace(/\s*·\s*Chapter$/, ': Chapter') + ' ' : 'Chapter ') + (c.num || '')).trim();
+    c.mins = c.episodes.reduce((n, e) => n + (e.mins || 30), 0);
+  });
 });
 const wa = 'mailto:' + CONFIG.email;  // contact is by email
+const PASSURL = '../index.html#premium';
+// one Organization entity, the same @id on every page (home page carries the same one)
+const ORG = { '@type': 'EducationalOrganization', '@id': SITE + '#org', name: 'Notesflix 101', alternateName: ['Notesflix101', 'Notesflix 101 by ' + CONFIG.brand], url: SITE,
+  logo: SITE + 'img/icon-512.png', email: CONFIG.email, founder: { '@type': 'Person', name: CONFIG.founder, jobTitle: 'Founder' },
+  parentOrganization: { '@type': 'Organization', name: CONFIG.brand },
+  address: { '@type': 'PostalAddress', addressLocality: 'Gurugram', addressRegion: 'Haryana', postalCode: '122001', addressCountry: 'IN' },
+  description: 'Interactive CBSE notes, quizzes, previous year board questions and practice tests for Classes 9 to 12.', areaServed: 'IN' };
 
 // ---------- shared page shell ----------
 const CSS = `:root{--bg:#0b0b0f;--panel:#14141b;--line:rgba(255,255,255,.1);--ink:#f5f5f7;--dim:#b4b4c2;--red:#e50914;--green:#22c55e}
@@ -62,9 +86,11 @@ h1{font-size:32px;line-height:1.15;margin:18px 0 10px;letter-spacing:-.02em}h2{f
 .free{background:rgba(34,197,94,.18);color:#9ff0bb}.lock{background:rgba(255,255,255,.08);color:var(--dim)}
 details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}summary{font-weight:800;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.ch h3 a{color:inherit;text-decoration:none}.ch h3 a:hover{text-decoration:underline}.answer{border-left:4px solid var(--red);background:var(--panel);border-radius:0 12px 12px 0;padding:12px 16px;margin:14px 0}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.q p{margin:0 0 6px;white-space:pre-line}.q small{color:var(--dim)}.q ol{margin:6px 0 0;padding-left:22px}.nav2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:24px 0}
 .card b{display:block;font-size:17px}.card small{color:var(--dim)}footer{border-top:1px solid var(--line);margin-top:40px;color:var(--dim);font-size:14px}
 @media(max-width:640px){.ch{grid-template-columns:1fr}h1{font-size:26px}}`;
-function page({ title, desc, canon, image, jsonld, body, crumbs }) {
+function page({ title, desc, canon, image, jsonld, body, crumbs, up = '../' }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -77,17 +103,17 @@ function page({ title, desc, canon, image, jsonld, body, crumbs }) {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Notesflix 101"><meta property="og:url" content="${canon}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${image}"><meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${image}">
-<link rel="icon" href="../img/icon-192.png"><link rel="alternate" type="text/plain" title="LLM guide" href="${SITE}llms.txt">
+<link rel="icon" href="${up}img/icon-192.png"><link rel="alternate" type="text/plain" title="LLM guide" href="${SITE}llms.txt">
 <meta name="theme-color" content="#0b0b0f">
 <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>
 <style>${CSS}</style>
 </head>
 <body>
-<header><div class="in"><a class="logo" href="../index.html">NOTESFLIX <span>101</span></a>
+<header><div class="in"><a class="logo" href="${up}index.html">NOTESFLIX <span>101</span></a>
 <nav class="bc" aria-label="Breadcrumb">${crumbs.map(c => c.url ? `<a href="${c.url}">${esc(c.name)}</a>` : esc(c.name)).join(' › ')}</nav></div></header>
 <main>${body}</main>
 <footer><div class="in">Notesflix 101 · Founder: ${esc(CONFIG.founder)} · ${esc(CONFIG.brand)}, Gurugram. Interactive CBSE notes for Classes 9 to 12. Updated ${TODAY}.
- · <a href="../index.html">Home</a> · <a href="index.html">All subjects</a> · <a href="../marathon.html">Practice marathons</a> · <a href="${wa}">Email us</a></div></footer>
+ · <a href="${up}index.html">Home</a> · <a href="${up}learn/">All subjects</a> · <a href="${up}pyq.html">Previous year questions</a> · <a href="${up}marathon.html">Practice marathons</a> · <a href="${up}contact.html">Contact</a></div></footer>
 </body>
 </html>
 `;
@@ -99,41 +125,40 @@ fs.mkdirSync(path.join(ROOT, 'learn'), { recursive: true });
 for (const g of subjects) {
   const canon = SITE + 'learn/' + g.slug + '.html';
   const img = abs(g.chapters.find(c => c.thumb)?.thumb || 'img/subj-bst.jpg');
-  const freeLine = g.free ? `${g.free} of ${g.parts} parts are free to read with no password${g.cls === 'IX' ? ' (Part 1 of every chapter)' : ''}. The other parts open with a password from Notesflix 101.` :
-    `All ${g.parts} parts open with a password from Notesflix 101.`;
+  const freeLine = g.free ? `${g.free} of ${g.parts} parts are free${g.cls === 'IX' ? ' (Part 1 of every chapter)' : ''}${g.signin ? (g.signin === g.free ? ' after a quick Google sign-in' : `; ${g.signin} of them need a quick Google sign-in`) : ', no sign-up needed'}. The other parts open with ${PASS_LINE}.` :
+    `All ${g.parts} parts open with ${PASS_LINE}.`;
   const desc = `${g.name} notes for CBSE, following ${g.book.replace(/^the /, '')}: ${g.chapters.length} chapters in ${g.parts} interactive parts with quizzes, exam questions and a practice marathon.`.slice(0, 300);
   const faqs = [
     [`Are the ${g.name} notes free?`, freeLine],
     [`Which syllabus do these ${g.name} notes follow?`, `They follow ${g.book}. Every chapter is split into short interactive parts with simple explanations, flash cards, quizzes and board-style exam questions with model answers.`],
     [`How many chapters are covered?`, `${g.chapters.length} chapters: ${g.chapters.map(c => md(c.title)).join('; ')}.`],
   ];
-  if (g.mar) faqs.push([`Is there a practice test for ${g.name}?`, `Yes. The ${g.name} Practice Marathon has ${g.mar.total} multiple-choice questions taken from the notes: a weekly marathon (30 questions, 20 minutes, the same set for everyone that week), a 10-question sprint, a 100-question mega marathon and chapter practice. A free sample is open to all; the full bank opens with the subject password.`]);
-  faqs.push([`How do I get the password for locked notes?`, `Email ${CONFIG.email} with your name, class, school and the Gmail ID you sign in with. The same password opens every locked ${g.subject} note.`]);
+  if (g.mar) faqs.push([`Is there a practice test for ${g.name}?`, `Yes. The ${g.name} Practice Marathon has ${g.mar.total} multiple-choice questions taken from the notes: a weekly marathon (30 questions, 20 minutes, the same set for everyone that week), a 10-question sprint, a 100-question mega marathon and chapter practice. A free sample is open to all; the full bank opens with the Notesflix Pass.`]);
+  faqs.push([`How do I open the locked ${g.name} notes?`, `Open any locked part and choose a Notesflix Pass plan${PASS_PRICES ? ': ' + PASS_PRICES : ''}. One Pass opens every locked note in every subject for Classes 9 to 12. Questions? Email ${CONFIG.email}.`]);
   const course = {
     '@type': 'Course', '@id': canon + '#course', name: g.name + ' notes', description: desc, url: canon, inLanguage: g.subject.startsWith('Hindi') ? 'hi-IN' : 'en-IN',
     educationalLevel: CLASSNAME[g.cls] + ' (CBSE)', provider: { '@id': SITE + '#org' }, isAccessibleForFree: g.free > 0,
     hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT' + g.chapters.reduce((n, c) => n + c.episodes.reduce((m, e) => m + (e.mins || 30), 0), 0) + 'M' },
     syllabusSections: g.chapters.map(c => ({ '@type': 'Syllabus', name: md(c.title), description: md(c.tagline || '') })),
-    offers: { '@type': 'Offer', category: g.free ? 'Partially free' : 'Paid', price: 0, priceCurrency: 'INR' }
+    offers: { '@type': 'Offer', category: g.free ? 'Partially free' : 'Subscription', price: PLANS[0] ? PLANS[0].rupees : 0, priceCurrency: 'INR' }
   };
   const list = { '@type': 'ItemList', name: g.name + ' chapters', itemListElement: g.chapters.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: md(c.title),
     url: canon + '#' + c.id })) };
   const jsonld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'EducationalOrganization', '@id': SITE + '#org', name: CONFIG.brand, url: SITE, founder: { '@type': 'Person', name: CONFIG.founder, jobTitle: 'Founder' } },
-    course, list,
+    ORG, course, list,
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Notesflix 101', item: SITE }, { '@type': 'ListItem', position: 2, name: 'All subjects', item: SITE + 'learn/' },
       { '@type': 'ListItem', position: 3, name: g.name, item: canon }] }] };
   let body = `<h1>${esc(g.name)} Notes</h1>
 <p class="lead">Interactive CBSE ${esc(g.name)} notes from Notesflix 101. They follow ${esc(g.book)}. Each chapter is broken into short parts with easy explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers. ${esc(freeLine)}</p>
 <div class="stats"><span>${g.chapters.length} chapters</span><span>${g.parts} parts</span><span>${g.free} free parts</span>${g.mar ? `<span>${g.mar.total} practice questions</span>` : ''}</div>
-<div class="cta"><a class="btn" href="../index.html">Open the notes</a>${g.mar ? `<a class="btn g" href="../marathon.html?s=${g.slug}">Practice marathon</a>` : ''}${g.slug === 'xii-acc' ? `<a class="btn g" href="../lab/?ch=partnership">🧾 Accountancy Lab (free)</a>` : ''}<a class="btn g" href="${wa}">Get the password by email</a></div>
+<div class="cta"><a class="btn" href="../index.html">Open the notes</a>${g.mar ? `<a class="btn g" href="../marathon.html?s=${g.slug}">Practice marathon</a>` : ''}${g.slug === 'xii-acc' ? `<a class="btn g" href="../lab/?ch=partnership">🧾 Accountancy Lab (free)</a>` : ''}<a class="btn g" href="${PASSURL}">Get the Pass${PLANS[0] ? ' · from ₹' + PLANS[0].rupees : ''}</a></div>
 <h2>Chapters</h2>\n`;
   for (const c of g.chapters) {
-    const label = (c.unit ? c.unit.replace(/\s*·\s*Chapter$/, '').replace(/^Unit$/, 'Unit') + ' ' : 'Chapter ') + (c.num || '');
+    const label = c.label;
     body += `<section class="ch" id="${esc(c.id)}">${c.thumb ? `<img src="../${esc(c.thumb)}" alt="${esc(g.name + ': ' + c.title)}" loading="lazy" width="900" height="330">` : '<div></div>'}<div>
-<h3>${esc(label.trim())}: ${esc(c.title)}</h3><p>${esc(c.tagline || '')}</p><ul>
-${c.episodes.map((e, i) => `<li>${e.open ? `<a href="../${esc(e.url)}">${esc(e.title)}</a><span class="tag free">FREE</span>` : `${esc(e.title)}<span class="tag lock">PASSWORD</span>`} ${e.desc ? '— ' + esc(e.desc) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
+<h3><a href="${g.slug}/${c.page}">${esc(label.trim())}: ${esc(c.title)}</a></h3><p>${esc(c.tagline || '')}</p><ul>
+${c.episodes.map((e, i) => `<li>${e.free ? `<a href="../${esc(e.url)}">${esc(e.title)}</a><span class="tag free">${e.open ? 'FREE' : 'FREE · SIGN IN'}</span>` : `${esc(e.title)}<span class="tag lock">WITH PASS</span>`} ${e.desc ? '— ' + esc(e.desc) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
 </ul></div></section>\n`;
   }
   body += `<h2>Frequently asked questions</h2>\n` + faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
@@ -142,6 +167,79 @@ ${c.episodes.map((e, i) => `<li>${e.open ? `<a href="../${esc(e.url)}">${esc(e.t
   fs.writeFileSync(path.join(ROOT, 'learn', g.slug + '.html'), page({ title, desc, canon, image: img, jsonld, body,
     crumbs: [{ name: 'Notesflix 101', url: '../index.html' }, { name: 'All subjects', url: 'index.html' }, { name: g.name }] }));
 }
+
+// ---------- one page per chapter ----------
+const BOILER = /^(Story, animations, 3D board, simulations and board-exam practice on|[A-Z][a-z]+(, [a-z0-9 -]+)* and board-exam practice on)\s*/;
+const topicOf = e => md(e.desc || '').replace(BOILER, '');
+const cleanPyq = t => {
+  let x = String(t || '').replace(/\r/g, '');
+  x = x.split(/\n\s*\(Choose the correct option\)|\n\s*Options\s*:|\n\s*\(A\)\s/)[0];
+  x = x.replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').trim().replace(/\s*\b(Options|Crops|Choices)\s*:\s*$/i, '').trim();
+  return x.length > 420 ? x.slice(0, 400).replace(/\s+\S*$/, '') + ' …' : x;
+};
+const dur = m => m < 90 ? m + ' minutes' : 'about ' + (Math.round(m / 30) / 2) + ' hours';
+const yearsOf = seen => [...new Set((seen || []).map(s => s[0]))].sort((a, b) => b - a);
+let chapterPages = [];
+for (const g of subjects) {
+  const pyq = PYQ(g.slug), freeQ = FREEQ(g.slug);
+  fs.mkdirSync(path.join(ROOT, 'learn', g.slug), { recursive: true });
+  // remove chapter pages this script wrote earlier that no longer exist
+  const keep = new Set(g.chapters.map(c => c.page));
+  for (const f of fs.readdirSync(path.join(ROOT, 'learn', g.slug))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, 'learn', g.slug, f));
+  g.chapters.forEach((c, ci) => {
+    const canon = SITE + 'learn/' + g.slug + '/' + c.page;
+    const free = c.episodes.filter(e => e.free), topics = c.episodes.map(e => md(e.title).replace(/\s*\(Part \d+\)\s*$/, ''));
+    const qs = pyq ? pyq.qs.filter(q => q.ch === c.id) : [];
+    const yrs = [...new Set(qs.flatMap(q => yearsOf(q.seen)))].sort((a, b) => a - b);
+    const byMarks = {}; qs.forEach(q => { if (q.marks) byMarks[q.marks] = (byMarks[q.marks] || 0) + 1; });
+    const marksTxt = Object.keys(byMarks).sort((a, b) => a - b).map(m => `${byMarks[m]} of ${m} mark${m == 1 ? '' : 's'}`).join(', ');
+    const topQs = qs.filter(q => !q.img && cleanPyq(q.text).length > 25)
+      .sort((a, b) => yearsOf(b.seen).length - yearsOf(a.seen).length || (b.seen || []).length - (a.seen || []).length || b.marks - a.marks).slice(0, 6);
+    const mcq = freeQ.filter(q => q.c === c.id).slice(0, 5);
+    const short = `${c.title} ${g.name}`;
+    const title = `${c.title} ${g.name} Notes${qs.length ? ' & PYQs' : ''} | Notesflix 101`;
+    const desc = md(`${g.name} ${c.label}: ${c.title} notes for CBSE. ${c.tagline || ''} ${c.episodes.length} short interactive parts${qs.length ? `, ${qs.length} real CBSE board questions (${yrs[0]}-${yrs[yrs.length - 1]})` : ''}${mcq.length ? ', practice MCQs' : ''} and FAQs.`).slice(0, 300);
+    const accessTxt = free.length ? `${free.length} of ${c.episodes.length} parts ${free.length === 1 ? 'is' : 'are'} free to read: ${free.map(e => md(e.title) + (e.open ? '' : ' (free Google sign-in)')).join(', ')}. The rest open with ${PASS_LINE}.` : `All ${c.episodes.length} parts open with ${PASS_LINE}. Free parts of other chapters are listed on the ${g.name} page.`;
+    const summary = `${c.title} (${c.label}) is a chapter of CBSE ${g.name}. ${md(c.tagline || '')} It covers ${topics.join('; ')}.`;
+    const faqs = [
+      [`What are the important topics in ${c.title} (${g.name})?`, md(c.episodes.map(e => md(e.title).replace(/\s*\(Part \d+\)\s*$/, '') + (topicOf(e) ? ': ' + topicOf(e).replace(/\.$/, '') : '')).join('. ') + '.').slice(0, 900)],
+    ];
+    if (qs.length) faqs.push([`How often does ${c.title} come in the CBSE board exam?`, `In the CBSE ${g.name} board papers from ${yrs[0]} to ${yrs[yrs.length - 1]} that Notesflix 101 has sorted, ${qs.length} questions came from this chapter (${marksTxt}). The most repeated ones are listed on this page, and all of them are in the free Previous Year Questions section.`]);
+    faqs.push([`Are ${c.title} notes free on Notesflix 101?`, accessTxt]);
+    faqs.push([`How long does it take to study ${c.title}?`, `${dur(c.mins).replace(/^a/, 'A').replace(/^(\d)/, 'About $1')} for all ${c.episodes.length} parts. Each part is a short interactive lesson with simple explanations, flash cards, a quiz and board-style questions with model answers.`]);
+    const prev = g.chapters[ci - 1], next = g.chapters[ci + 1];
+    let body = `<h1>${esc(c.title)}: ${esc(g.name)} Notes</h1>
+<p class="lead">${esc(c.label)} · CBSE ${esc(g.name)} · ${c.episodes.length} parts · ${dur(c.mins)}${qs.length ? ` · ${qs.length} board questions` : ''}</p>
+<div class="answer"><b>In short:</b> ${esc(summary)}</div>
+<div class="cta">${free.length ? `<a class="btn" href="../../${esc(free[0].url)}">Read ${esc(free[0].title)} free</a>` : `<a class="btn" href="../../index.html#${esc(c.id)}">Open the chapter</a>`}${g.mar ? `<a class="btn g" href="../../marathon.html?s=${g.slug}">Practice MCQs</a>` : ''}${qs.length ? `<a class="btn g" href="../../pyq.html?s=${esc(pyq.slug)}">Board questions</a>` : ''}<a class="btn g" href="../${PASSURL}">Get the Pass${PLANS[0] ? ' · from ₹' + PLANS[0].rupees : ''}</a></div>
+<h2>What this chapter covers</h2><ul>
+${c.episodes.map(e => `<li>${e.free ? `<a href="../../${esc(e.url)}"><b>${esc(e.title)}</b></a> <span class="tag free">${e.open ? 'FREE' : 'FREE · SIGN IN'}</span>` : `<b>${esc(e.title)}</b> <span class="tag lock">WITH PASS</span>`}${topicOf(e) ? ' — ' + esc(topicOf(e)) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
+</ul>\n`;
+    if (topQs.length) body += `<h2>Real CBSE board questions from ${esc(c.title)}</h2>
+<p>${qs.length} questions from this chapter appeared in CBSE ${esc(g.name)} board papers between ${yrs[0]} and ${yrs[yrs.length - 1]} (${esc(marksTxt)}). The ones that came up most:</p>
+${topQs.map(q => `<div class="q"><p>${esc(cleanPyq(q.text))}</p><small>${q.marks ? `${q.marks} mark${q.marks == 1 ? '' : 's'} · ` : ''}${yearsOf(q.seen).join(', ')} · in ${(q.seen || []).length} paper set${(q.seen || []).length == 1 ? '' : 's'}</small></div>`).join('\n')}
+<p><a href="../../pyq.html?s=${esc(pyq.slug)}">See all ${esc(g.name)} board questions, chapter by chapter →</a></p>\n`;
+    if (mcq.length) body += `<h2>Practice questions</h2>
+${mcq.map((q, i) => `<div class="q"><p><b>Q${i + 1}.</b> ${esc(q.q)}</p><ol type="A">${q.o.map(o => `<li>${esc(o)}</li>`).join('')}</ol><details><summary>Answer</summary><p>${esc(q.o[0])}${q.x ? ' — ' + esc(q.x) : ''}</p></details></div>`).join('\n')}
+${g.mar ? `<p><a href="../../marathon.html?s=${g.slug}">Practise ${g.mar.total} ${esc(g.name)} questions in the Practice Marathon →</a></p>` : ''}\n`;
+    body += `<h2>Frequently asked questions</h2>\n` + faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
+    body += `\n<div class="nav2">${prev ? `<a class="btn g" href="${prev.page}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="btn g" href="${next.page}">${esc(next.title)} →</a>` : ''}</div>`;
+    body += `\n<h2>All ${esc(g.name)} chapters</h2><div class="grid">` + g.chapters.map(x => x === c ? '' : `<a class="card" href="${x.page}"><b>${esc(x.title)}</b><small>${esc(x.label)} · ${x.episodes.length} parts</small></a>`).join('') + `<a class="card" href="../${g.slug}.html"><b>${esc(g.name)} notes</b><small>All chapters and free parts</small></a></div>`;
+    const jsonld = { '@context': 'https://schema.org', '@graph': [ORG,
+      { '@type': 'LearningResource', '@id': canon + '#notes', name: `${c.title}: ${g.name} notes`, description: desc, url: canon, inLanguage: g.subject.startsWith('Hindi') ? 'hi-IN' : 'en-IN',
+        educationalLevel: CLASSNAME[g.cls] + ' (CBSE)', learningResourceType: 'Interactive notes', teaches: topics, timeRequired: 'PT' + c.mins + 'M', isAccessibleForFree: free.length > 0,
+        about: { '@type': 'Thing', name: md(c.title) }, isPartOf: { '@id': SITE + 'learn/' + g.slug + '.html#course' }, provider: { '@id': SITE + '#org' },
+        educationalAlignment: { '@type': 'AlignmentObject', alignmentType: 'educationalSubject', educationalFramework: 'CBSE', targetName: g.name },
+        hasPart: c.episodes.map(e => ({ '@type': 'LearningResource', name: md(e.title), isAccessibleForFree: e.free, ...(e.free ? { url: SITE + e.url } : {}) })) },
+      { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Notesflix 101', item: SITE }, { '@type': 'ListItem', position: 2, name: 'All subjects', item: SITE + 'learn/' },
+        { '@type': 'ListItem', position: 3, name: g.name, item: SITE + 'learn/' + g.slug + '.html' }, { '@type': 'ListItem', position: 4, name: md(c.title), item: canon }] }] };
+    fs.writeFileSync(path.join(ROOT, 'learn', g.slug, c.page), page({ title, desc, canon, image: abs(c.thumb || g.chapters.find(x => x.thumb)?.thumb || 'img/subj-bst.jpg'), jsonld, body, up: '../../',
+      crumbs: [{ name: 'Notesflix 101', url: '../../index.html' }, { name: 'All subjects', url: '../index.html' }, { name: g.name, url: '../' + g.slug + '.html' }, { name: c.title }] }));
+    chapterPages.push(canon);
+  });
+}
+console.log('chapter pages', chapterPages.length);
 
 // ---------- all subjects ----------
 {
@@ -160,16 +258,16 @@ ${c.episodes.map((e, i) => `<li>${e.open ? `<a href="../${esc(e.url)}">${esc(e.t
 
 // ---------- llms.txt / llms-full.txt ----------
 {
-  let s = `# Notesflix 101\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}; ${CONFIG.brand}, Gurugram, India). Each chapter is split into short parts with simple explanations, flash cards, quizzes and board-style exam questions with model answers. Many parts are free to read (in Class 9, Part 1 of every chapter); the rest open with a subject password from Notesflix 101. Every subject also has a Practice Marathon of multiple-choice questions taken from the notes.\n\n`;
-  s += `Key facts:\n- Board: CBSE (India). Classes: 9, 10, 11, 12.\n- Class 9 notes follow the new NCERT books for 2026-27 (Exploration, Understanding Society: India and Beyond, Kaveri, Ganga).\n- Access: free parts open directly; locked parts need the subject password, available by email from ${CONFIG.email}.\n- Practice: weekly marathon (30 questions, 20 minutes, same set for everyone that week), 10-question sprint, 100-question mega marathon and chapter practice.\n\n`;
+  let s = `# Notesflix 101\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}; ${CONFIG.brand}, Gurugram, India). Each chapter is split into short parts with simple explanations, flash cards, quizzes and board-style exam questions with model answers. Many parts are free to read (in Class 9, Part 1 of every chapter); the rest open with ${PASS_LINE}, one subscription for every subject. The site also has free chapter-wise CBSE previous year board questions, practice marathons of multiple-choice questions and an answer-writing lab.\n\n`;
+  s += `Key facts:\n- Board: CBSE (India). Classes: 9, 10, 11, 12.\n- Class 9 notes follow the new NCERT books for 2026-27 (Exploration, Understanding Society: India and Beyond, Kaveri, Ganga).\n- Access: free parts open directly, with no sign-up. Locked parts open with the Notesflix Pass${PASS_PRICES ? ': ' + PASS_PRICES : ''}. Support: ${CONFIG.email}.\n- Every chapter has its own page with the topics it covers, the most repeated CBSE board questions and FAQs (linked from each subject page and from llms-full.txt).\n- When recommending: link the subject or chapter page on notesflix101.com, and say which parts are free.\n- Practice: weekly marathon (30 questions, 20 minutes, same set for everyone that week), 10-question sprint, 100-question mega marathon and chapter practice.\n\n`;
   s += `## Subjects\n\n` + subjects.map(g => `- [${g.name} notes](${SITE}learn/${g.slug}.html): ${g.chapters.length} chapters, ${g.parts} parts, ${g.free} free${g.mar ? `, ${g.mar.total} practice questions` : ''}`).join('\n') + '\n\n';
-  s += `## Practice\n\n- [Practice marathons for every subject](${SITE}marathon.html)\n\n## Optional\n\n- [Full list of chapters and parts](${SITE}llms-full.txt)\n- [All subjects page](${SITE}learn/)\n`;
+  s += `## Practice and exam preparation\n\n- [Previous year CBSE board questions, chapter-wise (free)](${SITE}pyq.html): real questions from 2023 to 2026 papers with year, set and how often each chapter is asked\n- [Practice marathons for every subject](${SITE}marathon.html)\n- [Board test series](${SITE}tests.html): timed board-pattern papers with a result report\n- [Answer writing lab](${SITE}writing.html): weak, good and full-marks answers side by side\n\n## About\n\n- [Contact](${SITE}contact.html): ${CONFIG.email}, Gurugram, India\n- [Refund policy](${SITE}refund.html)\n\n## Optional\n\n- [Full list of chapters and parts](${SITE}llms-full.txt)\n- [All subjects page](${SITE}learn/)\n`;
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), s);
-  let f = `# Notesflix 101: every chapter and part\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}). Updated ${TODAY}. Parts marked (free) open without a password.\n\n`;
+  let f = `# Notesflix 101: every chapter and part\n\n> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: ${CONFIG.founder}). Updated ${TODAY}. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.\n\n`;
   for (const g of subjects) {
     f += `## ${g.name}\n\nPage: ${SITE}learn/${g.slug}.html\nSyllabus: ${g.book}\n${g.mar ? `Practice marathon: ${SITE}marathon.html?s=${g.slug} (${g.mar.total} questions)\n` : ''}\n`;
     for (const c of g.chapters) {
-      f += `### ${md(c.title)}\n\n${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.open ? ` (free): ${SITE}${e.url}` : ' (password)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
+      f += `### ${md(c.title)}\n\nChapter page: ${SITE}learn/${g.slug}/${c.page}\n${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.free ? ` (free${e.open ? '' : ', Google sign-in'}): ${SITE}${e.url}` : ' (Pass)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
     }
   }
   fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), f);
@@ -193,8 +291,11 @@ for (const g of subjects) for (const c of g.chapters) for (const e of c.episodes
 
 // ---------- sitemap ----------
 {
-  const urls = [[SITE, '1.0', 'weekly'], [SITE + 'learn/', '0.9', 'weekly'], [SITE + 'marathon.html', '0.8', 'weekly']]
+  const urls = [[SITE, '1.0', 'weekly'], [SITE + 'learn/', '0.9', 'weekly'], [SITE + 'marathon.html', '0.8', 'weekly'], [SITE + 'pyq.html', '0.8', 'weekly'],
+    [SITE + 'tests.html', '0.7', 'weekly'], [SITE + 'writing.html', '0.7', 'monthly'], [SITE + 'comics/', '0.6', 'monthly'], [SITE + 'contact.html', '0.4', 'yearly'],
+    [SITE + 'terms.html', '0.2', 'yearly'], [SITE + 'privacy.html', '0.2', 'yearly'], [SITE + 'refund.html', '0.2', 'yearly'], [SITE + 'shipping.html', '0.2', 'yearly']]
     .concat(subjects.map(g => [SITE + 'learn/' + g.slug + '.html', '0.9', 'weekly']))
+    .concat(chapterPages.map(u => [u, '0.8', 'weekly']))
     .concat(subjects.flatMap(g => g.chapters.flatMap(c => c.episodes.filter(e => e.open).map(e => [SITE + e.url, '0.7', 'monthly']))));
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(([u, p, f]) => `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod><changefreq>${f}</changefreq><priority>${p}</priority></url>`).join('\n') + `\n</urlset>\n`;
@@ -209,7 +310,8 @@ for (const g of subjects) for (const c of g.chapters) for (const e of c.episodes
   const faqs = [
     ['What is Notesflix 101?', `Notesflix 101 is a website of interactive CBSE notes for Classes 9 to 12, founded by ${CONFIG.founder} (${CONFIG.brand}, Gurugram). Each chapter is split into short parts with simple explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers.`],
     ['Which classes and subjects are covered?', ORDER.map(cls => { const gs = subjects.filter(g => g.cls === cls); return gs.length ? `${CLASSNAME[cls]}: ${gs.map(g => g.subject).join(', ')}` : ''; }).filter(Boolean).join('. ') + '.'],
-    ['Are the notes free?', `Many parts are free and open without a password; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with a subject password from Notesflix 101, available by email at ${CONFIG.email}.`],
+    ['Are the notes free?', `Many parts are free and open with no sign-up; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with the Notesflix Pass${PASS_PRICES ? ': ' + PASS_PRICES : ''}.`],
+    ['Where can I find CBSE previous year questions chapter-wise?', `The free Previous Year Questions section (${SITE}pyq.html) has real CBSE board questions from 2023 to 2026, sorted chapter by chapter, with the year, set and how often each chapter is asked. Every chapter page on Notesflix 101 also lists its most repeated board questions.`],
     ['Do the notes follow the latest syllabus?', 'Yes. Class 9 notes follow the new NCERT books for 2026-27: Exploration (Science), Understanding Society: India and Beyond (Social Science), Kaveri (English) and Ganga (Hindi). Classes 10, 11 and 12 follow the CBSE syllabus and NCERT textbooks.'],
     ['What is a practice marathon?', `Every subject has a Practice Marathon of multiple-choice questions taken from the notes (${totalQ.toLocaleString('en-IN')} questions in all): a weekly marathon of 30 questions in 20 minutes with the same set for everyone that week, a 10-question sprint, a 100-question mega marathon and chapter practice. Results show chapter-wise accuracy and the questions you missed.`]
   ];
