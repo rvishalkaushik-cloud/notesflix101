@@ -19,7 +19,7 @@ window.NF_PAY = {
 window.NF_PROMO = {
   start: "2026-12-05T00:00:00+05:30",
   end:   "2026-12-12T23:59:59+05:30",
-  hidePrintables: true,   // hide the printable PDF packs in Revision Arena during the week
+  printablesViewOnly: true, // printable packs open view-only during the week (no PDF download, no print, watermark)
   lastCallHours: 48,      // "ends soon · get the Pass" message in the last 2 days
   afterDays: 14           // "liked the free week?" Pass nudge for 14 days after it ends
 };

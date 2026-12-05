@@ -32,7 +32,11 @@
     ".nfpromo .cd{background:rgba(0,0,0,.28);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}" +
     ".nfpromo a.go{background:#fff;color:#c4000c;text-decoration:none;font-weight:800;border-radius:999px;padding:4px 12px;white-space:nowrap}" +
     ".nfpromo .x{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:20px;cursor:pointer;opacity:.8}" +
-    (P.hidePrintables && ph !== "after" ? ".mod.m-print{display:none!important}" : "");
+    (P.hidePrintables && ph !== "after" ? ".mod.m-print{display:none!important}" : "") +
+    ".nfview{position:fixed;inset:0;z-index:9999;background:#0b0718;display:flex;flex-direction:column}" +
+    ".nfview .vb{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#14102a;color:#fff;font:600 14px Barlow,system-ui,sans-serif;border-bottom:1px solid #2b1d66}" +
+    ".nfview .vb span{flex:1}.nfview .vb button{background:#e50914;color:#fff;border:0;border-radius:999px;padding:7px 16px;font-weight:800;cursor:pointer}" +
+    ".nfview iframe{flex:1;border:0;width:100%;background:#fff}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   var html;
@@ -51,4 +55,63 @@
     if (cd) var iv = setInterval(function () { cd.textContent = left(); if (Date.now() > e) { clearInterval(iv); location.reload(); } }, 1000);
   }
   if (document.body) mount(); else document.addEventListener("DOMContentLoaded", mount);
+
+  /* ---------- printables: view only during the free week ----------
+     Works on every printable card in Revision Arena (.mod.m-print), including ones added later,
+     without changing the printable pages. A direct link to a .pdf file still works: static hosting can't block it. */
+  if (!(inArena && P.printablesViewOnly && (ph === "on" || ph === "last"))) return;
+  var stamp = "notesflix101.com · free week preview · " + new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+  function relabel() {
+    document.querySelectorAll(".mod.m-print:not([data-vo])").forEach(function (card) {
+      card.setAttribute("data-vo", "1");
+      var b = card.querySelector(".badge"); if (b) b.textContent = "👁 Free · View only this week";
+      var p = card.querySelector("p"); if (p) p.textContent = p.textContent.replace(/Free to view, print and download as PDF\.?/i, "View it free this week. Downloads come back after the free week.");
+      var arrow = card.querySelector(".mpct span:last-child"); if (arrow && /⬇/.test(arrow.textContent)) arrow.textContent = "👁";
+    });
+  }
+  new MutationObserver(relabel).observe(document.documentElement, { childList: true, subtree: true });
+  relabel();
+
+  function lockDoc(d) {
+    d.querySelectorAll('a[download], a[href$=".pdf"], #printBtn').forEach(function (el) { el.remove(); });
+    d.querySelectorAll(".bar a").forEach(function (el) { el.target = "_top"; });
+    d.querySelectorAll(".hint").forEach(function (h) { h.textContent = "View only during the free week. Printing and PDF downloads come back after " + endTxt + "."; });
+    var st = d.createElement("style");
+    st.textContent = "html,body,body *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}" +
+      "@media print{body>*{display:none!important}body::after{content:'Printing is turned off during the free week. View it on notesflix101.com';display:block!important;font:600 18px sans-serif;padding:40px;text-align:center}}";
+    d.head.appendChild(st);
+    var svg = "<svg xmlns='http://www.w3.org/2000/svg' width='380' height='230'><text x='10' y='125' transform='rotate(-24 190 115)' font-family='Arial,sans-serif' font-size='15' font-weight='700' fill='rgb(128,128,128)' fill-opacity='0.18'>" + stamp + "</text></svg>";
+    var wm = d.createElement("div"); wm.setAttribute("aria-hidden", "true");
+    wm.style.cssText = "position:fixed;inset:0;z-index:2147483647;pointer-events:none;background-repeat:repeat;background-image:url(\"data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg).replace(/'/g, "%27") + "\")";
+    d.body.appendChild(wm);
+    guard(d);
+  }
+  function guard(d) {
+    ["contextmenu", "copy", "cut", "selectstart", "dragstart"].forEach(function (ev) { d.addEventListener(ev, function (e) { e.preventDefault(); }, true); });
+    d.addEventListener("keydown", function (e) {
+      if ((e.ctrlKey || e.metaKey) && /^[spcua]$/i.test(e.key || "")) { e.preventDefault(); e.stopPropagation(); }
+      if (e.key === "Escape") close();
+    }, true);
+  }
+  var view = null;
+  function close() { if (view) { view.remove(); view = null; document.documentElement.style.overflow = ""; } }
+  function openView(url, title) {
+    close();
+    view = document.createElement("div"); view.className = "nfview"; view.setAttribute("role", "dialog"); view.setAttribute("aria-label", title || "Printable");
+    view.innerHTML = '<div class="vb"><span>👁 View only during the free week · downloads come back after ' + endTxt + '</span><button type="button">Close ✕</button></div><iframe title="Printable"></iframe>';
+    view.querySelector("button").addEventListener("click", close);
+    var f = view.querySelector("iframe");
+    f.addEventListener("load", function () { try { lockDoc(f.contentDocument); } catch (z) {} });
+    f.src = url;
+    document.body.appendChild(view); document.documentElement.style.overflow = "hidden";
+    try { if (window.gtag) gtag("event", "printable_view", { url: url, mode: "view_only" }); } catch (z) {}
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.mod.m-print");
+    if (!a) return;
+    e.preventDefault(); e.stopPropagation();
+    openView(a.href, (a.querySelector("h3") || {}).textContent);
+  }, true);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
 })();
