@@ -4,6 +4,8 @@ NFArena.register({
   title: "Enterprise Planning",
   tagline: "Choosing a form of business, writing the business plan, and the formalities of starting up.",
   notesLink: "../#ent-u2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. Forms of business, the parts of a business plan, break-even and start-up formalities as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u2-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: choosing a form of business, every part of the business plan, break-even, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u2-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
   concepts: {
     forms: { n: "Forms of business organisation", s: "forms" },
     choice: { n: "Choosing the right form", s: "forms" },

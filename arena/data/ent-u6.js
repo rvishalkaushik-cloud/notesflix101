@@ -4,6 +4,8 @@ NFArena.register({
   title: "Resource Mobilization",
   tagline: "From the owner's savings to angel investors, venture capital and the stock exchange: how a growing business finds money.",
   notesLink: "../#ent-u6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. Types of capital, angel investors, venture capital, crowdfunding, IPO and government schemes as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u6-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: angel investors vs venture capital, VC stages, crowdfunding types, IPO and the stock market, government schemes, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u6-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
   concepts: {
     need: { n: "Need for funds: fixed and working capital", s: "basics" },
     src: { n: "Owned vs borrowed funds", s: "basics" },

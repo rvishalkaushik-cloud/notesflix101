@@ -62,7 +62,7 @@ function topBody(D) {
   return '  <h1>' + D.title.toUpperCase() + ' · 100% CLUB</h1>\n  <p class="sub">' + course(D) + ' · ' + (D.unit || 'Chapter') + ' ' + D.num + ' · Precision, traps and HOTS cases</p>\n\n' +
     '  <div class="box grey">\n    ' + (P.intro || '<b>Who this is for:</b> you already know the chapter. Full marks need three more things: the <b>exact marking-scheme words</b>, <b>no trap mistakes</b> in 1-mark questions, and <b>sharp case answers</b> that name, quote and explain. This pack trains exactly those.') + '\n  </div>\n\n' +
     '  <h2>Where the marks are (' + (D.cls==='XI' ? 'school exams and NCERT' : 'CBSE board and sample papers') + ')</h2>\n  ' + T(["Area", "Weight", "What toppers lose marks on"], P.weights.map((w) => [w[0], '<span class="stars">' + w[1] + '</span>', w[2]])) + '\n' +
-    '  <p style="font-size:13px;color:var(--muted)">' + P.weightNote + ' ' + (P.lengthNote || 'Answer length: 3 marks ≈ 50–75 words, 4 marks ≈ 150 words, 6 marks ≈ 200 words.') + '</p>\n\n' +
+    '  <p style="font-size:13px;color:var(--muted)">' + (P.weightNote || '') + ' ' + (P.lengthNote || 'Answer length: 3 marks ≈ 50–75 words, 4 marks ≈ 150 words, 6 marks ≈ 200 words.') + '</p>\n\n' +
     '  <h2>1. Precision definitions (write these words exactly)</h2>\n  <div class="box">\n' + P.defs.map((d) => '    <p>' + d + '</p>').join("\n") + '\n  </div>\n\n' +
     '  <h2>2. Trap sheet: 1-mark statements (true or false?)</h2>\n  ' + T(["Statement", "Truth (and why)"], P.traps, "tf") + '\n\n' +
     P.extra.map((e, i) => '  <h2>' + (3 + i) + '. ' + e.h + '</h2>\n  ' + e.html + '\n').join("\n") +

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Business Arithmetic",
   tagline: "Unit price and cost, break-even for one and many products, cash flow, working capital, inventory and EOQ, ROI, ROE and EBITDA.",
   notesLink: "../#ent-u5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Entrepreneurship hard: about 4 pages. Every Business Arithmetic formula in tables, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/ent-u5-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: sales-mix break-even, margin of safety, cash flow, EOQ, ROI, ROE and EBITDA, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ent-u5-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     unit: { n: "Unit of sale, unit price and unit cost", s: "costs" },
     costs: { n: "Start-up, fixed and variable costs", s: "costs" },
