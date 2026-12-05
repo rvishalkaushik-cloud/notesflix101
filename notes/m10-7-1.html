@@ -1,0 +1,541 @@
+<!DOCTYPE html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1B1F4B">
+<title>Similar Figures and the BPT · Class 10 Mathematics · Notesflix 101</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>:root{--paper:#FFF8EC;--ink:#1B1F4B;--or:#FF8A1F;--teal:#12B5A6;--yel:#FFD23F;--pink:#F0507A;--blue:#2F6BFF;--mut:#5c5f86;--card:#fff;--line:#eadfc9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.fd{font-family:Fredoka,Nunito,sans-serif;line-height:1.2}
+header.top{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;padding:10px 14px 8px}
+header.top a{color:#ffd9a8;text-decoration:none;font-size:13px}
+header.top .t{font:600 17px Fredoka,sans-serif;margin-top:2px}
+header.top .row{display:flex;align-items:center;gap:10px}
+header.top .xp{margin-left:auto;background:var(--yel);color:var(--ink);border-radius:999px;padding:3px 10px;font:700 13px Fredoka,sans-serif;white-space:nowrap}
+header.top .xp.bump{animation:bump .5s}
+@keyframes bump{50%{transform:scale(1.25)}}
+.pbar{height:5px;background:#33386e;border-radius:9px;margin-top:8px;overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--yel),var(--or));transition:width .3s}
+main{max-width:760px;margin:0 auto;padding:14px 14px 120px}
+section.sc{background:var(--card);border-radius:22px;padding:18px 16px;margin:18px 0;box-shadow:0 3px 0 var(--line),0 10px 30px #1b1f4b0d;border:2px solid var(--line);opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
+section.sc.in{opacity:1;transform:none}
+.tag{display:inline-block;font:700 12px Fredoka,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--or);border-radius:999px;padding:3px 10px}
+.tag.t2{background:var(--teal)}.tag.t3{background:var(--pink)}.tag.t4{background:var(--blue)}.tag.t5{background:var(--ink)}
+section.sc h2{font-size:23px;margin:10px 0 6px}
+section.sc h3{font-size:18px;margin:14px 0 4px;color:#3a3f7a}
+p{margin:8px 0}
+.big{font-size:19px}
+.hero{background:linear-gradient(160deg,#fff3db,#ffe2c2);border-color:#ffd3a1}
+.hero h1{font-size:28px;margin:8px 0 4px}
+.hero .sub{color:var(--mut)}
+svg{max-width:100%;height:auto;display:block;margin:10px auto}
+svg text{font-family:Fredoka,sans-serif}
+.pill{background:#f4f1ff;border-left:6px solid var(--blue);border-radius:12px;padding:10px 12px;margin:10px 0}
+.pill.o{background:#fff2e3;border-color:var(--or)}.pill.t{background:#e3f8f5;border-color:var(--teal)}.pill.p{background:#ffe9ef;border-color:var(--pink)}.pill.y{background:#fff8d6;border-color:#e9b800}
+.pill b:first-child{display:block;font-family:Fredoka,sans-serif;font-size:16px}
+.pill b~b{display:inline}
+.mem{background:var(--ink);color:#fff;border-radius:18px;padding:14px;margin:12px 0;text-align:center}
+.mem small{display:block;color:var(--yel);font:700 12px Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.mem .code{font:700 26px Fredoka,sans-serif;letter-spacing:.04em;margin:4px 0;color:var(--yel)}
+.mem .code span{color:#7ff0e2}
+.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.flip{perspective:800px;height:150px;cursor:pointer;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:center}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:10px;font-size:15px;line-height:1.35}
+.flip .f{background:linear-gradient(150deg,var(--or),#ffb347);color:#fff;font:600 17px Fredoka,sans-serif}
+.flip .f em{font-style:normal;font-size:28px}
+.flip .b{background:#fff;border:2px solid var(--or);transform:rotateY(180deg)}
+.flip.tl .f{background:linear-gradient(150deg,var(--teal),#4fd1c5)}.flip.tl .b{border-color:var(--teal)}
+.flip.pk .f{background:linear-gradient(150deg,var(--pink),#ff8fab)}.flip.pk .b{border-color:var(--pink)}
+.btn{border:0;border-radius:14px;padding:12px 16px;font:700 16px Fredoka,sans-serif;background:var(--or);color:#fff;cursor:pointer;min-height:46px;box-shadow:0 3px 0 #c9620b}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #c9620b}
+.btn.t{background:var(--teal);box-shadow:0 3px 0 #0b7f74}.btn.n{background:var(--ink);box-shadow:0 3px 0 #000}.btn.g{background:#eee7d6;color:var(--ink);box-shadow:0 3px 0 #cfc3a6}
+.btn[disabled]{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.scene{background:#1b1f4b;border-radius:18px;padding:30px 8px 8px;margin:12px 0;position:relative}
+.scene svg{margin:0 auto;background:#fffaf0;border-radius:12px}
+.scene .cap{color:#fff;font:600 18px Fredoka,sans-serif;text-align:center;min-height:52px;padding:8px 6px 4px;transition:opacity .3s}
+.scene .ctl{display:flex;gap:8px;justify-content:center;padding:4px 0 6px}
+.scene .ctl .btn{padding:8px 14px;min-height:40px;font-size:15px}
+.scene .lbl{position:absolute;top:7px;left:12px;background:var(--yel);color:var(--ink);font:700 11px Fredoka,sans-serif;border-radius:999px;padding:2px 8px;letter-spacing:.05em}
+.game{border:3px dashed var(--teal);border-radius:20px;padding:14px;margin:14px 0;background:#f2fffc;position:relative}
+.game h3{margin-top:0;color:#0b7f74}
+.game.lock>.gbody{filter:blur(5px);pointer-events:none;user-select:none;opacity:.55}
+.game .gate{display:none}
+.game.lock .gate{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:8px;z-index:3;text-align:center;padding:16px}
+.game.lock .gate p{background:#fff;border-radius:12px;padding:6px 10px;font-weight:700;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:8px 14px;font:600 15px Fredoka,sans-serif;cursor:pointer;color:var(--ink);min-height:42px}
+.chip.on{background:var(--ink);color:#fff}
+.chip.ok{background:#d8f8e6;border-color:#1f9d55}.chip.bad{background:#ffe1e1;border-color:#d63939}
+.fb{min-height:24px;font-weight:700;margin-top:6px}
+.fb.ok{color:#18834a}.fb.bad{color:#c62828}
+.sl{display:grid;grid-template-columns:110px 1fr 56px;gap:8px;align-items:center;margin:8px 0}
+.sl input{width:100%;accent-color:var(--or);height:30px}
+.sl output{font:700 17px Fredoka,sans-serif;text-align:right}
+.num{width:68px;font:700 19px Fredoka,sans-serif;text-align:center;border:2px solid var(--ink);border-radius:10px;padding:6px 4px;background:#fff;color:var(--ink);-moz-appearance:textfield;appearance:textfield}
+.num::-webkit-inner-spin-button,.num::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.meter{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0}
+.meter div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:6px 12px;text-align:center;font:600 15px Fredoka,sans-serif;min-width:120px}
+.meter div b{display:block;font-size:22px;color:var(--or)}
+.meter div.eq b{color:#18834a}
+.ladder .stp{display:none;background:#fff;border-left:5px solid var(--teal);border-radius:10px;padding:8px 10px;margin:6px 0;animation:pop .35s}
+.ladder .stp.show{display:block}
+.ladder .q{font-weight:700;background:#fff8d6;border-radius:12px;padding:10px;margin:14px 0 6px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.quiz .qq{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}
+.quiz .qq p{font-weight:700;margin:0 0 6px}
+.quiz .opt{display:block;width:100%;text-align:left;border:2px solid #d9d2c0;background:#fffdf8;border-radius:12px;padding:10px 12px;margin:6px 0;font:600 16px Nunito,sans-serif;color:var(--ink);cursor:pointer;min-height:46px}
+.quiz .opt.ok{background:#d8f8e6;border-color:#1f9d55}.quiz .opt.bad{background:#ffe1e1;border-color:#d63939}
+.exam{background:var(--ink);color:#fff;border-color:#000}
+.exam h2{color:var(--yel)}
+.exam .pill{background:#2a2f66;color:#fff;border-color:var(--yel)}
+.exam details{background:#2a2f66;border-radius:12px;padding:10px 12px;margin:8px 0}
+.exam summary{cursor:pointer;font-weight:700}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+.tbl th,.tbl td{border:1px solid #e3d9c3;padding:7px 6px;text-align:left;vertical-align:top}
+.tbl th{background:#fff2e3;font-family:Fredoka,sans-serif}
+.done-card{text-align:center}
+.done-card .big{font:700 34px Fredoka,sans-serif;color:var(--or)}
+.stars{font-size:28px;letter-spacing:4px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font:600 15px Fredoka,sans-serif;z-index:99;transition:transform .35s;box-shadow:0 8px 24px #0004}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.a-float{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+.a-spin{transform-origin:center;transform-box:fill-box;animation:sp 9s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.a-pulse{transform-origin:center;transform-box:fill-box;animation:pl 1.6s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.08)}}
+.hint{color:var(--mut);font-size:14px}
+@media (max-width:420px){section.sc{padding:16px 12px}.sl{grid-template-columns:92px 1fr 48px}.hero h1{font-size:25px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><!--nf-seo--><meta name="description" content="Class 10 Mathematics · Triangles: Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol."><link rel="canonical" href="https://notesflix101.com/notes/m10-7-1.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Triangles — Similar Figures and the BPT","description":"Class 10 Mathematics · Triangles: Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol.","url":"https://notesflix101.com/notes/m10-7-1.html","inLanguage":"en-IN","educationalLevel":"Class 10 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT15M","about":"Triangles","isPartOf":{"@type":"Course","name":"Class 10 Mathematics notes","url":"https://notesflix101.com/learn/x-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head><body>
+<header class="top"><a href="../index.html">← Notesflix 101</a><div class="row"><div class="t">Similar Figures and the BPT</div><span class="xp" id="xp">⚡ 0 XP</span></div><div class="pbar"><i id="pbar"></i></div></header>
+<main>
+<section class="sc hero">
+<span class="tag">Class 10 Maths · Chapter 7 · Part 1</span>
+<h1>Similar Figures and the BPT</h1>
+<p class="sub">Same shape, any size. Then one parallel line that splits two sides in the same ratio.</p>
+<svg viewBox="0 0 520 260" role="img" aria-label="A small triangle zooms into a bigger triangle of the same shape">
+ <rect width="520" height="260" rx="18" fill="#1B1F4B"/>
+ <g opacity=".25" stroke="#fff"><path d="M0 65H520M0 130H520M0 195H520M130 0V260M260 0V260M390 0V260"/></g>
+ <polygon points="70,200 130,200 90,150" fill="#FFD23F" stroke="#fff" stroke-width="3"/>
+ <text x="100" y="232" fill="#FFD23F" font-size="22" text-anchor="middle">small</text>
+ <g class="a-pulse"><polygon points="250,215 430,215 310,65" fill="none" stroke="#FF8A1F" stroke-width="6" stroke-dasharray="14 8"/></g>
+ <text x="340" y="248" fill="#FF8A1F" font-size="22" text-anchor="middle">× 3 zoom</text>
+ <path d="M150 170 Q200 120 240 150" stroke="#12B5A6" stroke-width="5" fill="none" marker-end="url(#h0)"/>
+ <defs><marker id="h0" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12B5A6"/></marker></defs>
+ <text x="260" y="38" fill="#fff" font-size="26" text-anchor="middle" font-weight="600">Same shape. New size.</text>
+</svg>
+<div class="pill o"><b>⚡ Chapter hook</b>Pinch-zoom a photo on your phone. Everything grows, but nothing changes shape. Maths calls that <b>similarity</b>, and this chapter is built on it.</div>
+<p>Today <b>Tara</b> and <b>Neel</b> run <b>ZoomBox Stickers</b>, a tiny print shop. Every customer wants the same logo in a different size, and nothing may look stretched.</p>
+<div class="pill t"><b>🎯 In this part</b>1. Similar vs congruent figures<br>2. The two tests for similar polygons<br>3. Basic Proportionality Theorem (BPT) with proof, and its converse</div>
+</section>
+
+<section class="sc" id="c1">
+<span class="tag t2">Concept 1</span>
+<h2>Similar vs congruent</h2>
+<p class="big"><b>Similar figures</b> have the <b>same shape</b>. Their size may be the same or different.</p>
+<p class="big"><b>Congruent figures</b> have the same shape <b>and</b> the same size.</p>
+<div class="scene" id="sc1"><span class="lbl">MOTION SCENE</span>
+<svg viewBox="0 0 520 280" role="img" aria-label="A logo triangle, a same-size copy, a zoomed copy and a stretched copy">
+ <polygon id="s1a" points="40,220 140,220 70,140" fill="#FFD23F" stroke="#1B1F4B" stroke-width="3"/>
+ <text x="90" y="256" font-size="22" text-anchor="middle" fill="#1B1F4B">logo</text>
+ <polygon id="s1b" points="200,220 300,220 230,140" fill="#12B5A6" stroke="#1B1F4B" stroke-width="3" opacity="0"/>
+ <polygon id="s1c" points="330,220 480,220 375,100" fill="#FF8A1F" stroke="#1B1F4B" stroke-width="3" opacity="0"/>
+ <polygon id="s1d" points="330,220 500,220 360,180" fill="#F0507A" stroke="#1B1F4B" stroke-width="3" opacity="0"/>
+ <text id="s1t" x="260" y="40" font-size="26" text-anchor="middle" fill="#1B1F4B" font-weight="600"></text>
+</svg>
+<div class="cap"></div><div class="ctl"><button class="btn play" type="button">▶ Play</button><button class="btn g rep" type="button">↺ Replay</button></div></div>
+<div class="mem"><small>Memory code</small><div class="code">S<span>S</span> vs C<span>C</span></div>Similar = <b>S</b>ame <b>S</b>hape · Congruent = <b>C</b>arbon <b>C</b>opy</div>
+<div class="pill"><b>Key fact</b>Every congruent pair is similar. But a similar pair is congruent only when the zoom factor is 1.</div>
+<h3>Tap to flip: always similar or not?</h3>
+<div class="flips">
+ <button class="flip" type="button"><div class="in"><div class="f"><em>⭕⭕</em>Any two circles</div><div class="b"><b>Always similar.</b> Only the radius changes, the shape never does.</div></div></button>
+ <button class="flip" type="button"><div class="in"><div class="f"><em>⬛⬛</em>Any two squares</div><div class="b"><b>Always similar.</b> All angles 90°, all sides in one ratio.</div></div></button>
+ <button class="flip tl" type="button"><div class="in"><div class="f"><em>🔺🔺</em>Two equilateral triangles</div><div class="b"><b>Always similar.</b> Every angle is 60°.</div></div></button>
+ <button class="flip pk" type="button"><div class="in"><div class="f"><em>▭▭</em>Two rectangles</div><div class="b"><b>Not always.</b> 2 × 3 and 2 × 5 have equal angles but sides out of ratio.</div></div></button>
+ <button class="flip pk" type="button"><div class="in"><div class="f"><em>◇◇</em>Two rhombuses</div><div class="b"><b>Not always.</b> Sides in ratio, but the angles can differ.</div></div></button>
+ <button class="flip pk" type="button"><div class="in"><div class="f"><em>△△</em>Two isosceles triangles</div><div class="b"><b>Not always.</b> A tall thin one and a flat wide one are not alike.</div></div></button>
+</div>
+<div class="game" data-gate="g1"><div class="gbody">
+<h3>🎮 Game 1 · Twin or Not?</h3>
+<p class="hint">Customers send pairs of shapes. Decide fast: will the pair <b>surely</b> be similar? Build a streak for bonus XP.</p>
+<div id="g1card" class="pill y" style="text-align:center;font:600 20px Fredoka,sans-serif;min-height:80px"></div>
+<div class="row" style="justify-content:center"><button class="btn t" type="button" id="g1yes">✅ Yes, surely</button><button class="btn" type="button" id="g1no" style="background:var(--pink);box-shadow:0 3px 0 #a8264b">❌ Not surely</button></div>
+<div class="fb" id="g1fb"></div>
+<div class="row" style="justify-content:space-between"><span id="g1sc" class="fd">Score 0 / 0</span><span id="g1st" class="fd">🔥 streak 0</span></div>
+</div></div>
+</section>
+
+<section class="sc" id="c2">
+<span class="tag t3">Concept 2</span>
+<h2>Two tests for similar polygons</h2>
+<p class="big">Two polygons with the same number of sides are similar when <b>both</b> are true:</p>
+<div class="pill o"><b>Test 1 · Angles</b>Their corresponding angles are equal.</div>
+<div class="pill t"><b>Test 2 · Ratios</b>Their corresponding sides are in the same ratio (proportional).</div>
+<div class="scene" id="sc2"><span class="lbl">MOTION SCENE</span>
+<svg viewBox="0 0 520 280" role="img" aria-label="A square turns into a rhombus, then into a rectangle">
+ <polygon points="60,230 180,230 180,110 60,110" fill="#FFD23F" stroke="#1B1F4B" stroke-width="3"/>
+ <text x="120" y="262" font-size="22" text-anchor="middle" fill="#1B1F4B">square</text>
+ <polygon id="s2p" points="300,230 420,230 420,110 300,110" fill="#12B5A6" stroke="#1B1F4B" stroke-width="3" style="transition:all 1s"/>
+ <text id="s2l" x="380" y="262" font-size="22" text-anchor="middle" fill="#1B1F4B">square</text>
+ <text id="s2t" x="260" y="44" font-size="26" text-anchor="middle" fill="#1B1F4B" font-weight="600"></text>
+</svg>
+<div class="cap"></div><div class="ctl"><button class="btn play" type="button">▶ Play</button><button class="btn g rep" type="button">↺ Replay</button></div></div>
+<div class="mem"><small>Memory code</small><div class="code">A <span>+</span> R</div><b>A</b>ngles agree <b>and</b> <b>R</b>atios remain. One alone fails for polygons.</div>
+<div class="pill p"><b>Teaser for Part 2</b>Triangles are special: for them, one test is enough, because the other one follows automatically.</div>
+<div class="game"><div class="gbody">
+<h3>🧪 Activity · Scale Lab</h3>
+<p class="hint">Neel resizes the logo triangle ABC to PQR. Drag the zoom. Then try “stretch only sideways”.</p>
+<svg id="lab" viewBox="0 0 520 300" role="img" aria-label="Triangle ABC and its resized copy PQR"></svg>
+<div class="sl"><label for="kz">Zoom k</label><input type="range" id="kz" min="0.5" max="2" step="0.1" value="1.5"><output id="kzo">1.5</output></div>
+<div class="row"><button class="chip on" type="button" id="mz">🔍 Zoom evenly</button><button class="chip" type="button" id="ms">↔ Stretch sideways</button></div>
+<div class="meter"><div id="r1">PQ / AB<b>1.5</b></div><div id="r2">QR / BC<b>1.5</b></div><div id="r3">RP / CA<b>1.5</b></div></div>
+<div class="fb" id="labfb"></div>
+</div></div>
+</section>
+
+<section class="sc" id="c3">
+<span class="tag t4">Concept 3</span>
+<h2>Basic Proportionality Theorem (BPT)</h2>
+<div class="pill o"><b>The theorem (Thales)</b>If a line is drawn <b>parallel</b> to one side of a triangle and it cuts the other two sides at two different points, then it divides those two sides in the <b>same ratio</b>.</div>
+<p class="big" style="text-align:center;font:700 24px Fredoka,sans-serif">DE ∥ BC ⇒ <span style="color:var(--or)">AD / DB = AE / EC</span></p>
+<div class="game"><div class="gbody">
+<h3>🧪 Activity · Slide the parallel line</h3>
+<p class="hint">Tara cuts a sticker with a straight blade. Slide the blade up and down. Then tilt it and watch the ratios break.</p>
+<svg id="bpt" viewBox="0 0 520 380" role="img" aria-label="Triangle ABC with a line DE cutting AB and AC"></svg>
+<div class="sl"><label for="bt">Move blade</label><input type="range" id="bt" min="0.15" max="0.85" step="0.01" value="0.4"><output id="bto">0.40</output></div>
+<div class="sl"><label for="bk">Tilt</label><input type="range" id="bk" min="-0.2" max="0.2" step="0.01" value="0"><output id="bko">0</output></div>
+<div class="meter"><div id="m1">AD / DB<b>0.67</b></div><div id="m2">AE / EC<b>0.67</b></div></div>
+<div class="fb" id="bptfb"></div>
+</div></div>
+<div class="mem"><small>Memory code</small><div class="code">UP / DOWN <span>=</span> UP / DOWN</div>The top piece over the bottom piece is the same on both sides.</div>
+<h3>Other forms you may use (tap)</h3>
+<div class="flips">
+ <button class="flip" type="button"><div class="in"><div class="f"><em>½</em>Top over whole</div><div class="b"><b>AD / AB = AE / AC</b><br>small piece over full side</div></div></button>
+ <button class="flip tl" type="button"><div class="in"><div class="f"><em>⬇</em>Bottom over whole</div><div class="b"><b>DB / AB = EC / AC</b><br>lower piece over full side</div></div></button>
+ <button class="flip pk" type="button"><div class="in"><div class="f"><em>🔁</em>Flipped</div><div class="b"><b>DB / AD = EC / AE</b><br>both sides upside down still match</div></div></button>
+</div>
+</section>
+
+<section class="sc" id="c4">
+<span class="tag t5">Board proof</span>
+<h2>Prove the BPT: the proof recipe</h2>
+<p>CBSE asks you to <b>prove</b> this one. Learn it as 5 moves. Tap to reveal each step.</p>
+<svg viewBox="0 0 520 330" role="img" aria-label="Proof figure: triangle ABC, DE parallel to BC, perpendiculars EN and DM, joins BE and CD">
+ <polygon points="260,30 60,300 470,300" fill="#fff8d6" stroke="#1B1F4B" stroke-width="3"/>
+ <line x1="160" y1="165" x2="365" y2="165" stroke="#FF8A1F" stroke-width="5"/>
+ <line x1="60" y1="300" x2="365" y2="165" stroke="#12B5A6" stroke-width="3" stroke-dasharray="8 6"/>
+ <line x1="470" y1="300" x2="160" y2="165" stroke="#F0507A" stroke-width="3" stroke-dasharray="8 6"/>
+ <text x="260" y="22" font-size="24" text-anchor="middle">A</text><text x="40" y="318" font-size="24">B</text><text x="474" y="318" font-size="24">C</text>
+ <text x="128" y="165" font-size="24">D</text><text x="372" y="165" font-size="24">E</text>
+ <line x1="365" y1="165" x2="232.6" y2="67" stroke="#2F6BFF" stroke-width="3" stroke-dasharray="4 4"/><line x1="160" y1="165" x2="287.7" y2="65.6" stroke="#2F6BFF" stroke-width="3" stroke-dasharray="4 4"/>
+ <text x="206" y="70" font-size="22" fill="#2F6BFF">N</text><text x="294" y="66" font-size="22" fill="#2F6BFF">M</text>
+ <text x="262" y="196" font-size="20" fill="#FF8A1F" text-anchor="middle">DE ∥ BC</text>
+</svg>
+<div class="ladder">
+ <div class="q">Given: In △ABC, DE ∥ BC, with D on AB and E on AC.<br>To prove: AD / DB = AE / EC</div>
+ <div class="stp"><b>Construction.</b> Join BE and CD. Draw EN ⊥ AB and DM ⊥ AC.</div>
+ <div class="stp"><b>Move 1.</b> ar(ADE) = ½ × AD × EN and ar(BDE) = ½ × DB × EN.<br>So ar(ADE) / ar(BDE) = AD / DB …(1)</div>
+ <div class="stp"><b>Move 2.</b> ar(ADE) = ½ × AE × DM and ar(DEC) = ½ × EC × DM.<br>So ar(ADE) / ar(DEC) = AE / EC …(2)</div>
+ <div class="stp"><b>Move 3.</b> △BDE and △DEC stand on the <b>same base DE</b> and lie <b>between the same parallels</b> DE and BC.<br>So ar(BDE) = ar(DEC) …(3)</div>
+ <div class="stp"><b>Move 4.</b> From (1), (2) and (3), the left sides of (1) and (2) are equal.<br>Hence <b>AD / DB = AE / EC</b>. Proved ✓</div>
+ <button class="btn t next" type="button">Show step 1</button>
+</div>
+<div class="mem"><small>Proof memory code</small><div class="code">J<span>·</span>P<span>·</span>A<span>·</span>A<span>·</span>S</div><b>J</b>oin BE, CD · <b>P</b>erpendiculars EN, DM · <b>A</b>rea ratio 1 · <b>A</b>rea ratio 2 · <b>S</b>ame base, same parallels</div>
+<div class="pill y"><b>Converse of BPT (state only, no proof)</b>If a line divides two sides of a triangle in the <b>same ratio</b>, then the line is <b>parallel</b> to the third side.<br>AD / DB = AE / EC ⇒ DE ∥ BC</div>
+<div class="game" data-gate="g2"><div class="gbody">
+<h3>🎮 Game 2 · Parallel Patrol</h3>
+<p class="hint">Blades come in with measurements. Use the converse: is the cut parallel to BC? Beat the timer. 8 rounds.</p>
+<svg id="g2svg" viewBox="0 0 520 300" role="img" aria-label="Triangle with measured cut"></svg>
+<div class="pbar" style="background:#d7efe9"><i id="g2t" style="width:100%;background:var(--teal)"></i></div>
+<div class="row" style="justify-content:center;margin-top:10px"><button class="btn t" type="button" id="g2y">∥ Parallel</button><button class="btn" type="button" id="g2n" style="background:var(--pink);box-shadow:0 3px 0 #a8264b">✗ Not parallel</button><button class="btn n" type="button" id="g2s">▶ Start</button></div>
+<div class="fb" id="g2fb"></div>
+<div class="row" style="justify-content:space-between"><span id="g2sc" class="fd">Round 0 / 8 · Score 0</span><span id="g2st" class="fd">🔥 0</span></div>
+</div></div>
+</section>
+
+<section class="sc" id="c5">
+<span class="tag">Practice ladder</span>
+<h2>Climb the ladder</h2>
+<p class="hint">Solve in your notebook first. Then tap for one step at a time.</p>
+<div class="ladder">
+ <div class="q">Q1. In △PQR, ST ∥ QR with S on PQ and T on PR. PS = 2.4 cm, SQ = 3.6 cm, PT = 2 cm. Find TR.</div>
+ <div class="stp">By BPT: PS / SQ = PT / TR</div>
+ <div class="stp">2.4 / 3.6 = 2 / TR</div>
+ <div class="stp">TR = (2 × 3.6) / 2.4 = <b>3 cm</b></div>
+ <button class="btn t next" type="button">Show step 1</button>
+</div>
+<div class="ladder">
+ <div class="q">Q2. In △ABC, DE ∥ BC. AD = x, DB = x + 3, AE = x + 2, EC = x + 6. Find x.</div>
+ <div class="stp">BPT: AD / DB = AE / EC ⇒ x / (x + 3) = (x + 2) / (x + 6)</div>
+ <div class="stp">Cross-multiply: x(x + 6) = (x + 3)(x + 2)</div>
+ <div class="stp">x² + 6x = x² + 5x + 6</div>
+ <div class="stp">x = <b>6</b>. Check: 6/9 = 8/12 = 2/3 ✓</div>
+ <button class="btn t next" type="button">Show step 1</button>
+</div>
+<div class="ladder">
+ <div class="q">Q3. In △XYZ, M is on XY and N on XZ. XM = 4 cm, MY = 6 cm, XN = 5 cm, NZ = 7.5 cm. Is MN ∥ YZ?</div>
+ <div class="stp">XM / MY = 4 / 6 = 2 / 3</div>
+ <div class="stp">XN / NZ = 5 / 7.5 = 2 / 3</div>
+ <div class="stp">Ratios equal, so by the <b>converse of BPT</b>, <b>MN ∥ YZ</b>.</div>
+ <button class="btn t next" type="button">Show step 1</button>
+</div>
+<div class="ladder">
+ <div class="q">Q4. In △ABC, DE ∥ BC and AD / DB = 3 / 5. If AC = 5.6 cm, find AE.</div>
+ <div class="stp">BPT: AE / EC = 3 / 5, so AE is 3 parts and EC is 5 parts.</div>
+ <div class="stp">AC = 8 parts = 5.6 cm, so 1 part = 0.7 cm.</div>
+ <div class="stp">AE = 3 × 0.7 = <b>2.1 cm</b></div>
+ <button class="btn t next" type="button">Show step 1</button>
+</div>
+</section>
+
+<section class="sc quiz" id="quiz">
+<span class="tag t3">Quick quiz</span>
+<h2>5 questions, instant feedback</h2>
+</section>
+
+<section class="sc exam">
+<span class="tag" style="background:var(--yel);color:var(--ink)">Exam corner</span>
+<h2>How CBSE tests this part</h2>
+<div class="pill"><b>📌 Proof of BPT (3 marks)</b>Write Given, To prove, Construction and Proof as four headings. Always name the reason for Move 3: “same base and between the same parallels”.</div>
+<div class="pill"><b>📌 Find the length or x (2 marks)</b>Write “By BPT” before the ratio. Show the cross-multiplication line.</div>
+<div class="pill"><b>📌 Show a line is parallel (2 to 3 marks)</b>Compute both ratios separately, then write “by the converse of BPT”.</div>
+<details><summary>⚠️ Common mistake</summary><p>Writing AD / AB = AE / EC. Both ratios must use the same kind of pieces: top / bottom with top / bottom, or top / whole with top / whole.</p></details>
+<details><summary>⚠️ Not in the syllabus now</summary><p>Areas of similar triangles and Pythagoras theorem proofs are no longer in this chapter for CBSE 2026-27. Do not spend time on them.</p></details>
+<p>Tap <b>📝 Board practice</b> (bottom right) for MCQs, assertion-reason and full answers.</p>
+</section>
+
+<section class="sc done-card">
+<div class="stars">⭐⭐⭐</div>
+<div class="big">Part 1 done!</div>
+<p>Next, in Part 2: the three shortcuts that prove two triangles are similar (AA, SSS, SAS), and how to measure a tower with a stick and a shadow.</p>
+</section>
+
+</main>
+<script>/* Notesflix sunrise kit: XP, progress, reveal, flips, gated games, motion scenes, ladders, quiz */
+var NF=(function(){
+var KEY='nf.note.'+location.pathname,S={xp:0,got:{}};try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function $(q,r){return (r||document).querySelector(q)}
+function $$(q,r){return [].slice.call((r||document).querySelectorAll(q))}
+var xpEl,toastEl,tt;
+function toast(m){if(!toastEl){toastEl=document.createElement('div');toastEl.className='toast';document.body.appendChild(toastEl)}toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove('on')},1900)}
+function xp(id,n,msg){if(S.got[id])return;S.got[id]=1;S.xp+=n;save();showXP(true);toast('+'+n+' XP · '+(msg||'Nice!'))}
+function showXP(b){if(!xpEl)return;xpEl.textContent='⚡ '+S.xp+' XP';if(b){xpEl.classList.remove('bump');void xpEl.offsetWidth;xpEl.classList.add('bump')}}
+function init(){
+ xpEl=$('#xp');showXP();
+ var bar=$('#pbar');
+ addEventListener('scroll',function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);if(bar)bar.style.width=Math.min(100,p*100)+'%'},{passive:true});
+ var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08}):null;
+ $$('section.sc').forEach(function(s){io?io.observe(s):s.classList.add('in')});
+ $$('.flip').forEach(function(f){f.addEventListener('click',function(){f.classList.toggle('on');xp('flip'+$$('.flip').indexOf(f),1,'Card flipped')})});
+ $$('.game').forEach(function(g){var id=g.dataset.gate;if(!id)return;
+  if(S.got['gate-'+id]){g.classList.remove('lock');return}
+  g.classList.add('lock');var gt=document.createElement('div');gt.className='gate';
+  gt.innerHTML='<p>🔒 Game locked: read the notes above first</p><button class="btn t" type="button">I have read it · Unlock game</button>';
+  g.insertBefore(gt,g.firstChild);
+  gt.querySelector('button').onclick=function(){g.classList.remove('lock');xp('gate-'+id,2,'Game unlocked')}});
+ $$('.ladder').forEach(function(l){var b=l.querySelector('.next');if(!b)return;var steps=$$('.stp',l),i=0;
+  b.onclick=function(){if(i<steps.length){steps[i].classList.add('show');i++}if(i>=steps.length){b.disabled=true;b.textContent='All steps shown ✓';xp('lad'+$$('.ladder').indexOf(l),3,'Ladder climbed')}else b.textContent='Next step ('+(i)+'/'+steps.length+')'}});
+}
+/* Motion scene: el = .scene container, steps=[{c:'caption',d:ms,f:function(svg,on){}}] */
+function scene(el,steps){var svg=el.querySelector('svg'),cap=el.querySelector('.cap'),play=el.querySelector('.play'),rep=el.querySelector('.rep'),i=-1,tm,run=false;
+ function go(k){i=k;if(i>=steps.length){run=false;play.textContent='▶ Play again';xp('scene'+$$('.scene').indexOf(el),2,'Scene watched');return}
+  var s=steps[i];cap.style.opacity=0;setTimeout(function(){cap.innerHTML=s.c;cap.style.opacity=1},150);
+  try{s.f&&s.f(svg)}catch(e){}tm=setTimeout(function(){go(i+1)},s.d||2600)}
+ play.onclick=function(){clearTimeout(tm);if(run&&i<steps.length){run=false;play.textContent='▶ Resume';return}run=true;play.textContent='⏸ Pause';go(i<0||i>=steps.length?0:i+1)};
+ if(rep)rep.onclick=function(){clearTimeout(tm);run=true;play.textContent='⏸ Pause';go(0)};
+ try{steps[0].f&&steps[0].f(svg)}catch(e){}cap.innerHTML=steps[0].c;
+ if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&i<0){o.disconnect();run=true;play.textContent='⏸ Pause';go(0)}},{threshold:.6});o.observe(el)}
+}
+/* quiz: Q=[[q,[opts],ans,why]] */
+function quiz(el,Q){var score=0,done=0;Q.forEach(function(q,qi){var d=document.createElement('div');d.className='qq';d.innerHTML='<p>'+(qi+1)+'. '+q[0]+'</p>';
+ var ord=q[1].map(function(_,k){return k});for(var k=ord.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=ord[k];ord[k]=ord[j];ord[j]=t}
+ var fb=document.createElement('div');fb.className='fb';
+ ord.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='opt';b.innerHTML=q[1][k];b.onclick=function(){if(d.dataset.a)return;d.dataset.a=1;done++;
+  if(k===q[2]){b.classList.add('ok');score++;fb.className='fb ok';fb.innerHTML='✓ Correct. '+q[3]}else{b.classList.add('bad');fb.className='fb bad';fb.innerHTML='✗ Not quite. '+q[3];$$('.opt',d).forEach(function(x,ix){if(ord[ix]===q[2])x.classList.add('ok')})}
+  if(done===Q.length){var r=document.createElement('div');r.className='pill o';r.innerHTML='<b>Score: '+score+' / '+Q.length+'</b>'+(score===Q.length?'Perfect! You own this part. 🏆':score>=Q.length-1?'Great work. Re-read the card you missed.':'Go back to the scenes and try again.');el.appendChild(r);xp('quiz',score*2,'Quiz done')}};d.appendChild(b)});
+ d.appendChild(fb);el.appendChild(d)})}
+document.addEventListener('DOMContentLoaded',init);
+return {$:$,$$:$$,xp:xp,toast:toast,scene:scene,quiz:quiz,S:S,save:save};
+})();
+function svgEl(t,a){var e=document.createElementNS('http://www.w3.org/2000/svg',t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1))}
+function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
+function frac(a,b){var g=gcd(a,b);return (a/g)+(b/g===1?'':' : '+(b/g))}
+function fx(v){return Math.abs(v-Math.round(v))<1e-9?String(Math.round(v)):(Math.round(v*100)/100).toString()}
+</script>
+<script>(function(){
+var $=NF.$;
+/* Scene 1: similar vs congruent */
+function show(id,o){var e=document.getElementById(id);if(e)e.setAttribute('opacity',o)}
+function txt(id,t){var e=document.getElementById(id);if(e)e.textContent=t}
+NF.scene($('#sc1'),[
+ {c:'This is the ZoomBox logo.',d:2200,f:function(){show('s1b',0);show('s1c',0);show('s1d',0);txt('s1t','')}},
+ {c:'Same size, same shape: a <b style="color:#7ff0e2">congruent</b> copy.',d:2800,f:function(){show('s1b',1);txt('s1t','Carbon copy ✓')}},
+ {c:'Zoomed 1.5 times: bigger, but the <b style="color:#FFD23F">same shape</b>. That is <b>similar</b>.',d:3200,f:function(){show('s1b',.25);show('s1c',1);txt('s1t','Similar ✓')}},
+ {c:'Stretched only sideways? The shape changed. <b style="color:#ff8fab">Not similar</b>.',d:3200,f:function(){show('s1c',0);show('s1d',1);txt('s1t','Not similar ✗')}},
+ {c:'Similar = same shape. Congruent = same shape <b>and</b> same size.',d:3000,f:function(){show('s1b',1);show('s1c',1);show('s1d',0);txt('s1t','SS vs CC')}}
+]);
+/* Scene 2: square -> rhombus -> rectangle */
+function poly(p,l,t){var e=document.getElementById('s2p');e.setAttribute('points',p);txt('s2l',l);txt('s2t',t)}
+NF.scene($('#sc2'),[
+ {c:'Two squares: angles equal and sides in one ratio. Similar.',d:2800,f:function(){poly('300,230 420,230 420,110 300,110','square','Both tests pass ✓')}},
+ {c:'Push it into a rhombus. Sides still equal, ratio 1 : 1 ✓',d:3000,f:function(){poly('300,230 420,230 470,130 350,130','rhombus','Ratios ✓ · Angles ✗')}},
+ {c:'But the angles changed from 90°. <b style="color:#ff8fab">Not similar.</b>',d:2800,f:function(){}},
+ {c:'Now a rectangle: all angles 90° ✓',d:2800,f:function(){poly('280,230 500,230 500,150 280,150','rectangle','Angles ✓ · Ratios ✗')}},
+ {c:'But sides 1 : 1 became 220 : 80. <b style="color:#ff8fab">Not similar.</b> You need <b>both</b> tests.',d:3400,f:function(){}}
+]);
+/* Game 1 */
+var G1=[['⭕ Two circles of radius 3 cm and 7 cm',1,'Every circle is a zoom of every other circle.'],['⬛ Two squares of side 2 cm and 9 cm',1,'All angles 90° and all sides in one ratio.'],['▭ A 2 × 3 rectangle and a 3 × 4 rectangle',0,'2/3 is not equal to 3/4, so the sides are out of ratio.'],['▭ A 2 × 3 rectangle and a 4 × 6 rectangle',1,'Here it works: 2/4 = 3/6. But two rectangles in general are not always similar. Careful!'],['🔺 Two equilateral triangles',1,'All angles are 60° in both.'],['△ Two isosceles triangles',0,'Their angles can be anything, e.g. 70-70-40 and 30-30-120.'],['◇ Two rhombuses',0,'Equal sides, but the angles can differ.'],['⬢ Two regular hexagons',1,'All angles 120°, all sides equal, so one ratio.'],['📐 Two right-angled triangles',0,'Only the 90° is fixed; the other angles can differ.'],['🟦 A square and a rhombus with equal sides',0,'Angles of the rhombus need not be 90°.']];
+var g1i=0,g1s=0,g1st=0,g1order=G1.map(function(_,i){return i}).sort(function(){return Math.random()-.5});
+/* item with the 2x3/4x6 trick is “always?” ambiguous: treat as yes (this pair is similar) */
+function g1draw(){if(g1i>=8){$('#g1card').innerHTML='🏁 Round over! '+g1s+' / 8'+(g1s>=7?' · Sticker master 🏆':'');$('#g1yes').disabled=$('#g1no').disabled=true;NF.xp('g1',g1s,'Game 1 done');return}var q=G1[g1order[g1i]];$('#g1card').textContent=q[0];}
+function g1ans(a){if(g1i>=8)return;var q=G1[g1order[g1i]],ok=(a===q[1]);if(ok){g1s++;g1st++}else g1st=0;
+ var fb=$('#g1fb');fb.className='fb '+(ok?'ok':'bad');fb.innerHTML=(ok?'✓ ':'✗ ')+q[2];g1i++;$('#g1sc').textContent='Score '+g1s+' / '+g1i;$('#g1st').textContent='🔥 streak '+g1st+(g1st>=3?' · combo!':'');setTimeout(g1draw,350)}
+$('#g1yes').onclick=function(){g1ans(1)};$('#g1no').onclick=function(){g1ans(0)};g1draw();
+/* Scale lab */
+var lab=$('#lab'),mode='z';
+function labDraw(){var k=+$('#kz').value;$('#kzo').textContent=k.toFixed(1);
+ var sx=mode==='z'?k:k,sy=mode==='z'?k:1;
+ var A=[30,260],B=[30+90,260],C=[30,260-120];
+ var P=[200,280],Q=[200+90*sx,280],R=[200,280-120*sy];
+ var s='<rect width="520" height="300" fill="#fffaf0"/>';
+ s+='<polygon points="'+[A,B,C].join(' ')+'" fill="#FFD23F" stroke="#1B1F4B" stroke-width="3"/>';
+ s+='<polygon points="'+[P,Q,R].join(' ')+'" fill="#12B5A6" fill-opacity=".55" stroke="#1B1F4B" stroke-width="3"/>';
+ s+='<text x="'+(A[0]-4)+'" y="'+(A[1]+28)+'" font-size="22">A</text><text x="'+B[0]+'" y="'+(B[1]+28)+'" font-size="22">B</text><text x="'+(C[0]-4)+'" y="'+(C[1]-8)+'" font-size="22">C</text>';
+ s+='<text x="'+(P[0]-26)+'" y="'+(P[1]+6)+'" font-size="22">P</text><text x="'+Math.min(Q[0]+4,496)+'" y="'+(Q[1]+6)+'" font-size="22">Q</text><text x="'+(R[0]-26)+'" y="'+(R[1]+10)+'" font-size="22">R</text>';
+ lab.innerHTML=s;
+ var ab=3,bc=5,ca=4,pq=3*sx,rp=4*sy,qr=Math.hypot(pq,rp);
+ var r=[pq/ab,qr/bc,rp/ca];['#r1','#r2','#r3'].forEach(function(id,i){var d=$(id);d.querySelector('b').textContent=fx(r[i]);});
+ var same=Math.abs(r[0]-r[1])<1e-6&&Math.abs(r[1]-r[2])<1e-6;
+ ['#r1','#r2','#r3'].forEach(function(id){$(id).classList.toggle('eq',same)});
+ var fb=$('#labfb');fb.className='fb '+(same?'ok':'bad');
+ fb.innerHTML=same?'✓ All three ratios equal '+fx(k)+' and every angle is unchanged. Similar!':'✗ The ratios no longer match and the angles changed. The logo looks stretched: not similar.';
+ if(!same)NF.xp('lab-stretch',2,'You broke similarity');}
+$('#kz').oninput=labDraw;
+$('#mz').onclick=function(){mode='z';this.classList.add('on');$('#ms').classList.remove('on');labDraw()};
+$('#ms').onclick=function(){mode='s';this.classList.add('on');$('#mz').classList.remove('on');labDraw()};
+labDraw();
+/* BPT slider */
+var A=[260,30],B=[50,340],C=[470,340],U=60;
+function L(p,q){return Math.hypot(p[0]-q[0],p[1]-q[1])/U}
+function lerp(p,q,t){return [p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]}
+function bptDraw(){var t=+$('#bt').value,k=+$('#bk').value;$('#bto').textContent=t.toFixed(2);$('#bko').textContent=k.toFixed(2);
+ var t2=Math.max(.06,Math.min(.94,t+k)),D=lerp(A,B,t),E=lerp(A,C,t2);
+ var ad=L(A,D),db=L(D,B),ae=L(A,E),ec=L(E,C),r1=ad/db,r2=ae/ec,par=Math.abs(k)<0.005;
+ var s='<rect width="520" height="380" fill="#fffaf0"/>';
+ s+='<polygon points="'+[A,B,C].join(' ')+'" fill="#fff2e3" stroke="#1B1F4B" stroke-width="3"/>';
+ s+='<line x1="'+A[0]+'" y1="'+A[1]+'" x2="'+D[0]+'" y2="'+D[1]+'" stroke="#FF8A1F" stroke-width="7"/>';
+ s+='<line x1="'+A[0]+'" y1="'+A[1]+'" x2="'+E[0]+'" y2="'+E[1]+'" stroke="#FF8A1F" stroke-width="7"/>';
+ s+='<line x1="'+D[0]+'" y1="'+D[1]+'" x2="'+B[0]+'" y2="'+B[1]+'" stroke="#12B5A6" stroke-width="7"/>';
+ s+='<line x1="'+E[0]+'" y1="'+E[1]+'" x2="'+C[0]+'" y2="'+C[1]+'" stroke="#12B5A6" stroke-width="7"/>';
+ s+='<line x1="'+(D[0]-30)+'" y1="'+(D[1]-(E[1]-D[1])*30/(E[0]-D[0]))+'" x2="'+(E[0]+30)+'" y2="'+(E[1]+(E[1]-D[1])*30/(E[0]-D[0]))+'" stroke="'+(par?'#1B1F4B':'#F0507A')+'" stroke-width="4" stroke-dasharray="'+(par?'0':'10 6')+'"/>';
+ s+='<text x="'+A[0]+'" y="22" font-size="24" text-anchor="middle">A</text><text x="28" y="364" font-size="24">B</text><text x="476" y="364" font-size="24">C</text>';
+ s+='<text x="'+(D[0]-30)+'" y="'+(D[1]-6)+'" font-size="24">D</text><text x="'+(E[0]+12)+'" y="'+(E[1]-6)+'" font-size="24">E</text>';
+ s+='<text x="260" y="374" font-size="20" text-anchor="middle" fill="'+(par?'#18834a':'#c62828')+'">'+(par?'DE ∥ BC':'DE is tilted, not ∥ BC')+'</text>';
+ $('#bpt').innerHTML=s;
+ $('#m1').querySelector('b').textContent=r1.toFixed(2);$('#m2').querySelector('b').textContent=r2.toFixed(2);
+ var eq=Math.abs(r1-r2)<0.005;$('#m1').classList.toggle('eq',eq);$('#m2').classList.toggle('eq',eq);
+ var fb=$('#bptfb');fb.className='fb '+(eq?'ok':'bad');
+ fb.innerHTML=eq?'✓ Parallel blade: AD/DB = AE/EC. Move it anywhere, they stay equal.':'✗ Tilted blade: the ratios split apart. BPT needs DE ∥ BC.';
+ if(eq&&t>.7)NF.xp('bpt-low',2,'Ratios held');if(!eq)NF.xp('bpt-tilt',2,'Tilt tested');}
+$('#bt').oninput=bptDraw;$('#bk').oninput=bptDraw;bptDraw();
+/* Game 2: Parallel Patrol */
+var g2r=0,g2s=0,g2st=0,g2cur=null,g2tm=null,g2left=0,g2on=false;
+function g2new(){var a=rnd(2,6),b=rnd(2,7),m=[1,1.5,2,2.5][rnd(0,3)],par=Math.random()<.5,c=a*m,d=b*m;
+ if(!par){var tw=[0.5,1,-0.5,1.5][rnd(0,3)];d=d+tw;if(d<=0)d=b*m+1}return {a:a,b:b,c:c,d:d,par:Math.abs(a/b-c/d)<1e-9}}
+function g2draw(q){var A=[260,26],B=[60,280],C=[460,280],t=.45,t2=.45+(Math.random()-.5)*.08,D=lerp(A,B,t),E=lerp(A,C,t2);
+ var s='<rect width="520" height="300" fill="#f2fffc"/><polygon points="'+[A,B,C].join(' ')+'" fill="#fff" stroke="#1B1F4B" stroke-width="3"/>';
+ s+='<line x1="'+D[0]+'" y1="'+D[1]+'" x2="'+E[0]+'" y2="'+E[1]+'" stroke="#FF8A1F" stroke-width="5"/>';
+ s+='<text x="'+((A[0]+D[0])/2-70)+'" y="'+((A[1]+D[1])/2+6)+'" font-size="22" fill="#c9620b">AD = '+fx(q.a)+'</text>';
+ s+='<text x="'+((D[0]+B[0])/2-74)+'" y="'+((D[1]+B[1])/2+6)+'" font-size="22" fill="#0b7f74">DB = '+fx(q.b)+'</text>';
+ s+='<text x="'+((A[0]+E[0])/2+14)+'" y="'+((A[1]+E[1])/2+6)+'" font-size="22" fill="#c9620b">AE = '+fx(q.c)+'</text>';
+ s+='<text x="'+((E[0]+C[0])/2+12)+'" y="'+((E[1]+C[1])/2+6)+'" font-size="22" fill="#0b7f74">EC = '+fx(q.d)+'</text>';
+ s+='<text x="260" y="20" font-size="20" text-anchor="middle">A</text><text x="40" y="296" font-size="20">B</text><text x="466" y="296" font-size="20">C</text><text x="500" y="22" font-size="18" text-anchor="end" fill="#5c5f86">not to scale</text>';
+ $('#g2svg').innerHTML=s}
+function g2tick(){g2left-=100;$('#g2t').style.width=Math.max(0,g2left/9000*100)+'%';if(g2left<=0){g2ans(null)}else g2tm=setTimeout(g2tick,100)}
+function g2next(){if(g2r>=8){g2on=false;$('#g2fb').className='fb ok';$('#g2fb').innerHTML='🏁 Patrol over: '+g2s+' / 8'+(g2s>=7?' · Chief Inspector 🏅':'');$('#g2s').textContent='↺ Play again';NF.xp('g2',g2s,'Game 2 done');return}
+ g2cur=g2new();g2draw(g2cur);g2left=9000;clearTimeout(g2tm);g2tick()}
+function g2ans(a){if(!g2on||!g2cur)return;clearTimeout(g2tm);var q=g2cur,ok=(a===q.par);g2cur=null;g2r++;if(ok){g2s++;g2st++}else g2st=0;
+ var why='AD/DB = '+fx(q.a)+'/'+fx(q.b)+' = '+fx(q.a/q.b)+', AE/EC = '+fx(q.c)+'/'+fx(q.d)+' = '+fx(q.c/q.d)+(q.par?' → equal, so DE ∥ BC.':' → not equal, so not parallel.');
+ var fb=$('#g2fb');fb.className='fb '+(ok?'ok':'bad');fb.innerHTML=(a===null?'⏰ Time up. ':ok?'✓ ':'✗ ')+why;
+ $('#g2sc').textContent='Round '+g2r+' / 8 · Score '+g2s;$('#g2st').textContent='🔥 '+g2st;setTimeout(g2next,1600)}
+$('#g2y').onclick=function(){g2ans(true)};$('#g2n').onclick=function(){g2ans(false)};
+$('#g2s').onclick=function(){g2r=0;g2s=0;g2st=0;g2on=true;this.textContent='Playing…';$('#g2sc').textContent='Round 0 / 8 · Score 0';g2next()};
+g2draw({a:3,b:4,c:4.5,d:6});
+/* Quiz */
+NF.quiz($('#quiz'),[
+ ['Which pair is <b>always</b> similar?',['Two squares','Two rectangles','Two rhombuses','Two isosceles triangles'],0,'All angles 90° and all sides in one ratio.'],
+ ['Two similar figures with zoom factor 1 are…',['congruent','never congruent','always circles','not similar'],0,'Same shape and same size means congruent.'],
+ ['In △ABC, DE ∥ BC, AD = 3 cm, DB = 4 cm, AE = 4.5 cm. EC = ?',['6 cm','5 cm','3.4 cm','2.7 cm'],0,'3/4 = 4.5/EC, so EC = 6 cm.'],
+ ['A square and a rhombus have equal sides. They are similar…',['only if the rhombus has 90° angles','always','never','only if both sides are 1 cm'],0,'Ratios match, but angles must also match.'],
+ ['AD/DB = AE/EC in △ABC. Which result tells us DE ∥ BC?',['Converse of BPT','BPT','AA criterion','Pythagoras theorem'],0,'Same ratio ⇒ parallel is the converse.']
+]);
+})();
+</script>
+<script>window.NF_EXAM={"title": "Class 10 Maths · Ch 7 Triangles · Part 1", "quick": [["Which of these pairs of figures is always similar?", ["Two equilateral triangles", "Two right-angled triangles", "Two rectangles", "Two rhombuses"], 0, "Every equilateral triangle has all angles 60°, so the shape never changes.", "Board pattern"], ["In △PQR, ST ∥ QR with S on PQ and T on PR. If PS = 2 cm, SQ = 5 cm and PT = 3 cm, then TR is", ["7.5 cm", "6 cm", "3.3 cm", "10 cm"], 0, "By BPT, 2/5 = 3/TR, so TR = 7.5 cm.", "Board pattern"], ["In △ABC, DE ∥ BC and AD/DB = 2/3. Then AD/AB equals", ["2/5", "2/3", "3/5", "3/2"], 0, "AD is 2 parts and AB is 2 + 3 = 5 parts.", "Board pattern"], ["Two figures have equal corresponding angles but their sides are not in proportion. They are", ["not similar (polygons need both conditions)", "always similar", "congruent", "similar only if they are triangles with 4 sides"], 0, "For polygons in general both tests are needed; a square and a non-square rectangle show this.", "Board pattern"], ["Assertion (A): If DE ∥ BC in △ABC with AD = 4 cm, DB = 6 cm and AE = 6 cm, then EC = 9 cm.\nReason (R): A line parallel to one side of a triangle divides the other two sides in the same ratio.", ["Both A and R are true and R is the correct explanation of A.", "Both A and R are true but R is not the correct explanation of A.", "A is true but R is false.", "A is false but R is true."], 0, "4/6 = 6/EC gives EC = 9 cm, and that is exactly BPT.", "Board pattern"], ["Assertion (A): All squares are congruent.\nReason (R): All squares are similar.", ["Both A and R are true and R is the correct explanation of A.", "Both A and R are true but R is not the correct explanation of A.", "A is true but R is false.", "A is false but R is true."], 3, "Squares of different sides are similar but not congruent.", "Board pattern"]], "long": [{"m": 2, "q": "In △ABC, D and E are points on AB and AC such that DE ∥ BC. If AD = x + 1, DB = 3x − 1, AE = x + 3 and EC = 3x + 4, find x.", "src": "Board pattern", "pts": ["By BPT, AD/DB = AE/EC: (x + 1)/(3x − 1) = (x + 3)/(3x + 4)", "(x + 1)(3x + 4) = (x + 3)(3x − 1)", "3x² + 7x + 4 = 3x² + 8x − 3", "x = 7. Check: 8/20 = 10/25 = 2/5 ✓"], "tip": "Always check your x by putting it back: both ratios must be equal and all lengths positive."}, {"m": 2, "q": "In △PQR, L is on PQ and M is on PR. PL = 3 cm, LQ = 4.5 cm, PM = 4 cm and MR = 6 cm. Show that LM ∥ QR.", "src": "Board pattern", "pts": ["PL/LQ = 3/4.5 = 2/3", "PM/MR = 4/6 = 2/3", "PL/LQ = PM/MR", "Hence LM ∥ QR by the converse of BPT."]}, {"m": 3, "q": "Prove that if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.", "src": "Board pattern", "pts": ["Given: △ABC, DE ∥ BC, D on AB, E on AC. To prove: AD/DB = AE/EC", "Construction: join BE and CD; draw EN ⊥ AB and DM ⊥ AC", "ar(ADE)/ar(BDE) = (½·AD·EN)/(½·DB·EN) = AD/DB …(1)", "ar(ADE)/ar(DEC) = (½·AE·DM)/(½·EC·DM) = AE/EC …(2)", "ar(BDE) = ar(DEC): same base DE, between the same parallels DE and BC …(3)", "From (1), (2), (3): AD/DB = AE/EC. Hence proved."], "tip": "Draw a neat labelled figure first. Examiners give a mark for the figure."}, {"m": 3, "q": "In △ABC, DE ∥ BC with D on AB and E on AC. If AB = 12 cm, AD = 4.5 cm and AC = 8 cm, find AE and EC.", "src": "Board pattern", "pts": ["By BPT, AD/AB = AE/AC", "4.5/12 = AE/8", "AE = 8 × 4.5 / 12 = 3 cm", "EC = AC − AE = 8 − 3 = 5 cm"]}], "cases": [{"m": 4, "q": "A sticker shop cuts a triangular logo ABC with a straight blade DE parallel to the base BC, where D lies on AB and E lies on AC. The top piece ADE is used for small stickers. AD = 6 cm, DB = 9 cm and AE = 8 cm.", "src": "Case pattern", "ask": "(i) Name the theorem used to find EC. (1)  (ii) Find EC. (1)  (iii) Find AE : AC. (2)", "pts": ["(i) Basic Proportionality Theorem (Thales theorem)", "(ii) 6/9 = 8/EC ⇒ EC = 12 cm", "(iii) AC = 8 + 12 = 20 cm, so AE : AC = 8 : 20 = 2 : 5"]}]};</script>
+<script>function nfOrd(q){var n=q[1].length,a=[],h=0,t=String(q[0]);for(var k=0;k<n;k++)a.push(k);if(/Assertion/.test(t))return a;for(var j=0;j<t.length;j++)h=(h*31+t.charCodeAt(j))%9973;var r=(h>>3)%n;return a.slice(r).concat(a.slice(0,r));}
+/* Notesflix "Board practice" panel. Needs window.NF_EXAM = {title, pyq, write, quick:[[q,[opts],ansIndex,why,src]], long:[{m,q,src,pts:[],tip}], cases:[{m,q,src,ask,pts:[]}]} */
+(function(){
+var E=window.NF_EXAM; if(!E||document.getElementById('nfx-fab'))return;
+var KEY='nf.exam.'+location.pathname, S={}; try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function esc(t){return String(t).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+var css=document.createElement('style');css.textContent=
+'#nfx-fab{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:2147483000;border:0;border-radius:999px;padding:12px 16px;font:800 15px/1 system-ui,sans-serif;color:#1b1030;background:linear-gradient(135deg,#ffd23f,#ff9f1c);box-shadow:0 8px 24px #0005,0 0 0 3px #fff8;cursor:pointer;display:flex;gap:6px;align-items:center}'+
+'#nfx-fab b{background:#1b1030;color:#ffd23f;border-radius:999px;padding:3px 7px;font-size:12px}'+
+'#nfx{position:fixed;inset:0;z-index:2147483001;background:#140b2e;color:#fff;font:15px/1.5 system-ui,sans-serif;display:none;flex-direction:column}'+
+'#nfx.on{display:flex}#nfx *{box-sizing:border-box}'+
+'#nfx .hd{padding:14px 14px 10px;background:linear-gradient(120deg,#7b2ff7,#f107a3);display:flex;gap:10px;align-items:center}'+
+'#nfx .hd h2{margin:0;font-size:18px;flex:1;line-height:1.2}#nfx .hd small{display:block;font-weight:600;opacity:.9;font-size:12px}'+
+'#nfx .x{border:0;background:#fff3;color:#fff;border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer}'+
+'#nfx .tb{display:flex;gap:6px;padding:10px 12px;background:#1d1240;overflow-x:auto}'+
+'#nfx .tb button{flex:none;border:0;border-radius:999px;padding:10px 14px;font:800 14px system-ui;background:#2e2160;color:#fff;cursor:pointer}'+
+'#nfx .tb button.on{background:#ffd23f;color:#1b1030}'+
+'#nfx .bd{flex:1;overflow:auto;padding:12px 12px 90px;max-width:760px;width:100%;margin:0 auto}'+
+'#nfx .cd{background:#231650;border-radius:18px;padding:14px;margin:0 0 12px;border-left:6px solid var(--c,#4cc9f0)}'+
+'#nfx .ch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}#nfx .ch span{font:800 11px system-ui;padding:4px 8px;border-radius:999px;background:var(--c,#4cc9f0);color:#120a2a}#nfx .ch span.s{background:#ffffff22;color:#fff}'+
+'#nfx .q{font-weight:700;margin:0 0 10px}'+
+'#nfx .op{display:block;width:100%;text-align:left;border:2px solid #ffffff2a;background:#ffffff0d;color:#fff;border-radius:14px;padding:11px 12px;margin:6px 0;font:600 15px system-ui;cursor:pointer;min-height:44px}'+
+'#nfx .op.ok{border-color:#06d6a0;background:#06d6a033}#nfx .op.no{border-color:#ef476f;background:#ef476f33}'+
+'#nfx .why{margin-top:8px;padding:9px 11px;border-radius:12px;background:#ffffff12;font-size:14px}'+
+'#nfx .rv{border:0;border-radius:12px;padding:11px 14px;font:800 14px system-ui;background:#4cc9f0;color:#120a2a;cursor:pointer;min-height:44px}'+
+'#nfx ol{margin:10px 0 0;padding-left:22px}#nfx li{margin:5px 0}#nfx .tip{margin-top:8px;font-size:13px;color:#ffd23f}'+
+'#nfx .sf{display:flex;gap:6px;margin-top:10px}#nfx .sf button{flex:1;border:2px solid #ffffff33;background:none;color:#fff;border-radius:12px;padding:9px;font:700 13px system-ui;cursor:pointer;min-height:44px}#nfx .sf button.on{background:#06d6a0;color:#120a2a;border-color:#06d6a0}#nfx .sf button.on.r{background:#ffd23f;border-color:#ffd23f}'+
+'#nfx .ln{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}#nfx .ln a{flex:1 1 200px;text-align:center;text-decoration:none;border-radius:14px;padding:12px;font:800 14px system-ui;color:#120a2a;background:#06d6a0}#nfx .ln a.w{background:#ffd23f}'+
+'#nfx .sc{font:800 14px system-ui;color:#ffd23f;margin:0 0 10px}';
+document.head.appendChild(css);
+var cols=['#4cc9f0','#f72585','#06d6a0','#ffd23f','#b388ff','#ff9f1c'];
+var fab=document.createElement('button');fab.id='nfx-fab';fab.type='button';fab.innerHTML='📝 Board practice <b>'+((E.quick||[]).length+(E.long||[]).length+(E.cases||[]).length)+'</b>';
+var box=document.createElement('div');box.id='nfx';box.setAttribute('role','dialog');box.setAttribute('aria-label','Board practice');
+box.innerHTML='<div class="hd"><h2>📝 Board practice<small>'+esc(E.title||'')+'</small></h2><button class="x" type="button" aria-label="Close">✕</button></div><div class="tb"></div><div class="bd"></div>';
+document.body.appendChild(fab);document.body.appendChild(box);
+var tabs=[['quick','⚡ 1 mark'],['long','✍️ 3–6 marks'],['cases','🔍 Case based'],['more','➕ More']].filter(function(t){return t[0]==='more'||(E[t[0]]&&E[t[0]].length)});
+var cur=tabs[0][0],tb=box.querySelector('.tb'),bd=box.querySelector('.bd');
+function chips(m,src,c){return '<div class="ch" style="--c:'+c+'"><span>'+m+' mark'+(m>1?'s':'')+'</span>'+(src?'<span class="s">'+esc(src)+'</span>':'')+'</div>'}
+function selfRate(id){var v=S[id]||'';return '<div class="sf" data-id="'+id+'"><button type="button" class="'+(v==='g'?'on':'')+'" data-v="g">✅ I got it</button><button type="button" class="r'+(v==='r'?' on r':'')+'" data-v="r">🔁 Revise again</button></div>'}
+function draw(){
+ tb.innerHTML=tabs.map(function(t){return '<button type="button" data-t="'+t[0]+'" class="'+(t[0]===cur?'on':'')+'">'+t[1]+'</button>'}).join('');
+ var h='';
+ if(cur==='quick'){var done=E.quick.filter(function(q,i){return S['q'+i]!=null}).length,ok=E.quick.filter(function(q,i){return S['q'+i]===q[2]}).length;
+  h+='<p class="sc">Score: '+ok+' / '+E.quick.length+' · answered '+done+'</p>';
+  E.quick.forEach(function(q,i){var a=S['q'+i];h+='<div class="cd" style="--c:'+cols[i%6]+'">'+chips(1,q[4],cols[i%6])+'<p class="q">'+esc(q[0])+'</p>'+nfOrd(q).map(function(k,p){var o=q[1][k];var c=a==null?'':(k===q[2]?'ok':(k===a?'no':''));return '<button type="button" class="op '+c+'" data-q="'+i+'" data-k="'+k+'">'+String.fromCharCode(65+p)+'. '+esc(o)+'</button>'}).join('')+(a!=null?'<div class="why">'+(a===q[2]?'✅ ':'❌ ')+esc(q[3])+'</div>':'')+'</div>'});}
+ if(cur==='long'||cur==='cases'){E[cur].forEach(function(q,i){var id=cur[0]+i,c=cols[(i+2)%6],op=S['o'+id];
+  h+='<div class="cd" style="--c:'+c+'">'+chips(q.m,q.src,c)+'<p class="q">'+esc(q.q)+'</p>'+(q.ask?'<p class="q" style="color:#ffd23f">'+esc(q.ask)+'</p>':'')+
+  (op?'<ol>'+q.pts.map(function(p){return '<li>'+p+'</li>'}).join('')+'</ol>'+(q.tip?'<div class="tip">💡 '+q.tip+'</div>':'')+selfRate(id):'<button type="button" class="rv" data-o="'+id+'">✍️ Try it in your notebook, then tap to see the answer points</button>')+'</div>'});}
+ if(cur==='more'){h+='<div class="cd"><p class="q">Want more?</p><div class="ln">'+(E.pyq?'<a href="'+E.pyq+'">📚 All past board questions of this chapter</a>':'')+(E.write?'<a class="w" href="'+E.write+'">✍️ Practise writing full answers</a>':'')+'</div></div>';
+  var g=Object.keys(S).filter(function(k){return S[k]==='g'}).length,r=Object.keys(S).filter(function(k){return S[k]==='r'}).length;h+='<div class="cd"><p class="q">Your progress here</p>✅ Got it: <b>'+g+'</b> &nbsp; 🔁 To revise: <b>'+r+'</b></div>';}
+ bd.innerHTML=h;bd.scrollTop=0;}
+tb.onclick=function(e){var b=e.target.closest('[data-t]');if(b){cur=b.dataset.t;draw()}};
+bd.onclick=function(e){var b=e.target.closest('[data-q]');if(b){var i=+b.dataset.q;if(S['q'+i]==null){S['q'+i]=+b.dataset.k;save();var y=bd.scrollTop;draw();bd.scrollTop=y}return}
+ b=e.target.closest('[data-o]');if(b){S['o'+b.dataset.o]=1;save();var y2=bd.scrollTop;draw();bd.scrollTop=y2;return}
+ b=e.target.closest('.sf button');if(b){var id=b.parentNode.dataset.id;S[id]=b.dataset.v;save();var y3=bd.scrollTop;draw();bd.scrollTop=y3}};
+fab.onclick=function(){box.classList.add('on');draw();try{gtag('event','exam_practice_open',{page:location.pathname})}catch(e){}};
+box.querySelector('.x').onclick=function(){box.classList.remove('on')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')box.classList.remove('on')});
+})();
+</script>
+</body></html>

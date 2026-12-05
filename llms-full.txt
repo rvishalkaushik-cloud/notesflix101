@@ -461,6 +461,14 @@ Measure any distance on the grid with Pythagoras, and find the point that splits
 - The Distance Formula (free, Google sign-in): https://notesflix101.com/notes/m10-6-1.html — Quadrants and signs, a distance plotter that draws the run and the rise, and a three-point checker for collinear, right-angled and isosceles cases.
 - Section Formula and Midpoint (Pass) — Internal division in m : n, a ratio finder for a point or an axis, midpoint and trisection points, and parallelogram problems.
 
+### Triangles
+
+Chapter page: https://notesflix101.com/learn/x-maths/triangles.html
+Same shape, any size: the Basic Proportionality Theorem and the AA, SSS and SAS tests for similar triangles.
+
+- Similar Figures and the BPT (free): https://notesflix101.com/notes/m10-7-1.html — Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol.
+- Similar Triangles: AA, SSS, SAS (Pass) — Letter order in similar triangles, the AA, SSS and SAS criteria, shadow and lamp-post problems, and board proofs. Games: Seat Match, Criteria Detective and Shadow Shot.
+
 ## Class 10 Science
 
 Page: https://notesflix101.com/learn/x-science.html
