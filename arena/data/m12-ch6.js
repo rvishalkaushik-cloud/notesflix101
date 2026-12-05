@@ -4,6 +4,8 @@ NFArena.register({
   title: "Application of Derivatives",
   tagline: "Rate of change, increasing and decreasing functions, critical points, first and second derivative tests, absolute extrema and word problems on maxima and minima.",
   notesLink: "../#m12-ch6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Rate of change, increasing and decreasing intervals, maxima and minima tests, solved questions (incl. a 5-mark word problem), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch6-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: optimisation word problems, derivative tests, absolute extrema, related rates, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch6-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     rate: { n: "Rate of change", s: "rate" },
     marginal: { n: "Marginal cost and revenue", s: "rate" },

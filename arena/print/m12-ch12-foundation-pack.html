@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear Programming · Pass Pack (Must-Do Concepts + Solved Questions) · Class XII Mathematics | Notesflix 101</title>
+<meta name="description" content="Free printable CBSE Class XII Maths Chapter 12 Linear Programming pack for weak students: objective function, constraints, feasible region, corner point method, bounded and unbounded regions, word problems, with solved and practice questions.">
+<link rel="icon" href="../../img/icon-192.png">
+<style>
+:root{--ink:#14112a;--muted:#55526a;--line:#cfcbe0;--soft:#f4f2fb;--acc:#5b3fd6;--bg:#efecf8;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:#0c0720;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar .logo{color:#fff;text-decoration:none;font-weight:800;letter-spacing:1px;margin-right:auto}
+.bar .logo b{color:#e50914}
+.btn{display:inline-block;border:0;border-radius:99px;padding:9px 16px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;text-decoration:none;background:#ffd84d;color:#14112a}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.kb{background:#3ddc84}
+.hint{max-width:820px;margin:14px auto 0;padding:0 16px;font-size:14px;color:var(--muted)}
+.paper{max-width:820px;margin:18px auto 40px;background:var(--paper);padding:30px 38px;border-radius:6px;box-shadow:0 6px 24px rgba(20,17,42,.12)}
+.brand{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:8px;margin-bottom:12px;font-size:13px;color:var(--muted)}
+.brand strong{font-size:18px;color:var(--ink);letter-spacing:1px}.brand strong b{color:#e50914}
+h1{font-size:21px;text-align:center;margin:4px 0 2px;letter-spacing:.3px}
+.sub{text-align:center;font-style:italic;font-weight:600;margin:0 0 12px}
+h2{font-size:17px;margin:22px 0 8px;padding:5px 10px;border:2px solid var(--ink);border-radius:4px;background:var(--soft)}
+h3{font-size:15.5px;margin:14px 0 6px}
+p{margin:5px 0}
+.box{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:10px 0}
+.box.dash{border-style:dashed}
+.box.grey{background:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--ink);border-radius:99px;padding:1px 8px;margin-right:4px;white-space:nowrap}
+.stars{letter-spacing:1px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+tr,.two,.map,.vs{break-inside:avoid;page-break-inside:avoid}
+th,td{border:1px solid var(--ink);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+ul,ol{margin:4px 0;padding-left:22px}
+li{margin:2px 0}
+.code{font-weight:800;letter-spacing:1px;border:2px dashed var(--ink);padding:2px 8px;border-radius:4px;display:inline-block}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0;text-align:center;font-size:14px}
+.map div{border:2px solid var(--ink);border-radius:8px;padding:8px}
+.map b{display:block;font-size:15px}
+.case{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:12px 0;break-inside:avoid;page-break-inside:avoid}
+.case .qh{display:flex;justify-content:space-between;font-weight:700;margin-bottom:4px}
+.ans{border-left:4px solid var(--ink);background:var(--soft);padding:6px 12px;margin-top:8px}
+.ans p{margin:4px 0}
+.mk{font-weight:700;white-space:nowrap}
+.lines{margin-top:6px}
+.lines span{display:block;border-bottom:1px solid #888;height:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.key{display:none;border-top:3px double var(--ink);margin-top:26px;padding-top:12px}
+body.showkey .key{display:block}
+.key h2{text-align:center}
+.foot{margin-top:22px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+.pb{break-before:page;page-break-before:always}
+@media (max-width:640px){.paper{padding:18px 14px;margin:10px 8px 30px}.map,.two{grid-template-columns:1fr}table{font-size:13px}}
+@page{size:A4;margin:13mm 13mm 15mm}
+@media print{
+  body{background:#fff;font-size:10.5pt}
+  .bar,.hint,.noprint,.foot{display:none!important}
+  .paper{box-shadow:none;margin:0;max-width:none;padding:0;border-radius:0}
+  .key{break-before:page;page-break-before:always}
+  h2,h3{break-after:avoid;page-break-after:avoid}
+}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs>div{border:1.5px solid var(--ink);border-radius:6px;padding:8px 12px;font-size:14px}
+.vs .bad{border-style:dashed}
+.tf td:first-child{width:46%}
+@media (max-width:640px){.vs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="bar noprint">
+  <a class="logo" href="../?ch=m12-ch12">NOTES<b>FLIX</b> 101</a>
+  <a class="btn ghost" href="../?ch=m12-ch12">← Revision Arena</a>
+  <a class="btn" href="m12-ch12-foundation-pack.pdf" download>⬇ Download PDF</a>
+  <button class="btn ghost" id="printBtn" type="button">🖨 Print</button>
+  <button class="btn kb" id="keyBtn" type="button" aria-pressed="false">Show teacher's key</button>
+</div>
+<p class="hint noprint">Free to view, print and download. Prints cleanly in black and white on A4. The practice questions have no answers on purpose; a short teacher's key prints on a separate page only when you press "Show teacher's key". <a href="m12-ch12-foundation-pack-with-key.pdf" download>Download with teacher's key (PDF)</a>.</p>
+
+<main class="paper">
+  <div class="brand"><strong>NOTES<b>FLIX</b> 101</strong><span>notesflix101.com · Revision Arena</span></div>
+  <h1>LINEAR PROGRAMMING · PASS PACK</h1>
+  <p class="sub">Class XII Mathematics · Chapter 12 · 4 pages · only what the board keeps asking</p>
+
+  <div class="box grey">
+    <b>Read this first.</b> One <b>5-mark graph question</b> almost every year. Learn the <b>corner point method</b> and draw a neat graph with every line labelled.
+  </div>
+
+  <h2>Topic 1 · Terms <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Term</th><th>Meaning</th></tr>
+      <tr><td>Decision variables</td><td>x, y: quantities to decide</td></tr>
+      <tr><td>Objective function</td><td>Z = ax + by, to maximise or minimise</td></tr>
+      <tr><td>Constraints</td><td>Linear inequalities the variables must satisfy</td></tr>
+      <tr><td>Non-negativity</td><td>x ≥ 0, y ≥ 0</td></tr>
+      <tr><td>Feasible region</td><td>Common region satisfying all constraints</td></tr>
+      <tr><td>Optimal solution</td><td>Feasible point giving the best Z</td></tr>
+    </table>
+
+  <h2>Topic 2 · Corner point method <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Step</th><th>Do</th></tr>
+      <tr><td>1</td><td>Draw each constraint line; shade the correct side (test (0, 0))</td></tr>
+      <tr><td>2</td><td>Find the feasible region and all its corner points</td></tr>
+      <tr><td>3</td><td>Find intersections by solving the equations together</td></tr>
+      <tr><td>4</td><td>Evaluate Z at every corner point (make a table)</td></tr>
+      <tr><td>5</td><td>Bounded: largest/smallest Z is the answer</td></tr>
+      <tr><td>6</td><td>Unbounded: check the open half-plane (see below)</td></tr>
+    </table>
+
+  <h2>Topic 3 · Unbounded feasible region <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Finding</th><th>Check</th></tr>
+      <tr><td>Max candidate M</td><td>Does ax + by > M meet the feasible region? If no, M is the max</td></tr>
+      <tr><td>Min candidate m</td><td>Does ax + by < m meet the feasible region? If no, m is the min</td></tr>
+    </table>
+
+  <h2>Topic 4 · Special cases <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Case</th><th>Meaning</th></tr>
+      <tr><td>Two corners give the same best Z</td><td>Every point on the segment joining them is optimal</td></tr>
+      <tr><td>No feasible region</td><td>No solution (infeasible)</td></tr>
+      <tr><td>Unbounded with no max</td><td>Z can increase without limit</td></tr>
+    </table>
+
+  <div class="box grey">
+    <b>5 one-mark facts</b> (these come as MCQs):
+    <ol>
+      <li><b>Corner point theorem:</b> if the feasible region is bounded, Z has both a max and a min, and each occurs at a corner point.</li>
+      <li>The feasible region is always <b>convex</b>.</li>
+      <li>Test the side of a line with the origin unless the line passes through it.</li>
+      <li>Write a table: corner point | value of Z.</li>
+      <li>In word problems, define x and y clearly in words first.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <b>How to attempt any Maths question (3 steps):</b> ① Write the <b>formula or result</b> you are using. ② Show <b>every step</b>; marks are given step by step. ③ <b>Box the final answer</b> and check it (substitute back, check the sign or the domain).
+  </div>
+
+  <h2>Solved questions</h2>
+
+  <div class="case"><div class="qh"><span>Solved 1 · Bounded</span><span>[3 Marks]</span></div>
+    <p>Maximise Z = 3x + 4y subject to x + y ≤ 4, x, y ≥ 0.</p>
+    <div class="ans">
+      <p>Corners: (0, 0), (4, 0), (0, 4). <span class="mk">(1)</span></p>
+      <p>Z = 0, 12, 16 ⇒ <b>max Z = 16 at (0, 4)</b>. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 2 · Minimise</span><span>[3 Marks]</span></div>
+    <p>Minimise Z = 200x + 500y subject to x + 2y ≥ 10, 3x + 4y ≤ 24, x, y ≥ 0.</p>
+    <div class="ans">
+      <p>x + 2y = 10 and 3x + 4y = 24 meet at (4, 3). Corners: (0, 5), (4, 3), (0, 6). <span class="mk">(1½)</span></p>
+      <p>Z = 2500, 2300, 3000 ⇒ <b>min Z = 2300 at (4, 3)</b>. <span class="mk">(1½)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 3 · Negative coefficient</span><span>[3 Marks]</span></div>
+    <p>Minimise Z = −3x + 4y subject to x + 2y ≤ 8, 3x + 2y ≤ 12, x, y ≥ 0.</p>
+    <div class="ans">
+      <p>Corners: (0, 0), (4, 0), (2, 3), (0, 4). <span class="mk">(1)</span></p>
+      <p>Z = 0, −12, 6, 16 ⇒ <b>min Z = −12 at (4, 0)</b>. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 4 · Word problem (5 marks)</span><span>[5 Marks]</span></div>
+    <p>A firm makes x units of A and y units of B. Each A needs 2 machine-hours and 1 labour-hour; each B needs 1 machine-hour and 2 labour-hours. 50 machine-hours and 40 labour-hours are available. Profit: ₹50 per A, ₹40 per B.</p>
+    <p>Find the production for maximum profit.</p>
+    <div class="ans">
+      <p>Maximise Z = 50x + 40y subject to 2x + y ≤ 50, x + 2y ≤ 40, x, y ≥ 0. <span class="mk">(1½)</span></p>
+      <p>Lines meet where 2x + y = 50, x + 2y = 40 ⇒ (20, 10). Corners: (0, 0), (25, 0), (20, 10), (0, 20). <span class="mk">(1½)</span></p>
+      <p>Z = 0, 1250, 1400, 800. <span class="mk">(1)</span></p>
+      <p><b>Make 20 of A and 10 of B; max profit ₹1,400</b>. <span class="mk">(1)</span></p>
+    </div>
+  </div>
+
+  <h3>Quick MCQs (1 mark each, circle the answer)</h3>
+  <ol style="font-size:14.5px">
+    <li>In an LPP, the optimal value on a bounded region occurs at: (a) the origin (b) a corner point (c) the centre (d) anywhere</li>
+    <li>x ≥ 0, y ≥ 0 restricts the region to the: (a) 1st quadrant (b) 2nd (c) 3rd (d) 4th</li>
+    <li>The objective function is: (a) quadratic (b) linear (c) exponential (d) constant</li>
+    <li>If the feasible region is unbounded, the maximum: (a) always exists (b) may not exist (c) is 0 (d) is at the origin</li>
+  </ol>
+
+  <h2>Practice (try yourself, no answers given)</h2>
+
+  <div class="case"><div class="qh"><span>P1 · Maximise</span><span>[3 Marks]</span></div>
+    <p>Maximise Z = 5x + 3y subject to 3x + 5y ≤ 15, 5x + 2y ≤ 10, x, y ≥ 0.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P2 · Unbounded</span><span>[3 Marks]</span></div>
+    <p>Minimise Z = 3x + 5y subject to x + 3y ≥ 3, x + y ≥ 2, x, y ≥ 0.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P3 · Terms</span><span>[2 Marks]</span></div>
+    <p>Define feasible region and optimal solution.</p>
+    <div class="lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P4 · Infeasible</span><span>[2 Marks]</span></div>
+    <p>Maximise Z = x + y subject to x − y ≤ −1, −x + y ≤ 0, x, y ≥ 0.</p>
+    <div class="lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P5 · Long answer (5 marks)</span><span>[5 Marks]</span></div>
+    <p>A diet needs at least 5 units of vitamin and 9 units of mineral. Food X (₹4/kg) gives 1 unit vitamin and 1 unit mineral per kg; food Y (₹6/kg) gives 1 unit vitamin and 3 units mineral per kg. Find the least cost.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <section class="key" aria-label="Teacher's key">
+    <h2>Teacher's key (short)</h2>
+    <p><b>P1</b> Corners (0, 0), (2, 0), (20/19, 45/19), (0, 3); <b>max Z = 235/19</b> at (20/19, 45/19).</p>
+    <p><b>P2</b> Corners (3, 0), (3/2, 1/2), (0, 2): Z = 9, 7, 10; 3x + 5y < 7 has no feasible point ⇒ <b>min Z = 7</b> at (3/2, 1/2).</p>
+    <p><b>P3</b> Common region of all constraints; the feasible point giving the optimal value of Z.</p>
+    <p><b>P4</b> y ≥ x + 1 and y ≤ x cannot both hold ⇒ <b>no feasible region</b>, no maximum.</p>
+    <p><b>P5</b> Minimise Z = 4x + 6y; x + y ≥ 5, x + 3y ≥ 9. Corners (9, 0), (3, 2), (0, 5): Z = 36, 24, 30. 4x + 6y < 24 has no feasible point ⇒ <b>least cost ₹24</b> (3 kg X, 2 kg Y).</p>
+    <p><b>MCQs</b> 1 (b) · 2 (a) · 3 (b) · 4 (b)</p>
+  </section>
+
+  <div class="foot">Notesflix 101 · Revision Arena printable · Original questions modelled on CBSE board and sample paper patterns (2015–2026). Free to print for students.</div>
+</main>
+<script>
+document.getElementById("printBtn").addEventListener("click", function(){ window.print(); });
+document.getElementById("keyBtn").addEventListener("click", function(){
+  var on = document.body.classList.toggle("showkey");
+  this.setAttribute("aria-pressed", on); this.textContent = on ? "Hide teacher's key" : "Show teacher's key";
+});
+</script>
+</body>
+</html>

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Differential Equations",
   tagline: "Order and degree, general and particular solutions, variables separable, homogeneous and linear first-order equations.",
   notesLink: "../#m12-ch9",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Order and degree, and the three solving methods as clue tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch9-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: choosing the method, integrating factor, y = vx, particular solutions, growth problems, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch9-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     order: { n: "Order and degree", s: "basics" },
     soln: { n: "General and particular solutions", s: "basics" },

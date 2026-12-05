@@ -4,6 +4,8 @@ NFArena.register({
   title: "Vector Algebra",
   tagline: "Vectors and their types, components, addition, section formula, scalar (dot) product, projection and vector (cross) product.",
   notesLink: "../#m12-ch10",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Dot and cross product rules, angle, projection and area formulas, solved questions, MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch10-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: projections, perpendicular unit vectors, areas, collinearity and |a ± b| results, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch10-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     types: { n: "Types of vectors", s: "basics" },
     comp: { n: "Components, magnitude and direction cosines", s: "basics" },

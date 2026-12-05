@@ -4,6 +4,8 @@ NFArena.register({
   title: "Linear Programming",
   tagline: "Objective function, constraints, feasible region, corner point method, bounded and unbounded regions.",
   notesLink: "../#m12-ch12",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. LPP terms, the corner point method step by step, solved questions (incl. a 5-mark word problem), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch12-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: formulating word problems, unbounded regions, multiple optima, infeasible problems, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch12-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     terms: { n: "LPP terms", s: "terms" },
     formulate: { n: "Formulating an LPP", s: "terms" },
