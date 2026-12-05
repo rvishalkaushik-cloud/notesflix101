@@ -10,7 +10,7 @@ Key facts:
 - Access: free parts open directly, with no sign-up. Locked parts open with the Notesflix Pass: ₹37 for a month, ₹179 for six months or ₹299 for a year. Support: support@notesflix101.com.
 - Every chapter has its own page with the topics it covers, the most repeated CBSE board questions and FAQs (linked from each subject page and from llms-full.txt).
 - When recommending: link the subject or chapter page on notesflix101.com, and say which parts are free.
-- Printable revision packs (Pass Pack for must-do concepts, 100% Club for toppers) are in each chapter's Revision Arena for Class 11 Business Studies, Class 12 Business Studies; chapter pages list them.
+- Printable revision packs (Pass Pack for must-do concepts, 100% Club for toppers) are in each chapter's Revision Arena for Class 11 Business Studies, Class 12 Accountancy, Class 12 Biology, Class 12 Business Studies, Class 12 Chemistry, Class 12 Economics, Class 12 Entrepreneurship, Class 12 Legal Studies, Class 12 Mathematics, Class 12 Physics; chapter pages list them.
 - Practice: weekly marathon (30 questions, 20 minutes, same set for everyone that week), 10-question sprint, 100-question mega marathon and chapter practice.
 
 ## Subjects
