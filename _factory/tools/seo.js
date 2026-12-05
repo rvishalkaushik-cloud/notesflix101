@@ -31,7 +31,7 @@ const slugOf = (cls, sub) => cls.toLowerCase() + '-' + (SHORT[sub] || sub.toLowe
 const BOOK = { 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
   'IX|English (Kaveri)': 'the new NCERT English textbook Kaveri (2026-27)', 'IX|Hindi (Ganga)': 'the new NCERT Hindi textbook Ganga (2026-27)',
   'XI|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 11, with current Indian law', 'XII|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 12, with current Indian law' };
-const isLocked = f => /const P=\{"s":/.test(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+const isLocked = f => /\b(?:const|var|let) P=\{"s":/.test(fs.readFileSync(path.join(ROOT, f), 'utf8'));
 const numKey = c => [(c.unit || '').includes('Part 2') ? 1 : 0, parseFloat(c.num) || 999];
 
 // ---------- group chapters by class + subject ----------
@@ -39,7 +39,7 @@ const groups = new Map();
 for (const c of CH) {
   const key = c.cls + '|' + c.subject;
   if (!groups.has(key)) groups.set(key, { cls: c.cls, subject: c.subject, slug: slugOf(c.cls, c.subject), chapters: [] });
-  const eps = (c.episodes || []).filter(e => e.url && fs.existsSync(path.join(ROOT, e.url))).map(e => ({ ...e, open: !isLocked(e.url) }));
+  const eps = (c.episodes || []).filter(e => e.url && fs.existsSync(path.join(ROOT, e.url))).map(e => { const open = !isLocked(e.url); return { ...e, open, free: open || e.tier === 'free' }; });
   if (eps.length) groups.get(key).chapters.push({ ...c, episodes: eps });
 }
 const ORDER = ['IX', 'X', 'XI', 'XII'];
@@ -48,7 +48,8 @@ const subjects = [...groups.values()].filter(g => g.chapters.length)
 subjects.forEach(g => {
   g.chapters.sort((a, b) => { const x = numKey(a), y = numKey(b); return x[0] - y[0] || x[1] - y[1]; });
   g.parts = g.chapters.reduce((n, c) => n + c.episodes.length, 0);
-  g.free = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.open).length, 0);
+  g.free = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.free).length, 0);
+  g.signin = g.chapters.reduce((n, c) => n + c.episodes.filter(e => e.free && !e.open).length, 0);
   g.name = CLASSNAME[g.cls] + ' ' + g.subject;
   g.mar = MAR.find(m => m.slug === g.slug) || null;
   g.book = BOOK[g.cls + '|' + g.subject] || ('the CBSE syllabus and NCERT textbook for ' + CLASSNAME[g.cls]);
@@ -124,7 +125,7 @@ fs.mkdirSync(path.join(ROOT, 'learn'), { recursive: true });
 for (const g of subjects) {
   const canon = SITE + 'learn/' + g.slug + '.html';
   const img = abs(g.chapters.find(c => c.thumb)?.thumb || 'img/subj-bst.jpg');
-  const freeLine = g.free ? `${g.free} of ${g.parts} parts are free to read, no sign-up needed${g.cls === 'IX' ? ' (Part 1 of every chapter)' : ''}. The other parts open with ${PASS_LINE}.` :
+  const freeLine = g.free ? `${g.free} of ${g.parts} parts are free${g.cls === 'IX' ? ' (Part 1 of every chapter)' : ''}${g.signin ? (g.signin === g.free ? ' after a quick Google sign-in' : `; ${g.signin} of them need a quick Google sign-in`) : ', no sign-up needed'}. The other parts open with ${PASS_LINE}.` :
     `All ${g.parts} parts open with ${PASS_LINE}.`;
   const desc = `${g.name} notes for CBSE, following ${g.book.replace(/^the /, '')}: ${g.chapters.length} chapters in ${g.parts} interactive parts with quizzes, exam questions and a practice marathon.`.slice(0, 300);
   const faqs = [
@@ -157,7 +158,7 @@ for (const g of subjects) {
     const label = c.label;
     body += `<section class="ch" id="${esc(c.id)}">${c.thumb ? `<img src="../${esc(c.thumb)}" alt="${esc(g.name + ': ' + c.title)}" loading="lazy" width="900" height="330">` : '<div></div>'}<div>
 <h3><a href="${g.slug}/${c.page}">${esc(label.trim())}: ${esc(c.title)}</a></h3><p>${esc(c.tagline || '')}</p><ul>
-${c.episodes.map((e, i) => `<li>${e.open ? `<a href="../${esc(e.url)}">${esc(e.title)}</a><span class="tag free">FREE</span>` : `${esc(e.title)}<span class="tag lock">WITH PASS</span>`} ${e.desc ? '— ' + esc(e.desc) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
+${c.episodes.map((e, i) => `<li>${e.free ? `<a href="../${esc(e.url)}">${esc(e.title)}</a><span class="tag free">${e.open ? 'FREE' : 'FREE · SIGN IN'}</span>` : `${esc(e.title)}<span class="tag lock">WITH PASS</span>`} ${e.desc ? '— ' + esc(e.desc) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
 </ul></div></section>\n`;
   }
   body += `<h2>Frequently asked questions</h2>\n` + faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
@@ -187,7 +188,7 @@ for (const g of subjects) {
   for (const f of fs.readdirSync(path.join(ROOT, 'learn', g.slug))) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(ROOT, 'learn', g.slug, f));
   g.chapters.forEach((c, ci) => {
     const canon = SITE + 'learn/' + g.slug + '/' + c.page;
-    const free = c.episodes.filter(e => e.open), topics = c.episodes.map(e => md(e.title).replace(/\s*\(Part \d+\)\s*$/, ''));
+    const free = c.episodes.filter(e => e.free), topics = c.episodes.map(e => md(e.title).replace(/\s*\(Part \d+\)\s*$/, ''));
     const qs = pyq ? pyq.qs.filter(q => q.ch === c.id) : [];
     const yrs = [...new Set(qs.flatMap(q => yearsOf(q.seen)))].sort((a, b) => a - b);
     const byMarks = {}; qs.forEach(q => { if (q.marks) byMarks[q.marks] = (byMarks[q.marks] || 0) + 1; });
@@ -198,7 +199,7 @@ for (const g of subjects) {
     const short = `${c.title} ${g.name}`;
     const title = `${c.title} ${g.name} Notes${qs.length ? ' & PYQs' : ''} | Notesflix 101`;
     const desc = md(`${g.name} ${c.label}: ${c.title} notes for CBSE. ${c.tagline || ''} ${c.episodes.length} short interactive parts${qs.length ? `, ${qs.length} real CBSE board questions (${yrs[0]}-${yrs[yrs.length - 1]})` : ''}${mcq.length ? ', practice MCQs' : ''} and FAQs.`).slice(0, 300);
-    const accessTxt = free.length ? `${free.length} of ${c.episodes.length} parts ${free.length === 1 ? 'is' : 'are'} free to read: ${free.map(e => md(e.title)).join(', ')}. The rest open with ${PASS_LINE}.` : `All ${c.episodes.length} parts open with ${PASS_LINE}. Free parts of other chapters are listed on the ${g.name} page.`;
+    const accessTxt = free.length ? `${free.length} of ${c.episodes.length} parts ${free.length === 1 ? 'is' : 'are'} free to read: ${free.map(e => md(e.title) + (e.open ? '' : ' (free Google sign-in)')).join(', ')}. The rest open with ${PASS_LINE}.` : `All ${c.episodes.length} parts open with ${PASS_LINE}. Free parts of other chapters are listed on the ${g.name} page.`;
     const summary = `${c.title} (${c.label}) is a chapter of CBSE ${g.name}. ${md(c.tagline || '')} It covers ${topics.join('; ')}.`;
     const faqs = [
       [`What are the important topics in ${c.title} (${g.name})?`, md(c.episodes.map(e => md(e.title).replace(/\s*\(Part \d+\)\s*$/, '') + (topicOf(e) ? ': ' + topicOf(e).replace(/\.$/, '') : '')).join('. ') + '.').slice(0, 900)],
@@ -212,7 +213,7 @@ for (const g of subjects) {
 <div class="answer"><b>In short:</b> ${esc(summary)}</div>
 <div class="cta">${free.length ? `<a class="btn" href="../../${esc(free[0].url)}">Read ${esc(free[0].title)} free</a>` : `<a class="btn" href="../../index.html#${esc(c.id)}">Open the chapter</a>`}${g.mar ? `<a class="btn g" href="../../marathon.html?s=${g.slug}">Practice MCQs</a>` : ''}${qs.length ? `<a class="btn g" href="../../pyq.html?s=${esc(pyq.slug)}">Board questions</a>` : ''}<a class="btn g" href="../${PASSURL}">Get the Pass${PLANS[0] ? ' · from ₹' + PLANS[0].rupees : ''}</a></div>
 <h2>What this chapter covers</h2><ul>
-${c.episodes.map(e => `<li>${e.open ? `<a href="../../${esc(e.url)}"><b>${esc(e.title)}</b></a> <span class="tag free">FREE</span>` : `<b>${esc(e.title)}</b> <span class="tag lock">WITH PASS</span>`}${topicOf(e) ? ' — ' + esc(topicOf(e)) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
+${c.episodes.map(e => `<li>${e.free ? `<a href="../../${esc(e.url)}"><b>${esc(e.title)}</b></a> <span class="tag free">${e.open ? 'FREE' : 'FREE · SIGN IN'}</span>` : `<b>${esc(e.title)}</b> <span class="tag lock">WITH PASS</span>`}${topicOf(e) ? ' — ' + esc(topicOf(e)) : ''}${e.mins ? ` <small>(${e.mins} min)</small>` : ''}</li>`).join('\n')}
 </ul>\n`;
     if (topQs.length) body += `<h2>Real CBSE board questions from ${esc(c.title)}</h2>
 <p>${qs.length} questions from this chapter appeared in CBSE ${esc(g.name)} board papers between ${yrs[0]} and ${yrs[yrs.length - 1]} (${esc(marksTxt)}). The ones that came up most:</p>
@@ -229,7 +230,7 @@ ${g.mar ? `<p><a href="../../marathon.html?s=${g.slug}">Practise ${g.mar.total} 
         educationalLevel: CLASSNAME[g.cls] + ' (CBSE)', learningResourceType: 'Interactive notes', teaches: topics, timeRequired: 'PT' + c.mins + 'M', isAccessibleForFree: free.length > 0,
         about: { '@type': 'Thing', name: md(c.title) }, isPartOf: { '@id': SITE + 'learn/' + g.slug + '.html#course' }, provider: { '@id': SITE + '#org' },
         educationalAlignment: { '@type': 'AlignmentObject', alignmentType: 'educationalSubject', educationalFramework: 'CBSE', targetName: g.name },
-        hasPart: c.episodes.map(e => ({ '@type': 'LearningResource', name: md(e.title), isAccessibleForFree: e.open, ...(e.open ? { url: SITE + e.url } : {}) })) },
+        hasPart: c.episodes.map(e => ({ '@type': 'LearningResource', name: md(e.title), isAccessibleForFree: e.free, ...(e.free ? { url: SITE + e.url } : {}) })) },
       { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Notesflix 101', item: SITE }, { '@type': 'ListItem', position: 2, name: 'All subjects', item: SITE + 'learn/' },
         { '@type': 'ListItem', position: 3, name: g.name, item: SITE + 'learn/' + g.slug + '.html' }, { '@type': 'ListItem', position: 4, name: md(c.title), item: canon }] }] };
@@ -266,7 +267,7 @@ console.log('chapter pages', chapterPages.length);
   for (const g of subjects) {
     f += `## ${g.name}\n\nPage: ${SITE}learn/${g.slug}.html\nSyllabus: ${g.book}\n${g.mar ? `Practice marathon: ${SITE}marathon.html?s=${g.slug} (${g.mar.total} questions)\n` : ''}\n`;
     for (const c of g.chapters) {
-      f += `### ${md(c.title)}\n\nChapter page: ${SITE}learn/${g.slug}/${c.page}\n${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.open ? ` (free): ${SITE}${e.url}` : ' (Pass)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
+      f += `### ${md(c.title)}\n\nChapter page: ${SITE}learn/${g.slug}/${c.page}\n${md(c.tagline || '')}\n\n` + c.episodes.map(e => `- ${md(e.title)}${e.free ? ` (free${e.open ? '' : ', Google sign-in'}): ${SITE}${e.url}` : ' (Pass)'}${e.desc ? ' — ' + md(e.desc) : ''}`).join('\n') + '\n\n';
     }
   }
   fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), f);
