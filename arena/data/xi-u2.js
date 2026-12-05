@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u2", cls:"XI", subject:"Business Studies", unit:"Unit", num:"2", title:"Forms of Business Organisation",
 tagline:"Sole trader, family business, partners, cooperative or company: spot the form, its features and the right choice.",
 notesLink:"../#xi-u2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. Sole proprietorship, partnership, JHF business, cooperatives and companies as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u2-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: comparison tables, types of partners and companies, choosing a form, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u2-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   sole:{n:"Sole proprietorship: features", s:"sole"}, solem:{n:"Sole proprietorship: merits and limitations", s:"sole"},
   huf:{n:"Joint Hindu Family business", s:"huf"}, karta:{n:"Karta and coparceners", s:"huf"},

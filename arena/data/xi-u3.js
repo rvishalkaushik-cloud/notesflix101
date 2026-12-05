@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u3", cls:"XI", subject:"Business Studies", unit:"Unit", num:"3", title:"Public, Private and Global Enterprises",
 tagline:"Departmental undertaking, statutory corporation or government company? Plus MNCs, joint ventures and PPP.",
 notesLink:"../#xi-u3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. The three forms of public enterprise, global enterprises, joint ventures and PPP as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u3-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: comparison of PSU forms, changing role of the public sector, MNC features, joint ventures and PPP, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u3-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   sector:{n:"Private and public sector", s:"sector"},
   dept:{n:"Departmental undertaking", s:"dept"}, statc:{n:"Statutory corporation", s:"statc"}, govco:{n:"Government company", s:"govco"},

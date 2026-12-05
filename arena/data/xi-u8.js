@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u8", cls:"XI", subject:"Business Studies", unit:"Unit", num:"8", title:"Small Business and Enterprises",
 tagline:"Entrepreneurship, Startup India, funding a startup, IPR, MSMEs, and help from NSIC and DIC.",
 notesLink:"../#xi-u8",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. MSME classification, role and problems of small business, government support and entrepreneurship as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u8-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: MSME classification, problems of small business, NSIC, DIC and other support, entrepreneurship and startups, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u8-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   edmean:{n:"Entrepreneurship: concept and characteristics", s:"ed"}, edneed:{n:"Need for entrepreneurship", s:"ed"},
   startup:{n:"Startup India scheme", s:"startup"}, funding:{n:"Ways to fund a startup", s:"startup"},

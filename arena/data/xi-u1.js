@@ -8,6 +8,8 @@ NFArena.register({
 id:"xi-u1", cls:"XI", subject:"Business Studies", unit:"Unit", num:"1", title:"Business, Trade and Commerce",
 tagline:"What business is, how India traded through history, industry vs commerce, and why risk comes with profit.",
 notesLink:"../#xi-u1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. Business vs profession vs employment, types of industry, auxiliaries to trade and business risks as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u1-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: types of industry, objectives of business, causes of business risk, starting a business, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u1-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   hist:{n:"History of trade and commerce in India", s:"history"}, bank:{n:"Indigenous banking", s:"history"}, comm:{n:"Trading communities and centres", s:"history"},
   biz:{n:"Business: meaning and characteristics", s:"business"}, bpe:{n:"Business, profession and employment", s:"business"},

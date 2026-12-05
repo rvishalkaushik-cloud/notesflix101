@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u9", cls:"XI", subject:"Business Studies", unit:"Unit", num:"9", title:"Internal Trade",
 tagline:"Wholesale and retail, who serves whom, itinerant to departmental stores, and how GST works.",
 notesLink:"../#xi-u9",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. Wholesalers' and retailers' services, types of retail trade and GST as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u9-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: services to producers and consumers, itinerant and fixed-shop retailers, departmental stores vs chain stores, mail order, GST, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u9-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Meaning and types of internal trade", s:"meaning"},
   whmfr:{n:"Services of wholesaler to manufacturers", s:"wholesale"}, whret:{n:"Services of wholesaler to retailers", s:"wholesale"},

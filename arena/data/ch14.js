@@ -7,6 +7,8 @@ NFArena.register({
 id:"ch14", cls:"XI", subject:"Business Studies", unit:"Chapter", num:"14", title:"International Business",
 tagline:"Trading across borders: why it matters, ways to enter foreign markets, and the export–import paperwork.",
 notesLink:"../#ch14",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Modes of entry, export and import steps, key documents and the WTO as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/ch14-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: international vs domestic business, modes of entry compared, export and import documents, export promotion, WTO, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/ch14-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   meaning:{n:"Meaning and scope of international business", s:"meaning"}, diff:{n:"International vs domestic business", s:"meaning"}, benefits:{n:"Benefits of international business", s:"meaning"},
   export:{n:"Exporting and importing", s:"modes"}, contract:{n:"Contract manufacturing", s:"modes"}, licensing:{n:"Licensing and franchising", s:"modes"}, jv:{n:"Joint ventures", s:"modes"}, wos:{n:"Wholly owned subsidiaries", s:"modes"},
