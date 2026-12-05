@@ -11,3 +11,19 @@ window.NF_PAY = {
     { id: "y1", name: "Yearly", rupees: 299, days: 365, note: "≈ ₹25 a month · best value", best: true }
   ]
 };
+
+// FREE WEEK PROMOTION. Every Pass note opens free (with Google sign-in) between start and end (IST).
+// The real unlock is the date rule in firestore.rules (vault/pass): keep these two dates the same as that rule.
+// This block only drives the banner, countdown, lock-screen wording and hidden printables.
+// After the week nothing needs switching off: the rule and the banner both stop on their own.
+window.NF_PROMO = {
+  start: "2026-12-06T00:00:00+05:30",
+  end:   "2026-12-12T23:59:59+05:30",
+  hidePrintables: true,   // hide the printable PDF packs in Revision Arena during the week
+  lastCallHours: 48,      // "ends soon · get the Pass" message in the last 2 days
+  afterDays: 14           // "liked the free week?" Pass nudge for 14 days after it ends
+};
+
+// Note protection (on all the time, not only during the promotion):
+// no right-click, text selection, copy, save or print on opened notes, and a faint watermark with the student's email.
+window.NF_PROTECT = { noCopy: true, noPrint: true, watermark: true };

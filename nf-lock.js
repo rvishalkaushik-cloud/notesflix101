@@ -32,6 +32,23 @@ var NF_WHATSAPP = "918130122362";
     var d = false; var f = function () { if (!d) { d = true; cb && cb(); } };
     try { if (window.gtag) { gtag("event", ev, Object.assign({ note_id: NOTE, note_tier: M.tier || "" }, p || {}, { event_callback: f, event_timeout: 700 })); setTimeout(f, 800); } else f(); } catch (e) { f(); }
   }
+  /* ---------- free week promotion (dates in pay-config.js, real unlock in firestore.rules) ---------- */
+  var PROMO = window.NF_PROMO || null, PROT = window.NF_PROTECT || {};
+  function promoPhase() {
+    if (!PROMO) return "";
+    var n = Date.now(), s = Date.parse(PROMO.start), e = Date.parse(PROMO.end);
+    if (isNaN(s) || isNaN(e) || n < s) return "";
+    if (n <= e) return e - n < (PROMO.lastCallHours || 48) * 36e5 ? "last" : "on";
+    return n < e + (PROMO.afterDays || 0) * 864e5 ? "after" : "";
+  }
+  function promoEnd() { try { return new Date(Date.parse(PROMO.end)).toLocaleString("en-IN", { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }); } catch (e) { return ""; } }
+  function promoLeft() {
+    var ms = Math.max(0, Date.parse(PROMO.end) - Date.now());
+    var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
+    return (d ? d + "d " : "") + h + "h " + m + "m";
+  }
+  setInterval(function () { document.querySelectorAll("[data-cd]").forEach(function (el) { el.textContent = promoLeft(); }); }, 30000);
+
   var b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
 
   /* ---------- decrypt + show (unchanged behaviour) ---------- */
@@ -45,9 +62,9 @@ var NF_WHATSAPP = "918130122362";
     // Open the note inside this same page (full-screen frame). The address stays notes/<id>.html, so refresh,
     // back, home-screen apps and in-app browsers all work.
     var base = new URL(".", location.href).href;
-    var inject = '<base href="' + base + '" target="_top">';
+    var inject = '<base href="' + base + '" target="_top">' + protectHead();
     var doc = /<head[^>]*>/i.test(html) ? html.replace(/<head([^>]*)>/i, function (m) { return m + inject; }) : inject + html;
-    doc = doc.replace(/<\/body>/i, '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=\\"#\\"]");if(!a)return;var id=a.getAttribute("href").slice(1);var el=id&&document.getElementById(id);e.preventDefault();if(el)el.scrollIntoView({behavior:"smooth"});else if(id){try{location.hash=id}catch(x){}}});<\/script></body>');
+    doc = doc.replace(/<\/body>/i, protectBody() + '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=\\"#\\"]");if(!a)return;var id=a.getAttribute("href").slice(1);var el=id&&document.getElementById(id);e.preventDefault();if(el)el.scrollIntoView({behavior:"smooth"});else if(id){try{location.hash=id}catch(x){}}});<\/script></body>');
     var t = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i); if (t) document.title = t[1].replace(/<[^>]*>/g, "").trim();
     var f = document.createElement("iframe");
     f.title = document.title || "Note"; f.setAttribute("allow", "fullscreen; autoplay; clipboard-write; encrypted-media"); f.allowFullscreen = true;
@@ -57,6 +74,51 @@ var NF_WHATSAPP = "918130122362";
     document.body.style.cssText = "margin:0;height:100%;overflow:hidden;background:#fff";
     document.querySelectorAll("body>main").forEach(function (m) { m.remove(); });
     f.srcdoc = doc; document.body.appendChild(f);
+    guard(document);
+    if (PROT.noPrint) { var ps = document.createElement("style"); ps.textContent = NOPRINT; document.head.appendChild(ps); }
+  }
+
+  /* ---------- note protection: no copy / save / print, email watermark ----------
+     This stops casual copying and printing. Screenshots, screen recording and browser developer tools
+     cannot be blocked by any website; the watermark makes a shared screenshot traceable. */
+  var NOPRINT = "@media print{html,body{background:#fff!important}body>*{display:none!important}body::after{content:'Printing is turned off. Read this note on notesflix101.com';display:block!important;font:600 18px sans-serif;color:#000;padding:40px;text-align:center}}";
+  function protectHead() {
+    var css = "";
+    if (PROT.noCopy) css += "html,body,body *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}" +
+      "input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text!important;user-select:text!important}img{-webkit-user-drag:none}";
+    if (PROT.noPrint) css += NOPRINT;
+    return css ? "<style>" + css + "</style>" : "";
+  }
+  function wmText() {
+    var who = (user && user.email) || "notesflix101.com";
+    var d = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+    return who + " · " + d;
+  }
+  function protectBody() {
+    var out = "";
+    if (PROT.watermark) {
+      var t = esc(wmText()).replace(/'/g, "&#39;");
+      var svg = "<svg xmlns='http://www.w3.org/2000/svg' width='340' height='220'><text x='10' y='120' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='15' font-weight='700' fill='rgb(128,128,128)' fill-opacity='0.16'>" + t + "</text></svg>";
+      out += '<div aria-hidden="true" style="position:fixed;inset:0;z-index:2147483647;pointer-events:none;background-image:url(&quot;data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg).replace(/'/g, "%27") + '&quot;);background-repeat:repeat"></div>';
+    }
+    if (PROT.noCopy || PROT.noPrint) out += "<script>(" + guard.toString() + ")(document," + JSON.stringify(PROT) + ")<\/script>";
+    return out;
+  }
+  // Runs in the outer page and (as a copy) inside the note frame.
+  function guard(doc, prot) {
+    prot = prot || PROT;
+    function editable(t) { return t && t.closest && t.closest("input,textarea,select,[contenteditable]"); }
+    if (prot.noCopy) {
+      ["contextmenu", "copy", "cut"].forEach(function (ev) {
+        doc.addEventListener(ev, function (e) { if (!editable(e.target)) e.preventDefault(); }, true);
+      });
+      doc.addEventListener("selectstart", function (e) { if (!editable(e.target)) e.preventDefault(); }, true);
+    }
+    doc.addEventListener("keydown", function (e) {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      var k = (e.key || "").toLowerCase();
+      if ((prot.noPrint && k === "p") || (prot.noCopy && (k === "s" || k === "u" || ((k === "c" || k === "a" || k === "x") && !editable(e.target))))) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
   }
 
   /* ---------- access ---------- */
@@ -190,15 +252,34 @@ var NF_WHATSAPP = "918130122362";
   }
   // 2. Not signed in, Pass note: show the offer straight away; sign-in is for people who already have access.
   function viewPassSignedOut() {
-    frame(passBlock() +
+    if (promoPhase() === "on" || promoPhase() === "last") return viewPromoSignedOut();
+    frame(promoNudge() + passBlock() +
       '<div class="or"><span>Already have the Pass, or joined C&amp;S Classes?</span></div>' +
       signInBtn("Sign in with Google") +
       '<div class="err" id="serr" role="alert"></div>', previewBlock() + reviewsBlock() + chapterBlock());
     trk("note_gate", { gate: "login" });
   }
+  // 2b. Free week: not signed in, Pass note: sign in and it opens free.
+  function viewPromoSignedOut() {
+    var last = promoPhase() === "last";
+    frame('<div class="badge promo">🎉 Free week · every note is open</div>' +
+      '<h2 class="h2">Sign in once and this note opens free</h2>' +
+      '<p class="desc promo-t">All Pass notes are free till <b>' + esc(promoEnd()) + '</b>.<br><span class="cd' + (last ? " hot" : "") + '">⏳ Ends in <b data-cd>' + esc(promoLeft()) + "</b></span></p>" +
+      signInBtn("Continue with Google · free this week") +
+      '<ul class="trust"><li>No payment, no card</li><li>Every chapter, every subject</li>' +
+      (cheapest ? "<li>After the week, keep everything for ₹" + esc(cheapest.rupees) + " a month</li>" : "") + "</ul>" +
+      '<div class="err" id="serr" role="alert"></div>', reviewsBlock() + chapterBlock());
+    trk("note_gate", { gate: "promo_login" });
+  }
+  function promoNudge() {
+    var ph = promoPhase();
+    if (ph === "after") return '<p class="promo-n">💛 Liked the free week? Keep every note open' + (cheapest ? " from just ₹" + esc(cheapest.rupees) + " a month" : "") + ".</p>";
+    if (ph === "on" || ph === "last") return '<p class="promo-n">🎉 Free week is on till ' + esc(promoEnd()) + '. If this note did not open, refresh the page.</p>';
+    return "";
+  }
   // 3. Signed in but no access (Pass note).
   function viewPassSignedIn(msg) {
-    frame(passBlock() +
+    frame(promoNudge() + passBlock() +
       '<p class="who">Signed in as <b>' + esc(user && (user.email || user.displayName)) + '</b> · <button type="button" class="link" id="switch">Use another account</button></p>' +
       pwBlock(!!msg), previewBlock() + reviewsBlock() + chapterBlock());
     if (msg) $("err").textContent = msg;
