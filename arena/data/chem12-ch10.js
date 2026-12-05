@@ -4,6 +4,8 @@ NFArena.register({
   title: "Biomolecules",
   tagline: "Carbohydrates and the structure of glucose, disaccharides and polysaccharides, amino acids and protein structure, denaturation, enzymes, vitamins and nucleic acids.",
   notesLink: "../#chem12-ch10",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Carbohydrates, proteins, vitamins and nucleic acids as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch10-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: glucose reactions, anomers, invert sugar, protein structure, DNA vs RNA, vitamins, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch10-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     carbclass: { n: "Classification of carbohydrates", s: "carb" },
     glucose: { n: "Structure of glucose", s: "carb" },

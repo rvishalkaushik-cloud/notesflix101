@@ -4,6 +4,8 @@ NFArena.register({
   title: "Chemical Kinetics",
   tagline: "Rate of reaction, rate law, order and molecularity, integrated rate equations, half-life, the Arrhenius equation, catalysts and collision theory.",
   notesLink: "../#chem12-ch3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Rate law, order, integrated equations, half-life and Arrhenius as tables, solved numericals (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch3-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: first-order and half-life numericals, units of k, pseudo first order, activation energy, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch3-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     rate: { n: "Average and instantaneous rate", s: "rate" },
     stoich: { n: "Rate in terms of each species", s: "rate" },

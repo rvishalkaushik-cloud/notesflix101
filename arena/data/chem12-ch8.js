@@ -4,6 +4,8 @@ NFArena.register({
   title: "Aldehydes, Ketones and Carboxylic Acids",
   tagline: "Preparation, nucleophilic addition, reduction and oxidation tests, aldol and Cannizzaro, acidity of carboxylic acids, HVZ and decarboxylation, and distinguishing tests.",
   notesLink: "../#chem12-ch8",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. All named reactions, tests and acidity rules as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch8-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: reactivity reasons, identification problems, conversions and acidity order, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch8-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     prep: { n: "Preparation of aldehydes and ketones", s: "carb" },
     nucadd: { n: "Nucleophilic addition", s: "carb" },

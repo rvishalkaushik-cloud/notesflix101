@@ -4,6 +4,8 @@ NFArena.register({
   title: "Amines",
   tagline: "Classification and preparation (Gabriel, Hoffmann), basic strength, carbylamine and Hinsberg tests, reactions of aniline, and diazonium salts in synthesis and dyes.",
   notesLink: "../#chem12-ch9",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Preparations, tests, basicity and diazonium reactions as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch9-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: basicity order, aniline reactions, diazonium conversions, Hinsberg test, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch9-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     classify: { n: "Classification and structure", s: "prep" },
     prep: { n: "Preparation of amines", s: "prep" },

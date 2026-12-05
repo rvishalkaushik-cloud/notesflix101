@@ -4,6 +4,8 @@ NFArena.register({
   title: "Alcohols, Phenols and Ethers",
   tagline: "Preparation, hydrogen bonding, acidity of alcohols and phenols, Lucas test, dehydration and oxidation, reactions of phenol, Williamson synthesis and cleavage of ethers.",
   notesLink: "../#chem12-ch7",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Preparations, tests and named reactions as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch7-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: acidity order, distinguishing tests, conversions, Williamson choices, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch7-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     alcprep: { n: "Preparation of alcohols", s: "alc" },
     phprep: { n: "Preparation of phenols", s: "phen" },

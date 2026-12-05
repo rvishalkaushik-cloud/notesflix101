@@ -4,6 +4,8 @@ NFArena.register({
   title: "Electrochemistry",
   tagline: "Galvanic cells and electrode potentials, the Nernst equation and Gibbs energy, conductance and Kohlrausch's law, electrolysis, batteries, fuel cells and corrosion.",
   notesLink: "../#chem12-ch2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Cell, Nernst, conductance and Faraday formulas as tables, solved numericals (incl. a 5-mark Nernst question), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch2-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Nernst and K numericals, Kohlrausch's law, Λm graphs, electrolysis, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch2-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     cell: { n: "Galvanic cells and cell notation", s: "cells" },
     sep: { n: "Electrode potential, SHE and the series", s: "cells" },

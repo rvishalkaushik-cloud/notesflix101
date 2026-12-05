@@ -4,6 +4,8 @@ NFArena.register({
   title: "Coordination Compounds",
   tagline: "Werner's theory, ligands and coordination number, IUPAC names, isomerism, valence bond and crystal field theories, carbonyls and uses of complexes.",
   notesLink: "../#chem12-ch5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Terms, naming rules, isomerism, VBT and CFT as tables, solved questions (incl. a 5-mark CFT question), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch5-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: naming, isomer counting, VBT and CFT with magnetism, spectrochemical series, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch5-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     werner: { n: "Werner's theory", s: "basics" },
     terms: { n: "Ligands, denticity, CN, oxidation state", s: "basics" },

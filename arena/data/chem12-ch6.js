@@ -4,6 +4,8 @@ NFArena.register({
   title: "Haloalkanes and Haloarenes",
   tagline: "Naming and preparation, SN1 and SN2, optical activity, elimination, reactions with metals, why haloarenes resist substitution, and polyhalogen compounds.",
   notesLink: "../#chem12-ch6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Chemistry hard: about 4 pages. Named reactions, SN1 vs SN2 and haloarene reactions as tables, solved questions (incl. a 5-mark mechanism question), MCQs and practice. Free to view, print and download as PDF.", url:"print/chem12-ch6-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: SN1/SN2 mechanisms and stereochemistry, Saytzeff rule, conversions and reasons, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/chem12-ch6-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     classify: { n: "Classification and naming", s: "prep" },
     prep: { n: "Preparation of haloalkanes", s: "prep" },
