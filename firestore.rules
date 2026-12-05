@@ -2,6 +2,14 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
+    // FREE WEEK: every signed-in student can open Pass notes from 6 Dec 2026 00:00 IST until 12 Dec 2026 23:59 IST.
+    // It switches off by itself after the end time. Keep the dates the same as NF_PROMO in pay-config.js.
+    // 1796495400000 = 6 Dec 2026 00:00 IST, 1797100200000 = 13 Dec 2026 00:00 IST
+    function freeWeek() {
+      return signedIn()
+        && request.time >= timestamp.value(1796495400000)
+        && request.time < timestamp.value(1797100200000);
+    }
     function hasPass() {
       return signedIn() && (
         (exists(/databases/$(database)/documents/passes/$(request.auth.uid))
@@ -35,7 +43,7 @@ service cloud.firestore {
       allow write: if false;
     }
     match /vault/pass {
-      allow read: if hasPass();
+      allow read: if hasPass() || freeWeek();
       allow write: if false;
     }
   }
