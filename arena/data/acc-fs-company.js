@@ -4,6 +4,8 @@ NFArena.register({
   title: "Financial Statements of a Company and Their Analysis",
   tagline: "Schedule III Balance Sheet and Statement of P&L, then comparative and common-size statements.",
   notesLink: "../#acc-fs-company",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Accounts hard: about 5 pages. Schedule III heads, where each item goes, comparative and common-size statements, with solved questions (incl. a 6-mark balance sheet), MCQs and practice. Free to view, print and download as PDF.", url:"print/acc-fs-company-foundation-pack.html", meta:"5 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Schedule III sub-heads, operating cycle, current maturities, comparative and common-size statements, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/acc-fs-company-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     bs: { n: "Schedule III Balance Sheet: major heads", s: "bs" },
     cls: { n: "Classifying items into sub-heads", s: "bs" },

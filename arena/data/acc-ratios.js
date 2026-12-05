@@ -4,6 +4,8 @@ NFArena.register({
   title: "Accounting Ratios",
   tagline: "Liquidity, solvency, activity and profitability: 18 ratios, their formulas, and the effect of transactions.",
   notesLink: "../#acc-ratios",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Accounts hard: just 4 pages. All the ratio formulas in four tables, the effect-of-transactions trick, solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/acc-ratios-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: missing-figure problems, ROI and capital employed, effect of transactions, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/acc-ratios-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     meaning: { n: "Meaning, types and uses of ratios", s: "liq" },
     current: { n: "Current ratio", s: "liq" },

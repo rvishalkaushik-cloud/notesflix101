@@ -4,6 +4,8 @@ NFArena.register({
   title: "Partnership Fundamentals",
   tagline: "Deed, Section 13, the appropriation account, interest on drawings, past adjustments and guarantee of profit.",
   notesLink: "../#acc-partnership",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Accounts hard: about 5 pages. Section 13 rules, the P&L Appropriation Account, interest on drawings, past adjustments and guarantee of profit, with solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/acc-partnership-foundation-pack.html", meta:"5 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: charge vs appropriation, insufficient profits, product method, past adjustments and guarantees, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/acc-partnership-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     def: { n: "Meaning and features of partnership", s: "basics" },
     deed: { n: "Partnership deed and its contents", s: "basics" },
