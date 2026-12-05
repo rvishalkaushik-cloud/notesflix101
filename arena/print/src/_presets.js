@@ -8,6 +8,13 @@ module.exports = {
     lengthNote: "Step marks are given for formula, working and the final figure, so always show working.",
     precisionH: "Presentation precision"
   },
+  mathPass: { method: "<b>How to attempt any Maths question (3 steps):</b> ① Write the <b>formula or result</b> you are using. ② Show <b>every step</b>; marks are given step by step. ③ <b>Box the final answer</b> and check it (substitute back, check the sign or the domain)." },
+  mathTop: {
+    intro: "<b>Who this is for:</b> you can already solve the chapter. Full marks need three more things: <b>exact methods</b>, <b>no trap mistakes</b> in 1-mark and assertion–reason questions, and <b>clean step-wise working</b> that earns marks even if the last line slips. This pack trains exactly those.",
+    lengthNote: "Board Maths has 1, 2, 3, 4 (case-based) and 5-mark questions; marks are given for each correct step.",
+    precisionH: "Presentation precision",
+    split: "<b>How marking schemes split Maths marks:</b> a 5-mark question is usually about 1 mark for setting up (formula, figure or equations), 3 marks for the main working and 1 mark for the final answer. A correct answer with no working earns little. Write the <b>formula</b>, the <b>substitution</b> and the <b>conclusion</b> in words (e.g. \"hence f is one-one\")."
+  },
   theory: { labels: { solved: "Solved questions", practice: "Practice (try yourself, no answers given)", foot: "Original questions modelled on CBSE board and sample paper patterns (2015–2026).", passTitle: "Must-Do Concepts + Solved Questions", topTitle: "Precision, Traps, HOTS Questions", passMeta: "incl. long-answer questions", hotsSolved: "HOTS solved questions", hotsPractice: "HOTS practice set (answers in the key)", topMeta: "HOTS questions · traps · answer key" } },
   theoryPass: { method: "<b>How to write any answer (3 steps):</b> ① <b>Name</b> the concept or term. ② <b>Explain</b> it in 1–2 lines with the key word. ③ Add an <b>example, diagram or case line</b> if the question allows." }
 };

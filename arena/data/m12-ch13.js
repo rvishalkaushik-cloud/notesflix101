@@ -4,6 +4,8 @@ NFArena.register({
   title: "Probability",
   tagline: "Conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem and the mean of a random variable.",
   notesLink: "../#m12-ch13",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Conditional probability, independence, total probability and Bayes' theorem as formula tables, solved questions (incl. a 5-mark Bayes problem), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch13-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Bayes' theorem problems, independence tests, distributions and mean, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch13-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     cond: { n: "Conditional probability", s: "cond" },
     mult: { n: "Multiplication theorem", s: "cond" },

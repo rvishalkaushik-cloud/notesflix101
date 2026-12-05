@@ -4,6 +4,8 @@ NFArena.register({
   title: "Continuity and Differentiability",
   tagline: "Continuity at a point, differentiability, chain rule, inverse trig derivatives, implicit, exponential and log differentiation, parametric forms and second derivatives.",
   notesLink: "../#m12-ch5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. The continuity test, a derivatives table, and the implicit, log and parametric methods, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch5-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: continuity constants, logarithmic and parametric differentiation, second-order proofs, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch5-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     cont: { n: "Continuity at a point", s: "cont" },
     piece: { n: "Piecewise functions and finding k", s: "cont" },

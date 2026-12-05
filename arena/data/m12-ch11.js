@@ -4,6 +4,8 @@ NFArena.register({
   title: "Three Dimensional Geometry",
   tagline: "Direction cosines and ratios, vector and Cartesian equations of a line, angle between lines, and the shortest distance between lines.",
   notesLink: "../#m12-ch11",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Direction cosines, line equations, angle between lines and the shortest-distance formula, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch11-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: shortest distance, foot of perpendicular, image of a point, perpendicular lines, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch11-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     dc: { n: "Direction cosines", s: "direction" },
     dr: { n: "Direction ratios", s: "direction" },

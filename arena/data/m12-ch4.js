@@ -4,6 +4,8 @@ NFArena.register({
   title: "Determinants",
   tagline: "Evaluating 2×2 and 3×3 determinants, area of a triangle, minors and cofactors, adjoint and inverse, and solving linear equations by the matrix method.",
   notesLink: "../#m12-ch4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Determinant rules, area of a triangle, adjoint and inverse, the matrix method, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch4-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: the matrix method, consistency tests, |adj A| and |kA| results, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch4-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     eval: { n: "Evaluating determinants", s: "eval" },
     area: { n: "Area of a triangle and collinearity", s: "eval" },

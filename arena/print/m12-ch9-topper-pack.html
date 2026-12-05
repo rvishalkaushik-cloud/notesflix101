@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Differential Equations · 100% Club (Precision, Traps, HOTS Questions) · Class XII Mathematics | Notesflix 101</title>
+<meta name="description" content="Free printable CBSE Class XII Maths Differential Equations pack for full marks: identifying the type, integrating factor, homogeneous substitution y = vx, particular solutions, growth problems, traps and HOTS questions with answer key.">
+<link rel="icon" href="../../img/icon-192.png">
+<style>
+:root{--ink:#14112a;--muted:#55526a;--line:#cfcbe0;--soft:#f4f2fb;--acc:#5b3fd6;--bg:#efecf8;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:#0c0720;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar .logo{color:#fff;text-decoration:none;font-weight:800;letter-spacing:1px;margin-right:auto}
+.bar .logo b{color:#e50914}
+.btn{display:inline-block;border:0;border-radius:99px;padding:9px 16px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;text-decoration:none;background:#ffd84d;color:#14112a}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.kb{background:#3ddc84}
+.hint{max-width:820px;margin:14px auto 0;padding:0 16px;font-size:14px;color:var(--muted)}
+.paper{max-width:820px;margin:18px auto 40px;background:var(--paper);padding:30px 38px;border-radius:6px;box-shadow:0 6px 24px rgba(20,17,42,.12)}
+.brand{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:8px;margin-bottom:12px;font-size:13px;color:var(--muted)}
+.brand strong{font-size:18px;color:var(--ink);letter-spacing:1px}.brand strong b{color:#e50914}
+h1{font-size:21px;text-align:center;margin:4px 0 2px;letter-spacing:.3px}
+.sub{text-align:center;font-style:italic;font-weight:600;margin:0 0 12px}
+h2{font-size:17px;margin:22px 0 8px;padding:5px 10px;border:2px solid var(--ink);border-radius:4px;background:var(--soft)}
+h3{font-size:15.5px;margin:14px 0 6px}
+p{margin:5px 0}
+.box{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:10px 0}
+.box.dash{border-style:dashed}
+.box.grey{background:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--ink);border-radius:99px;padding:1px 8px;margin-right:4px;white-space:nowrap}
+.stars{letter-spacing:1px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+tr,.two,.map,.vs{break-inside:avoid;page-break-inside:avoid}
+th,td{border:1px solid var(--ink);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+ul,ol{margin:4px 0;padding-left:22px}
+li{margin:2px 0}
+.code{font-weight:800;letter-spacing:1px;border:2px dashed var(--ink);padding:2px 8px;border-radius:4px;display:inline-block}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0;text-align:center;font-size:14px}
+.map div{border:2px solid var(--ink);border-radius:8px;padding:8px}
+.map b{display:block;font-size:15px}
+.case{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:12px 0;break-inside:avoid;page-break-inside:avoid}
+.case .qh{display:flex;justify-content:space-between;font-weight:700;margin-bottom:4px}
+.ans{border-left:4px solid var(--ink);background:var(--soft);padding:6px 12px;margin-top:8px}
+.ans p{margin:4px 0}
+.mk{font-weight:700;white-space:nowrap}
+.lines{margin-top:6px}
+.lines span{display:block;border-bottom:1px solid #888;height:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.key{display:none;border-top:3px double var(--ink);margin-top:26px;padding-top:12px}
+body.showkey .key{display:block}
+.key h2{text-align:center}
+.foot{margin-top:22px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+.pb{break-before:page;page-break-before:always}
+@media (max-width:640px){.paper{padding:18px 14px;margin:10px 8px 30px}.map,.two{grid-template-columns:1fr}table{font-size:13px}}
+@page{size:A4;margin:13mm 13mm 15mm}
+@media print{
+  body{background:#fff;font-size:10.5pt}
+  .bar,.hint,.noprint,.foot{display:none!important}
+  .paper{box-shadow:none;margin:0;max-width:none;padding:0;border-radius:0}
+  .key{break-before:page;page-break-before:always}
+  h2,h3{break-after:avoid;page-break-after:avoid}
+}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs>div{border:1.5px solid var(--ink);border-radius:6px;padding:8px 12px;font-size:14px}
+.vs .bad{border-style:dashed}
+.tf td:first-child{width:46%}
+@media (max-width:640px){.vs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="bar noprint">
+  <a class="logo" href="../?ch=m12-ch9">NOTES<b>FLIX</b> 101</a>
+  <a class="btn ghost" href="../?ch=m12-ch9">← Revision Arena</a>
+  <a class="btn" href="m12-ch9-topper-pack.pdf" download>⬇ Download PDF</a>
+  <button class="btn ghost" id="printBtn" type="button">🖨 Print</button>
+  <button class="btn kb" id="keyBtn" type="button" aria-pressed="false">Show answer key</button>
+</div>
+<p class="hint noprint">Free to view, print and download. Prints cleanly in black and white on A4. Attempt the HOTS practice set first; the answer key prints on a separate page only when you press "Show answer key". <a href="m12-ch9-topper-pack-with-key.pdf" download>Download with answer key (PDF)</a>.</p>
+
+<main class="paper">
+  <div class="brand"><strong>NOTES<b>FLIX</b> 101</strong><span>notesflix101.com · Revision Arena</span></div>
+  <h1>DIFFERENTIAL EQUATIONS · 100% CLUB</h1>
+  <p class="sub">Class XII Mathematics · Chapter 9 · Precision, traps and HOTS cases</p>
+
+  <div class="box grey">
+    <b>Who this is for:</b> you can already solve the chapter. Full marks need three more things: <b>exact methods</b>, <b>no trap mistakes</b> in 1-mark and assertion–reason questions, and <b>clean step-wise working</b> that earns marks even if the last line slips. This pack trains exactly those.
+  </div>
+
+  <h2>Where the marks are (CBSE board and sample papers)</h2>
+  <table>
+      <tr><th>Area</th><th>Weight</th><th>What toppers lose marks on</th></tr>
+      <tr><td>Linear equations (IF)</td><td><span class="stars">★★★</span></td><td>Not putting the equation in standard form first</td></tr>
+      <tr><td>Homogeneous equations</td><td><span class="stars">★★★</span></td><td>Forgetting dy/dx = v + x dv/dx</td></tr>
+      <tr><td>Order and degree (MCQ)</td><td><span class="stars">★★★</span></td><td>Giving a degree when sin(y′) appears</td></tr>
+      <tr><td>Variable separable</td><td><span class="stars">★★</span></td><td>Losing the modulus in log</td></tr>
+      <tr><td>Particular solutions</td><td><span class="stars">★★</span></td><td>Not finding C</td></tr>
+    </table>
+  <p style="font-size:13px;color:var(--muted)">Based on the 2023, 2024 and 2025 board papers and the CBSE sample papers. This chapter carries about 2–5 marks: a linear or homogeneous equation, plus order/degree MCQs. Board Maths has 1, 2, 3, 4 (case-based) and 5-mark questions; marks are given for each correct step.</p>
+
+  <h2>1. Precision definitions (write these words exactly)</h2>
+  <div class="box">
+    <p><b>Differential equation:</b> an equation involving derivatives of a dependent variable with respect to an independent variable.</p>
+    <p><b>Order:</b> the order of the highest derivative in the equation.</p>
+    <p><b>Degree:</b> the highest power of the highest-order derivative, when the equation is a polynomial in derivatives.</p>
+    <p><b>General solution:</b> a solution containing as many arbitrary constants as the order.</p>
+    <p><b>Integrating factor:</b> e^(∫P dx) for the linear equation dy/dx + Py = Q.</p>
+  </div>
+
+  <h2>2. Trap sheet: 1-mark statements (true or false?)</h2>
+  <table class="tf">
+      <tr><th>Statement</th><th>Truth (and why)</th></tr>
+      <tr><td>Degree of y″ + sin(y′) = 0 is 1.</td><td><b>False.</b> Not defined.</td></tr>
+      <tr><td>IF of dy/dx + y cot x = Q is sin x.</td><td><b>True.</b></td></tr>
+      <tr><td>A 2nd order DE has two arbitrary constants in its general solution.</td><td><b>True.</b></td></tr>
+      <tr><td>dy/dx = (x + y)/x is homogeneous.</td><td><b>True.</b></td></tr>
+      <tr><td>IF of dy/dx − y = sin x is eˣ.</td><td><b>False.</b> e^(−x).</td></tr>
+      <tr><td>Order can be a fraction.</td><td><b>False.</b></td></tr>
+      <tr><td>y = eˣ + 1 is a solution of y″ − y′ = 0.</td><td><b>True.</b></td></tr>
+      <tr><td>Degree is always defined.</td><td><b>False.</b></td></tr>
+    </table>
+
+  <h2>3. When the equation is linear in x</h2>
+  <p>If dy/dx = 1/(something with x), flip it: dx/dy + P(y) x = Q(y). Then IF = e^(∫P dy) and x × IF = ∫ Q × IF dy + C. Example: (x + 2y²) dy/dx = y ⇒ dx/dy − x/y = 2y.</p>
+
+  <h2>4. Presentation precision</h2>
+  <div class="box">
+    <p><b>How marking schemes split Maths marks:</b> a 5-mark question is usually about 1 mark for setting up (formula, figure or equations), 3 marks for the main working and 1 mark for the final answer. A correct answer with no working earns little. Write the <b>formula</b>, the <b>substitution</b> and the <b>conclusion</b> in words (e.g. "hence f is one-one").</p>
+  </div>
+  <div class="vs">
+    <div class="bad"><b>Loses marks</b><br>IF = e^(∫ 2/x) = 2x.</div>
+    <div><b>Full marks</b><br>IF = e^(∫ 2/x dx) = e^(2 log x) = e^(log x²) = <b>x²</b>. Then y·x² = ∫ x · x² dx = x⁴/4 + C.</div>
+  </div>
+  <div class="box grey">
+    <b>Keyword bank (examiners look for these):</b> differential equation · order · degree · general solution · particular solution · variable separable · homogeneous · y = vx · linear · integrating factor · e^(∫P dx) · growth and decay.
+  </div>
+
+  <h2 class="pb">5. HOTS solved questions</h2>
+
+  <div class="case"><div class="qh"><span>H1 · Particular solution</span><span>[5 Marks]</span></div>
+    <p>dy/dx + y cot x = 2x + x² cot x, y(π/2) = 0.</p>
+    <p>Solve.</p>
+    <div class="ans">
+      <p>IF = e^(∫cot x dx) = sin x. <span class="mk">(1)</span></p>
+      <p>y sin x = ∫ (2x sin x + x² cos x) dx = x² sin x + C. <span class="mk">(2)</span></p>
+      <p>y(π/2) = 0 ⇒ C = −π²/4 ⇒ <b>y = x² − (π²/4) cosec x</b>. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>H2 · Verify</span><span>[2 Marks]</span></div>
+    <p>Verify that y = eˣ + 1 is a solution of y″ − y′ = 0.</p>
+    <div class="ans">
+      <p>y′ = eˣ, y″ = eˣ ⇒ y″ − y′ = 0. Verified. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>H3 · Growth</span><span>[3 Marks]</span></div>
+    <p>A population grows at a rate proportional to its size and doubles in 25 years.</p>
+    <p>In how many years will it triple?</p>
+    <div class="ans">
+      <p>P = P₀e^(kt); e^(25k) = 2 ⇒ k = (log 2)/25. <span class="mk">(1½)</span></p>
+      <p>3 = e^(kt) ⇒ t = 25 log 3 / log 2 ≈ <b>39.6 years</b>. <span class="mk">(1½)</span></p>
+    </div>
+  </div>
+
+  <h2 class="pb">6. HOTS practice set (answers in the key)</h2>
+
+  <div class="case"><div class="qh"><span>T1 · 5 marks</span><span>[5 Marks]</span></div>
+    <p>Solve (1 + x²) dy/dx + 2xy = 1/(1 + x²), given y = 0 when x = 0.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>T2 · Separable</span><span>[2 Marks]</span></div>
+    <p>Solve dy/dx = (1 + y²)/(1 + x²).</p>
+    <div class="lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>T3 · MCQ</span><span>[1 Mark]</span></div>
+    <p>IF of dy/dx − y = sin x: (a) eˣ (b) e^(−x) (c) sin x (d) cos x</p>
+  </div>
+
+  <div class="case"><div class="qh"><span>T4 · Assertion–Reason</span><span>[1 Mark]</span></div>
+    <p>A: The degree of (y″)² + sin(y′) = 0 is not defined. R: The equation is not a polynomial in its derivatives. (a) Both true, R explains A (b) Both true, R does not explain A (c) A true, R false (d) A false, R true</p>
+  </div>
+
+  <div class="case"><div class="qh"><span>T5 · Separable</span><span>[2 Marks]</span></div>
+    <p>Solve dy/dx = x/y.</p>
+    <div class="lines"><span></span><span></span></div>
+  </div>
+
+  <section class="key" aria-label="Answer key">
+    <h2>Answer key</h2>
+    <p><b>T1</b> dy/dx + 2xy/(1 + x²) = 1/(1 + x²)²; IF = 1 + x²; y(1 + x²) = tan⁻¹x + C; C = 0 ⇒ <b>y = tan⁻¹x/(1 + x²)</b>.</p>
+    <p><b>T2</b> <b>tan⁻¹y = tan⁻¹x + C</b>.</p>
+    <p><b>T3</b> (b).</p>
+    <p><b>T4</b> (a).</p>
+    <p><b>T5</b> y dy = x dx ⇒ <b>y² − x² = C</b>.</p>
+  </section>
+
+  <div class="foot">Notesflix 101 · Revision Arena printable · Original questions modelled on CBSE board and sample paper patterns (2015–2026). Free to print for students.</div>
+</main>
+<script>
+document.getElementById("printBtn").addEventListener("click", function(){ window.print(); });
+document.getElementById("keyBtn").addEventListener("click", function(){
+  var on = document.body.classList.toggle("showkey");
+  this.setAttribute("aria-pressed", on); this.textContent = on ? "Hide answer key" : "Show answer key";
+});
+</script>
+</body>
+</html>

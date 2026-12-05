@@ -4,6 +4,8 @@ NFArena.register({
   title: "Relations and Functions",
   tagline: "Reflexive, symmetric and transitive relations, equivalence relations and classes, and one-one, onto and bijective functions.",
   notesLink: "../#m12-ch1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. The tests for each type of relation and for one-one and onto functions, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch1-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: equivalence proofs, equivalence classes, bijections, counting formulas, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch1-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     rel: { n: "Relations as subsets of A × A", s: "rel" },
     refl: { n: "Reflexive relations", s: "rel" },

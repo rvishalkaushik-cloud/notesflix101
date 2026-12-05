@@ -4,6 +4,8 @@ NFArena.register({
   title: "Integrals",
   tagline: "Standard integrals, substitution, special integrals, partial fractions, integration by parts, definite integrals and their properties.",
   notesLink: "../#m12-ch7",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. A standard-integrals table, substitution, partial fractions, by parts and definite-integral properties, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch7-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: ILATE, partial fractions, the eˣ(f + f′) form, definite-integral properties, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch7-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     basic: { n: "Standard integrals", s: "basics" },
     subst: { n: "Integration by substitution", s: "basics" },

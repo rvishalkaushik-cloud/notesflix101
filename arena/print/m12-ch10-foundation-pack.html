@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector Algebra · Pass Pack (Must-Do Concepts + Solved Questions) · Class XII Mathematics | Notesflix 101</title>
+<meta name="description" content="Free printable CBSE Class XII Maths Chapter 10 Vector Algebra pack for weak students: magnitude, unit vectors, section formula, dot product, angle and projection, cross product and area, with solved and practice questions.">
+<link rel="icon" href="../../img/icon-192.png">
+<style>
+:root{--ink:#14112a;--muted:#55526a;--line:#cfcbe0;--soft:#f4f2fb;--acc:#5b3fd6;--bg:#efecf8;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:#0c0720;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar .logo{color:#fff;text-decoration:none;font-weight:800;letter-spacing:1px;margin-right:auto}
+.bar .logo b{color:#e50914}
+.btn{display:inline-block;border:0;border-radius:99px;padding:9px 16px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;text-decoration:none;background:#ffd84d;color:#14112a}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.kb{background:#3ddc84}
+.hint{max-width:820px;margin:14px auto 0;padding:0 16px;font-size:14px;color:var(--muted)}
+.paper{max-width:820px;margin:18px auto 40px;background:var(--paper);padding:30px 38px;border-radius:6px;box-shadow:0 6px 24px rgba(20,17,42,.12)}
+.brand{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink);padding-bottom:8px;margin-bottom:12px;font-size:13px;color:var(--muted)}
+.brand strong{font-size:18px;color:var(--ink);letter-spacing:1px}.brand strong b{color:#e50914}
+h1{font-size:21px;text-align:center;margin:4px 0 2px;letter-spacing:.3px}
+.sub{text-align:center;font-style:italic;font-weight:600;margin:0 0 12px}
+h2{font-size:17px;margin:22px 0 8px;padding:5px 10px;border:2px solid var(--ink);border-radius:4px;background:var(--soft)}
+h3{font-size:15.5px;margin:14px 0 6px}
+p{margin:5px 0}
+.box{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:10px 0}
+.box.dash{border-style:dashed}
+.box.grey{background:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--ink);border-radius:99px;padding:1px 8px;margin-right:4px;white-space:nowrap}
+.stars{letter-spacing:1px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+tr,.two,.map,.vs{break-inside:avoid;page-break-inside:avoid}
+th,td{border:1px solid var(--ink);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+ul,ol{margin:4px 0;padding-left:22px}
+li{margin:2px 0}
+.code{font-weight:800;letter-spacing:1px;border:2px dashed var(--ink);padding:2px 8px;border-radius:4px;display:inline-block}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0;text-align:center;font-size:14px}
+.map div{border:2px solid var(--ink);border-radius:8px;padding:8px}
+.map b{display:block;font-size:15px}
+.case{border:1.5px solid var(--ink);border-radius:6px;padding:10px 14px;margin:12px 0;break-inside:avoid;page-break-inside:avoid}
+.case .qh{display:flex;justify-content:space-between;font-weight:700;margin-bottom:4px}
+.ans{border-left:4px solid var(--ink);background:var(--soft);padding:6px 12px;margin-top:8px}
+.ans p{margin:4px 0}
+.mk{font-weight:700;white-space:nowrap}
+.lines{margin-top:6px}
+.lines span{display:block;border-bottom:1px solid #888;height:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.key{display:none;border-top:3px double var(--ink);margin-top:26px;padding-top:12px}
+body.showkey .key{display:block}
+.key h2{text-align:center}
+.foot{margin-top:22px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+.pb{break-before:page;page-break-before:always}
+@media (max-width:640px){.paper{padding:18px 14px;margin:10px 8px 30px}.map,.two{grid-template-columns:1fr}table{font-size:13px}}
+@page{size:A4;margin:13mm 13mm 15mm}
+@media print{
+  body{background:#fff;font-size:10.5pt}
+  .bar,.hint,.noprint,.foot{display:none!important}
+  .paper{box-shadow:none;margin:0;max-width:none;padding:0;border-radius:0}
+  .key{break-before:page;page-break-before:always}
+  h2,h3{break-after:avoid;page-break-after:avoid}
+}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs>div{border:1.5px solid var(--ink);border-radius:6px;padding:8px 12px;font-size:14px}
+.vs .bad{border-style:dashed}
+.tf td:first-child{width:46%}
+@media (max-width:640px){.vs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="bar noprint">
+  <a class="logo" href="../?ch=m12-ch10">NOTES<b>FLIX</b> 101</a>
+  <a class="btn ghost" href="../?ch=m12-ch10">← Revision Arena</a>
+  <a class="btn" href="m12-ch10-foundation-pack.pdf" download>⬇ Download PDF</a>
+  <button class="btn ghost" id="printBtn" type="button">🖨 Print</button>
+  <button class="btn kb" id="keyBtn" type="button" aria-pressed="false">Show teacher's key</button>
+</div>
+<p class="hint noprint">Free to view, print and download. Prints cleanly in black and white on A4. The practice questions have no answers on purpose; a short teacher's key prints on a separate page only when you press "Show teacher's key". <a href="m12-ch10-foundation-pack-with-key.pdf" download>Download with teacher's key (PDF)</a>.</p>
+
+<main class="paper">
+  <div class="brand"><strong>NOTES<b>FLIX</b> 101</strong><span>notesflix101.com · Revision Arena</span></div>
+  <h1>VECTOR ALGEBRA · PASS PACK</h1>
+  <p class="sub">Class XII Mathematics · Chapter 10 · 4 pages · only what the board keeps asking</p>
+
+  <div class="box grey">
+    <b>Read this first.</b> Vectors carry about <b>5–6 marks</b> in short questions. Learn the <b>dot product</b> (angle, projection, perpendicular) and the <b>cross product</b> (area, perpendicular vector).
+  </div>
+
+  <h2>Topic 1 · Basics <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Item</th><th>Formula</th></tr>
+      <tr><td>a = a₁i + a₂j + a₃k</td><td>|a| = √(a₁² + a₂² + a₃²)</td></tr>
+      <tr><td>Unit vector</td><td>â = a/|a|</td></tr>
+      <tr><td>AB (from A to B)</td><td>Position vector of B − position vector of A</td></tr>
+      <tr><td>Section formula (m : n, internal)</td><td>(m b + n a)/(m + n)</td></tr>
+    </table>
+
+  <h2>Topic 2 · Dot product <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Use</th><th>Formula</th></tr>
+      <tr><td>Definition</td><td>a · b = |a||b| cos θ = a₁b₁ + a₂b₂ + a₃b₃</td></tr>
+      <tr><td>Angle</td><td>cos θ = a · b / (|a||b|)</td></tr>
+      <tr><td>Projection of a on b</td><td>a · b / |b|</td></tr>
+      <tr><td>Perpendicular</td><td>a · b = 0</td></tr>
+      <tr><td>i · i = j · j = k · k = 1</td><td>i · j = j · k = k · i = 0</td></tr>
+    </table>
+
+  <h2>Topic 3 · Cross product <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Use</th><th>Formula</th></tr>
+      <tr><td>Definition</td><td>a × b = |a||b| sin θ n̂ (determinant of i, j, k / a / b)</td></tr>
+      <tr><td>Area of parallelogram (sides a, b)</td><td>|a × b|</td></tr>
+      <tr><td>Area of triangle ABC</td><td>½ |AB × AC|</td></tr>
+      <tr><td>Unit vector ⊥ to a and b</td><td>±(a × b)/|a × b|</td></tr>
+      <tr><td>i × j = k, j × k = i, k × i = j</td><td>b × a = −(a × b)</td></tr>
+    </table>
+
+  <h2>Topic 4 · Collinear and parallel <span class="tag">★★★</span></h2>
+  <table>
+      <tr><th>Condition</th><th>Test</th></tr>
+      <tr><td>a ∥ b</td><td>a = λb or a × b = 0</td></tr>
+      <tr><td>A, B, C collinear</td><td>AB = λ BC</td></tr>
+    </table>
+
+  <div class="box grey">
+    <b>5 one-mark facts</b> (these come as MCQs):
+    <ol>
+      <li>The <b>zero vector</b> has magnitude 0 and arbitrary direction.</li>
+      <li>|a × b|² + (a · b)² = |a|²|b|².</li>
+      <li>|a + b|² = |a|² + |b|² + 2 a · b.</li>
+      <li>If |a + b| = |a − b| then a ⊥ b.</li>
+      <li>Direction cosines of a: (a₁, a₂, a₃)/|a|.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <b>How to attempt any Maths question (3 steps):</b> ① Write the <b>formula or result</b> you are using. ② Show <b>every step</b>; marks are given step by step. ③ <b>Box the final answer</b> and check it (substitute back, check the sign or the domain).
+  </div>
+
+  <h2>Solved questions</h2>
+
+  <div class="case"><div class="qh"><span>Solved 1 · Unit vector</span><span>[2 Marks]</span></div>
+    <p>a = 2i − j + 2k.</p>
+    <p>Find |a| and the unit vector along a.</p>
+    <div class="ans">
+      <p>|a| = √(4 + 1 + 4) = <b>3</b>; â = <b>(2i − j + 2k)/3</b>. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 2 · Angle</span><span>[2 Marks]</span></div>
+    <p>a = i + 2j + 3k, b = 3i − 2j + k.</p>
+    <p>Find the angle between them.</p>
+    <div class="ans">
+      <p>a · b = 3 − 4 + 3 = 2; |a| = |b| = √14. <span class="mk">(1)</span></p>
+      <p>cos θ = 2/14 = 1/7 ⇒ <b>θ = cos⁻¹(1/7)</b>. <span class="mk">(1)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 3 · Projection</span><span>[2 Marks]</span></div>
+    <p>a = 2i + 3j + 2k, b = i + 2j + k.</p>
+    <p>Find the projection of a on b.</p>
+    <div class="ans">
+      <p>a · b = 2 + 6 + 2 = 10; |b| = √6 ⇒ projection = <b>10/√6</b>. <span class="mk">(2)</span></p>
+    </div>
+  </div>
+
+  <div class="case"><div class="qh"><span>Solved 4 · Area (long answer, 4 marks)</span><span>[4 Marks]</span></div>
+    <p>A(1, 1, 2), B(2, 3, 5), C(1, 5, 5).</p>
+    <p>Find the area of triangle ABC.</p>
+    <div class="ans">
+      <p>AB = i + 2j + 3k, AC = 4j + 3k. <span class="mk">(1)</span></p>
+      <p>AB × AC = (6 − 12)i − (3 − 0)j + (4 − 0)k = −6i − 3j + 4k. <span class="mk">(2)</span></p>
+      <p>Area = ½ √(36 + 9 + 16) = <b>½ √61 sq units</b>. <span class="mk">(1)</span></p>
+    </div>
+  </div>
+
+  <h3>Quick MCQs (1 mark each, circle the answer)</h3>
+  <ol style="font-size:14.5px">
+    <li>i · i = (a) 0 (b) 1 (c) i (d) k</li>
+    <li>i × j = (a) k (b) −k (c) 0 (d) 1</li>
+    <li>If a · b = 0 for non-zero a, b, they are: (a) parallel (b) perpendicular (c) equal (d) collinear</li>
+    <li>|a × b| equals the area of the: (a) triangle on a, b (b) parallelogram on a, b (c) square (d) circle</li>
+  </ol>
+
+  <h2>Practice (try yourself, no answers given)</h2>
+
+  <div class="case"><div class="qh"><span>P1 · Unit vector</span><span>[1 Mark]</span></div>
+    <p>Find the unit vector along 3i + 4k.</p>
+    <div class="lines"><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P2 · Perpendicular</span><span>[2 Marks]</span></div>
+    <p>Find λ if 2i + λj + k is perpendicular to i − 2j + 3k.</p>
+    <div class="lines"><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P3 · Parallelogram</span><span>[3 Marks]</span></div>
+    <p>Find the area of the parallelogram with adjacent sides i − j + 3k and 2i − 7j + k.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P4 · Section</span><span>[2 Marks]</span></div>
+    <p>Find the position vector of the point dividing the join of 2a + b and a − 3b internally in the ratio 1 : 2.</p>
+    <div class="lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="case"><div class="qh"><span>P5 · Long answer (4 marks)</span><span>[4 Marks]</span></div>
+    <p>|a| = 2, |b| = 3, a · b = 4. Find |a − b| and |a × b|.</p>
+    <div class="lines"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <section class="key" aria-label="Teacher's key">
+    <h2>Teacher's key (short)</h2>
+    <p><b>P1</b> <b>(3i + 4k)/5</b>.</p>
+    <p><b>P2</b> 2 − 2λ + 3 = 0 ⇒ <b>λ = 5/2</b>.</p>
+    <p><b>P3</b> Cross = 20i + 5j − 5k; area = √450 = <b>15√2 sq units</b>.</p>
+    <p><b>P4</b> [1(a − 3b) + 2(2a + b)]/3 = <b>(5a − b)/3</b>.</p>
+    <p><b>P5</b> |a − b|² = 4 + 9 − 8 = 5 ⇒ <b>√5</b>; |a × b|² = 36 − 16 = 20 ⇒ <b>2√5</b>.</p>
+    <p><b>MCQs</b> 1 (b) · 2 (a) · 3 (b) · 4 (b)</p>
+  </section>
+
+  <div class="foot">Notesflix 101 · Revision Arena printable · Original questions modelled on CBSE board and sample paper patterns (2015–2026). Free to print for students.</div>
+</main>
+<script>
+document.getElementById("printBtn").addEventListener("click", function(){ window.print(); });
+document.getElementById("keyBtn").addEventListener("click", function(){
+  var on = document.body.classList.toggle("showkey");
+  this.setAttribute("aria-pressed", on); this.textContent = on ? "Hide teacher's key" : "Show teacher's key";
+});
+</script>
+</body>
+</html>

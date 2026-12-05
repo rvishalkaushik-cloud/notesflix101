@@ -4,6 +4,8 @@ NFArena.register({
   title: "Matrices",
   tagline: "Order and types of matrices, addition and scalar multiplication, matrix multiplication, transpose, symmetric and skew-symmetric matrices, and invertible matrices.",
   notesLink: "../#m12-ch3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Matrix types, operations, transpose rules and the symmetric + skew-symmetric split, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch3-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: the symmetric + skew split, matrix equations, inverse from A² − kA + mI = 0, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch3-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     order: { n: "Order and construction", s: "basics" },
     types: { n: "Types of matrices", s: "basics" },

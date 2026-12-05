@@ -4,6 +4,8 @@ NFArena.register({
   title: "Application of Integrals",
   tagline: "Area under simple curves: lines, parabolas, circles and ellipses, using vertical or horizontal strips.",
   notesLink: "../#m12-ch8",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Maths hard: about 4 pages. Area under curves, circle and ellipse areas, and area between a line and a curve, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/m12-ch8-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: area between curves, intersections, symmetry, regions with inequalities, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/m12-ch8-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     strip: { n: "Area as a definite integral", s: "idea" },
     yaxis: { n: "Area with respect to the y-axis", s: "idea" },
