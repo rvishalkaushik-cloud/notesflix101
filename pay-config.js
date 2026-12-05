@@ -17,7 +17,7 @@ window.NF_PAY = {
 // This block only drives the banner, countdown, lock-screen wording and hidden printables.
 // After the week nothing needs switching off: the rule and the banner both stop on their own.
 window.NF_PROMO = {
-  start: "2026-12-06T00:00:00+05:30",
+  start: "2026-12-05T00:00:00+05:30",
   end:   "2026-12-12T23:59:59+05:30",
   hidePrintables: true,   // hide the printable PDF packs in Revision Arena during the week
   lastCallHours: 48,      // "ends soon · get the Pass" message in the last 2 days
