@@ -4,6 +4,8 @@ NFArena.register({
   title: "Nuclei",
   tagline: "Composition and size of nuclei, mass–energy, mass defect and binding energy, the binding-energy curve, nuclear force, and fission and fusion.",
   notesLink: "../#p12-ch13",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Nuclear size, mass defect, binding energy and fission/fusion as tables, solved numericals (incl. a 5-mark question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch13-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: binding energy numericals, the BE/A curve, fusion Q-value, energy from fission, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch13-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     comp: { n: "Composition and notation", s: "structure" },
     size: { n: "Size and density of nuclei", s: "structure" },

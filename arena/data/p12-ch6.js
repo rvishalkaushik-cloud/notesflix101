@@ -4,6 +4,8 @@ NFArena.register({
   title: "Electromagnetic Induction",
   tagline: "Magnetic flux, Faraday's law, Lenz's law and energy, motional emf, self-inductance, mutual inductance and the energy stored in an inductor.",
   notesLink: "../#p12-ch6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Faraday, Lenz, motional emf and inductance formulas as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch6-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: motional emf with force and power, rotating rod, inductance derivations, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch6-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     flux: { n: "Magnetic flux", s: "faraday" },
     faraday: { n: "Faraday's law of induction", s: "faraday" },

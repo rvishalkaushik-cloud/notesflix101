@@ -4,6 +4,8 @@ NFArena.register({
   title: "Dual Nature of Radiation and Matter",
   tagline: "Electron emission, the photoelectric effect and its laws, Einstein's equation, photons, and de Broglie's matter waves.",
   notesLink: "../#p12-ch11",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Photoelectric laws, Einstein's equation and de Broglie formulas as tables, solved numericals (incl. a 5-mark question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch11-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: photoelectric graphs, intensity vs frequency, photon count, de Broglie problems, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch11-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     emission: { n: "Electron emission and work function", s: "photo" },
     laws: { n: "Experimental laws of the photoelectric effect", s: "photo" },

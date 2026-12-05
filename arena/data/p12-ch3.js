@@ -4,6 +4,8 @@ NFArena.register({
   title: "Current Electricity",
   tagline: "Current and drift velocity, Ohm's law and resistivity, temperature dependence, power, emf and internal resistance, cells, Kirchhoff's rules and the Wheatstone bridge.",
   notesLink: "../#p12-ch3",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Drift velocity, Ohm's law, cells and Kirchhoff's laws as tables, solved numericals (incl. a 5-mark question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch3-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: drift-velocity derivation, Kirchhoff networks, combining cells, temperature effects, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch3-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     current: { n: "Electric current and drift velocity", s: "drift" },
     mobility: { n: "Mobility and conductivity", s: "drift" },

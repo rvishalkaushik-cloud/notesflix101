@@ -4,6 +4,8 @@ NFArena.register({
   title: "Ray Optics and Optical Instruments",
   tagline: "Mirrors, refraction and total internal reflection, refraction at curved surfaces, lenses and power, prisms, and the microscope and telescope.",
   notesLink: "../#p12-ch9",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Mirror, lens, prism and instrument formulas as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch9-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: sign convention, spherical-surface refraction, lens maker's formula, prism, microscope and telescope, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch9-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     mirror: { n: "Spherical mirrors and mirror formula", s: "mirror" },
     refr: { n: "Refraction and Snell's law", s: "refr" },

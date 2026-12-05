@@ -4,6 +4,8 @@ NFArena.register({
   title: "Electrostatic Potential and Capacitance",
   tagline: "Potential and potential difference, equipotentials, potential energy, conductors and dielectrics, capacitors, combinations and stored energy.",
   notesLink: "../#p12-ch2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Potential, capacitor and energy formulas as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch2-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: dielectric slab derivation, charge sharing, zero-potential points, battery on/off cases, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch2-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     pot: { n: "Electric potential", s: "potential" },
     equi: { n: "Equipotential surfaces and E–V relation", s: "potential" },
