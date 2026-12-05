@@ -4,6 +4,8 @@ NFArena.register({
   title: "Goodwill",
   tagline: "What a good name is worth, how it is valued, and who pays whom when the profit-sharing ratio changes.",
   notesLink: "../#acc-goodwill",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Accounts hard: about 5 pages. The four valuation methods as a formula table, adjusting past profits and the goodwill entry on change in ratio, with solved questions (incl. a 6-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/acc-goodwill-foundation-pack.html", meta:"5 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: capital employed, normalising profits, all four methods, sacrifice and gain entries, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/acc-goodwill-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     mean: { n: "Meaning and nature of goodwill", s: "nature" },
     factors: { n: "Factors affecting goodwill", s: "nature" },
