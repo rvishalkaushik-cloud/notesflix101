@@ -4,6 +4,8 @@ NFArena.register({
   title: "Atoms",
   tagline: "Alpha-particle scattering and the nuclear model, Bohr's model of hydrogen, energy levels, and the hydrogen spectrum.",
   notesLink: "../#p12-ch12",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Rutherford and Bohr results, orbit formulas and the spectral series table, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch12-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Bohr derivations, energy level diagrams, spectral line wavelengths, closest approach, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch12-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     scatter: { n: "Alpha-particle scattering", s: "rutherford" },
     closest: { n: "Closest approach and impact parameter", s: "rutherford" },

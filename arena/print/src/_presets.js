@@ -15,6 +15,13 @@ module.exports = {
     precisionH: "Presentation precision",
     split: "<b>How marking schemes split Maths marks:</b> a 5-mark question is usually about 1 mark for setting up (formula, figure or equations), 3 marks for the main working and 1 mark for the final answer. A correct answer with no working earns little. Write the <b>formula</b>, the <b>substitution</b> and the <b>conclusion</b> in words (e.g. \"hence f is one-one\")."
   },
+  physPass: { method: "<b>How to attempt any Physics question (3 steps):</b> ① Write the <b>formula or law</b> (with a labelled diagram for derivations and rays). ② <b>Substitute in SI units</b> and show the working. ③ Give the final answer with its <b>unit and direction</b>, and a one-line conclusion." },
+  physTop: {
+    intro: "<b>Who this is for:</b> you can already solve the chapter. Full marks need three more things: <b>complete derivations and diagrams</b>, <b>no trap mistakes</b> in 1-mark and assertion–reason questions, and <b>numericals with units</b> that earn step marks even if the last figure slips. This pack trains exactly those.",
+    lengthNote: "Board Physics has 1, 2, 3, 4 (case-based) and 5-mark questions; 5-mark questions are usually a derivation plus a numerical.",
+    precisionH: "Presentation precision",
+    split: "<b>How marking schemes split Physics marks:</b> in a derivation, about 1 mark for the <b>labelled diagram</b>, most marks for the <b>key steps</b> and 1 mark for the <b>final expression</b>. In a numerical: formula ½–1, substitution 1, answer with unit ½–1. A missing unit or arrow on a diagram costs marks."
+  },
   theory: { labels: { solved: "Solved questions", practice: "Practice (try yourself, no answers given)", foot: "Original questions modelled on CBSE board and sample paper patterns (2015–2026).", passTitle: "Must-Do Concepts + Solved Questions", topTitle: "Precision, Traps, HOTS Questions", passMeta: "incl. long-answer questions", hotsSolved: "HOTS solved questions", hotsPractice: "HOTS practice set (answers in the key)", topMeta: "HOTS questions · traps · answer key" } },
   theoryPass: { method: "<b>How to write any answer (3 steps):</b> ① <b>Name</b> the concept or term. ② <b>Explain</b> it in 1–2 lines with the key word. ③ Add an <b>example, diagram or case line</b> if the question allows." }
 };

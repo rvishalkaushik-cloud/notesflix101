@@ -4,6 +4,8 @@ NFArena.register({
   title: "Electric Charges and Fields",
   tagline: "Charge and its properties, Coulomb's law, electric field and field lines, dipoles, electric flux and Gauss's law with its applications.",
   notesLink: "../#p12-ch1",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Coulomb's law, field and dipole formulas, Gauss's law results as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch1-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Gauss's law derivations, dipole results, neutral points and flux tricks, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch1-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     charge: { n: "Properties of charge", s: "charge" },
     coulomb: { n: "Coulomb's law and superposition", s: "charge" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Magnetism and Matter",
   tagline: "Bar magnet and field lines, magnetic dipole in a uniform field, Gauss's law for magnetism, magnetisation and intensity, and dia-, para- and ferromagnetism.",
   notesLink: "../#p12-ch5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Dipole formulas, H, M, χ and µ, and the dia/para/ferro table, solved numericals (incl. a 5-mark question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch5-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: dipole energy and work, H–M–B numericals, classifying materials, Curie's law, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch5-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     bar: { n: "Bar magnet and field lines", s: "bar" },
     solenoid: { n: "Bar magnet as an equivalent solenoid", s: "bar" },

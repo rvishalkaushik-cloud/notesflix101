@@ -4,6 +4,8 @@ NFArena.register({
   title: "Alternating Current",
   tagline: "Peak and rms values, AC through R, L and C, reactance and impedance, series LCR, resonance, power factor, wattless current and the transformer.",
   notesLink: "../#p12-ch7",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. rms values, reactance, impedance, resonance and transformer formulas as tables, solved numericals (incl. a 5-mark LCR question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch7-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: phasors, impedance, resonance, power factor, wattless current and transformers, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch7-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     rms: { n: "Peak and rms values", s: "basics" },
     rlc1: { n: "AC through R, L and C alone", s: "basics" },

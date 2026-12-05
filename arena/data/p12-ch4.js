@@ -4,6 +4,8 @@ NFArena.register({
   title: "Moving Charges and Magnetism",
   tagline: "Lorentz force, motion in a magnetic field, Biot–Savart law, Ampere's law, solenoid, forces between currents, torque on a loop and the moving coil galvanometer.",
   notesLink: "../#p12-ch4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Force, field and torque formulas as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch4-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Biot–Savart and Ampere derivations, torque on a loop, meter conversions, velocity selector, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch4-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     lorentz: { n: "Lorentz force on a moving charge", s: "force" },
     circle: { n: "Circular motion in a magnetic field", s: "force" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Electromagnetic Waves",
   tagline: "Displacement current, the Ampere–Maxwell law, properties of EM waves, and the electromagnetic spectrum with its uses.",
   notesLink: "../#p12-ch8",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Displacement current, EM wave properties and the spectrum table with uses, solved questions, MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch8-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: displacement current, wave equations, spectrum order and uses, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch8-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     disp: { n: "Displacement current", s: "disp" },
     maxwell: { n: "Ampere–Maxwell law and sources of EM waves", s: "disp" },

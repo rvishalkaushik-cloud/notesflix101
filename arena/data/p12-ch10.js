@@ -4,6 +4,8 @@ NFArena.register({
   title: "Wave Optics",
   tagline: "Wavefronts and Huygens principle, reflection and refraction by wave theory, coherent sources, interference and Young's double-slit experiment, and single-slit diffraction.",
   notesLink: "../#p12-ch10",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Huygens, YDSE, diffraction and polarisation formulas as tables, solved numericals (incl. a 5-mark derivation), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch10-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Huygens construction, fringe width derivation, intensity ratios, diffraction and polaroids, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch10-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     wavefront: { n: "Wavefronts and Huygens principle", s: "huygens" },
     laws: { n: "Reflection and refraction by Huygens principle", s: "huygens" },

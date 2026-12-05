@@ -4,6 +4,8 @@ NFArena.register({
   title: "Semiconductor Electronics",
   tagline: "Energy bands, intrinsic and extrinsic semiconductors, the p-n junction, diode characteristics and the diode as a rectifier.",
   notesLink: "../#p12-ch14",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Physics hard: about 4 pages. Bands, n-type and p-type, p-n junction and rectifiers as tables, solved questions (incl. a 5-mark question), MCQs and practice. Free to view, print and download as PDF.", url:"print/p12-ch14-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: band diagrams, carrier numericals, junction formation, diode curves and rectifier waveforms, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/p12-ch14-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     bands: { n: "Energy bands: conductors, insulators, semiconductors", s: "bands" },
     intrinsic: { n: "Intrinsic semiconductors", s: "doping" },
