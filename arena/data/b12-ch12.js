@@ -4,6 +4,8 @@ NFArena.register({
   title: "Ecosystem",
   tagline: "Ecosystem structure and function, primary productivity (GPP and NPP), the five steps of decomposition, energy flow and the 10% law, food chains and webs, trophic levels and ecological pyramids.",
   notesLink: "../#b12-ch12",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Productivity, decomposition, energy flow and pyramids as tables, solved questions (incl. a 5-mark decomposition question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch12-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: decomposition steps, energy-flow numericals, pyramids, food chains, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch12-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     struct: { n: "Ecosystem structure and function", s: "struct" },
     prod: { n: "Primary productivity (GPP and NPP)", s: "struct" },

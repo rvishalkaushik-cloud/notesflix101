@@ -4,6 +4,8 @@ NFArena.register({
   title: "Human Reproduction",
   tagline: "Male and female reproductive systems, spermatogenesis and oogenesis, the menstrual cycle, fertilisation and implantation, pregnancy, placenta, parturition and lactation.",
   notesLink: "../#b12-ch2",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Gametogenesis, menstrual cycle hormones and pregnancy events as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch2-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: gametogenesis flow charts, cycle hormones, labelled diagrams, placental hormones, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch2-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     male: { n: "Male reproductive system", s: "systems" },
     female: { n: "Female reproductive system", s: "systems" },

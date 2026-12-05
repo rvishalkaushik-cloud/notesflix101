@@ -4,6 +4,8 @@ NFArena.register({
   title: "Human Health and Disease",
   tagline: "Common infectious diseases and their pathogens, the malaria life cycle, innate and acquired immunity, antibodies, vaccines, allergy and autoimmunity, lymphoid organs, AIDS, cancer, and drug and alcohol abuse in adolescence.",
   notesLink: "../#b12-ch7",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Diseases table, immunity, AIDS, cancer and drugs as tables, solved questions (incl. a 5-mark malaria question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch7-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Plasmodium cycle, types of immunity, antibody diagram, HIV replication, cancer, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch7-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     bact: { n: "Bacterial and viral diseases", s: "disease" },
     malaria: { n: "Malaria and the Plasmodium life cycle", s: "disease" },

@@ -4,6 +4,8 @@ NFArena.register({
   title: "Molecular Basis of Inheritance",
   tagline: "DNA structure and packaging, the search for the genetic material, replication, transcription, the genetic code, translation, the lac operon, the Human Genome Project and DNA fingerprinting.",
   notesLink: "../#b12-ch5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. DNA, replication, transcription, genetic code and lac operon as tables, solved questions (incl. a 5-mark lac operon), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch5-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: replication fork, transcription and processing, lac operon, key experiments, Chargaff numericals, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch5-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     dna: { n: "Structure of DNA and Chargaff's rules", s: "dna" },
     pack: { n: "Packaging of DNA", s: "dna" },

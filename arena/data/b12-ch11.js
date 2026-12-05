@@ -4,6 +4,8 @@ NFArena.register({
   title: "Organisms and Populations",
   tagline: "Population attributes (birth and death rates, sex ratio, age pyramids, density), population growth and its equation, exponential and logistic growth, life history variation, and the six kinds of population interactions.",
   notesLink: "../#b12-ch11",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Population attributes, growth models and interactions as tables, solved questions (incl. a 5-mark growth-curve question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch11-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: growth equations and curves, interactions, competition and Gause's principle, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch11-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     attr: { n: "Population attributes", s: "attr" },
     pyr: { n: "Age pyramids", s: "attr" },

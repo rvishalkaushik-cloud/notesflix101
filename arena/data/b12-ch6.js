@@ -4,6 +4,8 @@ NFArena.register({
   title: "Evolution",
   tagline: "Origin of life and Miller's experiment, evidences of evolution, adaptive radiation, Darwin's natural selection, mutation, Hardy–Weinberg equilibrium and its disturbing factors, a brief history of life and the story of human evolution.",
   notesLink: "../#b12-ch6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Evidences, theories, Hardy–Weinberg and human evolution as tables, solved questions (incl. a 5-mark one), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch6-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Hardy–Weinberg numericals, selection graphs, divergent vs convergent evolution, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch6-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     origin: { n: "Origin of life and Miller's experiment", s: "origin" },
     evid: { n: "Evidences of evolution", s: "origin" },

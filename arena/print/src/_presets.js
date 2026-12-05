@@ -29,6 +29,13 @@ module.exports = {
     precisionH: "Presentation precision",
     split: "<b>How marking schemes split Chemistry marks:</b> in a numerical: formula ½–1, substitution 1, answer with unit ½–1. In an organic conversion or named reaction: about 1 mark per correct <b>equation with reagent and condition</b>; a missing condition (e.g. Pd/BaSO₄, 443 K, dry ether) can cost half a mark."
   },
+  bioPass: { method: "<b>How to write any Biology answer (3 steps):</b> ① <b>Name</b> the term, process or organism exactly (with its scientific name). ② <b>Explain</b> in steps or points, using the key words. ③ Add a <b>neat labelled diagram or flow chart</b> wherever the question allows; labels carry marks." },
+  bioTop: {
+    intro: "<b>Who this is for:</b> you can already answer the chapter. Full marks need three more things: <b>exact terms and scientific names</b>, <b>no trap mistakes</b> in 1-mark and assertion–reason questions, and <b>labelled diagrams and flow charts</b> that earn marks on their own. This pack trains exactly those.",
+    lengthNote: "Board Biology has 1, 2, 3, 4 (case-based) and 5-mark questions; 5-mark questions usually ask for a process with a labelled diagram.",
+    precisionH: "Answer-writing precision",
+    split: "<b>How marking schemes split Biology marks:</b> in a 5-mark answer, about 1–2 marks go to a <b>labelled diagram</b> (½ per correct label), the rest to the <b>steps or points</b>, ½–1 each. Scientific names must be underlined or in italics with the genus capitalised. In genetics crosses, show <b>parents, gametes, Punnett square and ratio</b>."
+  },
   theory: { labels: { solved: "Solved questions", practice: "Practice (try yourself, no answers given)", foot: "Original questions modelled on CBSE board and sample paper patterns (2015–2026).", passTitle: "Must-Do Concepts + Solved Questions", topTitle: "Precision, Traps, HOTS Questions", passMeta: "incl. long-answer questions", hotsSolved: "HOTS solved questions", hotsPractice: "HOTS practice set (answers in the key)", topMeta: "HOTS questions · traps · answer key" } },
   theoryPass: { method: "<b>How to write any answer (3 steps):</b> ① <b>Name</b> the concept or term. ② <b>Explain</b> it in 1–2 lines with the key word. ③ Add an <b>example, diagram or case line</b> if the question allows." }
 };

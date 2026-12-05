@@ -4,6 +4,8 @@ NFArena.register({
   title: "Biotechnology and its Applications",
   tagline: "GM crops (Bt cotton and RNAi pest resistance), genetically engineered insulin, gene therapy for ADA deficiency, molecular diagnosis, transgenic animals, and ethical issues including GEAC and biopiracy.",
   notesLink: "../#b12-ch10",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find Biology hard: about 4 pages. Bt crops, RNAi, insulin, gene therapy and ethics as tables, solved questions (incl. a 5-mark Bt cotton question), MCQs and practice. Free to view, print and download as PDF.", url:"print/b12-ch10-foundation-pack.html", meta:"4 A4 pages · incl. long-answer questions"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: Bt toxin action, RNAi, insulin production, gene therapy, transgenic animals and biopiracy, a trap sheet, HOTS questions and a practice set with answer key. Free to view, print and download as PDF.", url:"print/b12-ch10-topper-pack.html", meta:"HOTS questions · traps · answer key"}],
   concepts: {
     gmo: { n: "Genetically modified crops", s: "agri" },
     bt: { n: "Bt cotton and Bt toxin", s: "agri" },
