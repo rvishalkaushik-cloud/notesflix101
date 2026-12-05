@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u4", cls:"XI", subject:"Business Studies", unit:"Unit", num:"4", title:"Business Services",
 tagline:"Banks, insurance and post: spot the account, the banking service, the insurance principle or the policy type.",
 notesLink:"../#xi-u4",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 5 pages. Banking, the principles of insurance, types of insurance and warehousing as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u4-foundation-pack.html", meta:"5 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: the seven principles of insurance, bank accounts and e-banking, types of warehouses, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u4-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   serv:{n:"Services: nature (5 Is) and types", s:"serv"},
   bankf:{n:"Banks: types and functions", s:"bank"}, acct:{n:"Types of bank accounts", s:"bank"},

@@ -7,7 +7,9 @@ NFArena.register({
 id:"xi-u7", cls:"XI", subject:"Business Studies", unit:"Unit", num:"7", title:"Sources of Business Finance",
 tagline:"Where the money comes from: owners' funds, borrowed funds, short-term tools and international sources.",
 notesLink:"../#xi-u7",
-printables:[{n:"Class Test · 25 Marks", d:"A 60-minute case-based class test on Sources of Business Finance and Business Services, with a full answer key. Free to view, print and download as PDF.", url:"print/xi-u7-class-test.html", meta:"6 questions · 60 min · answer key"}],
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. Shares, debentures, retained earnings, short-term and international sources as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u7-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: equity vs preference vs debentures, short-term and international sources, choosing a source, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u7-topper-pack.html", meta:"HOTS cases · traps · answer key"},
+  {n:"Class Test · 25 Marks", d:"A 60-minute case-based class test on Sources of Business Finance and Business Services, with a full answer key. Free to view, print and download as PDF.", url:"print/xi-u7-class-test.html", meta:"6 questions · 60 min · answer key"}],
 concepts:{
   meaning:{n:"Meaning and significance of business finance", s:"meaning"}, classify:{n:"Classification of sources", s:"meaning"},
   equity:{n:"Equity shares", s:"owners"}, pref:{n:"Preference shares", s:"owners"}, retained:{n:"Retained earnings", s:"owners"},

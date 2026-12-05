@@ -16,7 +16,7 @@ const T = (h, rows, cls) => '<table' + (cls ? ' class="' + cls + '"' : '') + '>\
   rows.map((r) => "      <tr>" + r.map((x) => "<td>" + x + "</td>").join("") + "</tr>").join("\n") + "\n    </table>";
 const lines = (n) => '<div class="lines">' + "<span></span>".repeat(n) + "</div>";
 const course = (D) => 'Class ' + (D.cls || 'XII') + ' ' + (D.subject || 'Business Studies');
-const L = (D, k) => (D.labels && D.labels[k]) || ({ solved: 'Solved case studies', practice: 'Practice (try yourself, no answers given)', mcq: 'Quick MCQs (1 mark each, circle the answer)', foot: 'Original case studies modelled on CBSE board and sample paper patterns (2015–2026).', hotsSolved: 'HOTS solved cases', hotsPractice: 'HOTS practice set (answers in the key)', passTitle: 'Must-Do Concepts + Case Studies', topTitle: 'Precision, Traps, HOTS Cases', passMeta: 'incl. 6-mark cases', topMeta: 'HOTS cases · traps · answer key' })[k];
+const L = (D, k) => (D.labels && D.labels[k]) || ({ solved: 'Solved case studies', practice: 'Practice (try yourself, no answers given)', mcq: 'Quick MCQs (1 mark each, circle the answer)', foot: D.cls==='XI' ? 'Original case studies modelled on CBSE Class XI syllabus and school exam patterns.' : 'Original case studies modelled on CBSE board and sample paper patterns (2015–2026).', hotsSolved: 'HOTS solved cases', hotsPractice: 'HOTS practice set (answers in the key)', passTitle: 'Must-Do Concepts + Case Studies', topTitle: 'Precision, Traps, HOTS Cases', passMeta: 'incl. 6-mark cases', topMeta: 'HOTS cases · traps · answer key' })[k];
 const caseBlock = (x, ans) => '  <div class="case"><div class="qh"><span>' + x.t + '</span><span>[' + x.m + ' Mark' + (x.m == 1 ? "" : "s") + ']</span></div>\n' +
   '    <p>' + x.c + '</p>\n' + (x.q ? '    <p>' + x.q + '</p>\n' : '') +
   (ans ? '    <div class="ans">\n' + x.a.map((p) => /^<(table|div|ol|ul)/.test(p) ? '      ' + p : '      <p>' + p + '</p>').join("\n") + '\n    </div>\n' : (x.n ? '    ' + lines(x.n) + '\n' : '')) + '  </div>\n';
@@ -45,7 +45,7 @@ function page(D, kind, body) {
 
 function passBody(D) {
   const P = D.pass;
-  return '  <h1>' + D.title.toUpperCase() + ' · PASS PACK</h1>\n  <p class="sub">' + course(D) + ' · Chapter ' + D.num + ' · ' + P.pages + ' pages · only what the board keeps asking</p>\n\n' +
+  return '  <h1>' + D.title.toUpperCase() + ' · PASS PACK</h1>\n  <p class="sub">' + course(D) + ' · ' + (D.unit || 'Chapter') + ' ' + D.num + ' · ' + P.pages + ' pages · only what ' + (D.cls==='XI' ? 'exams keep' : 'the board keeps') + ' asking</p>\n\n' +
     '  <div class="box grey">\n    <b>Read this first.</b> ' + P.lead + '\n  </div>\n\n' +
     P.topics.map((t, i) => '  <h2>Topic ' + (i + 1) + ' · ' + t.h + ' <span class="tag">' + (t.stars || "★★★") + '</span></h2>\n  ' + t.html + '\n').join("\n") +
     '\n  <div class="box grey">\n    <b>' + P.facts.length + ' one-mark facts</b> (these come as MCQs):\n    <ol>\n' + P.facts.map((f) => '      <li>' + f + '</li>').join("\n") + '\n    </ol>\n  </div>\n\n' +
@@ -59,9 +59,9 @@ function passBody(D) {
 
 function topBody(D) {
   const P = D.top;
-  return '  <h1>' + D.title.toUpperCase() + ' · 100% CLUB</h1>\n  <p class="sub">' + course(D) + ' · Chapter ' + D.num + ' · Precision, traps and HOTS cases</p>\n\n' +
+  return '  <h1>' + D.title.toUpperCase() + ' · 100% CLUB</h1>\n  <p class="sub">' + course(D) + ' · ' + (D.unit || 'Chapter') + ' ' + D.num + ' · Precision, traps and HOTS cases</p>\n\n' +
     '  <div class="box grey">\n    ' + (P.intro || '<b>Who this is for:</b> you already know the chapter. Full marks need three more things: the <b>exact marking-scheme words</b>, <b>no trap mistakes</b> in 1-mark questions, and <b>sharp case answers</b> that name, quote and explain. This pack trains exactly those.') + '\n  </div>\n\n' +
-    '  <h2>Where the marks are (CBSE board and sample papers)</h2>\n  ' + T(["Area", "Weight", "What toppers lose marks on"], P.weights.map((w) => [w[0], '<span class="stars">' + w[1] + '</span>', w[2]])) + '\n' +
+    '  <h2>Where the marks are (' + (D.cls==='XI' ? 'school exams and NCERT' : 'CBSE board and sample papers') + ')</h2>\n  ' + T(["Area", "Weight", "What toppers lose marks on"], P.weights.map((w) => [w[0], '<span class="stars">' + w[1] + '</span>', w[2]])) + '\n' +
     '  <p style="font-size:13px;color:var(--muted)">' + P.weightNote + ' ' + (P.lengthNote || 'Answer length: 3 marks ≈ 50–75 words, 4 marks ≈ 150 words, 6 marks ≈ 200 words.') + '</p>\n\n' +
     '  <h2>1. Precision definitions (write these words exactly)</h2>\n  <div class="box">\n' + P.defs.map((d) => '    <p>' + d + '</p>').join("\n") + '\n  </div>\n\n' +
     '  <h2>2. Trap sheet: 1-mark statements (true or false?)</h2>\n  ' + T(["Statement", "Truth (and why)"], P.traps, "tf") + '\n\n' +
@@ -77,13 +77,13 @@ function topBody(D) {
 function register(D) {
   const f = path.join(ROOT, "arena/data", D.id + ".js");
   let s = fs.readFileSync(f, "utf8");
-  s = s.replace(/printables:\[\{n:"Pass Pack · Must-Do Concepts"[^\n]*\n[^\n]*\],\n/, "");
-  if (s.includes("printables:")) return;
+  s = s.replace(/\{n:"Pass Pack · Must-Do Concepts"[^\n]*?\},\n\s*/, "").replace(/\{n:"100% Club · Toppers Pack"[^\n]*?\}(,\n\s*)?/, "").replace(/printables:\[\],\n/, "");
   const m = s.match(/^[ \t]*notesLink:[^\n]*\n/m) || s.match(/^[ \t]*title:[^\n]*\n/m);
   if (!m) throw new Error(D.id + ": no notesLink/title line to insert after");
   const line = m[0];
   const add = 'printables:[{n:"Pass Pack · Must-Do Concepts", d:' + JSON.stringify(D.passCard) + ', url:"print/' + D.id + '-foundation-pack.html", meta:"' + D.pass.pages + ' A4 pages · ' + L(D, 'passMeta') + '"},\n' +
     '  {n:"100% Club · Toppers Pack", d:' + JSON.stringify(D.topCard) + ', url:"print/' + D.id + '-topper-pack.html", meta:"' + L(D, 'topMeta') + '"}],\n';
+  if (s.includes("printables:[")) { fs.writeFileSync(f, s.replace("printables:[", add.replace(/\],\n$/, ",\n  "))); return; }
   fs.writeFileSync(f, s.replace(line, line + add));
 }
 

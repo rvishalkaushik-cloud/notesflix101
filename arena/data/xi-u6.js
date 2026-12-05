@@ -7,6 +7,8 @@ NFArena.register({
 id:"xi-u6", cls:"XI", subject:"Business Studies", unit:"Unit", num:"6", title:"Social Responsibility and Business Ethics",
 tagline:"Beyond profit: duties to every group, kinds of social responsibility, pollution control and the elements of ethics.",
 notesLink:"../#xi-u6",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. Kinds of social responsibility, duties to each group, environment protection and the elements of business ethics as clue tables, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u6-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: the four kinds of responsibility, stakeholder duties, CSR under the Companies Act, elements of business ethics, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u6-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   concept:{n:"Concept of social responsibility", s:"concept"}, legal:{n:"Social vs legal responsibility", s:"concept"},
   casefor:{n:"Case for social responsibility", s:"case"}, against:{n:"Case against social responsibility", s:"case"}, kinds:{n:"Kinds of social responsibility", s:"case"},

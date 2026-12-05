@@ -6,6 +6,8 @@ NFArena.register({
 id:"xi-u5", cls:"XI", subject:"Business Studies", unit:"Unit", num:"5", title:"Emerging Modes of Business",
 tagline:"Business on the internet: e-business vs e-commerce, its benefits and limits, and who sells to whom online.",
 notesLink:"../#xi-u5",
+printables:[{n:"Pass Pack · Must-Do Concepts", d:"For students who find BST hard: about 4 pages. E-business vs traditional business, the B2B / B2C / C2C clue table, online payment, risks and outsourcing, solved cases (incl. a 6-mark case), MCQs and practice. Free to view, print and download as PDF.", url:"print/xi-u5-foundation-pack.html", meta:"4 A4 pages · incl. 6-mark cases"},
+  {n:"100% Club · Toppers Pack", d:"For full marks: scope of e-business, online payment and security risks, BPO and KPO, the need for outsourcing, a trap sheet, HOTS cases and a practice set with answer key. Free to view, print and download as PDF.", url:"print/xi-u5-topper-pack.html", meta:"HOTS cases · traps · answer key"}],
 concepts:{
   ebiz:{n:"E-business and e-commerce", s:"concept"}, trad:{n:"Traditional vs e-business", s:"concept"},
   ben:{n:"Benefits of e-business", s:"benefits"}, lim:{n:"Limitations of e-business", s:"limits"},
