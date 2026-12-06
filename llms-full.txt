@@ -1215,6 +1215,27 @@ Lewis structures, ionic and covalent bonds, dipole moment, VSEPR shapes, hybridi
 
 - Ionic and covalent bonds (Part 1) (free): https://notesflix101.com/notes/chem11-4-1.html — Octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, dipole moment and Fajans’ rules. Add dipole arrows, slide bond orders, and test ionic and covalent solids in the virtual lab.
 
+### Thermodynamics
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/thermodynamics.html
+System and surroundings, first law, work, enthalpy, calorimetry, Hess’s law, bond and lattice enthalpies, entropy and Gibbs energy
+
+- System, first law and enthalpy (Part 1) (free): https://notesflix101.com/notes/chem11-5-1.html — System and surroundings, state functions, internal energy, the first law, pV work (irreversible, reversible, free expansion), enthalpy, ΔH = ΔU + ΔngRT, extensive and intensive properties and heat capacity. Push a piston in the work meter and expand a gas in the virtual lab.
+
+### Equilibrium
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/equilibrium.html
+Physical and chemical equilibrium, Kc and Kp, reaction quotient, Le Chatelier’s principle, acids and bases, pH, weak acids, buffers and solubility product
+
+- Chemical equilibrium and equilibrium constants (Part 1) (free): https://notesflix101.com/notes/chem11-6-1.html — Physical equilibria and Henry’s law, dynamic chemical equilibrium, the law of chemical equilibrium, Kc and Kp, Kp = Kc(RT)^Δn, heterogeneous equilibria, the reaction quotient Q, ICE-table calculations and ΔG° = −RT ln K. Race to equilibrium, balance Q against K, and measure Kc for the HI equilibrium in the virtual lab.
+
+### Redox Reactions
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/redox-reactions.html
+Oxidation and reduction, electron transfer, oxidation numbers, types of redox reactions, balancing redox equations, redox titrations and electrode potentials
+
+- Oxidation, reduction and oxidation number (Part 1) (free): https://notesflix101.com/notes/chem11-7-1.html — Classical and electronic ideas of oxidation and reduction, oxidising and reducing agents, competitive electron transfer between metals, rules for oxidation numbers, Stock notation and redox in terms of oxidation number. Scan oxidation numbers and dip metal strips into salt solutions in the virtual lab.
+
 ## Class 11 Economics
 
 Page: https://notesflix101.com/learn/xi-eco.html
