@@ -108,6 +108,17 @@ svg text{font-family:Fredoka,sans-serif}
 .hint{color:var(--mut);font-size:14px}
 @media (max-width:420px){section.sc{padding:16px 12px}.sl{grid-template-columns:92px 1fr 48px}.hero h1{font-size:25px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.bank .bfil{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.bank .nq{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}
+.bank .nq .lv{display:inline-block;font:700 11px Fredoka,sans-serif;border-radius:999px;padding:2px 9px;color:#fff;margin-right:6px}
+.bank .lv.e{background:#1f9d55}.bank .lv.m{background:var(--or)}.bank .lv.h{background:var(--pink)}
+.bank .nq .qt{font-weight:700;margin:6px 0}
+.bank .nq .st{display:none;background:#f2fffc;border-left:5px solid var(--teal);border-radius:10px;padding:7px 10px;margin:6px 0;animation:pop .3s}
+.bank .nq .st.show{display:block}
+.bank .nq .ans{display:none;background:#fff8d6;border-radius:10px;padding:7px 10px;margin:6px 0;font-weight:700}
+.bank .nq .ans.show{display:block}
+.bank .nq.solved{border-color:#1f9d55}
+.bank .cnt{font:700 16px Fredoka,sans-serif}
 </style><!--nf-seo--><meta name="description" content="Class 10 Mathematics · Triangles: Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol."><link rel="canonical" href="https://notesflix101.com/notes/m10-7-1.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Triangles — Similar Figures and the BPT","description":"Class 10 Mathematics · Triangles: Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol.","url":"https://notesflix101.com/notes/m10-7-1.html","inLanguage":"en-IN","educationalLevel":"Class 10 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT15M","about":"Triangles","isPartOf":{"@type":"Course","name":"Class 10 Mathematics notes","url":"https://notesflix101.com/learn/x-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
 </head><body>
 <header class="top"><a href="../index.html">← Notesflix 101</a><div class="row"><div class="t">Similar Figures and the BPT</div><span class="xp" id="xp">⚡ 0 XP</span></div><div class="pbar"><i id="pbar"></i></div></header>
@@ -291,6 +302,12 @@ svg text{font-family:Fredoka,sans-serif}
 </div>
 </section>
 
+<section class="sc bank" id="bank">
+<span class="tag t4">Numerical bank</span>
+<h2>14 numericals, solved step by step</h2>
+<p class="hint">Solve each one in your notebook first. Then reveal one step at a time and compare your working. Easy ones first, hard ones at the end.</p>
+</section>
+
 <section class="sc quiz" id="quiz">
 <span class="tag t3">Quick quiz</span>
 <h2>5 questions, instant feedback</h2>
@@ -366,6 +383,18 @@ function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1))}
 function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
 function frac(a,b){var g=gcd(a,b);return (a/g)+(b/g===1?'':' : '+(b/g))}
 function fx(v){return Math.abs(v-Math.round(v))<1e-9?String(Math.round(v)):(Math.round(v*100)/100).toString()}
+/* Numerical bank: items=[[level 'e'|'m'|'h', question, [steps...], answer]] */
+NF.bank=function(el,items){var LV={e:'Easy',m:'Medium',h:'Hard'},solved=0,head=document.createElement('div');
+ head.innerHTML='<div class="row" style="justify-content:space-between"><div class="bfil"><button class="chip on" type="button" data-f="all">All '+items.length+'</button><button class="chip" type="button" data-f="e">Easy</button><button class="chip" type="button" data-f="m">Medium</button><button class="chip" type="button" data-f="h">Hard</button></div><span class="cnt">✅ 0 / '+items.length+'</span></div>';
+ el.appendChild(head);var cnt=head.querySelector('.cnt'),cards=[];
+ items.forEach(function(it,i){var d=document.createElement('div');d.className='nq';d.dataset.lv=it[0];
+  d.innerHTML='<span class="lv '+it[0]+'">'+LV[it[0]]+'</span><b>N'+(i+1)+'</b><div class="qt">'+it[1]+'</div>'+it[2].map(function(s,k){return '<div class="st"><b>Step '+(k+1)+'.</b> '+s+'</div>'}).join('')+'<div class="ans">✔ Answer: '+it[3]+'</div><div class="row"><button class="btn t" type="button">Show step 1</button><button class="btn g" type="button">Show all</button></div>';
+  var st=d.querySelectorAll('.st'),an=d.querySelector('.ans'),b=d.querySelectorAll('.btn'),k=0;
+  function fin(){an.classList.add('show');b[0].disabled=true;b[0].textContent='Solved ✓';b[1].style.display='none';if(!d.classList.contains('solved')){d.classList.add('solved');solved++;cnt.textContent='✅ '+solved+' / '+items.length;NF.xp('num'+i,it[0]==='h'?3:it[0]==='m'?2:1,'Numerical done')}}
+  b[0].onclick=function(){if(k<st.length){st[k].classList.add('show');k++}if(k>=st.length)fin();else b[0].textContent='Show step '+(k+1)};
+  b[1].onclick=function(){for(;k<st.length;k++)st[k].classList.add('show');fin()};
+  el.appendChild(d);cards.push(d)});
+ [].forEach.call(head.querySelectorAll('.chip'),function(c){c.onclick=function(){[].forEach.call(head.querySelectorAll('.chip'),function(x){x.classList.remove('on')});c.classList.add('on');cards.forEach(function(d){d.style.display=c.dataset.f==='all'||d.dataset.lv===c.dataset.f?'':'none'})}})};
 </script>
 <script>(function(){
 var $=NF.$;
@@ -473,6 +502,22 @@ NF.quiz($('#quiz'),[
  ['In △ABC, DE ∥ BC, AD = 3 cm, DB = 4 cm, AE = 4.5 cm. EC = ?',['6 cm','5 cm','3.4 cm','2.7 cm'],0,'3/4 = 4.5/EC, so EC = 6 cm.'],
  ['A square and a rhombus have equal sides. They are similar…',['only if the rhombus has 90° angles','always','never','only if both sides are 1 cm'],0,'Ratios match, but angles must also match.'],
  ['AD/DB = AE/EC in △ABC. Which result tells us DE ∥ BC?',['Converse of BPT','BPT','AA criterion','Pythagoras theorem'],0,'Same ratio ⇒ parallel is the converse.']
+]);
+NF.bank(NF.$('#bank'),[
+['e','In △ABC, DE ∥ BC with D on AB and E on AC. AD = 4 cm, DB = 6 cm and AE = 5 cm. Find EC.',['By BPT: AD / DB = AE / EC','4 / 6 = 5 / EC','EC = (5 × 6) / 4 = 30 / 4'],'EC = 7.5 cm'],
+['e','In △ABC, DE ∥ BC. AD = 1.5 cm, DB = 3 cm and EC = 4 cm. Find AE.',['By BPT: AD / DB = AE / EC','1.5 / 3 = AE / 4','AE = (1.5 × 4) / 3 = 6 / 3'],'AE = 2 cm'],
+['e','In △PQR, ST ∥ QR with S on PQ and T on PR. PS = 2.4 cm, PT = 3.2 cm and TR = 4.8 cm. Find SQ.',['By BPT: PS / SQ = PT / TR','2.4 / SQ = 3.2 / 4.8 = 2 / 3','SQ = (2.4 × 3) / 2'],'SQ = 3.6 cm'],
+['e','In △ABC, DE ∥ BC and AD : DB = 2 : 3. If AE = 3.6 cm, find EC.',['By BPT: AE / EC = AD / DB = 2 / 3','3.6 / EC = 2 / 3','EC = (3.6 × 3) / 2'],'EC = 5.4 cm'],
+['e','D and E lie on sides AB and AC of △ABC. AD = 3 cm, DB = 4.5 cm, AE = 4 cm, EC = 6 cm. Is DE ∥ BC?',['AD / DB = 3 / 4.5 = 2 / 3','AE / EC = 4 / 6 = 2 / 3','The ratios are equal, so by the converse of BPT, DE ∥ BC'],'Yes, DE ∥ BC'],
+['e','D and E lie on AB and AC of △ABC. AD = 5 cm, DB = 7 cm, AE = 6 cm, EC = 8 cm. Is DE ∥ BC?',['AD / DB = 5 / 7 ≈ 0.714','AE / EC = 6 / 8 = 0.75','The ratios are not equal, so DE is not parallel to BC'],'No, DE is not parallel to BC'],
+['m','In △ABC, DE ∥ BC. AB = 10 cm, AD = 4 cm and AC = 15 cm. Find AE and EC.',['Use the "top over whole" form of BPT: AD / AB = AE / AC','4 / 10 = AE / 15','AE = (4 × 15) / 10 = 6 cm','EC = AC − AE = 15 − 6 = 9 cm'],'AE = 6 cm, EC = 9 cm'],
+['m','In △ABC, DE ∥ BC. AD = x + 1, DB = x + 5, AE = x + 3 and EC = x + 9. Find x.',['By BPT: (x + 1) / (x + 5) = (x + 3) / (x + 9)','Cross-multiply: (x + 1)(x + 9) = (x + 3)(x + 5)','x² + 10x + 9 = x² + 8x + 15','2x = 6, so x = 3','Check: AD/DB = 4/8 = 1/2 and AE/EC = 6/12 = 1/2 ✓'],'x = 3'],
+['m','In △ABC, DE ∥ BC. AD = 2x − 1, DB = x + 2, AE = 4x − 5 and EC = 2x + 1. Find x.',['By BPT: (2x − 1) / (x + 2) = (4x − 5) / (2x + 1)','Cross-multiply: (2x − 1)(2x + 1) = (x + 2)(4x − 5)','4x² − 1 = 4x² + 3x − 10','3x = 9, so x = 3','Check: AD = 5, DB = 5, AE = 7, EC = 7, both ratios are 1 ✓'],'x = 3'],
+['m','In △ABC, DE ∥ BC and AE : EC = 4 : 5. If AD = 6 cm, find AB.',['By BPT: AD / DB = AE / EC = 4 / 5','6 / DB = 4 / 5, so DB = (6 × 5) / 4 = 7.5 cm','AB = AD + DB = 6 + 7.5'],'AB = 13.5 cm'],
+['m','D is the midpoint of side AB of △ABC, and the line through D parallel to BC meets AC at E. If AC = 9 cm, find AE.',['D is the midpoint, so AD = DB and AD / DB = 1','By BPT: AE / EC = AD / DB = 1, so AE = EC','E is the midpoint of AC: AE = 9 / 2'],'AE = 4.5 cm'],
+['h','D and E lie on AB and AC of △ABC with AD = 6 cm, AB = 16 cm, AE = 7.5 cm and AC = 20 cm. Show that DE ∥ BC.',['DB = AB − AD = 16 − 6 = 10 cm, so AD / DB = 6 / 10 = 3 / 5','EC = AC − AE = 20 − 7.5 = 12.5 cm, so AE / EC = 7.5 / 12.5 = 3 / 5','AD / DB = AE / EC, so DE ∥ BC by the converse of BPT'],'DE ∥ BC (both ratios are 3 : 5)'],
+['h','ABCD is a trapezium with AB ∥ DC. E is on AD and F is on BC such that EF ∥ AB. If AE = 3 cm, ED = 5 cm and BF = 4.5 cm, find FC.',['Join AC, meeting EF at G. EF ∥ AB ∥ DC','In △ADC, EG ∥ DC, so by BPT: AE / ED = AG / GC','In △CAB, GF ∥ AB, so by BPT: CG / GA = CF / FB, i.e. AG / GC = BF / FC','So AE / ED = BF / FC: 3 / 5 = 4.5 / FC','FC = (4.5 × 5) / 3 = 7.5 cm'],'FC = 7.5 cm'],
+['h','In △ABC, DE ∥ BC with D on AB and E on AC. F is a point on AD such that FE ∥ DC. If AF = 4 cm and AD = 6 cm, find AB.',['In △ADC, FE ∥ DC, so by BPT: AF / FD = AE / EC','In △ABC, DE ∥ BC, so by BPT: AD / DB = AE / EC','So AF / FD = AD / DB. FD = 6 − 4 = 2 cm','4 / 2 = 6 / DB, so DB = 3 cm','AB = AD + DB = 6 + 3'],'AB = 9 cm']
 ]);
 })();
 </script>
