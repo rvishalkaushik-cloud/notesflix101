@@ -1,6 +1,6 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-05. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass. Free week: from 5 Dec 2026 to 12 Dec 2026 (IST), every note on Notesflix 101, Pass notes included, opens free after a Google sign-in. After that, locked parts open with the Notesflix Pass again.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-06. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass. Free week: from 5 Dec 2026 to 12 Dec 2026 (IST), every note on Notesflix 101, Pass notes included, opens free after a Google sign-in. After that, locked parts open with the Notesflix Pass again.
 
 ## Class 9 English (Kaveri)
 
@@ -468,6 +468,14 @@ Same shape, any size: the Basic Proportionality Theorem and the AA, SSS and SAS 
 
 - Similar Figures and the BPT (free): https://notesflix101.com/notes/m10-7-1.html — Similar vs congruent figures, the two tests for similar polygons, the BPT with its board proof, and the converse. Games: Twin or Not? and Parallel Patrol.
 - Similar Triangles: AA, SSS, SAS (Pass) — Letter order in similar triangles, the AA, SSS and SAS criteria, shadow and lamp-post problems, and board proofs. Games: Seat Match, Criteria Detective and Shadow Shot.
+
+### Introduction to Trigonometry
+
+Chapter page: https://notesflix101.com/learn/x-maths/introduction-to-trigonometry.html
+Six ratios from one right triangle, exact values from 0° to 90°, and the identity sin²A + cos²A = 1.
+
+- Trigonometric Ratios (free): https://notesflix101.com/notes/m10-8-1.html — Hypotenuse, opposite and adjacent sides, the six ratios, why a ratio depends only on the angle, and all ratios from one. Games: Name That Side and Ratio Rush.
+- Standard Angles and Identities (Pass) — Exact values at 0°, 30°, 45°, 60° and 90°, why tan 90° is not defined, and the identities sin²A + cos²A = 1, 1 + tan²A = sec²A, 1 + cot²A = cosec²A. Games: Table Builder, Value Blitz and Proof Order.
 
 ## Class 10 Science
 
