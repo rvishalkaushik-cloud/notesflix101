@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Some Basic Concepts of Chemistry · Part 1 Matter and Measurement · NotesFlix101</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<style>
+:root{--r:16px;--ease:cubic-bezier(.2,.8,.2,1)}
+[data-theme=dark]{--bg:#0B0B1E;--bg2:#15123A;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.13);--ink:#EEF0FF;--mute:#A9ACD6;--acc:#EC4899;--acc2:#A855F7;--va:#F472B6;--vb:#22D3EE;--vr:#FACC15;--hi:#FACC15;--ok:#22C55E;--bad:#F43F5E;--gold:#F59E0B;--shadow:0 18px 40px rgba(0,0,0,.45);--grid:rgba(255,255,255,.07)}
+[data-theme=light]{--bg:#F5F3FF;--bg2:#E9E5FF;--glass:rgba(255,255,255,.82);--glass2:#fff;--line:rgba(30,27,75,.14);--ink:#1E1B4B;--mute:#55557F;--acc:#DB2777;--acc2:#7C3AED;--va:#DB2777;--vb:#0891B2;--vr:#B45309;--hi:#A16207;--ok:#15803D;--bad:#E11D48;--gold:#B45309;--shadow:0 14px 30px rgba(49,46,129,.15);--grid:rgba(30,27,75,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 600px at 85% -10%,rgba(99,102,241,.35),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(34,211,238,.18),transparent 60%),radial-gradient(800px 600px at 50% 120%,rgba(236,72,153,.16),transparent 60%),var(--bg)}
+[data-theme=light] body::before{opacity:.55}
+h1,h2,h3,h4{font-family:Sora,Inter,sans-serif;line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(22px,3.6vw,30px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:.4em 0 .8em}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:8px}
+.mono{font-family:"JetBrains Mono",monospace}
+.mute{color:var(--mute)}
+.hi{color:var(--hi);font-weight:700}
+.ca{color:var(--va);font-weight:700}.cb{color:var(--vb);font-weight:700}.cr{color:var(--vr);font-weight:700}
+/* math */
+.m{font-family:"Cambria Math","Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+.m i{font-style:italic}
+.vec{position:relative;display:inline-block;font-style:italic;font-weight:600}
+.vec::after{content:"";position:absolute;left:8%;right:2%;top:-.08em;height:.22em;border-top:1.6px solid currentColor;}
+.vec::before{content:"";position:absolute;right:-1px;top:-.24em;border:.17em solid transparent;border-left:.3em solid currentColor;border-right:0}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em}
+.frac>span:first-child{border-bottom:1.4px solid currentColor;padding:0 .2em}
+.frac>span{line-height:1.2}
+.sqrt{display:inline-block;border-top:1.4px solid currentColor;padding:.05em .15em 0;line-height:1.15}
+.fbox{display:block;text-align:center;padding:14px 12px;margin:10px 0;border-radius:12px;background:rgba(250,204,21,.08);border:1px dashed rgba(250,204,21,.45);font-size:1.1em;overflow-x:auto}
+/* layout */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;font-size:18px;white-space:nowrap}
+.logo b{color:#E50914}
+.crumb{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.chips{display:flex;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap}
+.chip.xp{border-color:rgba(245,158,11,.5)}
+.chip select{background:transparent;border:0;font-weight:600}
+.chip select option{color:#111}
+.iconbtn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line)}
+.tabs{position:sticky;top:57px;z-index:40;display:flex;justify-content:center;gap:6px;padding:10px;margin:0 auto}
+.tabs button{display:flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass);font-weight:600;transition:.25s var(--ease)}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border-color:transparent;box-shadow:0 0 22px rgba(34,211,238,.45)}
+.tabs svg{width:18px;height:18px}
+main{max-width:1120px;margin:0 auto;padding:8px 16px 120px}
+.tab{display:none;animation:in .4s var(--ease)}
+.tab.active{display:block}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:18px 0;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow)}
+.card.hero{border-radius:24px;padding:28px;position:relative;overflow:hidden}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:rgba(34,211,238,.14);color:var(--acc);border:1px solid rgba(34,211,238,.35);margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:600;transition:transform .15s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border:0;box-shadow:0 8px 22px rgba(34,211,238,.35)}
+.btn.go{background:var(--ok);color:#04220f;border:0}
+.btn.sm{padding:6px 12px;font-size:14px;border-radius:10px}
+.btn[aria-pressed=true]{outline:2px solid var(--acc);background:rgba(34,211,238,.18)}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--glass2);border:1px solid var(--line)}
+.secthead{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+.secthead .num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:Sora;font-weight:800;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;flex:none}
+.secthead h2{margin:0}
+ul.pts{margin:6px 0 10px;padding-left:0;list-style:none}
+ul.pts li{position:relative;padding:6px 0 6px 28px}
+ul.pts li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:3px;background:var(--acc);transform:rotate(45deg);box-shadow:0 0 10px var(--acc)}
+.objectives{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.obj{display:flex;gap:10px;padding:12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.obj b{color:var(--hi);font-family:Sora}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0}
+.flip{perspective:900px;min-height:150px;border:0;background:none;padding:0;text-align:left}
+.flip .in{position:relative;width:100%;height:100%;min-height:150px;transition:transform .6s var(--ease);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:16px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.flip .f{background:linear-gradient(145deg,rgba(99,102,241,.28),rgba(34,211,238,.12));font-family:Sora;font-weight:700;font-size:17px}
+.flip .f small{font-family:Inter;font-weight:500;font-size:12px;color:var(--mute);margin-top:8px}
+.flip .b{background:var(--glass2);transform:rotateY(180deg);font-size:14.5px;overflow:auto}
+.memcode{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.16),rgba(244,114,182,.12));border:1px solid rgba(250,204,21,.4);margin:12px 0}
+.memcode .tag{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--hi)}
+.memcode .code{font-family:Sora;font-weight:800;font-size:22px;letter-spacing:.04em}
+.concept-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.picture{display:flex;justify-content:center;margin:8px 0}
+.picture svg{max-width:100%;height:auto}
+/* comic */
+.comic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.panel{position:relative;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:linear-gradient(180deg,#1d1b52,#2b1f5c);display:flex;flex-direction:column;opacity:.25;transform:scale(.96);transition:.45s var(--ease)}
+[data-theme=light] .panel{background:linear-gradient(180deg,#e0e7ff,#fae8ff)}
+.panel.show{opacity:1;transform:none}
+.panel svg{display:block;width:100%;height:auto}
+.bubble{position:relative;margin:8px;flex:1;background:#fff;color:#1e1b4b;border-radius:14px;padding:8px 10px;font-size:13px;font-weight:600;line-height:1.35;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.bubble b{display:block;font-size:11px;letter-spacing:.06em;color:#7c3aed;text-transform:uppercase}
+.panel .pno{position:absolute;bottom:6px;right:8px;font:800 12px Sora;color:var(--hi)}
+/* sim */
+.stage{position:relative;border-radius:14px;background:rgba(0,0,0,.25);border:1px solid var(--line);overflow:hidden;touch-action:none}
+[data-theme=light] .stage{background:rgba(255,255,255,.7)}
+.stage svg{display:block;width:100%;height:auto;user-select:none}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.ro{padding:10px 12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.ro small{display:block;color:var(--mute);font-size:12px}
+.ro .v{font-family:"JetBrains Mono";font-weight:700;font-size:17px}
+.ctrl{display:grid;gap:12px}
+.slider label{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.slider output{font-family:"JetBrains Mono";color:var(--hi)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.tip{padding:12px 14px;border-radius:12px;border-left:4px solid var(--hi);background:rgba(250,204,21,.08);font-size:14.5px;margin:10px 0}
+.tip.ok{border-color:var(--ok);background:rgba(34,197,94,.1)}
+.tip.bad{border-color:var(--bad);background:rgba(244,63,94,.1)}
+.sim-label{position:absolute;top:10px;left:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(244,63,94,.18);color:#fda4af;border:1px solid rgba(244,63,94,.4)}
+#three-wrap{height:360px;position:relative}
+#three-wrap canvas{width:100%!important;height:100%!important;display:block}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
+.spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:sp 1s linear infinite;margin:0 auto 8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* scene */
+.caption{min-height:56px;padding:12px 14px;margin-top:10px;border-radius:12px;background:var(--glass);border:1px solid var(--line);font-weight:600;text-align:center}
+.steps{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.steps i{width:28px;height:6px;border-radius:4px;background:var(--line);transition:.3s}
+.steps i.on{background:var(--acc)}
+/* tables */
+table.obs{width:100%;border-collapse:collapse;font-size:14px}
+table.obs th,table.obs td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+table.obs th{background:var(--glass2);font-family:Sora;font-size:13px}
+.tablewrap{overflow-x:auto}
+/* quiz */
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:500;transition:.2s}
+.opt:hover{border-color:var(--acc)}
+.opt.right{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.opt.wrong{background:rgba(244,63,94,.18);border-color:var(--bad)}
+.progressbar{height:8px;border-radius:6px;background:var(--line);overflow:hidden}
+.progressbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .4s var(--ease)}
+.numq{font-size:17px;font-weight:600}
+.ans{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.ans input{width:150px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--glass2);font-family:"JetBrains Mono";font-size:16px}
+.solution{border-radius:12px;padding:12px 14px;background:var(--glass);border:1px solid var(--line);margin-top:10px}
+.solution ol{margin:4px 0;padding-left:20px}
+.solution li{margin:6px 0}
+/* tap sort */
+.sortpool{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;margin:10px 0}
+.token{padding:8px 14px;border-radius:999px;background:var(--glass2);border:1px solid var(--line);font-weight:600;font-size:14px}
+.token.sel{outline:2px solid var(--hi);transform:translateY(-2px)}
+.token.okk{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.token.nok{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bin{min-height:110px;border-radius:14px;border:2px dashed var(--line);padding:10px;background:var(--glass);text-align:left}
+.bin h4{margin:0 0 8px;font-size:15px}
+.bin .tokens{display:flex;flex-wrap:wrap;gap:6px}
+/* mind map */
+.mm{padding-left:4px}
+.mm details{margin:4px 0 4px 14px;border-left:2px solid var(--line);padding-left:12px}
+.mm summary{cursor:pointer;font-weight:600;padding:4px 0}
+.mm .root>summary{font-family:Sora;font-size:18px;color:var(--hi)}
+.mm .leaf{font-size:14.5px;color:var(--mute);margin:3px 0 3px 14px}
+/* revision */
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.rev .flip{flex:0 0 260px;scroll-snap-align:start;min-height:170px}
+.rev .flip .in{min-height:170px}
+/* toast */
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,40px);opacity:0;pointer-events:none;z-index:99;padding:12px 18px;border-radius:14px;background:linear-gradient(135deg,#F59E0B,#FACC15);color:#2a1800;font-weight:800;box-shadow:0 10px 30px rgba(245,158,11,.5);transition:.35s var(--ease)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.lock{display:flex;gap:12px;align-items:center;padding:16px;border-radius:14px;border:1px dashed var(--line);background:var(--glass)}
+.badgegrid{display:flex;gap:10px;flex-wrap:wrap}
+.badge{padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-size:13px;font-weight:700;opacity:.4}
+.badge.got{opacity:1;border-color:var(--gold);box-shadow:0 0 14px rgba(245,158,11,.35)}
+.floaty{position:absolute;opacity:.5;animation:fl 9s ease-in-out infinite;pointer-events:none}
+@keyframes fl{50%{transform:translateY(-14px) rotate(8deg)}}
+.lite .floaty{display:none}
+.donebtn[aria-pressed=true]{background:rgba(34,197,94,.2);border-color:var(--ok)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:860px){
+ .grid2,.grid3{grid-template-columns:1fr}
+ .comic{grid-template-columns:1fr 1fr}
+ .crumb{display:none}
+ .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:space-around;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+ .tabs button{flex-direction:column;gap:2px;padding:6px 8px;font-size:11px;border:0;background:none;border-radius:12px}
+ .tabs button[aria-selected=true]{box-shadow:none}
+ .chip.hide-m{display:none}
+ .card{padding:16px}
+ .card.hero{padding:20px}
+ .bins{grid-template-columns:1fr}
+}
+.excard{overflow-wrap:anywhere}
+</style>
+<!--nf-seo--><meta name="description" content="Class 11 Chemistry · Some Basic Concepts of Chemistry: Importance of chemistry, states and classification of matter, SI units, precision and accuracy, scientific notation and significant figures. Explore a thermometer converter and accuracy dartboard, play Sig-Fig Sprint, and do the virtual activity"><link rel="canonical" href="https://notesflix101.com/notes/chem11-1-1.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Some Basic Concepts of Chemistry — Matter, measurement and significant figures (Part 1)","description":"Class 11 Chemistry · Some Basic Concepts of Chemistry: Importance of chemistry, states and classification of matter, SI units, precision and accuracy, scientific notation and significant figures. Explore a thermometer converter and accuracy dartboard, play Sig-Fig Sprint, and do the virtual activity","url":"https://notesflix101.com/notes/chem11-1-1.html","inLanguage":"en-IN","educationalLevel":"Class 11 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT45M","about":"Some Basic Concepts of Chemistry","isPartOf":{"@type":"Course","name":"Class 11 Chemistry notes","url":"https://notesflix101.com/learn/xi-chemistry.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<header class="top">
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs><path d="M5 3l16 9-16 9z" fill="url(#lg)"/></svg>Notes<b>Flix</b>101</div>
+ <div class="crumb" id="crumb"></div>
+ <div class="chips">
+  <span class="chip hide-m" title="Daily learning streak">🔥 <span id="streakN">1</span> day</span>
+  <span class="chip xp" title="Experience points"><span style="color:var(--gold)">XP</span> <span id="xpN" class="mono">0</span> · Lv <span id="lvN">1</span></span>
+  <label class="chip hide-m" title="Read-aloud speed">🔊 <select id="rate" aria-label="Read-aloud speed"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+  <button class="iconbtn" id="liteBtn" title="Lite mode: turn off 3D and floating effects" aria-pressed="false">⚡</button>
+  <button class="iconbtn" id="themeBtn" title="Switch light or dark theme">◐</button>
+ </div>
+</header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Part sections">
+ <button role="tab" data-tab="learn" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-5a3 3 0 00-3 3"/></svg>Learn</button>
+ <button role="tab" data-tab="explore" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12l9-5M12 12L3 7"/></svg>Explore</button>
+ <button role="tab" data-tab="lab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-6 10a2 2 0 002 2h12a2 2 0 002-2l-6-10V3"/></svg>Lab</button>
+ <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg>Practice</button>
+ <button role="tab" data-tab="test" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM17 6h3a3 3 0 01-3 4M7 6H4a3 3 0 003 4"/></svg>Test</button>
+</nav>
+<main>
+<section class="tab active" id="tab-learn" role="tabpanel">
+ <div class="card hero" id="hero"></div>
+ <div class="card" id="hook"></div>
+ <div class="secthead"><div class="num">🎯</div><h2>What you will be able to do</h2></div>
+ <div class="objectives" id="objectives"></div>
+ <div class="secthead"><div class="num">💬</div><h2 id="comicTitle">Comic</h2></div>
+ <div class="card">
+  <div class="comic" id="comic"></div>
+  <div class="row" style="margin-top:12px;justify-content:center">
+   <button class="btn sm" id="comicPrev">◀ Back</button><button class="btn sm pri" id="comicNext">Next panel ▶</button><button class="btn sm" id="comicRead">🔊 Read aloud</button>
+  </div>
+ </div>
+ <div id="concepts"></div>
+ <div class="card" style="text-align:center"><h3>Theory done? Now try it yourself.</h3><button class="btn pri" data-goto="explore">Go to Explore ▶</button></div>
+</section>
+<section class="tab" id="tab-explore" role="tabpanel"><div id="exploreBox"></div>
+ <div class="secthead"><div class="num">🌍</div><h2>In real life</h2></div><div class="flips" id="reallife"></div>
+ <div class="secthead"><div class="num">⚠</div><h2>Common misconceptions</h2></div><p class="mute">Each card states a wrong idea. Tap it to see why it is wrong.</p><div class="flips" id="misc"></div>
+</section>
+<section class="tab" id="tab-lab" role="tabpanel"><div id="labBox"></div>
+ <div class="secthead"><div class="num">?</div><h2>Viva questions</h2></div><div class="flips" id="viva"></div>
+</section>
+<section class="tab" id="tab-practice" role="tabpanel">
+ <div class="secthead"><div class="num">✍</div><h2>Solved examples</h2></div><div id="solved"></div>
+ <div class="secthead"><div class="num">∞</div><h2>Numerical generator</h2></div>
+ <p class="mute">Every question has fresh numbers. A wrong answer gets a hint matched to the likely mistake. After two tries the full solution opens.</p>
+ <div class="card"><div class="seg" id="genTypes"></div><div id="genBox" style="margin-top:14px"></div></div>
+ <div class="secthead"><div class="num">📘</div><h2>Important questions (NCERT pattern)</h2></div><div id="ncertQs"></div>
+</section>
+<section class="tab" id="tab-test" role="tabpanel">
+ <div class="secthead"><div class="num">⚡</div><h2>MCQ and Assertion-Reason challenge</h2></div><div class="card" id="quiz"></div>
+ <div class="secthead"><div class="num">📰</div><h2>Case-based question (4 marks)</h2></div><div class="card" id="caseq"></div>
+ <div class="secthead"><div class="num">🧠</div><h2>Mind map</h2></div><div class="card mm" id="mindmap"></div>
+ <div class="secthead"><div class="num">🃏</div><h2>Quick revision cards</h2></div><div class="rev" id="revcards"></div>
+ <div class="secthead"><div class="num">🏆</div><h2 id="finishTitle">Finish this part</h2></div>
+ <div class="card">
+  <div class="badgegrid" id="badges"></div>
+  <div class="row" style="margin-top:14px"><button class="btn go" id="finishPart">✓ Mark this part complete (+50 XP)</button></div>
+  <div class="lock" style="margin-top:14px"><span style="font-size:28px">🎮</span><div><b id="arcadeTitle">Notesflix Arcade game</b><br><span class="mute">Unlocks when every part of the chapter is complete.</span></div></div>
+  <p class="mute" style="font-size:13px;margin-top:10px" id="nextPart"></p>
+ </div>
+</section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+
+/* ===== NotesFlix101 science engine: helpers usable inside content data ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const V = s => `<span class="vec">${s}</span>`;
+const FR = (a, b) => `<span class="frac"><span>${a}</span><span>${b}</span></span>`;
+const SQ = s => `√<span class="sqrt">${s}</span>`;
+const D2R = Math.PI / 180, R2D = 180 / Math.PI;
+const fmt = (x, d = 2) => { const v = Math.abs(x) < 1e-9 ? 0 : x; return (+v.toFixed(d)).toString(); };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const rnd = (a, b, st = 1) => a + st * Math.floor(Math.random() * ((b - a) / st + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+/* svg arrow markers and lines for concept pictures */
+const MK = id => `<defs>${['va', 'vb', 'vr'].map(c => `<marker id="${id}${c}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--${c})"/></marker>`).join('')}</defs>`;
+const L = (id, c, x1, y1, x2, y2, dash) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--${c})" stroke-width="3.5" ${dash ? 'stroke-dasharray="7 5"' : ''} marker-end="url(#${id}${c})"/>`;
+const T = (x, y, t, c = 'ink', s = 15) => `<text x="${x}" y="${y}" fill="var(--${c})" font-size="${s}" font-weight="700" font-family="Inter">${t}</text>`;
+const ARR = (x1, y1, x2, y2, c) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 14; return `<line x1="${x1}" y1="${y1}" x2="${x2 - 8 * Math.cos(a)}" y2="${y2 - 8 * Math.sin(a)}" stroke="${c}" stroke-width="5"/><path d="M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)}Z" fill="${c}"/>`; };
+/* coded comic characters (replaced by uploaded illustrations when available) */
+function person(o) {
+  const { x = 150, skin = '#F2C9A0', hair = '#2B1B12', shirt = '#22D3EE', coat = false, glasses = false, mouth = 'smile', arm = 'down', girl = false, s = 1 } = o;
+  const mouthP = mouth === 'o' ? `<ellipse cx="0" cy="-118" rx="6" ry="8" fill="#5b1a1a"/>` : mouth === 'talk' ? `<path d="M-9 -121 Q0 -108 9 -121 Z" fill="#5b1a1a"/>` : `<path d="M-9 -121 Q0 -112 9 -121" stroke="#5b1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  const armR = arm === 'up' ? `<path d="M30 -70 Q55 -100 52 -140" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : arm === 'point' ? `<path d="M30 -70 Q60 -78 88 -96" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : `<path d="M30 -70 Q42 -40 38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>`;
+  return `<g transform="translate(${x} 380) scale(${s})">
+   <rect x="-32" y="-82" width="64" height="86" rx="22" fill="${coat ? '#F8FAFC' : shirt}"/>
+   ${coat ? `<rect x="-10" y="-82" width="20" height="86" fill="${shirt}"/><path d="M-10 -82 L0 -60 L10 -82" fill="#F8FAFC"/>` : ''}
+   <path d="M-30 -70 Q-42 -40 -38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>${armR}
+   <rect x="-8" y="-98" width="16" height="18" fill="${skin}"/><ellipse cx="0" cy="-138" rx="34" ry="38" fill="${skin}"/>
+   <path d="M-36 -140 Q-38 -186 0 -182 Q38 -186 36 -140 Q30 -166 0 -164 Q-28 -166 -36 -140Z" fill="${hair}"/>
+   ${girl ? `<path d="M-36 -146 Q-46 -100 -30 -88 L-28 -140Z M36 -146 Q46 -100 30 -88 L28 -140Z" fill="${hair}"/>` : ''}
+   <circle cx="-12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="-10.5" cy="-141.5" r="1.4" fill="#fff"/><circle cx="13.5" cy="-141.5" r="1.4" fill="#fff"/>
+   ${glasses ? `<circle cx="-12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><circle cx="12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><line x1="-2" y1="-140" x2="2" y2="-140" stroke="#1e1b4b" stroke-width="2.5"/>` : ''}
+   <ellipse cx="-20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/><ellipse cx="20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/>${mouthP}</g>`;
+}
+function flipCard(front, back, hint = 'Tap to flip') {
+  return `<button class="flip" aria-label="Flip card: ${front.replace(/<[^>]+>/g, '').replace(/"/g, '')}"><div class="in"><div class="f">${front}<small>${hint}</small></div><div class="b">${back}</div></div></button>`;
+}
+const AR_OPTS = ['Both A and R are true, and R is the correct explanation of A.', 'Both A and R are true, but R is not the correct explanation of A.', 'A is true, but R is false.', 'A is false, but R is true.'];
+const NF = { redraws: [], onTab: {} };
+
+/* ===== chapter final assessment + certificate (used by the last part of a chapter) =====
+   call addChapterFinal(FINAL, 'Class 11 Physics · Chapter 3: Motion in a Plane', 'Chapter 3') inside contentInit */
+function addChapterFinal(FINAL, certLine, chName) {
+  const N = FINAL.length, pass = Math.ceil(N * 0.6);
+  const fin = $('#finishTitle').closest('.secthead');
+  fin.insertAdjacentHTML('beforebegin', `<div class="secthead"><div class="num">🎓</div><h2>${chName} final assessment</h2></div><div class="card" id="finalA"></div>
+   <div class="secthead"><div class="num">📜</div><h2>Completion certificate</h2></div><div class="card" id="certBox"><div class="lock"><span style="font-size:28px">🔒</span><div><b>Score at least ${pass} out of ${N} in the final assessment</b><br><span class="mute">Your certificate unlocks here.</span></div></div></div>`);
+  let fi = 0, fScore = 0, fWrong = [];
+  const show = () => { const q = FINAL[fi];
+    $('#finalA').innerHTML = `<span class="pill">Question ${fi + 1} of ${N}</span><div class="progressbar" style="margin:12px 0"><i style="width:${100 * fi / N}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="fFb"></div>`;
+    $$('#finalA .opt').forEach(b => b.onclick = () => { const i = +b.dataset.i; $$('#finalA .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+      if (i === q.a) fScore++; else { b.classList.add('wrong'); fWrong.push(fi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+      $('#fFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ ' : '✗ '}${q.e}</div><button class="btn pri sm" id="fNext">${fi === N - 1 ? 'See result' : 'Next ▶'}</button>`;
+      $('#fNext').onclick = () => { fi++; fi < N ? show() : end(); }; }); };
+  const start = () => { fi = 0; fScore = 0; fWrong = []; show(); };
+  const end = () => { S.finalBest = Math.max(S.finalBest || 0, fScore); save(); award('final', 2 * Math.round(100 * fScore / N), `Final assessment: ${fScore}/${N}`); if (fScore >= pass) award('chapter', 200, chName + ' complete!');
+    $('#finalA').innerHTML = `<h3>You scored ${fScore} / ${N} (${Math.round(100 * fScore / N)}%)</h3>${fScore >= pass ? '<div class="tip ok">🎉 Passed! Your certificate is unlocked below.</div>' : `<div class="tip bad">You need ${pass} or more for the certificate. Review the wrong answers and try again.</div>`}${fWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${FINAL[i].q}<br><b>Answer:</b> ${FINAL[i].o[FINAL[i].a]}. ${FINAL[i].e}</div>`).join('')}<button class="btn pri" id="fAgain">Try again</button>`;
+    $('#fAgain').onclick = start; if (fScore >= pass) cert(); checkBadges(); };
+  const cert = () => { $('#certBox').innerHTML = `<div class="ans"><input id="certName" placeholder="Your full name" maxlength="40" style="width:240px;font-family:Inter" value="${(S.certName || '').replace(/"/g, '')}"><button class="btn pri sm" id="certMake">Make my certificate</button></div><div id="certOut"></div>`;
+    $('#certMake').onclick = () => { const name = $('#certName').value.trim(); if (!name) { toast('Type your name first'); return; } S.certName = name; save();
+      const c = document.createElement('canvas'); c.width = 1400; c.height = 990; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 0, 1400, 990); g.addColorStop(0, '#0B0B1E'); g.addColorStop(1, '#2B1F5C'); x.fillStyle = g; x.fillRect(0, 0, 1400, 990);
+      x.strokeStyle = '#22D3EE'; x.lineWidth = 6; x.strokeRect(40, 40, 1320, 910); x.strokeStyle = '#FACC15'; x.lineWidth = 2; x.strokeRect(60, 60, 1280, 870); x.textAlign = 'center';
+      const line = (t, y, f, c) => { x.fillStyle = c; x.font = f; let s = 1; while (x.measureText(t).width > 1200 && s > .5) { s -= .05; x.font = f.replace(/(\d+)px/, (m, n) => Math.round(n * s) + 'px'); } x.fillText(t, 700, y); };
+      line('NotesFlix101', 150, '800 44px Sora, Inter, sans-serif', '#EEF0FF'); line('CERTIFICATE OF COMPLETION', 230, '700 30px Inter, sans-serif', '#FACC15'); line('This certifies that', 330, '500 28px Inter, sans-serif', '#A9ACD6');
+      line(name, 430, '800 64px Sora, Inter, sans-serif', '#FFFFFF'); line('has completed', 510, '500 28px Inter, sans-serif', '#A9ACD6'); line(certLine, 590, '800 44px Sora, Inter, sans-serif', '#22D3EE');
+      line(`Final assessment score: ${S.finalBest} / ${N}  ·  XP: ${S.xp}`, 680, '600 30px Inter, sans-serif', '#EEF0FF'); line(new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }), 760, '500 24px Inter, sans-serif', '#A9ACD6'); x.font = '60px serif'; x.fillText('🏆', 700, 870);
+      const url = c.toDataURL('image/png');
+      $('#certOut').innerHTML = `<img src="${url}" alt="Certificate for ${name.replace(/"/g, '')}" style="width:100%;max-width:700px;border-radius:12px;margin-top:12px;display:block"><div class="row" style="margin-top:10px"><a class="btn pri sm" href="${url}" download="NotesFlix101-Certificate.png">⬇ Download PNG</a><span class="mute" style="font-size:13px">On a phone, you can also long-press the image to save it.</span></div>`;
+      award('cert', 10, 'Certificate made'); }; };
+  $('#finalA').innerHTML = `<p>${N} questions covering the whole chapter. Score ${pass} or more to unlock your certificate. Your best score is saved.</p>${S.finalBest != null ? `<p class="mute">Best score so far: ${S.finalBest} / ${N}</p>` : ''}<button class="btn pri" id="fGo">Start final assessment</button>`;
+  $('#fGo').onclick = start; if ((S.finalBest || 0) >= pass) cert();
+}
+
+/* ===== generic motion-scene player: drawFn(t) draws frame; SCENES [[t, caption]], end time ===== */
+function scenePlayer(drawFn, SCENES, END) {
+  let t = 0, playing = false, last = 0, idx = -1;
+  $('#sceneSteps').innerHTML = SCENES.map(() => '<i></i>').join('');
+  const frame = () => { drawFn(t); let i = 0; SCENES.forEach((s, j) => { if (t >= s[0]) i = j; });
+    if (i !== idx && (playing || t > 0)) { idx = i; $('#sceneCap').textContent = SCENES[i][1]; if (playing && $('#scVoice').checked) speak(SCENES[i][1]); }
+    $$('#sceneSteps i').forEach((el, j) => el.classList.toggle('on', j <= i && t > 0)); };
+  const loop = ts => { if (!playing) return; t += (ts - last) / 1000 * +$('#scSpeed').value; last = ts;
+    if (t >= END) { t = END; playing = false; $('#scPlay').textContent = '▶ Play'; award('scene', 15, 'Motion scene watched'); } frame(); if (playing) requestAnimationFrame(loop); };
+  $('#scPlay').onclick = () => { if (t >= END) { t = 0; idx = -1; } playing = !playing; $('#scPlay').textContent = playing ? '❚❚ Pause' : '▶ Play'; if (playing) { last = performance.now(); requestAnimationFrame(loop); } else stopSpeech(); };
+  $('#scReplay').onclick = () => { t = 0; idx = -1; if (!playing) { playing = true; $('#scPlay').textContent = '❚❚ Pause'; last = performance.now(); requestAnimationFrame(loop); } };
+  frame(); NF.redraws.push(frame); return { redraw: frame };
+}
+const SCENE_HTML = (label, explain) => `<div class="card"><div class="stage"><canvas id="scene" width="960" height="440" style="width:100%;display:block" aria-label="${label}"></canvas></div>
+ <div class="caption" id="sceneCap" aria-live="polite">Press Play to start the scene.</div><div class="steps" id="sceneSteps"></div>
+ <div class="row" style="justify-content:center;margin-top:10px"><button class="btn pri sm" id="scPlay">▶ Play</button><button class="btn sm" id="scReplay">↺ Replay</button><label class="chip"><input type="checkbox" id="scVoice"> Narrate</label><label class="chip">Speed <select id="scSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label></div>
+ <div class="tip" style="margin-top:12px"><b>What the scene shows:</b> ${explain}</div></div>`;
+/* canvas helpers */
+function cvArrow(x, x1, y1, dx, dy, col, w = 4) { const l = Math.hypot(dx, dy); if (l < 3) return; const a = Math.atan2(dy, dx), h = Math.min(18, l * .5); x.strokeStyle = col; x.fillStyle = col; x.lineWidth = w; x.beginPath(); x.moveTo(x1, y1); x.lineTo(x1 + dx - h * .7 * Math.cos(a), y1 + dy - h * .7 * Math.sin(a)); x.stroke(); x.beginPath(); x.moveTo(x1 + dx, y1 + dy); x.lineTo(x1 + dx - h * Math.cos(a - .4), y1 + dy - h * Math.sin(a - .4)); x.lineTo(x1 + dx - h * Math.cos(a + .4), y1 + dy - h * Math.sin(a + .4)); x.closePath(); x.fill(); }
+function cvText(x, t, X, Y, col, f = '700 16px Inter') { x.fillStyle = col; x.font = f; x.fillText(t, X, Y); }
+function cvGrid(x, W, H, s = 60) { x.strokeStyle = css('--grid'); x.lineWidth = 1; for (let i = 0; i < W; i += s) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, H); x.stroke(); } for (let j = 0; j < H; j += s) { x.beginPath(); x.moveTo(0, j); x.lineTo(W, j); x.stroke(); } }
+/* simple live x-y plot on a canvas: series [{pts:[[x,y]], col, label}] */
+function cvPlot(cv, series, o = {}) { const x = cv.getContext('2d'), W = cv.width, H = cv.height, L0 = 70, B0 = H - 40, R0 = W - 24, T0 = 20; x.clearRect(0, 0, W, H);
+  const all = series.flatMap(s => s.pts); const xmin = o.xmin ?? 0, xmax = o.xmax ?? Math.max(1e-9, ...all.map(p => p[0])), ymin = o.ymin ?? Math.min(0, ...all.map(p => p[1])), ymax = o.ymax ?? Math.max(1e-9, ...all.map(p => p[1])) * 1.1;
+  const X = v => L0 + (v - xmin) / (xmax - xmin || 1) * (R0 - L0), Y = v => B0 - (v - ymin) / (ymax - ymin || 1) * (B0 - T0);
+  const mu = css('--mute'), gr = css('--grid'); x.strokeStyle = gr; x.lineWidth = 1; for (let i = 0; i <= 5; i++) { const yy = T0 + i * (B0 - T0) / 5; x.beginPath(); x.moveTo(L0, yy); x.lineTo(R0, yy); x.stroke(); }
+  x.strokeStyle = mu; x.lineWidth = 2; x.beginPath(); x.moveTo(L0, T0 - 6); x.lineTo(L0, B0); x.lineTo(R0, B0); x.stroke(); if (ymin < 0) { x.beginPath(); x.moveTo(L0, Y(0)); x.lineTo(R0, Y(0)); x.stroke(); }
+  x.fillStyle = mu; x.font = '600 13px Inter'; for (let i = 0; i <= 5; i++) { const v = ymin + (ymax - ymin) * i / 5; x.fillText(fmt(v, Math.abs(ymax - ymin) < 5 ? 2 : 0), 6, Y(v) + 4); }
+  for (let i = 0; i <= 5; i++) { const v = xmin + (xmax - xmin) * i / 5; x.fillText(fmt(v, Math.abs(xmax - xmin) < 5 ? 2 : 0), X(v) - 10, B0 + 20); }
+  if (o.xl) x.fillText(o.xl, R0 - x.measureText(o.xl).width, B0 - 8); if (o.yl) x.fillText(o.yl, L0 + 6, T0 + 4);
+  series.forEach((s, k) => { x.strokeStyle = s.col; x.fillStyle = s.col; x.lineWidth = 3; if (s.dots) s.pts.forEach(p => { x.beginPath(); x.arc(X(p[0]), Y(p[1]), 5, 0, 7); x.fill(); }); else { x.beginPath(); s.pts.forEach((p, i) => i ? x.lineTo(X(p[0]), Y(p[1])) : x.moveTo(X(p[0]), Y(p[1]))); x.stroke(); }
+    if (s.label) { x.font = '700 13px Inter'; x.fillText(s.label, R0 - 160, T0 + 18 + 18 * k); } }); }
+
+/* ===== Class 11 Chemistry kit: declarative Explore + Lab (explorers, games, motion scene, step labs) =====
+   A part defines EXPLORE = [ {type:'exp'|'rush'|'match'|'sort', ...} ], SCENE = {...}, LAB = {...};
+   contentInit() below builds the Explore and Lab tabs from them. */
+const K11 = { exps: [], redraw: [] };
+const cvs = (id, W, H, lbl) => `<canvas id="${id}" width="${W}" height="${H}" style="width:100%;display:block" aria-label="${lbl || ''}"></canvas>`;
+const SECT = (n, t, d) => `<div class="secthead"><div class="num">${n}</div><h2>${t}</h2></div>${d ? `<p class="mute">${d}</p>` : ''}`;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+/* drawing helpers (canvas) */
+const COL = { ink: () => css('--ink'), mute: () => css('--mute'), a: () => css('--va'), b: () => css('--vb'), c: () => css('--vr'), ok: () => css('--ok'), bad: () => css('--bad'), line: () => css('--line') };
+function wrapT(c, txt, x, y, maxW, lh = 20, col, f = '600 15px Inter', align = 'left') {
+  c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; const words = String(txt).split(' '); let line = '', yy = y;
+  words.forEach(w => { const t = line ? line + ' ' + w : w; if (c.measureText(t).width > maxW && line) { c.fillText(line, x, yy); line = w; yy += lh; } else line = t; });
+  if (line) c.fillText(line, x, yy); c.textAlign = 'left'; return yy;
+}
+function txt(c, t, x, y, col, f = '700 15px Inter', align = 'left') { c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; c.fillText(t, x, y); c.textAlign = 'left'; }
+function rrect(c, x, y, w, h, r, fill, stroke, lw = 2) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function circ(c, x, y, r, fill, stroke, lw = 2) { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, 2 * Math.PI); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function line(c, x1, y1, x2, y2, col, w = 3, dash) { c.beginPath(); c.setLineDash(dash || []); c.moveTo(x1, y1); c.lineTo(x2, y2); c.strokeStyle = col; c.lineWidth = w; c.stroke(); c.setLineDash([]); }
+function arrow(c, x1, y1, x2, y2, col, w = 3) { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; line(c, x1, y1, x2 - 6 * Math.cos(a), y2 - 6 * Math.sin(a), col, w); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - h * Math.cos(a - .45), y2 - h * Math.sin(a - .45)); c.lineTo(x2 - h * Math.cos(a + .45), y2 - h * Math.sin(a + .45)); c.closePath(); c.fillStyle = col; c.fill(); }
+/* lab glassware */
+function beaker(c, x, y, w, h, liquid, level = .6, label) { // x,y = top-left
+  const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .75; c.fillRect(x + 3, y + h - lv, w - 6, lv - 3); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x - 6, y); c.lineTo(x, y + 6); c.lineTo(x, y + h); c.lineTo(x + w, y + h); c.lineTo(x + w, y); c.stroke();
+  if (label) txt(c, label, x + w / 2, y + h + 22, COL.ink(), '700 14px Inter', 'center');
+}
+function tube(c, x, y, w, h, liquid, level = .5, label) { const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .8; c.beginPath(); c.moveTo(x + 2, y + h - lv); c.lineTo(x + w - 2, y + h - lv); c.lineTo(x + w - 2, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2 - 2, 0, Math.PI); c.closePath(); c.fill(); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2, Math.PI, 0, true); c.lineTo(x + w, y); c.stroke(); if (label) txt(c, label, x + w / 2, y + h + 20, COL.ink(), '700 13px Inter', 'center'); }
+function flame(c, x, y, s = 1, col = '#38BDF8', t = 0) { const f = 1 + .08 * Math.sin(t * 12); c.save(); c.translate(x, y); c.scale(s, s * f); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(-18, -10, -10, -40, 0, -60); c.bezierCurveTo(10, -40, 18, -10, 0, 0); c.fillStyle = col; c.globalAlpha = .85; c.fill(); c.globalAlpha = 1; c.restore(); }
+function burette(c, x, y, h, fill, level) { rrect(c, x, y, 18, h, 4, null, COL.ink(), 2); c.fillStyle = fill; c.globalAlpha = .7; c.fillRect(x + 3, y + h * (1 - level), 12, h * level - 2); c.globalAlpha = 1; for (let i = 1; i < 10; i++) line(c, x, y + i * h / 10, x + 7, y + i * h / 10, COL.mute(), 1); line(c, x + 9, y + h, x + 9, y + h + 18, COL.ink(), 3); }
+function atom(c, x, y, r, fill, label, lc = '#0B0B1E') { const g = c.createRadialGradient(x - r / 3, y - r / 3, r / 6, x, y, r); g.addColorStop(0, '#ffffff'); g.addColorStop(.25, fill); g.addColorStop(1, fill); circ(c, x, y, r, g, 'rgba(0,0,0,.35)', 1.5); if (label) txt(c, label, x, y + 5, lc, `800 ${Math.max(11, r * .8)}px Inter`, 'center'); }
+function bars(c, x, y, w, h, vals, cols, labels, max) { const n = vals.length, bw = w / n * .62, m = max || Math.max(...vals.map(Math.abs), 1e-9); vals.forEach((v, i) => { const bx = x + i * w / n + (w / n - bw) / 2, bh = h * Math.abs(v) / m; rrect(c, bx, y + h - bh, bw, Math.max(bh, 1), 5, cols[i % cols.length]); if (labels) txt(c, labels[i], bx + bw / 2, y + h + 18, COL.ink(), '700 13px Inter', 'center'); }); line(c, x, y + h, x + w, y + h, COL.mute(), 2); }
+/* ---------- explorer ---------- */
+function expHTML(o, i) {
+  const ctl = (o.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="e${i}o-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  const btns = (o.btns || []).map((b, j) => `<button class="btn sm${j ? '' : ' pri'}" data-b="${j}">${b[0]}</button>`).join('');
+  return `<div class="card" id="ex${i}"><div class="grid2"><div class="stage">${cvs('ec' + i, o.W || 520, o.H || 320, o.title)}</div><div class="ctrl">${ctl}${btns ? `<div class="row">${btns}</div>` : ''}<div class="readout" id="er${i}"></div></div></div><div class="tip" id="et${i}">${o.tip || 'Change the controls and watch what happens.'}</div></div>`;
+}
+function expInit(o, i) {
+  const st = o.st = Object.assign({}, o.state || {}); (o.ctl || []).forEach(cc => { if (!(cc.k in st)) st[cc.k] = cc.v; }); let moves = 0;
+  const box = $('#ex' + i), cv = $('#ec' + i);
+  const draw = () => { if (!cv.offsetParent && cv.width) { /* hidden: still draw for first paint */ } const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { o.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); }
+    const r = o.read ? o.read(st) : []; $('#er' + i).innerHTML = r.map(([a, b]) => `<div class="ro"><small>${a}</small><div class="v">${b}</div></div>`).join('');
+    if (o.tipf) { const tp = o.tipf(st); if (tp) $('#et' + i).innerHTML = tp; }
+    const done = o.goal ? o.goal(st) : moves >= (o.moves || 3); if (done && o.key) award(o.key, o.xp || 15, o.label || o.title); };
+  $$('input[type=range]', box).forEach(r => r.oninput = () => { const k = r.dataset.k, cc = o.ctl.find(x => x.k === k); st[k] = +r.value; $(`#e${i}o-${k}`).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); moves++; draw(); });
+  $$('[data-g]', box).forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; moves++; draw(); }));
+  $$('[data-b]', box).forEach(b => b.onclick = () => { o.btns[+b.dataset.b][1](st); moves++; draw(); });
+  (o.ctl || []).filter(cc => !cc.opts && cc.fmt).forEach(cc => { $(`#e${i}o-${cc.k}`).textContent = cc.fmt(cc.v) + (cc.u ? ' ' + cc.u : ''); });
+  if (o.anim) { let last = 0; const loop = ts => { if (cv.isConnected && cv.offsetParent && !document.body.classList.contains('lite')) { st._t = (st._t || 0) + Math.min(.05, (ts - last) / 1000); draw(); } last = ts; requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+  draw(); K11.redraw.push(draw); o.redraw = draw;
+}
+/* ---------- rush game (timed MCQ rounds) ---------- */
+function rushInit(o, i) {
+  const box = $('#g' + i); const G = { q: [], i: 0, score: 0, streak: 0, tm: null, left: 0 };
+  const N = Math.min(o.n || 8, o.items.length), secs = o.secs || 15;
+  const start = () => { G.q = shuffle(o.items).slice(0, N); G.i = 0; G.score = 0; G.streak = 0; show(); };
+  const show = (msg = '') => { clearInterval(G.tm); if (G.i >= N) return end(); const it = G.q[G.i], opts = shuffle(it[1].map((t, j) => [t, j === it[2]]));
+    G.left = secs; box.innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Round ${G.i + 1} / ${N}</span><span class="pill">⭐ ${G.score} · 🔥 ${G.streak}</span><span class="pill mono" id="g${i}t">⏱ ${secs}s</span></div>${msg}<p class="numq" style="margin-top:10px">${it[0]}</p>${opts.map(([t, ok]) => `<button class="opt" data-ok="${ok ? 1 : 0}">${t}</button>`).join('')}<div id="g${i}f"></div>`;
+    $$('.opt', box).forEach(b => b.onclick = () => ans(b));
+    G.tm = setInterval(() => { G.left--; const t = $('#g' + i + 't'); if (t) t.textContent = '⏱ ' + G.left + 's'; if (G.left <= 0) ans(null); }, 1000); };
+  const ans = b => { clearInterval(G.tm); const it = G.q[G.i], ok = b && b.dataset.ok === '1'; $$('.opt', box).forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); }); if (b && !ok) b.classList.add('wrong');
+    if (ok) { G.score += 10 + G.left + 5 * G.streak; G.streak++; } else G.streak = 0;
+    $('#g' + i + 'f').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : b ? '✗ ' : '⏱ Time up. '}${it[3] || ''}</div><button class="btn pri sm" id="g${i}n">${G.i === N - 1 ? 'See score' : 'Next ▶'}</button>`;
+    $('#g' + i + 'n').onclick = () => { G.i++; show(); }; };
+  const end = () => { const best = Math.max(S['best_' + i] || 0, G.score); S['best_' + i] = best; save(); award(o.key || 'game', 20, o.title + ': ' + G.score + ' points');
+    box.innerHTML = `<h3>Score: ${G.score}</h3><p class="mute">Best: ${best}. Answer fast and keep a streak for bonus points.</p><button class="btn pri" id="g${i}s">Play again</button>`; $('#g' + i + 's').onclick = start; };
+  box.innerHTML = `<p>${o.intro || 'Ready?'}</p><button class="btn pri" id="g${i}s">▶ Start</button>`; $('#g' + i + 's').onclick = start;
+}
+/* ---------- match game (tap a left card, then its partner) ---------- */
+function matchInit(o, i) {
+  const box = $('#g' + i); let sel = null, got = 0, miss = 0;
+  const L = shuffle(o.pairs.map((p, j) => [p[0], j])), R = shuffle(o.pairs.map((p, j) => [p[1], j]));
+  box.innerHTML = `<div class="grid2"><div>${L.map(([t, j]) => `<button class="opt" data-l="${j}">${t}</button>`).join('')}</div><div>${R.map(([t, j]) => `<button class="opt" data-r="${j}">${t}</button>`).join('')}</div></div><div id="g${i}f"></div>`;
+  $$('[data-l]', box).forEach(b => b.onclick = () => { $$('[data-l]', box).forEach(x => x.style.outline = ''); sel = b; b.style.outline = '3px solid var(--hi)'; });
+  $$('[data-r]', box).forEach(b => b.onclick = () => { if (!sel) { toast('Tap a card on the left first'); return; }
+    if (sel.dataset.l === b.dataset.r) { sel.disabled = b.disabled = true; sel.classList.add('right'); b.classList.add('right'); sel.style.outline = ''; sel = null; got++;
+      if (got === o.pairs.length) { $('#g' + i + 'f').innerHTML = `<div class="tip ok">🎉 All ${got} matched with ${miss} miss${miss === 1 ? '' : 'es'}.</div>`; award(o.key || 'game', 20, o.title); } }
+    else { miss++; b.classList.add('wrong'); setTimeout(() => b.classList.remove('wrong'), 600); } });
+}
+/* ---------- step lab ---------- */
+function labHTML(L) {
+  const ctl = (L.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="lo-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  return `${SECT('🧪', 'Virtual Lab: ' + L.title, L.desc)}
+  <div class="card"><div class="grid2"><div class="stage"><span class="sim-label">${L.sim || 'SIMULATED READINGS'}</span>${cvs('lab', L.W || 520, L.H || 320, L.title)}</div>
+   <div class="ctrl">${L.aim ? `<div class="tip"><b>Aim:</b> ${L.aim}</div>` : ''}${ctl}<div class="row" id="labBtns">${L.acts.map((a, j) => `<button class="btn sm${j ? '' : ' pri'}" data-a="${j}">${a.b}</button>`).join('')}<button class="btn sm" id="labReset">↺ Reset</button></div><div id="labMsg"></div></div></div>
+   <div class="tablewrap" style="margin-top:12px"><table class="obs" id="labTb"><thead><tr>${(L.cols || ['Step', 'Observation', 'Inference']).map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody></tbody></table></div>
+   ${L.ask ? `<div id="labAsk" style="margin-top:12px"><p class="numq">${L.ask.q}</p>${L.ask.o.map((t, j) => `<button class="opt" data-q="${j}">${t}</button>`).join('')}<div id="labAskFb"></div></div>` : ''}
+   ${L.result ? `<div class="tip"><b>Result to write in your record:</b> <span id="labRes">${L.result}</span></div>` : ''}</div>`;
+}
+function labInit(L) {
+  const st = L.st = {}; const init = () => { Object.keys(st).forEach(k => delete st[k]); Object.assign(st, JSON.parse(JSON.stringify(L.state || {}))); (L.ctl || []).forEach(cc => st[cc.k] = cc.v); st.rows = []; };
+  init(); const cv = $('#lab');
+  const draw = () => { const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { L.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); } $('#labTb tbody').innerHTML = st.rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join(''); };
+  $$('#labBtns [data-a]').forEach(b => b.onclick = () => { const a = L.acts[+b.dataset.a]; const r = a.run(st); if (Array.isArray(r)) st.rows.push(r); else if (typeof r === 'string') $('#labMsg').innerHTML = `<div class="tip">${r}</div>`;
+    if (L.anim && a.anim) { const t0 = performance.now(); st._p = 0; const loop = ts => { st._p = Math.min(1, (ts - t0) / (a.anim * 1000)); draw(); if (st._p < 1) requestAnimationFrame(loop); }; requestAnimationFrame(loop); } else draw();
+    if (st.rows.length >= (L.minRows || 1) && !L.ask) award('lab', 30, 'Virtual lab done'); });
+  $('#labReset').onclick = () => { init(); $('#labMsg').innerHTML = ''; $$('#labBox input[type=range]').forEach(r => { const cc = L.ctl.find(x => x.k === r.dataset.k); r.value = cc.v; $('#lo-' + cc.k).textContent = cc.v + (cc.u ? ' ' + cc.u : ''); }); draw(); };
+  $$('#labBox input[type=range]').forEach(r => r.oninput = () => { const k = r.dataset.k, cc = L.ctl.find(x => x.k === k); st[k] = +r.value; $('#lo-' + k).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); if (L.onCtl) L.onCtl(st, k); draw(); });
+  $$('#labBox [data-g]').forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; if (L.onCtl) L.onCtl(st, g.dataset.g); draw(); }));
+  if (L.ask) $$('#labAsk [data-q]').forEach(b => b.onclick = () => { if (st.rows.length < (L.minRows || 1)) { toast('Do the experiment first: ' + (L.minRows || 1) + ' reading(s) needed'); return; } const ok = +b.dataset.q === L.ask.a; $$('#labAsk .opt').forEach(x => { x.disabled = true; if (+x.dataset.q === L.ask.a) x.classList.add('right'); }); if (!ok) b.classList.add('wrong');
+    $('#labAskFb').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : '✗ '}${L.ask.e}</div>`; award('lab', ok ? 30 : 15, 'Virtual lab done'); });
+  draw(); K11.redraw.push(draw);
+}
+/* ---------- build Explore + Lab ---------- */
+function contentInit() {
+  let h = '', n = 0;
+  EXPLORE.forEach((o, i) => { n++;
+    if (o.type === 'exp') h += SECT(n, o.title, o.desc) + expHTML(o, i);
+    else h += SECT(n, o.title, o.desc) + `<div class="card" id="g${i}"></div>`; });
+  if (typeof SCENE !== 'undefined') { n++; h += SECT(n, 'Motion scene: ' + SCENE.title, SCENE.desc || 'Press play. Captions explain each step; turn on the voice if you like.') + SCENE_HTML(SCENE.title, SCENE.explain); }
+  $('#exploreBox').innerHTML = h;
+  EXPLORE.forEach((o, i) => { if (o.type === 'exp') expInit(o, i); else if (o.type === 'rush') rushInit(o, i); else if (o.type === 'match') matchInit(o, i); else if (o.type === 'sort') tapSort($('#g' + i), o.items, o.bins, o.key || 'game', o.note); });
+  let sp = null;
+  if (typeof SCENE !== 'undefined') sp = scenePlayer(t => { const cv = $('#scene'); if (!cv) return; const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); SCENE.draw(c, cv.width, cv.height, t); }, SCENE.steps, SCENE.end);
+  $('#labBox').innerHTML = labHTML(LAB); labInit(LAB);
+  if (typeof FINAL !== 'undefined') addChapterFinal(FINAL, META.cert, META.chName);
+  if (!META.milestones) { const ms = ['hook', 'comic']; EXPLORE.forEach(o => { if (o.key && !ms.includes(o.key)) ms.push(o.key); }); if (typeof SCENE !== 'undefined') ms.push('scene'); ms.push('lab', 'num3', 'quiz', 'case'); META.milestones = ms; }
+  NF.onTab.explore = () => { K11.redraw.forEach(f => f()); if (sp) sp.redraw(); }; NF.onTab.lab = () => K11.redraw.forEach(f => f());
+}
+/* scene helpers: seg(t, a, b) = 0..1 progress of t between a and b */
+const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+const lerp = (a, b, p) => a + (b - a) * p;
+/* volumetric flask: neck top at (x,y), bulb radius r; lv = fill of bulb 0..1; neck = neck filled to mark */
+function vflask(c, x, y, r, lv, neck, liquid = 'rgba(186,230,253,.55)') { const nw = 34, nh = r * 1.6, cy = y + nh + r * .9;
+  c.save(); c.beginPath(); c.arc(x, cy, r, 0, 2 * Math.PI); c.clip(); if (lv > 0) { c.fillStyle = liquid; c.fillRect(x - r, cy + r - 2 * r * lv, 2 * r, 2 * r * lv); } c.restore();
+  if (neck) { c.fillStyle = liquid; c.fillRect(x - nw / 2 + 2, y + 24, nw - 4, nh); }
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; const a = Math.asin(nw / 2 / r); c.beginPath(); c.moveTo(x - nw / 2, y); c.lineTo(x - nw / 2, cy - r * Math.cos(a)); c.arc(x, cy, r, -Math.PI / 2 - a, -Math.PI / 2 + a + 2 * Math.PI, true); c.lineTo(x + nw / 2, y); c.stroke();
+  line(c, x - nw / 2 - 6, y + 24, x + nw / 2 + 6, y + 24, '#FACC15', 2); txt(c, 'mark', x + nw / 2 + 10, y + 29, '#FACC15', '700 13px Inter'); return cy + r; }
+const supN = n => String(n).split('').map(c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('');
+const subN = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[+c]).join('');
+const sci = (x, d = 3) => { if (x === 0) return '0'; const e = Math.floor(Math.log10(Math.abs(x))), m = x / 10 ** e; return `${m.toFixed(d)} × 10${supN(e)}`; };
+
+// TITLE: Some Basic Concepts of Chemistry · Part 1 Matter and Measurement · NotesFlix101
+/* ===== Chemistry XI · Unit 1 Some Basic Concepts of Chemistry · Part 1: importance of chemistry, nature of matter, properties and measurement, SI units, uncertainty, significant figures, dimensional analysis =====
+   Source: NCERT Chemistry Part I (rationalised) Unit 1; CBSE syllabus 2026-27 (043). Lab: simulated activity (density with significant figures). */
+const META = {
+  part: 'chem11-1-1', crumb: 'Class 11 › Chemistry › Unit 1 Some Basic Concepts of Chemistry › Part 1 Matter and Measurement',
+  kicker: 'Unit 1 · Part 1 of 3 · Moon Base Canteen', h1: 'Some Basic Concepts of Chemistry', h2: 'Matter, measurement and significant figures',
+  intro: 'On a moon base every gram of food and every millilitre of water is measured. This part covers <b>why chemistry matters</b>, the <b>nature of matter</b> (states, mixtures, pure substances), <b>physical and chemical properties</b>, the <b>SI units</b>, and how to report a measurement honestly with <b>scientific notation</b>, <b>significant figures</b>, <b>accuracy and precision</b> and <b>dimensional analysis</b>.',
+  mins: 45, comicTitle: 'Comic: the half-teaspoon disaster', finishTitle: 'Finish Part 1', partName: 'Part 1', arcadeTitle: 'Notesflix Arcade game for Unit 1',
+  next: 'Part 2: laws of chemical combination, Dalton’s theory, atomic and molecular masses, the mole, and empirical formulas.', conceptBadge: '📏 Measurement Master',
+  floaties: `<svg class="floaty" style="right:5%;top:12%" width="200" height="44" viewBox="0 0 200 44"><text x="2" y="32" font-size="24" font-family="Sora" font-weight="800" fill="#F472B6">6.022 × 10²³</text></svg><svg class="floaty" style="right:24%;bottom:12%;animation-delay:-4s" width="180" height="40" viewBox="0 0 180 40"><text x="2" y="30" font-size="22" font-family="Sora" font-weight="800" fill="#FACC15">K = °C + 273.15</text></svg>`
+};
+const MIRA = { skin: '#D9A77E', hair: '#2A1A10', shirt: '#F472B6', girl: true };
+const ADVAIT = { skin: '#9C6644', hair: '#141010', shirt: '#22D3EE' };
+const MENON = { skin: '#B07B57', hair: '#7A7A7A', shirt: '#A78BFA', coat: true, glasses: true };
+const HOOK = { init() {
+  $('#hook').innerHTML = `<span class="pill" style="color:var(--hi)">START HERE · 1-minute challenge</span>
+   <div class="grid2" style="margin-top:12px;align-items:center"><div><h3>Two students weigh the same moon rock. Riya writes 12 g. Kunal writes 12.00 g. Who gives more information?</h3><div id="hookOpts"></div><div id="hookMsg"></div></div>
+   <div class="stage"><svg viewBox="0 0 340 160" role="img" aria-label="Two balance readouts"><rect x="30" y="40" width="120" height="60" rx="10" fill="#0f172a" stroke="var(--ink)"/><text x="90" y="80" text-anchor="middle" fill="#22D3EE" font-size="26" font-family="JetBrains Mono">12 g</text><rect x="190" y="40" width="120" height="60" rx="10" fill="#0f172a" stroke="var(--ink)"/><text x="250" y="80" text-anchor="middle" fill="#FACC15" font-size="26" font-family="JetBrains Mono">12.00 g</text>${T(70, 130, 'Riya', 'ink', 14)}${T(228, 130, 'Kunal', 'ink', 14)}</svg></div></div>`;
+  const opts = [['Kunal: 12.00 g has 4 significant figures, so it is precise to 0.01 g', 1], ['Both say the same thing', 0], ['Riya, because fewer digits are clearer', 0]];
+  $('#hookOpts').innerHTML = opts.map(([t, c]) => `<button class="opt" data-c="${c}">${t}</button>`).join('');
+  $$('#hookOpts .opt').forEach(b => b.onclick = () => { $$('#hookOpts .opt').forEach(x => { x.disabled = true; if (x.dataset.c === '1') x.classList.add('right'); }); if (b.dataset.c !== '1') b.classList.add('wrong');
+    $('#hookMsg').innerHTML = `<div class="tip ${b.dataset.c === '1' ? 'ok' : 'bad'}">${b.dataset.c === '1' ? 'Correct! ' : 'Not quite. '}The zeros after the decimal point are <b>significant</b>. 12.00 g means the balance read to ±0.01 g; 12 g could be anything from 11 g to 13 g. In chemistry, how you write a number tells how well you measured it.</div>`; award('hook', 10, 'Hook solved'); });
+} };
+const OBJ = ['Explain why chemistry matters in daily life, industry and the environment', 'Classify matter into elements, compounds and mixtures', 'Tell physical properties from chemical properties', 'Use the seven SI base units, prefixes and temperature scales', 'Write numbers in scientific notation and count significant figures', 'Tell accuracy from precision and convert units by dimensional analysis'];
+const COMIC = [
+  { who: 'Advait', say: 'The recipe said “half a teaspoon of salt”. I used half a tablespoon. The dal is now a salt mine.', art: `${person({ ...ADVAIT, x: 150, mouth: 'o', arm: 'up' })}` },
+  { who: 'Mira', say: 'On the moon base we cannot waste food. We need exact units, like grams.', art: `${person({ ...MIRA, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Dr Menon', say: 'Scientists agreed on one system, the SI units. And a measurement is only useful if you also show how sure you are of it.', art: `${person({ ...MENON, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Dr Menon and Advait', say: 'Dr Menon: Write 2.50 g, not “about two and a half”.<br>Advait: So the zero is not lazy. It is information!', art: `${person({ ...MENON, x: 90, s: .8 })}${person({ ...ADVAIT, x: 215, mouth: 'smile', arm: 'up', s: .8 })}` }
+];
+const picMatter = `<svg viewBox="0 0 330 170" width="330"><rect x="120" y="6" width="90" height="26" rx="8" fill="#A78BFA"/>${T(140, 24, 'Matter', '#0B0B1E', 13)}
+ <rect x="20" y="58" width="120" height="26" rx="8" fill="#22D3EE"/>${T(30, 76, 'Pure substance', '#0B0B1E', 12)}<rect x="200" y="58" width="100" height="26" rx="8" fill="#F472B6"/>${T(222, 76, 'Mixture', '#0B0B1E', 12)}
+ <rect x="0" y="112" width="70" height="24" rx="8" fill="#38BDF8" opacity=".8"/>${T(8, 129, 'Element', '#0B0B1E', 11)}<rect x="80" y="112" width="80" height="24" rx="8" fill="#38BDF8" opacity=".8"/>${T(86, 129, 'Compound', '#0B0B1E', 11)}
+ <rect x="172" y="112" width="74" height="24" rx="8" fill="#F9A8D4"/>${T(176, 129, 'Homogen.', '#0B0B1E', 11)}<rect x="252" y="112" width="76" height="24" rx="8" fill="#F9A8D4"/>${T(256, 129, 'Heterogen.', '#0B0B1E', 11)}
+ <path d="M165 32 L80 58 M165 32 L250 58 M80 84 L35 112 M80 84 L120 112 M250 84 L209 112 M250 84 L290 112" stroke="var(--ink)" stroke-width="2"/>${T(2, 158, 'Cu, O₂', 'mute', 11)}${T(88, 158, 'H₂O, CO₂', 'mute', 11)}${T(176, 158, 'air, sugar water', 'mute', 10)}${T(258, 158, 'sand + salt', 'mute', 10)}</svg>`;
+const picAP = `<svg viewBox="0 0 330 120" width="330">${[0, 1, 2].map(k => { const cx = 55 + k * 110; const pts = [[[0, 0], [4, -3], [-3, 4]], [[-22, -18], [-20, -16], [-24, -19]], [[-25, 18], [20, -22], [24, 20]]][k]; return `<circle cx="${cx}" cy="55" r="40" fill="none" stroke="var(--ink)"/><circle cx="${cx}" cy="55" r="24" fill="none" stroke="var(--ink)"/><circle cx="${cx}" cy="55" r="7" fill="#F43F5E"/>${pts.map(([x, y]) => `<circle cx="${cx + x}" cy="${55 + y}" r="4" fill="#FACC15"/>`).join('')}`; }).join('')}${T(14, 112, 'Accurate + precise', 'ink', 11)}${T(130, 112, 'Precise only', 'ink', 11)}${T(228, 112, 'Neither', 'ink', 11)}</svg>`;
+const CONCEPTS = [
+{ id: 'c1', title: 'Why chemistry, and the nature of matter',
+  points: ['Chemistry is the study of the <b>composition, structure and properties of matter</b> and the changes it undergoes. It gives us fertilisers, medicines (cisplatin and taxol for cancer, AZT for AIDS), safer refrigerants instead of CFCs, and new materials.',
+   '<b>Matter</b> is anything that has mass and occupies space. It exists in three physical states: <b>solid</b> (definite shape and volume), <b>liquid</b> (definite volume, takes the shape of the container) and <b>gas</b> (neither definite shape nor volume).',
+   'A <b>mixture</b> has two or more substances in any ratio. <b>Homogeneous</b>: uniform throughout (air, sugar solution). <b>Heterogeneous</b>: not uniform (sand + salt, grains with stones). Components keep their properties and can be separated by physical methods.',
+   'A <b>pure substance</b> has a fixed composition. An <b>element</b> has only one kind of atom (Na, Cu, O₂). A <b>compound</b> has atoms of different elements in a <b>fixed ratio</b> (H₂O, CO₂, NH₃); its properties differ from those of its elements and it can be split only by chemical methods.'],
+  picture: picMatter, activity: 'sortMatter',
+  flips: [['Is air an element, compound or mixture?', 'A homogeneous mixture (N₂, O₂, Ar, CO₂…).'], ['Why is water a compound and not a mixture?', 'H and O are always in a fixed 1 : 8 mass ratio, and water’s properties differ from H₂ and O₂.']],
+  mem: ['SLG · EC · HoHe', 'States: Solid, Liquid, Gas. Pure: Element, Compound. Mixtures: Homogeneous, Heterogeneous.'] },
+{ id: 'c2', title: 'Properties, SI units and temperature',
+  points: ['<b>Physical properties</b> can be measured without changing the identity of the substance: colour, odour, melting point, boiling point, density. <b>Chemical properties</b> need a chemical change: composition, combustibility, reactivity with acids and bases.',
+   'The <b>SI system</b> (1960) has <b>7 base units</b>: metre (m) length, kilogram (kg) mass, second (s) time, kelvin (K) temperature, mole (mol) amount of substance, ampere (A) current, candela (cd) luminous intensity. Others are derived: m³, kg m⁻³, m s⁻¹.',
+   'Prefixes: milli 10⁻³, micro 10⁻⁶, nano 10⁻⁹, pico 10⁻¹², centi 10⁻², kilo 10³, mega 10⁶. Volume: 1 L = 1 dm³ = 1000 cm³ = 1000 mL; 1 mL = 1 cm³.',
+   '<b>Mass</b> is the amount of matter (constant); <b>weight</b> is the force of gravity on it (changes on the moon). <b>Density</b> = mass / volume (SI: kg m⁻³; in the lab g cm⁻³).',
+   'Temperature scales: <b>K = °C + 273.15</b> and <b>°F = (9/5)(°C) + 32</b>. The kelvin scale has no negative values.'],
+  formula: 'K = °C + 273.15 · °F = ⁹⁄₅ °C + 32 · d = m / V',
+  flips: [['Is melting point physical or chemical?', 'Physical: ice and water are both H₂O.'], ['How many base SI units are there?', 'Seven: m, kg, s, K, mol, A, cd.']],
+  mem: ['My Kid Studies Keenly, Making Accurate Charts', 'metre, kilogram, second, kelvin, mole, ampere, candela.'] },
+{ id: 'c3', title: 'Scientific notation, significant figures, accuracy and precision',
+  points: ['<b>Scientific notation</b>: N × 10ⁿ with 1 ≤ N < 10. 232.508 = 2.32508 × 10²; 0.00016 = 1.6 × 10⁻⁴. Multiply: multiply N and add powers; divide: divide N and subtract powers; add/subtract: first make the powers equal.',
+   '<b>Significant figures</b> are the certain digits plus one uncertain digit. Rules: (1) all non-zero digits count (285 cm → 3); (2) leading zeros do not count (0.0052 → 2); (3) zeros between non-zero digits count (2.005 → 4); (4) trailing zeros count if there is a decimal point (0.200 → 3; 100. → 3); (5) counted numbers and exact definitions have infinite significant figures.',
+   'Answers: in × and ÷ keep the <b>fewest significant figures</b>; in + and − keep the <b>fewest decimal places</b>. Rounding: if the dropped digit is above 5, round up; below 5, leave it; exactly 5: make the previous digit even (1.35 → 1.4, 1.25 → 1.2).',
+   '<b>Precision</b> = closeness of repeated measurements to each other. <b>Accuracy</b> = closeness to the true value. Values 1.95, 1.93 for a true 2.00 are precise but not accurate.'],
+  picture: picAP, activity: 'sortSF',
+  flips: [['Significant figures in 0.0025?', '2 (leading zeros never count).'], ['Round 2.385 to 3 significant figures.', '2.38 (dropped 5, previous digit 8 is already even).']],
+  mem: ['NZ-SAND', 'Non-zero count; Zeros: Sandwiched count, After decimal (trailing) count, Never the leading ones, Defined/counted numbers are exact.'] },
+{ id: 'c4', title: 'Dimensional analysis (unit factor method)',
+  points: ['A <b>unit factor</b> is a ratio equal to 1, such as 1 in / 2.54 cm or 1000 g / 1 kg. Multiply by unit factors so the unwanted units cancel and the wanted unit remains.',
+   'Example: 3 in = 3 in × (2.54 cm / 1 in) = 7.62 cm.',
+   'Example: 2 days to seconds = 2 d × (24 h / 1 d) × (60 min / 1 h) × (60 s / 1 min) = 172800 s = 1.728 × 10⁵ s.',
+   'Always write units in every step: if the units do not cancel to the required unit, the set-up is wrong.'],
+  formula: 'new value = old value × (wanted unit / given unit)',
+  flips: [['Convert 500 mL to m³.', '500 mL × (1 L/1000 mL) × (1 m³/1000 L) = 5 × 10⁻⁴ m³.'], ['Why does a unit factor not change the quantity?', 'Its value is exactly 1.']] }
+];
+const ACTIVITIES = {
+  sortMatter: box => tapSort(box, [['Oxygen gas', 'e'], ['Copper wire', 'e'], ['Water', 'c'], ['Carbon dioxide', 'c'], ['Sugar (sucrose)', 'c'], ['Air', 'm'], ['Brass', 'm'], ['Muddy water', 'm']],
+    [['e', 'Element'], ['c', 'Compound'], ['m', 'Mixture']], 'sortMatter', 'Brass is a homogeneous mixture (alloy) of Cu and Zn; muddy water is heterogeneous.'),
+  sortSF: box => tapSort(box, [['0.0045', '2'], ['2.0', '2'], ['4.01', '3'], ['0.300', '3'], ['6.022 × 10²³', '4'], ['1.000', '4']],
+    [['2', '2 significant figures'], ['3', '3 significant figures'], ['4', '4 significant figures']], 'sortSF', 'Leading zeros never count; trailing zeros after a decimal point always count.')
+};
+/* ===== Explore ===== */
+const sfCount = s => { s = s.replace(/^[-+]/, ''); const [m] = s.split('e'); const d = m.replace('.', ''); if (m.includes('.')) return d.replace(/^0+/, '').length; return d.replace(/^0+/, '').replace(/0+$/, '').length || 1; };
+const SFQ = []; ['0.0052', '2.005', '285', '0.200', '100.', '4.70 × 10³', '0.08070', '3.0', '1200', '60.0', '0.010', '7.000'].forEach(n => { const c = sfCount(n.replace(' × 10³', '')); SFQ.push([`How many significant figures in <b>${n}</b>?`, [String(c), String(c + 1), String(Math.max(1, c - 1)), String(c + 2)], 0, n === '1200' ? 'Without a decimal point the trailing zeros of 1200 are ambiguous; NCERT counts them as not significant: 2.' : 'Apply the zero rules: leading zeros never count, sandwiched and decimal-trailing zeros do.']); });
+const DARTS = [[0, 0], [.6, .4], [-.5, .7], [.3, -.8], [-.8, -.3], [.9, .1]];
+const EXPLORE = [
+{ type: 'exp', key: 'thermo', title: 'Three-Thermometer Converter', desc: 'Drag the Celsius slider. All three thermometers move together. Find the one temperature where °C and °F read the same number.',
+  ctl: [{ k: 'c', l: 'Temperature', min: -60, max: 120, v: 25, u: '°C' }], H: 320,
+  draw(c, W, H, st) { const C = st.c, K = C + 273.15, F = 9 / 5 * C + 32; const sc = [['°C', C, -60, 120, '#22D3EE'], ['K', K, 213.15, 393.15, '#FACC15'], ['°F', F, -76, 248, '#F472B6']];
+    sc.forEach(([u, v, lo, hi, col], i) => { const x = 90 + i * 160, top = 40, bot = 250, y = bot - (bot - top) * (v - lo) / (hi - lo);
+      rrect(c, x - 12, top - 10, 24, bot - top + 20, 12, 'rgba(255,255,255,.08)', COL.ink(), 2); circ(c, x, bot + 22, 20, col); c.fillStyle = col; c.fillRect(x - 6, y, 12, bot - y + 10);
+      txt(c, u, x, 26, COL.ink(), '800 18px Sora', 'center'); txt(c, fmt(v, 2), x, 304, col, '800 18px JetBrains Mono', 'center'); }); },
+  read: st => [['Kelvin', fmt(st.c + 273.15, 2) + ' K'], ['Fahrenheit', fmt(9 / 5 * st.c + 32, 1) + ' °F']],
+  tipf: st => st.c === -40 ? '🎯 Found it: −40 °C = −40 °F. That is the only temperature where the two scales agree.' : st.c === 0 ? 'Water freezes: 0 °C = 273.15 K = 32 °F.' : st.c === 100 ? 'Water boils (1 atm): 100 °C = 373.15 K = 212 °F.' : '',
+  goal: st => st.c === -40, label: 'Found −40°' },
+{ type: 'exp', key: 'darts', title: 'Accuracy vs Precision Dartboard', desc: 'Six students measure the same 2.00 g sample. “Scatter” spreads their readings; “Offset” shifts all of them away from the true value. Make the set precise but not accurate.',
+  ctl: [{ k: 'sp', l: 'Scatter (random error)', min: 0, max: 10, v: 6 }, { k: 'off', l: 'Offset (systematic error)', min: 0, max: 10, v: 0 }], H: 320,
+  draw(c, W, H, st) { const cx = 170, cy = 160; [130, 90, 50].forEach((r, i) => circ(c, cx, cy, r, i === 2 ? 'rgba(244,63,94,.25)' : null, COL.ink(), 2)); circ(c, cx, cy, 8, '#F43F5E');
+    DARTS.forEach(([dx, dy]) => circ(c, cx + st.off * 9 + dx * st.sp * 9, cy - st.off * 6 + dy * st.sp * 9, 8, '#FACC15', '#0B0B1E', 2));
+    txt(c, 'Readings (g)', 360, 40, COL.mute(), '700 14px Inter'); DARTS.forEach(([dx], i) => txt(c, (2 + st.off * .02 + dx * st.sp * .012).toFixed(2), 380, 70 + i * 34, COL.ink(), '700 18px JetBrains Mono')); },
+  read: st => { const P = st.sp <= 2, A = st.off <= 1; return [['Precise?', P ? 'Yes ✓' : 'No'], ['Accurate?', A && P ? 'Yes ✓' : A ? 'On average only' : 'No']]; },
+  tipf: st => st.sp <= 2 && st.off >= 5 ? '🎯 Precise but not accurate: the readings agree with each other but all miss 2.00 g. A faulty balance (systematic error) does this.' : '',
+  goal: st => st.sp <= 2 && st.off >= 5, label: 'Precise, not accurate' },
+{ type: 'rush', key: 'game', title: 'Game: Sig-Fig Sprint', desc: 'Eight numbers, 15 seconds each. Count the significant figures. Streaks give bonus points.', items: SFQ, n: 8, secs: 15, intro: 'Count fast, but watch those zeros!' },
+{ type: 'match', key: 'units', title: 'Match the SI base units', desc: 'Tap a quantity, then its SI unit.', pairs: [['Length', 'metre (m)'], ['Mass', 'kilogram (kg)'], ['Time', 'second (s)'], ['Temperature', 'kelvin (K)'], ['Amount of substance', 'mole (mol)'], ['Electric current', 'ampere (A)'], ['Luminous intensity', 'candela (cd)']] }
+];
+const SCENE = { title: 'measuring density the honest way', explain: 'a metal cube is weighed (12.47 g), dropped into a measuring cylinder (water rises from 20.0 mL to 24.6 mL), and the density is worked out. The volume has only 2 significant figures (4.6 mL), so the answer is rounded to 2: 2.7 g mL⁻¹. That matches aluminium.',
+  end: 16, steps: [[0, 'A small metal cube on a digital balance: 12.47 g (4 significant figures).'], [4, 'The measuring cylinder holds 20.0 mL of water.'], [7, 'Drop the cube in. The water rises to 24.6 mL.'], [10, 'Volume of the cube = 24.6 − 20.0 = 4.6 mL (subtraction: keep one decimal place → 2 significant figures).'], [13, 'Density = 12.47 ÷ 4.6 = 2.71… → round to 2 significant figures: 2.7 g mL⁻¹. Aluminium!']],
+  draw(c, W, H, t) { const p1 = seg(t, 0, 3), p2 = seg(t, 7, 9.5);
+    rrect(c, 70, 300, 220, 30, 8, '#334155'); rrect(c, 110, 340, 140, 44, 8, '#0f172a', COL.ink(), 2); txt(c, t < 7 ? (12.47 * p1).toFixed(2) + ' g' : '0.00 g', 180, 371, '#22D3EE', '800 24px JetBrains Mono', 'center');
+    const cubeX = t < 7 ? 155 : lerp(155, 610, ease(p2)), cubeY = t < 7 ? 250 * ease(p1) + 0 : lerp(250, 330, ease(p2)); if (t >= 0) rrect(c, cubeX, Math.max(20, cubeY), 50, 50, 6, '#CBD5E1', '#64748B', 2);
+    const lvl = t < 7 ? 20.0 : lerp(20.0, 24.6, ease(seg(t, 8, 10))); const cy0 = 90, ch = 300, lx = 580; c.fillStyle = 'rgba(56,189,248,.45)'; const ly = cy0 + ch - ch * lvl / 30; if (t >= 4) c.fillRect(lx + 3, ly, 114, cy0 + ch - ly);
+    if (t >= 4) { c.strokeStyle = COL.ink(); c.lineWidth = 3; c.strokeRect(lx, cy0, 120, ch); for (let v = 0; v <= 30; v += 2) { const y = cy0 + ch - ch * v / 30; line(c, lx + 120, y, lx + (v % 10 ? 132 : 140), y, COL.ink(), 1.5); if (v % 10 === 0) txt(c, v + ' mL', lx + 146, y + 5, COL.mute(), '600 13px Inter'); } txt(c, lvl.toFixed(1) + ' mL', lx + 60, cy0 - 14, '#38BDF8', '800 22px JetBrains Mono', 'center'); }
+    if (t >= 10) txt(c, 'V = 24.6 − 20.0 = 4.6 mL', 60, 60, '#FACC15', '800 24px Sora');
+    if (t >= 13) { txt(c, 'd = 12.47 g ÷ 4.6 mL = 2.7 g mL⁻¹', 60, 110, '#22C55E', '800 26px Sora'); txt(c, '(2 sig figs, limited by 4.6)', 60, 145, COL.mute(), '600 17px Inter'); } } };
+const LMET = { al: ['Aluminium', 2.70], fe: ['Iron', 7.87], cu: ['Copper', 8.96], gl: ['Glass', 2.50] };
+const LAB = { title: 'density of a solid, with significant figures', sim: 'SIMULATED ACTIVITY', desc: 'Simulated activity. Weigh an irregular solid on a balance that reads to 0.01 g, find its volume by water displacement (the cylinder reads to 0.1 mL), and report the density with the correct number of significant figures.',
+  aim: 'To find the density of a solid by water displacement and report it to the right significant figures.',
+  ctl: [{ k: 'mat', l: 'Sample', opts: [['al', 'Al'], ['fe', 'Fe'], ['cu', 'Cu'], ['gl', 'Glass']], v: 'al' }], state: { stage: 0 }, cols: ['Step', 'Reading', 'Note'], minRows: 4,
+  onCtl(st) { st.stage = 0; st.rows = []; st.vol = +(2 + Math.random() * 4).toFixed(1); st.m = +(st.vol * LMET[st.mat][1] * (1 + (Math.random() - .5) * .01)).toFixed(2); },
+  acts: [
+    { b: '1 · Weigh the solid', run(st) { if (!st.m) LAB.onCtl(st); st.stage = Math.max(st.stage, 1); return ['Mass of solid', st.m.toFixed(2) + ' g', 'Balance reads to 0.01 g: ' + sfCount(st.m.toFixed(2)) + ' significant figures']; } },
+    { b: '2 · Read water level', run(st) { if (!st.m) return 'Weigh the solid first.'; st.stage = Math.max(st.stage, 2); return ['Initial water level V₁', '20.0 mL', 'Read the bottom of the meniscus at eye level']; } },
+    { b: '3 · Drop solid, read again', run(st) { if (st.stage < 2) return 'Read the initial level first.'; st.stage = 3; return ['Final level V₂', (20 + st.vol).toFixed(1) + ' mL', 'Tilt the cylinder and slide the solid in gently']; } },
+    { b: '4 · Calculate density', run(st) { if (st.stage < 3) return 'Take all three readings first.'; st.stage = 4; const d = st.m / st.vol, sf = sfCount(st.vol.toFixed(1)); return ['Density = m / (V₂ − V₁)', `${st.m.toFixed(2)} ÷ ${st.vol.toFixed(1)} = ${d.toFixed(4)} → <b>${d.toPrecision(sf)} g mL⁻¹</b>`, `Round to ${sf} sig figs (volume limits). Close to ${LMET[st.mat][0]} (${LMET[st.mat][1]} g cm⁻³)`]; } }],
+  draw(c, W, H, st) { const mat = LMET[st.mat || 'al']; rrect(c, 30, 230, 190, 24, 6, '#334155'); rrect(c, 60, 262, 130, 40, 8, '#0f172a', COL.ink(), 2); txt(c, st.stage >= 1 && st.stage < 3 ? (st.m || 0).toFixed(2) + ' g' : '0.00 g', 125, 290, '#22D3EE', '800 20px JetBrains Mono', 'center');
+    const col = { al: '#CBD5E1', fe: '#64748B', cu: '#D97706', gl: '#A5F3FC' }[st.mat || 'al']; if (st.stage >= 1 && st.stage < 3) rrect(c, 105, 190, 40, 40, 6, col, '#334155');
+    const lv = st.stage >= 3 ? 20 + st.vol : 20; const x = 330, y0 = 40, h = 250; c.fillStyle = 'rgba(56,189,248,.45)'; const ly = y0 + h - h * lv / 30; c.fillRect(x + 3, ly, 74, y0 + h - ly); if (st.stage >= 3) rrect(c, x + 20, y0 + h - 44, 38, 38, 6, col, '#334155');
+    c.strokeStyle = COL.ink(); c.lineWidth = 3; c.strokeRect(x, y0, 80, h); for (let v = 0; v <= 30; v++) { const y = y0 + h - h * v / 30; line(c, x + 80, y, x + (v % 5 ? 88 : 96), y, COL.ink(), 1); if (v % 10 === 0) txt(c, v, x + 100, y + 5, COL.mute(), '600 12px Inter'); }
+    txt(c, mat[0], 125, 70, COL.ink(), '800 22px Sora', 'center'); if (st.stage >= 2) txt(c, lv.toFixed(1) + ' mL', x + 40, 26, '#38BDF8', '800 18px JetBrains Mono', 'center'); },
+  ask: { q: 'A solid of mass 12.47 g raises the water from 20.0 mL to 24.6 mL. Its density, correctly rounded, is:', o: ['2.7 g mL⁻¹', '2.711 g mL⁻¹', '2.71 g mL⁻¹', '3 g mL⁻¹'], a: 0, e: 'Volume 4.6 mL has 2 significant figures, so the quotient keeps 2: 2.7 g mL⁻¹.' },
+  result: 'Density of the solid = m/(V₂ − V₁), reported to the significant figures of the least precise reading.' };
+const REAL = [['💊 Medicines', 'Chemistry made cisplatin and taxol (cancer) and AZT (AIDS) possible.'], ['🌾 Fertilisers', 'Ammonia and urea feed billions: chemistry in every roti.'], ['❄ Refrigerants', 'CFCs harmed the ozone layer; chemists found safer substitutes.'], ['🧑‍🚀 Moon missions', 'Food, fuel and oxygen are measured in SI units to the gram.'], ['🌡 Fever', '98.6 °F = 37 °C = 310.15 K: the same body temperature on three scales.'], ['🏥 Lab reports', 'A blood sugar of 95 mg/dL and 95.0 mg/dL say different things about the instrument.']];
+const MISC = [['“Weight and mass are the same.”', 'Mass (kg) stays the same everywhere; weight is a force and is smaller on the moon.'], ['“All zeros are significant.”', 'Leading zeros (0.003) are only placeholders. Only sandwiched and decimal-trailing zeros count.'], ['“Precise means correct.”', 'Precise readings can all be wrong in the same way (systematic error). Correct = accurate.'], ['“Air is a compound of N and O.”', 'Air has no fixed ratio and its gases keep their own properties: it is a mixture.'], ['“More decimal places in the answer is better.”', 'An answer cannot be more precise than the worst measurement used.']];
+const VIVA = [['Why read the lower meniscus?', 'Water curves down in glass; the bottom of the curve gives the true level.'], ['Why tilt the cylinder before adding the solid?', 'To stop splashing (lost water) and breaking the glass.'], ['How many significant figures in 20.0 mL?', 'Three.'], ['What is the least count of a 10 mL measuring cylinder?', 'Usually 0.1 mL (or 0.2 mL): read to that.'], ['Why does the density come out slightly off?', 'Air bubbles, splash loss, reading error: random and systematic errors.']];
+const SOLVED = [
+  { q: 'Express 0.00016 and 232.508 in scientific notation.', s: ['Move the decimal so one non-zero digit is before it', '0.00016 = <b>1.6 × 10⁻⁴</b>', '232.508 = <b>2.32508 × 10²</b>'] },
+  { q: '(5.6 × 10⁵) × (6.9 × 10⁸) = ? and 9.8 × 10⁻² − 2.5 × 10⁻³ = ?', s: ['Multiply: 5.6 × 6.9 = 38.64; 10⁵ × 10⁸ = 10¹³ → 38.64 × 10¹³ = 3.864 × 10¹⁴ → <b>3.9 × 10¹⁴</b> (2 sig figs)', 'Subtract: make the powers equal: 9.8 × 10⁻² − 0.25 × 10⁻² = <b>9.55 × 10⁻²</b>', 'Sig-fig check: 0.098 has 3 decimal places, so the answer rounds to 0.096 = 9.6 × 10⁻²'] },
+  { q: 'A piece of metal is 3 inch long. What is its length in cm? (1 in = 2.54 cm)', s: ['Unit factor: 2.54 cm / 1 in', '3 in × 2.54 cm / 1 in = <b>7.62 cm</b>'] },
+  { q: 'Convert 2 days into seconds.', s: ['2 d × (24 h/1 d) × (60 min/1 h) × (60 s/1 min)', '= <b>172800 s = 1.728 × 10⁵ s</b>'] }
+];
+const GEN = {
+  temp: { name: 'Temperature conversion', make() { const C = rnd(-40, 120), to = pick(['K', 'F']); const ans = to === 'K' ? C + 273.15 : 9 / 5 * C + 32; return { q: `Convert ${C} °C into ${to === 'K' ? 'kelvin' : 'degrees Fahrenheit'}.`, ans, unit: to === 'K' ? 'K' : '°F', wrong: [[to === 'K' ? C - 273.15 : 5 / 9 * C + 32, to === 'K' ? 'Add 273.15, do not subtract.' : 'Use 9/5, not 5/9.']], hint: to === 'K' ? 'K = °C + 273.15' : '°F = (9/5)°C + 32', sol: [to === 'K' ? `K = ${C} + 273.15` : `°F = (9/5)(${C}) + 32`, `= <b>${fmt(ans, 2)} ${to === 'K' ? 'K' : '°F'}</b>`] }; } },
+  sf: { name: 'Count significant figures', make() { const n = pick(['0.0025', '208', '5005', '126,000', '500.0', '2.0034', '0.0400', '3.40 × 10⁴', '0.00700', '10.00']); const ans = n === '126,000' ? 3 : sfCount(n.replace(' × 10⁴', '').replace(',', '')); return { q: `How many significant figures are there in ${n}?`, ans, unit: '', wrong: [[n.replace(/[^0-9]/g, '').length, 'Leading zeros never count; trailing zeros without a decimal point do not count.']], hint: 'Non-zero digits count; check each zero.', sol: [`${n}: apply the zero rules`, `<b>${ans}</b> significant figures`] }; } },
+  dens: { name: 'Density = mass / volume', make() { const m = rnd(500, 3000) / 100, V = rnd(20, 90) / 10, ans = +(m / V).toPrecision(String(V).replace('.', '').replace(/^0+/, '').length); return { q: `A solid of mass ${m.toFixed(2)} g has a volume of ${V.toFixed(1)} mL. Find its density in g mL⁻¹, rounded to the correct significant figures.`, ans, unit: 'g mL⁻¹', exact: false, wrong: [[V / m, 'Density = mass ÷ volume, not volume ÷ mass.']], hint: 'd = m/V; the answer keeps the fewer significant figures.', sol: [`d = ${m.toFixed(2)} ÷ ${V.toFixed(1)} = ${(m / V).toFixed(4)}`, `${V.toFixed(1)} has ${sfCount(V.toFixed(1))} sig figs → <b>${ans} g mL⁻¹</b>`] }; } },
+  conv: { name: 'Unit conversion (unit factors)', make() { const k = pick([['L', 'mL', 1000, 'mL in', 'L'], ['kg', 'g', 1000, 'g in', 'kg'], ['m', 'cm', 100, 'cm in', 'm'], ['h', 's', 3600, 's in', 'h'], ['in', 'cm', 2.54, 'cm in', 'in']]), v = rnd(2, 40) / 2, ans = v * k[2]; return { q: `Convert ${v} ${k[0]} into ${k[1]}.`, ans, unit: k[1], wrong: [[v / k[2], 'Flip the unit factor so the old unit cancels.']], hint: `1 ${k[0]} = ${k[2]} ${k[1]}`, sol: [`${v} ${k[0]} × (${k[2]} ${k[1]} / 1 ${k[0]})`, `= <b>${fmt(ans, 3)} ${k[1]}</b>`] }; } }
+};
+const NQ = [
+  ['1', 'Name the SI unit of amount of substance.', 'Mole (mol).'],
+  ['1', 'How many significant figures are there in 0.0025?', 'Two.'],
+  ['2', 'Classify as element, compound or mixture: brass, carbon dioxide, iron, sugar solution.', 'Brass: mixture (alloy); CO₂: compound; iron: element; sugar solution: homogeneous mixture.'],
+  ['2', 'Distinguish between precision and accuracy with an example.', 'Precision: repeated readings close to each other; accuracy: close to the true value. For a true 2.00 g, 1.95 and 1.93 g are precise but not accurate.'],
+  ['2', 'Round 34.216, 10.4107, 0.04597 and 2808 to 3 significant figures.', '34.2; 10.4; 0.0460; 2810.'],
+  ['3', 'State the rules for significant figures with one example each.', 'Non-zero digits count (285 → 3); leading zeros do not (0.03 → 1); zeros between digits count (2.005 → 4); trailing zeros after a decimal point count (0.200 → 3); exact numbers have infinite significant figures.'],
+  ['3', 'Convert (i) 28.7 pm to m (ii) 15.15 μs to s (iii) 25365 mg to kg.', '(i) 2.87 × 10⁻¹¹ m (ii) 1.515 × 10⁻⁵ s (iii) 2.5365 × 10⁻² kg.']
+];
+const QUIZ = [
+  { q: 'Which is a homogeneous mixture?', o: ['Air', 'Sand and iron filings', 'Water', 'Copper'], a: 0, e: 'Uniform composition, variable ratio.' },
+  { q: 'Number of SI base units:', o: ['7', '5', '6', '9'], a: 0, e: 'm, kg, s, K, mol, A, cd.' },
+  { q: '1 L equals:', o: ['1 dm³', '1 m³', '1 cm³', '10 cm³'], a: 0, e: '1 L = 1000 cm³ = 1 dm³.' },
+  { q: 'Significant figures in 0.0500:', o: ['3', '4', '1', '5'], a: 0, e: '5, 0, 0 after the decimal.' },
+  { q: '25 °C in kelvin:', o: ['298.15 K', '248.15 K', '77 K', '25 K'], a: 0, e: 'Add 273.15.' },
+  { q: '2.5 × 1.25 (to correct sig figs) =', o: ['3.1', '3.125', '3.13', '3'], a: 0, e: 'Fewest sig figs: 2.' },
+  { q: 'Which is a chemical property?', o: ['Combustibility', 'Boiling point', 'Density', 'Colour'], a: 0, e: 'Needs a chemical change to observe.' },
+  { q: 'The prefix “nano” means:', o: ['10⁻⁹', '10⁻⁶', '10⁻¹²', '10⁹'], a: 0, e: 'nm = 10⁻⁹ m.' },
+  { q: '<b>Assertion (A):</b> 12.00 g is more precise than 12 g.<br><b>Reason (R):</b> Trailing zeros after a decimal point are significant.', o: AR_OPTS, a: 0, e: 'R explains A: 12.00 has 4 significant figures.' },
+  { q: '<b>Assertion (A):</b> Weight of an object is less on the moon.<br><b>Reason (R):</b> Mass of an object changes with gravity.', o: AR_OPTS, a: 2, e: 'A is true; R is false: mass is constant.' }
+];
+const CASE = { text: 'At the moon base canteen, Mira weighs a bag of rice four times on a new balance: 2.48, 2.49, 2.48 and 2.49 kg. The true mass, from a certified balance, is 2.60 kg. Advait converts the mass to grams for the recipe.',
+  qs: [{ q: '(i) The readings are:', o: ['Precise but not accurate', 'Accurate but not precise', 'Both', 'Neither'], a: 0, e: 'They agree closely but miss 2.60.' },
+    { q: '(ii) The likely cause is:', o: ['A systematic error in the balance', 'Random error only', 'Too many significant figures', 'Wrong unit'], a: 0, e: 'All readings shifted the same way.' },
+    { q: '(iii) 2.60 kg in grams is:', o: ['2.60 × 10³ g', '2.6 × 10² g', '260 g', '2.60 × 10⁻³ g'], a: 0, e: '× 1000 g/kg; keep 3 sig figs.' },
+    { q: '(iv) Significant figures in 2.60 kg:', o: ['3', '2', '1', '4'], a: 0, e: 'The trailing zero after the decimal counts.' }] };
+const MINDMAP = `<details open class="root"><summary>Matter and measurement</summary>
+ <details open><summary>Matter</summary><div class="leaf">Solid, liquid, gas</div><div class="leaf">Pure: element, compound</div><div class="leaf">Mixture: homo-, heterogeneous</div></details>
+ <details><summary>Properties</summary><div class="leaf">Physical (mp, bp, density)</div><div class="leaf">Chemical (combustibility, reactivity)</div></details>
+ <details><summary>SI units</summary><div class="leaf">m, kg, s, K, mol, A, cd</div><div class="leaf">Prefixes milli … mega</div><div class="leaf">K = °C + 273.15</div></details>
+ <details><summary>Uncertainty</summary><div class="leaf">Scientific notation</div><div class="leaf">Significant figures, rounding</div><div class="leaf">Accuracy vs precision</div><div class="leaf">Dimensional analysis</div></details></details>`;
+const REV = [['Matter', 'Has mass, occupies space'], ['Compound', 'Fixed ratio; separable only chemically'], ['SI base units', 'm, kg, s, K, mol, A, cd'], ['1 L', '1 dm³ = 1000 cm³'], ['Kelvin', 'K = °C + 273.15'], ['Sig figs × ÷', 'Fewest significant figures'], ['Sig figs + −', 'Fewest decimal places'], ['Precision', 'Readings agree with each other'], ['Accuracy', 'Close to the true value'], ['Unit factor', 'A ratio equal to 1']];
+
+
+/* ===== NotesFlix101 science engine: state, XP, theme, tabs, speech ===== */
+const KEY = 'nf_sci_' + META.part;
+let S = { xp: 0, ev: {}, done: {}, bm: {}, tab: 'learn', streak: { last: '', n: 0 }, theme: 'dark', lite: false, wrong: [], numOK: 0 };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const level = xp => Math.floor(xp / 500) + 1;
+(function streak() {
+  const today = new Date().toISOString().slice(0, 10);
+  if (S.streak.last === today) return;
+  const y = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  S.streak.n = S.streak.last === y ? S.streak.n + 1 : 1; S.streak.last = today;
+  S.xp += Math.min(70, 10 * S.streak.n); save();
+})();
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200); }
+function award(key, xp, label) {
+  if (S.ev[key]) return false;
+  S.ev[key] = Date.now(); S.xp += xp; save(); paintXP(); toast(`+${xp} XP · ${label}`); checkBadges(); return true;
+}
+function paintXP() {
+  $('#xpN').textContent = S.xp; $('#lvN').textContent = level(S.xp); $('#streakN').textContent = S.streak.n;
+  const keys = Object.keys(S.ev), ms = META.milestones;
+  const have = ms.filter(m => keys.includes(m)).length + Math.min(Object.keys(S.done).length, CONCEPTS.length);
+  const pct = Math.round(100 * have / (ms.length + CONCEPTS.length));
+  const bar = $('#partBar'); if (bar) { bar.style.width = pct + '%'; $('#partPct').textContent = pct; }
+}
+function applyTheme() { document.documentElement.dataset.theme = S.theme; }
+function applyLite() { document.body.classList.toggle('lite', S.lite); $('#liteBtn').setAttribute('aria-pressed', S.lite); }
+function redrawAll() { NF.redraws.forEach(f => { try { f(); } catch (e) { console.warn(e); } }); }
+$('#themeBtn').onclick = () => { S.theme = S.theme === 'dark' ? 'light' : 'dark'; applyTheme(); save(); redrawAll(); };
+$('#liteBtn').onclick = () => { S.lite = !S.lite; applyLite(); save(); toast(S.lite ? 'Lite mode on: 3D and effects off' : 'Lite mode off'); NF.onLite && NF.onLite(); };
+function showTab(name) {
+  $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === name));
+  $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
+  S.tab = name; save(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (NF.onTab[name]) setTimeout(NF.onTab[name], 30);
+}
+$$('#tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g) showTab(g.dataset.goto); });
+document.addEventListener('click', e => { const f = e.target.closest('.flip'); if (f) f.classList.toggle('on'); });
+let voice = null;
+function pickVoice() { const vs = speechSynthesis.getVoices(); voice = vs.find(v => v.lang === 'en-IN') || vs.find(v => /^en-GB/.test(v.lang)) || vs.find(v => /^en/.test(v.lang)) || null; }
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, onend) {
+  if (!('speechSynthesis' in window)) { toast('Read-aloud is not supported on this browser'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').replace(/×/g, ' times ').replace(/·/g, ' dot ').replace(/θ/g, 'theta').replace(/√/g, 'root of ').replace(/²/g, ' squared').replace(/₀/g, ' nought'));
+  if (voice) u.voice = voice; u.rate = +$('#rate').value || 1; if (onend) u.onend = onend;
+  speechSynthesis.speak(u);
+}
+function stopSpeech() { try { speechSynthesis.cancel(); } catch (e) {} }
+
+/* ===== NotesFlix101 science engine: renderers ===== */
+$('#crumb').textContent = META.crumb;
+$('#hero').innerHTML = `${META.floaties || ''}<span class="kicker">${META.kicker}</span><h1>${META.h1}</h1><h2 class="mute" style="font-weight:600">${META.h2}</h2><p style="max-width:640px">${META.intro}</p>
+ <div class="progressbar" style="max-width:420px" aria-label="Part progress"><i id="partBar"></i></div><p class="mute" style="font-size:13px;margin-top:6px"><span id="partPct">0</span>% of this part done · about ${META.mins} minutes</p>`;
+$('#comicTitle').textContent = META.comicTitle;
+$('#finishTitle').textContent = META.finishTitle;
+$('#arcadeTitle').textContent = META.arcadeTitle;
+$('#nextPart').textContent = META.next;
+$('#finishPart').textContent = `✓ Mark ${META.partName} complete (+50 XP)`;
+$('#objectives').innerHTML = OBJ.map((o, i) => `<div class="obj"><b>0${i + 1}</b><span>${o}</span></div>`).join('');
+
+/* comic */
+let comicI = -1;
+$('#comic').innerHTML = COMIC.map((c, i) => `<div class="panel" data-i="${i}"><svg viewBox="0 150 300 250"><rect y="330" width="300" height="70" fill="rgba(34,211,238,.12)"/>${c.art}</svg><div class="bubble"><b>${c.who}</b>${c.say}</div><span class="pno">${i + 1}</span></div>`).join('');
+function comicGo(d) {
+  comicI = Math.max(0, Math.min(COMIC.length - 1, comicI + d));
+  $$('#comic .panel').forEach((p, i) => p.classList.toggle('show', i <= comicI));
+  $('#comicNext').textContent = comicI === COMIC.length - 1 ? 'Done ✓' : 'Next panel ▶';
+  if (comicI === COMIC.length - 1) award('comic', 10, 'Comic read');
+}
+$('#comicNext').onclick = () => comicGo(1); $('#comicPrev').onclick = () => comicGo(-1);
+$('#comicRead').onclick = () => { speak(COMIC[comicI].who + ' says: ' + COMIC[comicI].say); };
+comicGo(1);
+
+/* concepts */
+$('#concepts').innerHTML = CONCEPTS.map((c, i) => `
+ <div class="secthead" id="${c.id}"><div class="num">${i + 1}</div><h2>${c.title}</h2></div>
+ <div class="card">
+  <ul class="pts">${c.points.map(p => `<li>${p}</li>`).join('')}</ul>
+  ${c.formula ? `<div class="fbox m">${c.formula}</div>` : ''}
+  ${c.picture ? `<div class="picture">${c.picture}</div>` : ''}
+  ${c.activity ? `<div id="act-${c.activity}"></div>` : ''}
+  <div class="flips">${c.flips.map(f => flipCard(f[0], f[1])).join('')}</div>
+  ${c.mem ? `<div class="memcode"><div><div class="tag">MEMORY CODE</div><div class="code">${c.mem[0]}</div></div><div>${c.mem[1]}</div></div>` : ''}
+  <div class="concept-tools"><button class="btn sm" data-read="${i}">🔊 Read aloud</button><button class="btn sm donebtn" data-done="${c.id}" aria-pressed="${!!S.done[c.id]}">✓ I understood this</button><button class="btn sm" data-bm="${c.id}" aria-pressed="${!!S.bm[c.id]}">🔖 Bookmark</button></div>
+ </div>`).join('');
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-read]'); if (r) { const c = CONCEPTS[+r.dataset.read]; speak(c.title + '. ' + c.points.join(' ')); }
+  const d = e.target.closest('[data-done]'); if (d) { const id = d.dataset.done; if (!S.done[id]) { S.done[id] = 1; d.setAttribute('aria-pressed', true); award('concept-' + id, 10, 'Concept understood'); } paintXP(); }
+  const b = e.target.closest('[data-bm]'); if (b) { const id = b.dataset.bm; S.bm[id] = !S.bm[id]; b.setAttribute('aria-pressed', S.bm[id]); save(); toast(S.bm[id] ? 'Bookmarked' : 'Bookmark removed'); }
+});
+$('#reallife').innerHTML = REAL.map(r => flipCard(r[0], r[1])).join('');
+$('#misc').innerHTML = MISC.map(r => flipCard('❌ ' + r[0], r[1], 'Tap to see why')).join('');
+$('#viva').innerHTML = VIVA.map(v => flipCard(v[0], v[1])).join('');
+
+/* tap-sort activity (generic): items [[label, binKey, wrongNote?]], bins [[key, title]] */
+function tapSort(box, items, bins, key, doneNote) {
+  items = items.map(a => ({ t: a[0], k: a[1], n: a[2], r: Math.random() })).sort((a, b) => a.r - b.r);
+  box._items = items;
+  box.innerHTML = `<div class="tip"><b>Quick sort:</b> tap an item, then tap the correct box.</div><div class="sortpool">${items.map((it, i) => `<button class="token" data-i="${i}">${it.t}</button>`).join('')}</div>
+   <div class="bins">${bins.map(b => `<div class="bin" role="button" tabindex="0" data-k="${b[0]}"><h4>${b[1]}</h4><div class="tokens"></div></div>`).join('')}</div><div class="sortMsg"></div>`;
+  let sel = null, placed = 0, miss = 0;
+  $$('.token', box).forEach(t => t.onclick = () => { $$('.token', box).forEach(x => x.classList.remove('sel')); sel = t; t.classList.add('sel'); });
+  $$('.bin', box).forEach(bin => { bin.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bin.click(); } };
+    bin.onclick = () => {
+      if (!sel) { toast('Tap an item first'); return; }
+      const it = items[+sel.dataset.i];
+      if (it.k === bin.dataset.k) { const sp = document.createElement('span'); sp.className = 'token okk'; sp.textContent = it.t; $('.tokens', bin).appendChild(sp); sel.remove(); sel = null;
+        if (++placed === items.length) { $('.sortMsg', box).innerHTML = `<div class="tip ok">All ${items.length} sorted with ${miss} mistake${miss === 1 ? '' : 's'}. ${doneNote || ''}</div>`; award(key, 15, 'Sorting game'); } }
+      else { miss++; sel.classList.remove('nok'); void sel.offsetWidth; sel.classList.add('nok'); $('.sortMsg', box).innerHTML = `<div class="tip bad">${it.n || `${it.t} goes in “${bins.find(b => b[0] === it.k)[1]}”.`}</div>`; }
+    }; });
+}
+
+/* solved examples */
+$('#solved').innerHTML = SOLVED.map((e, i) => `<div class="card"><span class="pill" style="color:var(--hi)">Example ${i + 1}</span><p class="numq" style="margin-top:8px">${e.q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show solution step by step</summary><div class="solution m" style="white-space:normal"><ol>${e.s.map(x => `<li>${x}</li>`).join('')}</ol></div></details></div>`).join('');
+
+/* numerical generator */
+let genType = Object.keys(GEN)[0], cur = null, tries = 0;
+$('#genTypes').innerHTML = Object.entries(GEN).map(([k, g]) => `<button class="btn sm" data-g="${k}" aria-pressed="${k === genType}">${g.name}</button>`).join('');
+$$('#genTypes button').forEach(b => b.onclick = () => { genType = b.dataset.g; $$('#genTypes button').forEach(x => x.setAttribute('aria-pressed', x === b)); newQ(); });
+const near = (x, y) => cur && cur.exact ? Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(y)) : Math.abs(x - y) <= Math.max(Math.abs(y) < 1 ? Math.abs(y) * 0.01 : 0.02, Math.abs(y) * 0.01);
+function newQ() {
+  cur = GEN[genType].make(); tries = 0;
+  $('#genBox').innerHTML = `<p class="numq">${cur.q}</p><form class="ans" id="genForm"><input id="genIn" inputmode="decimal" autocomplete="off" aria-label="Your answer"> <span class="mute">${cur.unit}</span><button class="btn pri sm">Check</button><button type="button" class="btn sm" id="genSkip">New question</button></form><div id="genFb"></div>`;
+  $('#genForm').onsubmit = e => { e.preventDefault(); checkQ(); }; $('#genSkip').onclick = newQ;
+}
+const solHTML = () => `<div class="solution"><b>Solution</b><ol>${cur.sol.map(x => `<li>${x}</li>`).join('')}</ol></div>`;
+function checkQ() {
+  const v = parseFloat($('#genIn').value.replace(',', '.')); if (isNaN(v)) { toast('Type a number'); return; }
+  const fb = $('#genFb');
+  if (near(v, cur.ans)) {
+    S.numOK++; const xp = tries === 0 ? 10 : 5; S.xp += xp; save(); paintXP(); toast(`+${xp} XP · Correct`);
+    fb.innerHTML = `<div class="tip ok">✓ Correct: ${fmt(cur.ans, cur.dp ?? 2)} ${cur.unit}.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Next question ▶</button>`;
+    $('#genNext').onclick = newQ; if (S.numOK >= 3) award('num3', 20, '3 numericals solved'); checkBadges(); return;
+  }
+  tries++; const w = cur.wrong.find(([x]) => near(v, x));
+  if (tries >= 2) { fb.innerHTML = `<div class="tip bad">${w ? w[1] + ' ' : ''}Here is the full working.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Try a new one ▶</button>`; $('#genNext').onclick = newQ; S.wrong.push({ q: cur.q, ans: fmt(cur.ans) }); save(); }
+  else fb.innerHTML = `<div class="tip bad">Not yet. ${w ? w[1] : 'Hint: ' + cur.hint}</div>`;
+}
+newQ();
+$('#ncertQs').innerHTML = NQ.map(([m, q, a], i) => `<div class="card"><span class="pill">${m} mark${m === '1' ? '' : 's'}</span><p style="margin-top:8px;font-weight:600">Q${i + 1}. ${q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show model answer</summary><div class="solution">${a}</div></details></div>`).join('');
+
+/* quiz */
+let qi = 0, qScore = 0, qStart = 0, qTimer = null, qWrong = [];
+function quizStart() { qi = 0; qScore = 0; qWrong = []; qStart = Date.now(); clearInterval(qTimer);
+  qTimer = setInterval(() => { const el = $('#qTime'); if (el) { const s = Math.floor((Date.now() - qStart) / 1000); el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; } }, 500); quizShow(); }
+function quizShow() {
+  const q = QUIZ[qi];
+  $('#quiz').innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Question ${qi + 1} of ${QUIZ.length}</span><span class="chip">⏱ <span id="qTime" class="mono">0:00</span></span></div>
+   <div class="progressbar" style="margin:12px 0"><i style="width:${100 * qi / QUIZ.length}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="qFb"></div>`;
+  $$('#quiz .opt').forEach(b => b.onclick = () => {
+    const i = +b.dataset.i; $$('#quiz .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+    if (i === q.a) qScore++; else { b.classList.add('wrong'); qWrong.push(qi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+    $('#qFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ Correct. ' : '✗ '}${q.e}</div><button class="btn pri sm" id="qNext">${qi === QUIZ.length - 1 ? 'See result' : 'Next ▶'}</button>`;
+    $('#qNext').onclick = () => { qi++; qi < QUIZ.length ? quizShow() : quizEnd(); };
+  });
+}
+function quizEnd() {
+  clearInterval(qTimer); const s = Math.floor((Date.now() - qStart) / 1000); S.quizBest = Math.max(S.quizBest || 0, qScore); save();
+  if (award('quiz', 5 * qScore, `Quiz: ${qScore}/${QUIZ.length}`) === false) toast(`Score ${qScore}/${QUIZ.length}. XP for this quiz was already earned.`);
+  $('#quiz').innerHTML = `<h3>You scored ${qScore} / ${QUIZ.length} in ${Math.floor(s / 60)} min ${s % 60} s</h3>${qWrong.length ? `<p>Review your wrong answers:</p>${qWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${QUIZ[i].q}<br><b>Answer:</b> ${QUIZ[i].o[QUIZ[i].a]}<br>${QUIZ[i].e}</div>`).join('')}` : '<div class="tip ok">Perfect score!</div>'}<button class="btn pri" id="qAgain">Try again</button>`;
+  $('#qAgain').onclick = quizStart; checkBadges();
+}
+$('#quiz').innerHTML = `<p>${QUIZ.length} questions, including Assertion-Reason. A timer runs while you answer. Wrong answers are saved for review.</p><button class="btn pri" id="qGo">Start challenge</button>`;
+$('#qGo').onclick = quizStart;
+
+/* case */
+let caseScore = 0, caseDone = 0;
+$('#caseq').innerHTML = `<p>${CASE.text}</p>${CASE.qs.map((q, j) => `<div style="margin-top:14px" data-cq="${j}"><p style="font-weight:600">${q.q} <span class="pill">1 mark</span></p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(97 + i)}) ${o}</button>`).join('')}<div class="cfb"></div></div>`).join('')}<div id="caseRes"></div>`;
+$$('#caseq [data-cq]').forEach(box => { const q = CASE.qs[+box.dataset.cq]; $$('.opt', box).forEach(b => b.onclick = () => {
+  $$('.opt', box).forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); }); if (+b.dataset.i === q.a) caseScore++; else b.classList.add('wrong');
+  $('.cfb', box).innerHTML = `<div class="tip">${q.e}</div>`;
+  if (++caseDone === CASE.qs.length) { $('#caseRes').innerHTML = `<div class="tip ok"><b>Case score: ${caseScore} / ${CASE.qs.length}</b></div>`; award('case', 5 * caseScore + 5, `Case study: ${caseScore}/${CASE.qs.length}`); }
+}); });
+$('#mindmap').innerHTML = MINDMAP;
+$('#revcards').innerHTML = REV.map(r => flipCard(r[0], r[1])).join('');
+
+/* badges and finish */
+const BADGES = [['quick', '⚡ Quick Learner', () => S.ev.part], ['concepts', META.conceptBadge, () => Object.keys(S.done).length >= CONCEPTS.length], ['lab', '🧪 Lab Scientist', () => S.ev.lab], ['ninja', '🥷 Numerical Ninja', () => S.numOK >= 10], ['master', '👑 Quiz Master', () => (S.quizBest || 0) >= QUIZ.length - 1]];
+function checkBadges() {
+  S.badges = S.badges || {};
+  BADGES.forEach(([k, n, f]) => { if (f() && !S.badges[k]) { S.badges[k] = 1; save(); setTimeout(() => toast('🏅 Badge unlocked: ' + n.slice(2)), 2300); } });
+  $('#badges').innerHTML = BADGES.map(([k, n]) => `<span class="badge ${S.badges[k] ? 'got' : ''}">${n}</span>`).join('');
+}
+$('#finishPart').onclick = () => {
+  const left = [];
+  if (Object.keys(S.done).length < CONCEPTS.length) left.push(`${CONCEPTS.length - Object.keys(S.done).length} concept(s) not marked as understood`);
+  if (!S.ev.quiz) left.push('the MCQ challenge');
+  if (left.length) toast('Still to do: ' + left.join(', ')); else if (!award('part', 50, META.partName + ' complete')) toast(META.partName + ' already completed');
+  checkBadges();
+};
+
+/* boot */
+applyTheme(); applyLite();
+HOOK.init();
+Object.entries(ACTIVITIES).forEach(([k, f]) => { const box = $('#act-' + k); if (box) f(box); });
+contentInit();
+paintXP(); checkBadges();
+if (S.tab && S.tab !== 'learn') showTab(S.tab);
+
+
+</script>
+</body></html>

@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemical Bonding · Part 1 Ionic and Covalent Bonds · NotesFlix101</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<style>
+:root{--r:16px;--ease:cubic-bezier(.2,.8,.2,1)}
+[data-theme=dark]{--bg:#0B0B1E;--bg2:#15123A;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.13);--ink:#EEF0FF;--mute:#A9ACD6;--acc:#EC4899;--acc2:#A855F7;--va:#F472B6;--vb:#22D3EE;--vr:#FACC15;--hi:#FACC15;--ok:#22C55E;--bad:#F43F5E;--gold:#F59E0B;--shadow:0 18px 40px rgba(0,0,0,.45);--grid:rgba(255,255,255,.07)}
+[data-theme=light]{--bg:#F5F3FF;--bg2:#E9E5FF;--glass:rgba(255,255,255,.82);--glass2:#fff;--line:rgba(30,27,75,.14);--ink:#1E1B4B;--mute:#55557F;--acc:#DB2777;--acc2:#7C3AED;--va:#DB2777;--vb:#0891B2;--vr:#B45309;--hi:#A16207;--ok:#15803D;--bad:#E11D48;--gold:#B45309;--shadow:0 14px 30px rgba(49,46,129,.15);--grid:rgba(30,27,75,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 600px at 85% -10%,rgba(99,102,241,.35),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(34,211,238,.18),transparent 60%),radial-gradient(800px 600px at 50% 120%,rgba(236,72,153,.16),transparent 60%),var(--bg)}
+[data-theme=light] body::before{opacity:.55}
+h1,h2,h3,h4{font-family:Sora,Inter,sans-serif;line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(22px,3.6vw,30px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:.4em 0 .8em}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:8px}
+.mono{font-family:"JetBrains Mono",monospace}
+.mute{color:var(--mute)}
+.hi{color:var(--hi);font-weight:700}
+.ca{color:var(--va);font-weight:700}.cb{color:var(--vb);font-weight:700}.cr{color:var(--vr);font-weight:700}
+/* math */
+.m{font-family:"Cambria Math","Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+.m i{font-style:italic}
+.vec{position:relative;display:inline-block;font-style:italic;font-weight:600}
+.vec::after{content:"";position:absolute;left:8%;right:2%;top:-.08em;height:.22em;border-top:1.6px solid currentColor;}
+.vec::before{content:"";position:absolute;right:-1px;top:-.24em;border:.17em solid transparent;border-left:.3em solid currentColor;border-right:0}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em}
+.frac>span:first-child{border-bottom:1.4px solid currentColor;padding:0 .2em}
+.frac>span{line-height:1.2}
+.sqrt{display:inline-block;border-top:1.4px solid currentColor;padding:.05em .15em 0;line-height:1.15}
+.fbox{display:block;text-align:center;padding:14px 12px;margin:10px 0;border-radius:12px;background:rgba(250,204,21,.08);border:1px dashed rgba(250,204,21,.45);font-size:1.1em;overflow-x:auto}
+/* layout */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;font-size:18px;white-space:nowrap}
+.logo b{color:#E50914}
+.crumb{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.chips{display:flex;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap}
+.chip.xp{border-color:rgba(245,158,11,.5)}
+.chip select{background:transparent;border:0;font-weight:600}
+.chip select option{color:#111}
+.iconbtn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line)}
+.tabs{position:sticky;top:57px;z-index:40;display:flex;justify-content:center;gap:6px;padding:10px;margin:0 auto}
+.tabs button{display:flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass);font-weight:600;transition:.25s var(--ease)}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border-color:transparent;box-shadow:0 0 22px rgba(34,211,238,.45)}
+.tabs svg{width:18px;height:18px}
+main{max-width:1120px;margin:0 auto;padding:8px 16px 120px}
+.tab{display:none;animation:in .4s var(--ease)}
+.tab.active{display:block}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:18px 0;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow)}
+.card.hero{border-radius:24px;padding:28px;position:relative;overflow:hidden}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:rgba(34,211,238,.14);color:var(--acc);border:1px solid rgba(34,211,238,.35);margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:600;transition:transform .15s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border:0;box-shadow:0 8px 22px rgba(34,211,238,.35)}
+.btn.go{background:var(--ok);color:#04220f;border:0}
+.btn.sm{padding:6px 12px;font-size:14px;border-radius:10px}
+.btn[aria-pressed=true]{outline:2px solid var(--acc);background:rgba(34,211,238,.18)}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--glass2);border:1px solid var(--line)}
+.secthead{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+.secthead .num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:Sora;font-weight:800;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;flex:none}
+.secthead h2{margin:0}
+ul.pts{margin:6px 0 10px;padding-left:0;list-style:none}
+ul.pts li{position:relative;padding:6px 0 6px 28px}
+ul.pts li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:3px;background:var(--acc);transform:rotate(45deg);box-shadow:0 0 10px var(--acc)}
+.objectives{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.obj{display:flex;gap:10px;padding:12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.obj b{color:var(--hi);font-family:Sora}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0}
+.flip{perspective:900px;min-height:150px;border:0;background:none;padding:0;text-align:left}
+.flip .in{position:relative;width:100%;height:100%;min-height:150px;transition:transform .6s var(--ease);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:16px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.flip .f{background:linear-gradient(145deg,rgba(99,102,241,.28),rgba(34,211,238,.12));font-family:Sora;font-weight:700;font-size:17px}
+.flip .f small{font-family:Inter;font-weight:500;font-size:12px;color:var(--mute);margin-top:8px}
+.flip .b{background:var(--glass2);transform:rotateY(180deg);font-size:14.5px;overflow:auto}
+.memcode{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.16),rgba(244,114,182,.12));border:1px solid rgba(250,204,21,.4);margin:12px 0}
+.memcode .tag{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--hi)}
+.memcode .code{font-family:Sora;font-weight:800;font-size:22px;letter-spacing:.04em}
+.concept-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.picture{display:flex;justify-content:center;margin:8px 0}
+.picture svg{max-width:100%;height:auto}
+/* comic */
+.comic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.panel{position:relative;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:linear-gradient(180deg,#1d1b52,#2b1f5c);display:flex;flex-direction:column;opacity:.25;transform:scale(.96);transition:.45s var(--ease)}
+[data-theme=light] .panel{background:linear-gradient(180deg,#e0e7ff,#fae8ff)}
+.panel.show{opacity:1;transform:none}
+.panel svg{display:block;width:100%;height:auto}
+.bubble{position:relative;margin:8px;flex:1;background:#fff;color:#1e1b4b;border-radius:14px;padding:8px 10px;font-size:13px;font-weight:600;line-height:1.35;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.bubble b{display:block;font-size:11px;letter-spacing:.06em;color:#7c3aed;text-transform:uppercase}
+.panel .pno{position:absolute;bottom:6px;right:8px;font:800 12px Sora;color:var(--hi)}
+/* sim */
+.stage{position:relative;border-radius:14px;background:rgba(0,0,0,.25);border:1px solid var(--line);overflow:hidden;touch-action:none}
+[data-theme=light] .stage{background:rgba(255,255,255,.7)}
+.stage svg{display:block;width:100%;height:auto;user-select:none}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.ro{padding:10px 12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.ro small{display:block;color:var(--mute);font-size:12px}
+.ro .v{font-family:"JetBrains Mono";font-weight:700;font-size:17px}
+.ctrl{display:grid;gap:12px}
+.slider label{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.slider output{font-family:"JetBrains Mono";color:var(--hi)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.tip{padding:12px 14px;border-radius:12px;border-left:4px solid var(--hi);background:rgba(250,204,21,.08);font-size:14.5px;margin:10px 0}
+.tip.ok{border-color:var(--ok);background:rgba(34,197,94,.1)}
+.tip.bad{border-color:var(--bad);background:rgba(244,63,94,.1)}
+.sim-label{position:absolute;top:10px;left:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(244,63,94,.18);color:#fda4af;border:1px solid rgba(244,63,94,.4)}
+#three-wrap{height:360px;position:relative}
+#three-wrap canvas{width:100%!important;height:100%!important;display:block}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
+.spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:sp 1s linear infinite;margin:0 auto 8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* scene */
+.caption{min-height:56px;padding:12px 14px;margin-top:10px;border-radius:12px;background:var(--glass);border:1px solid var(--line);font-weight:600;text-align:center}
+.steps{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.steps i{width:28px;height:6px;border-radius:4px;background:var(--line);transition:.3s}
+.steps i.on{background:var(--acc)}
+/* tables */
+table.obs{width:100%;border-collapse:collapse;font-size:14px}
+table.obs th,table.obs td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+table.obs th{background:var(--glass2);font-family:Sora;font-size:13px}
+.tablewrap{overflow-x:auto}
+/* quiz */
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:500;transition:.2s}
+.opt:hover{border-color:var(--acc)}
+.opt.right{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.opt.wrong{background:rgba(244,63,94,.18);border-color:var(--bad)}
+.progressbar{height:8px;border-radius:6px;background:var(--line);overflow:hidden}
+.progressbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .4s var(--ease)}
+.numq{font-size:17px;font-weight:600}
+.ans{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.ans input{width:150px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--glass2);font-family:"JetBrains Mono";font-size:16px}
+.solution{border-radius:12px;padding:12px 14px;background:var(--glass);border:1px solid var(--line);margin-top:10px}
+.solution ol{margin:4px 0;padding-left:20px}
+.solution li{margin:6px 0}
+/* tap sort */
+.sortpool{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;margin:10px 0}
+.token{padding:8px 14px;border-radius:999px;background:var(--glass2);border:1px solid var(--line);font-weight:600;font-size:14px}
+.token.sel{outline:2px solid var(--hi);transform:translateY(-2px)}
+.token.okk{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.token.nok{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bin{min-height:110px;border-radius:14px;border:2px dashed var(--line);padding:10px;background:var(--glass);text-align:left}
+.bin h4{margin:0 0 8px;font-size:15px}
+.bin .tokens{display:flex;flex-wrap:wrap;gap:6px}
+/* mind map */
+.mm{padding-left:4px}
+.mm details{margin:4px 0 4px 14px;border-left:2px solid var(--line);padding-left:12px}
+.mm summary{cursor:pointer;font-weight:600;padding:4px 0}
+.mm .root>summary{font-family:Sora;font-size:18px;color:var(--hi)}
+.mm .leaf{font-size:14.5px;color:var(--mute);margin:3px 0 3px 14px}
+/* revision */
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.rev .flip{flex:0 0 260px;scroll-snap-align:start;min-height:170px}
+.rev .flip .in{min-height:170px}
+/* toast */
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,40px);opacity:0;pointer-events:none;z-index:99;padding:12px 18px;border-radius:14px;background:linear-gradient(135deg,#F59E0B,#FACC15);color:#2a1800;font-weight:800;box-shadow:0 10px 30px rgba(245,158,11,.5);transition:.35s var(--ease)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.lock{display:flex;gap:12px;align-items:center;padding:16px;border-radius:14px;border:1px dashed var(--line);background:var(--glass)}
+.badgegrid{display:flex;gap:10px;flex-wrap:wrap}
+.badge{padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-size:13px;font-weight:700;opacity:.4}
+.badge.got{opacity:1;border-color:var(--gold);box-shadow:0 0 14px rgba(245,158,11,.35)}
+.floaty{position:absolute;opacity:.5;animation:fl 9s ease-in-out infinite;pointer-events:none}
+@keyframes fl{50%{transform:translateY(-14px) rotate(8deg)}}
+.lite .floaty{display:none}
+.donebtn[aria-pressed=true]{background:rgba(34,197,94,.2);border-color:var(--ok)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:860px){
+ .grid2,.grid3{grid-template-columns:1fr}
+ .comic{grid-template-columns:1fr 1fr}
+ .crumb{display:none}
+ .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:space-around;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+ .tabs button{flex-direction:column;gap:2px;padding:6px 8px;font-size:11px;border:0;background:none;border-radius:12px}
+ .tabs button[aria-selected=true]{box-shadow:none}
+ .chip.hide-m{display:none}
+ .card{padding:16px}
+ .card.hero{padding:20px}
+ .bins{grid-template-columns:1fr}
+}
+.excard{overflow-wrap:anywhere}
+</style>
+<!--nf-seo--><meta name="description" content="Class 11 Chemistry · Chemical Bonding and Molecular Structure: Octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, dipole moment and Fajans’ rules. Add dipole arrows, slide bond orders, and test ionic and covalent s"><link rel="canonical" href="https://notesflix101.com/notes/chem11-4-1.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Chemical Bonding and Molecular Structure — Ionic and covalent bonds (Part 1)","description":"Class 11 Chemistry · Chemical Bonding and Molecular Structure: Octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, dipole moment and Fajans’ rules. Add dipole arrows, slide bond orders, and test ionic and covalent s","url":"https://notesflix101.com/notes/chem11-4-1.html","inLanguage":"en-IN","educationalLevel":"Class 11 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT45M","about":"Chemical Bonding and Molecular Structure","isPartOf":{"@type":"Course","name":"Class 11 Chemistry notes","url":"https://notesflix101.com/learn/xi-chemistry.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<header class="top">
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs><path d="M5 3l16 9-16 9z" fill="url(#lg)"/></svg>Notes<b>Flix</b>101</div>
+ <div class="crumb" id="crumb"></div>
+ <div class="chips">
+  <span class="chip hide-m" title="Daily learning streak">🔥 <span id="streakN">1</span> day</span>
+  <span class="chip xp" title="Experience points"><span style="color:var(--gold)">XP</span> <span id="xpN" class="mono">0</span> · Lv <span id="lvN">1</span></span>
+  <label class="chip hide-m" title="Read-aloud speed">🔊 <select id="rate" aria-label="Read-aloud speed"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+  <button class="iconbtn" id="liteBtn" title="Lite mode: turn off 3D and floating effects" aria-pressed="false">⚡</button>
+  <button class="iconbtn" id="themeBtn" title="Switch light or dark theme">◐</button>
+ </div>
+</header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Part sections">
+ <button role="tab" data-tab="learn" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-5a3 3 0 00-3 3"/></svg>Learn</button>
+ <button role="tab" data-tab="explore" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12l9-5M12 12L3 7"/></svg>Explore</button>
+ <button role="tab" data-tab="lab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-6 10a2 2 0 002 2h12a2 2 0 002-2l-6-10V3"/></svg>Lab</button>
+ <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg>Practice</button>
+ <button role="tab" data-tab="test" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM17 6h3a3 3 0 01-3 4M7 6H4a3 3 0 003 4"/></svg>Test</button>
+</nav>
+<main>
+<section class="tab active" id="tab-learn" role="tabpanel">
+ <div class="card hero" id="hero"></div>
+ <div class="card" id="hook"></div>
+ <div class="secthead"><div class="num">🎯</div><h2>What you will be able to do</h2></div>
+ <div class="objectives" id="objectives"></div>
+ <div class="secthead"><div class="num">💬</div><h2 id="comicTitle">Comic</h2></div>
+ <div class="card">
+  <div class="comic" id="comic"></div>
+  <div class="row" style="margin-top:12px;justify-content:center">
+   <button class="btn sm" id="comicPrev">◀ Back</button><button class="btn sm pri" id="comicNext">Next panel ▶</button><button class="btn sm" id="comicRead">🔊 Read aloud</button>
+  </div>
+ </div>
+ <div id="concepts"></div>
+ <div class="card" style="text-align:center"><h3>Theory done? Now try it yourself.</h3><button class="btn pri" data-goto="explore">Go to Explore ▶</button></div>
+</section>
+<section class="tab" id="tab-explore" role="tabpanel"><div id="exploreBox"></div>
+ <div class="secthead"><div class="num">🌍</div><h2>In real life</h2></div><div class="flips" id="reallife"></div>
+ <div class="secthead"><div class="num">⚠</div><h2>Common misconceptions</h2></div><p class="mute">Each card states a wrong idea. Tap it to see why it is wrong.</p><div class="flips" id="misc"></div>
+</section>
+<section class="tab" id="tab-lab" role="tabpanel"><div id="labBox"></div>
+ <div class="secthead"><div class="num">?</div><h2>Viva questions</h2></div><div class="flips" id="viva"></div>
+</section>
+<section class="tab" id="tab-practice" role="tabpanel">
+ <div class="secthead"><div class="num">✍</div><h2>Solved examples</h2></div><div id="solved"></div>
+ <div class="secthead"><div class="num">∞</div><h2>Numerical generator</h2></div>
+ <p class="mute">Every question has fresh numbers. A wrong answer gets a hint matched to the likely mistake. After two tries the full solution opens.</p>
+ <div class="card"><div class="seg" id="genTypes"></div><div id="genBox" style="margin-top:14px"></div></div>
+ <div class="secthead"><div class="num">📘</div><h2>Important questions (NCERT pattern)</h2></div><div id="ncertQs"></div>
+</section>
+<section class="tab" id="tab-test" role="tabpanel">
+ <div class="secthead"><div class="num">⚡</div><h2>MCQ and Assertion-Reason challenge</h2></div><div class="card" id="quiz"></div>
+ <div class="secthead"><div class="num">📰</div><h2>Case-based question (4 marks)</h2></div><div class="card" id="caseq"></div>
+ <div class="secthead"><div class="num">🧠</div><h2>Mind map</h2></div><div class="card mm" id="mindmap"></div>
+ <div class="secthead"><div class="num">🃏</div><h2>Quick revision cards</h2></div><div class="rev" id="revcards"></div>
+ <div class="secthead"><div class="num">🏆</div><h2 id="finishTitle">Finish this part</h2></div>
+ <div class="card">
+  <div class="badgegrid" id="badges"></div>
+  <div class="row" style="margin-top:14px"><button class="btn go" id="finishPart">✓ Mark this part complete (+50 XP)</button></div>
+  <div class="lock" style="margin-top:14px"><span style="font-size:28px">🎮</span><div><b id="arcadeTitle">Notesflix Arcade game</b><br><span class="mute">Unlocks when every part of the chapter is complete.</span></div></div>
+  <p class="mute" style="font-size:13px;margin-top:10px" id="nextPart"></p>
+ </div>
+</section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+
+/* ===== NotesFlix101 science engine: helpers usable inside content data ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const V = s => `<span class="vec">${s}</span>`;
+const FR = (a, b) => `<span class="frac"><span>${a}</span><span>${b}</span></span>`;
+const SQ = s => `√<span class="sqrt">${s}</span>`;
+const D2R = Math.PI / 180, R2D = 180 / Math.PI;
+const fmt = (x, d = 2) => { const v = Math.abs(x) < 1e-9 ? 0 : x; return (+v.toFixed(d)).toString(); };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const rnd = (a, b, st = 1) => a + st * Math.floor(Math.random() * ((b - a) / st + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+/* svg arrow markers and lines for concept pictures */
+const MK = id => `<defs>${['va', 'vb', 'vr'].map(c => `<marker id="${id}${c}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--${c})"/></marker>`).join('')}</defs>`;
+const L = (id, c, x1, y1, x2, y2, dash) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--${c})" stroke-width="3.5" ${dash ? 'stroke-dasharray="7 5"' : ''} marker-end="url(#${id}${c})"/>`;
+const T = (x, y, t, c = 'ink', s = 15) => `<text x="${x}" y="${y}" fill="var(--${c})" font-size="${s}" font-weight="700" font-family="Inter">${t}</text>`;
+const ARR = (x1, y1, x2, y2, c) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 14; return `<line x1="${x1}" y1="${y1}" x2="${x2 - 8 * Math.cos(a)}" y2="${y2 - 8 * Math.sin(a)}" stroke="${c}" stroke-width="5"/><path d="M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)}Z" fill="${c}"/>`; };
+/* coded comic characters (replaced by uploaded illustrations when available) */
+function person(o) {
+  const { x = 150, skin = '#F2C9A0', hair = '#2B1B12', shirt = '#22D3EE', coat = false, glasses = false, mouth = 'smile', arm = 'down', girl = false, s = 1 } = o;
+  const mouthP = mouth === 'o' ? `<ellipse cx="0" cy="-118" rx="6" ry="8" fill="#5b1a1a"/>` : mouth === 'talk' ? `<path d="M-9 -121 Q0 -108 9 -121 Z" fill="#5b1a1a"/>` : `<path d="M-9 -121 Q0 -112 9 -121" stroke="#5b1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  const armR = arm === 'up' ? `<path d="M30 -70 Q55 -100 52 -140" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : arm === 'point' ? `<path d="M30 -70 Q60 -78 88 -96" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : `<path d="M30 -70 Q42 -40 38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>`;
+  return `<g transform="translate(${x} 380) scale(${s})">
+   <rect x="-32" y="-82" width="64" height="86" rx="22" fill="${coat ? '#F8FAFC' : shirt}"/>
+   ${coat ? `<rect x="-10" y="-82" width="20" height="86" fill="${shirt}"/><path d="M-10 -82 L0 -60 L10 -82" fill="#F8FAFC"/>` : ''}
+   <path d="M-30 -70 Q-42 -40 -38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>${armR}
+   <rect x="-8" y="-98" width="16" height="18" fill="${skin}"/><ellipse cx="0" cy="-138" rx="34" ry="38" fill="${skin}"/>
+   <path d="M-36 -140 Q-38 -186 0 -182 Q38 -186 36 -140 Q30 -166 0 -164 Q-28 -166 -36 -140Z" fill="${hair}"/>
+   ${girl ? `<path d="M-36 -146 Q-46 -100 -30 -88 L-28 -140Z M36 -146 Q46 -100 30 -88 L28 -140Z" fill="${hair}"/>` : ''}
+   <circle cx="-12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="-10.5" cy="-141.5" r="1.4" fill="#fff"/><circle cx="13.5" cy="-141.5" r="1.4" fill="#fff"/>
+   ${glasses ? `<circle cx="-12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><circle cx="12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><line x1="-2" y1="-140" x2="2" y2="-140" stroke="#1e1b4b" stroke-width="2.5"/>` : ''}
+   <ellipse cx="-20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/><ellipse cx="20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/>${mouthP}</g>`;
+}
+function flipCard(front, back, hint = 'Tap to flip') {
+  return `<button class="flip" aria-label="Flip card: ${front.replace(/<[^>]+>/g, '').replace(/"/g, '')}"><div class="in"><div class="f">${front}<small>${hint}</small></div><div class="b">${back}</div></div></button>`;
+}
+const AR_OPTS = ['Both A and R are true, and R is the correct explanation of A.', 'Both A and R are true, but R is not the correct explanation of A.', 'A is true, but R is false.', 'A is false, but R is true.'];
+const NF = { redraws: [], onTab: {} };
+
+/* ===== chapter final assessment + certificate (used by the last part of a chapter) =====
+   call addChapterFinal(FINAL, 'Class 11 Physics · Chapter 3: Motion in a Plane', 'Chapter 3') inside contentInit */
+function addChapterFinal(FINAL, certLine, chName) {
+  const N = FINAL.length, pass = Math.ceil(N * 0.6);
+  const fin = $('#finishTitle').closest('.secthead');
+  fin.insertAdjacentHTML('beforebegin', `<div class="secthead"><div class="num">🎓</div><h2>${chName} final assessment</h2></div><div class="card" id="finalA"></div>
+   <div class="secthead"><div class="num">📜</div><h2>Completion certificate</h2></div><div class="card" id="certBox"><div class="lock"><span style="font-size:28px">🔒</span><div><b>Score at least ${pass} out of ${N} in the final assessment</b><br><span class="mute">Your certificate unlocks here.</span></div></div></div>`);
+  let fi = 0, fScore = 0, fWrong = [];
+  const show = () => { const q = FINAL[fi];
+    $('#finalA').innerHTML = `<span class="pill">Question ${fi + 1} of ${N}</span><div class="progressbar" style="margin:12px 0"><i style="width:${100 * fi / N}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="fFb"></div>`;
+    $$('#finalA .opt').forEach(b => b.onclick = () => { const i = +b.dataset.i; $$('#finalA .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+      if (i === q.a) fScore++; else { b.classList.add('wrong'); fWrong.push(fi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+      $('#fFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ ' : '✗ '}${q.e}</div><button class="btn pri sm" id="fNext">${fi === N - 1 ? 'See result' : 'Next ▶'}</button>`;
+      $('#fNext').onclick = () => { fi++; fi < N ? show() : end(); }; }); };
+  const start = () => { fi = 0; fScore = 0; fWrong = []; show(); };
+  const end = () => { S.finalBest = Math.max(S.finalBest || 0, fScore); save(); award('final', 2 * Math.round(100 * fScore / N), `Final assessment: ${fScore}/${N}`); if (fScore >= pass) award('chapter', 200, chName + ' complete!');
+    $('#finalA').innerHTML = `<h3>You scored ${fScore} / ${N} (${Math.round(100 * fScore / N)}%)</h3>${fScore >= pass ? '<div class="tip ok">🎉 Passed! Your certificate is unlocked below.</div>' : `<div class="tip bad">You need ${pass} or more for the certificate. Review the wrong answers and try again.</div>`}${fWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${FINAL[i].q}<br><b>Answer:</b> ${FINAL[i].o[FINAL[i].a]}. ${FINAL[i].e}</div>`).join('')}<button class="btn pri" id="fAgain">Try again</button>`;
+    $('#fAgain').onclick = start; if (fScore >= pass) cert(); checkBadges(); };
+  const cert = () => { $('#certBox').innerHTML = `<div class="ans"><input id="certName" placeholder="Your full name" maxlength="40" style="width:240px;font-family:Inter" value="${(S.certName || '').replace(/"/g, '')}"><button class="btn pri sm" id="certMake">Make my certificate</button></div><div id="certOut"></div>`;
+    $('#certMake').onclick = () => { const name = $('#certName').value.trim(); if (!name) { toast('Type your name first'); return; } S.certName = name; save();
+      const c = document.createElement('canvas'); c.width = 1400; c.height = 990; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 0, 1400, 990); g.addColorStop(0, '#0B0B1E'); g.addColorStop(1, '#2B1F5C'); x.fillStyle = g; x.fillRect(0, 0, 1400, 990);
+      x.strokeStyle = '#22D3EE'; x.lineWidth = 6; x.strokeRect(40, 40, 1320, 910); x.strokeStyle = '#FACC15'; x.lineWidth = 2; x.strokeRect(60, 60, 1280, 870); x.textAlign = 'center';
+      const line = (t, y, f, c) => { x.fillStyle = c; x.font = f; let s = 1; while (x.measureText(t).width > 1200 && s > .5) { s -= .05; x.font = f.replace(/(\d+)px/, (m, n) => Math.round(n * s) + 'px'); } x.fillText(t, 700, y); };
+      line('NotesFlix101', 150, '800 44px Sora, Inter, sans-serif', '#EEF0FF'); line('CERTIFICATE OF COMPLETION', 230, '700 30px Inter, sans-serif', '#FACC15'); line('This certifies that', 330, '500 28px Inter, sans-serif', '#A9ACD6');
+      line(name, 430, '800 64px Sora, Inter, sans-serif', '#FFFFFF'); line('has completed', 510, '500 28px Inter, sans-serif', '#A9ACD6'); line(certLine, 590, '800 44px Sora, Inter, sans-serif', '#22D3EE');
+      line(`Final assessment score: ${S.finalBest} / ${N}  ·  XP: ${S.xp}`, 680, '600 30px Inter, sans-serif', '#EEF0FF'); line(new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }), 760, '500 24px Inter, sans-serif', '#A9ACD6'); x.font = '60px serif'; x.fillText('🏆', 700, 870);
+      const url = c.toDataURL('image/png');
+      $('#certOut').innerHTML = `<img src="${url}" alt="Certificate for ${name.replace(/"/g, '')}" style="width:100%;max-width:700px;border-radius:12px;margin-top:12px;display:block"><div class="row" style="margin-top:10px"><a class="btn pri sm" href="${url}" download="NotesFlix101-Certificate.png">⬇ Download PNG</a><span class="mute" style="font-size:13px">On a phone, you can also long-press the image to save it.</span></div>`;
+      award('cert', 10, 'Certificate made'); }; };
+  $('#finalA').innerHTML = `<p>${N} questions covering the whole chapter. Score ${pass} or more to unlock your certificate. Your best score is saved.</p>${S.finalBest != null ? `<p class="mute">Best score so far: ${S.finalBest} / ${N}</p>` : ''}<button class="btn pri" id="fGo">Start final assessment</button>`;
+  $('#fGo').onclick = start; if ((S.finalBest || 0) >= pass) cert();
+}
+
+/* ===== generic motion-scene player: drawFn(t) draws frame; SCENES [[t, caption]], end time ===== */
+function scenePlayer(drawFn, SCENES, END) {
+  let t = 0, playing = false, last = 0, idx = -1;
+  $('#sceneSteps').innerHTML = SCENES.map(() => '<i></i>').join('');
+  const frame = () => { drawFn(t); let i = 0; SCENES.forEach((s, j) => { if (t >= s[0]) i = j; });
+    if (i !== idx && (playing || t > 0)) { idx = i; $('#sceneCap').textContent = SCENES[i][1]; if (playing && $('#scVoice').checked) speak(SCENES[i][1]); }
+    $$('#sceneSteps i').forEach((el, j) => el.classList.toggle('on', j <= i && t > 0)); };
+  const loop = ts => { if (!playing) return; t += (ts - last) / 1000 * +$('#scSpeed').value; last = ts;
+    if (t >= END) { t = END; playing = false; $('#scPlay').textContent = '▶ Play'; award('scene', 15, 'Motion scene watched'); } frame(); if (playing) requestAnimationFrame(loop); };
+  $('#scPlay').onclick = () => { if (t >= END) { t = 0; idx = -1; } playing = !playing; $('#scPlay').textContent = playing ? '❚❚ Pause' : '▶ Play'; if (playing) { last = performance.now(); requestAnimationFrame(loop); } else stopSpeech(); };
+  $('#scReplay').onclick = () => { t = 0; idx = -1; if (!playing) { playing = true; $('#scPlay').textContent = '❚❚ Pause'; last = performance.now(); requestAnimationFrame(loop); } };
+  frame(); NF.redraws.push(frame); return { redraw: frame };
+}
+const SCENE_HTML = (label, explain) => `<div class="card"><div class="stage"><canvas id="scene" width="960" height="440" style="width:100%;display:block" aria-label="${label}"></canvas></div>
+ <div class="caption" id="sceneCap" aria-live="polite">Press Play to start the scene.</div><div class="steps" id="sceneSteps"></div>
+ <div class="row" style="justify-content:center;margin-top:10px"><button class="btn pri sm" id="scPlay">▶ Play</button><button class="btn sm" id="scReplay">↺ Replay</button><label class="chip"><input type="checkbox" id="scVoice"> Narrate</label><label class="chip">Speed <select id="scSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label></div>
+ <div class="tip" style="margin-top:12px"><b>What the scene shows:</b> ${explain}</div></div>`;
+/* canvas helpers */
+function cvArrow(x, x1, y1, dx, dy, col, w = 4) { const l = Math.hypot(dx, dy); if (l < 3) return; const a = Math.atan2(dy, dx), h = Math.min(18, l * .5); x.strokeStyle = col; x.fillStyle = col; x.lineWidth = w; x.beginPath(); x.moveTo(x1, y1); x.lineTo(x1 + dx - h * .7 * Math.cos(a), y1 + dy - h * .7 * Math.sin(a)); x.stroke(); x.beginPath(); x.moveTo(x1 + dx, y1 + dy); x.lineTo(x1 + dx - h * Math.cos(a - .4), y1 + dy - h * Math.sin(a - .4)); x.lineTo(x1 + dx - h * Math.cos(a + .4), y1 + dy - h * Math.sin(a + .4)); x.closePath(); x.fill(); }
+function cvText(x, t, X, Y, col, f = '700 16px Inter') { x.fillStyle = col; x.font = f; x.fillText(t, X, Y); }
+function cvGrid(x, W, H, s = 60) { x.strokeStyle = css('--grid'); x.lineWidth = 1; for (let i = 0; i < W; i += s) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, H); x.stroke(); } for (let j = 0; j < H; j += s) { x.beginPath(); x.moveTo(0, j); x.lineTo(W, j); x.stroke(); } }
+/* simple live x-y plot on a canvas: series [{pts:[[x,y]], col, label}] */
+function cvPlot(cv, series, o = {}) { const x = cv.getContext('2d'), W = cv.width, H = cv.height, L0 = 70, B0 = H - 40, R0 = W - 24, T0 = 20; x.clearRect(0, 0, W, H);
+  const all = series.flatMap(s => s.pts); const xmin = o.xmin ?? 0, xmax = o.xmax ?? Math.max(1e-9, ...all.map(p => p[0])), ymin = o.ymin ?? Math.min(0, ...all.map(p => p[1])), ymax = o.ymax ?? Math.max(1e-9, ...all.map(p => p[1])) * 1.1;
+  const X = v => L0 + (v - xmin) / (xmax - xmin || 1) * (R0 - L0), Y = v => B0 - (v - ymin) / (ymax - ymin || 1) * (B0 - T0);
+  const mu = css('--mute'), gr = css('--grid'); x.strokeStyle = gr; x.lineWidth = 1; for (let i = 0; i <= 5; i++) { const yy = T0 + i * (B0 - T0) / 5; x.beginPath(); x.moveTo(L0, yy); x.lineTo(R0, yy); x.stroke(); }
+  x.strokeStyle = mu; x.lineWidth = 2; x.beginPath(); x.moveTo(L0, T0 - 6); x.lineTo(L0, B0); x.lineTo(R0, B0); x.stroke(); if (ymin < 0) { x.beginPath(); x.moveTo(L0, Y(0)); x.lineTo(R0, Y(0)); x.stroke(); }
+  x.fillStyle = mu; x.font = '600 13px Inter'; for (let i = 0; i <= 5; i++) { const v = ymin + (ymax - ymin) * i / 5; x.fillText(fmt(v, Math.abs(ymax - ymin) < 5 ? 2 : 0), 6, Y(v) + 4); }
+  for (let i = 0; i <= 5; i++) { const v = xmin + (xmax - xmin) * i / 5; x.fillText(fmt(v, Math.abs(xmax - xmin) < 5 ? 2 : 0), X(v) - 10, B0 + 20); }
+  if (o.xl) x.fillText(o.xl, R0 - x.measureText(o.xl).width, B0 - 8); if (o.yl) x.fillText(o.yl, L0 + 6, T0 + 4);
+  series.forEach((s, k) => { x.strokeStyle = s.col; x.fillStyle = s.col; x.lineWidth = 3; if (s.dots) s.pts.forEach(p => { x.beginPath(); x.arc(X(p[0]), Y(p[1]), 5, 0, 7); x.fill(); }); else { x.beginPath(); s.pts.forEach((p, i) => i ? x.lineTo(X(p[0]), Y(p[1])) : x.moveTo(X(p[0]), Y(p[1]))); x.stroke(); }
+    if (s.label) { x.font = '700 13px Inter'; x.fillText(s.label, R0 - 160, T0 + 18 + 18 * k); } }); }
+
+/* ===== Class 11 Chemistry kit: declarative Explore + Lab (explorers, games, motion scene, step labs) =====
+   A part defines EXPLORE = [ {type:'exp'|'rush'|'match'|'sort', ...} ], SCENE = {...}, LAB = {...};
+   contentInit() below builds the Explore and Lab tabs from them. */
+const K11 = { exps: [], redraw: [] };
+const cvs = (id, W, H, lbl) => `<canvas id="${id}" width="${W}" height="${H}" style="width:100%;display:block" aria-label="${lbl || ''}"></canvas>`;
+const SECT = (n, t, d) => `<div class="secthead"><div class="num">${n}</div><h2>${t}</h2></div>${d ? `<p class="mute">${d}</p>` : ''}`;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+/* drawing helpers (canvas) */
+const COL = { ink: () => css('--ink'), mute: () => css('--mute'), a: () => css('--va'), b: () => css('--vb'), c: () => css('--vr'), ok: () => css('--ok'), bad: () => css('--bad'), line: () => css('--line') };
+function wrapT(c, txt, x, y, maxW, lh = 20, col, f = '600 15px Inter', align = 'left') {
+  c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; const words = String(txt).split(' '); let line = '', yy = y;
+  words.forEach(w => { const t = line ? line + ' ' + w : w; if (c.measureText(t).width > maxW && line) { c.fillText(line, x, yy); line = w; yy += lh; } else line = t; });
+  if (line) c.fillText(line, x, yy); c.textAlign = 'left'; return yy;
+}
+function txt(c, t, x, y, col, f = '700 15px Inter', align = 'left') { c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; c.fillText(t, x, y); c.textAlign = 'left'; }
+function rrect(c, x, y, w, h, r, fill, stroke, lw = 2) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function circ(c, x, y, r, fill, stroke, lw = 2) { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, 2 * Math.PI); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function line(c, x1, y1, x2, y2, col, w = 3, dash) { c.beginPath(); c.setLineDash(dash || []); c.moveTo(x1, y1); c.lineTo(x2, y2); c.strokeStyle = col; c.lineWidth = w; c.stroke(); c.setLineDash([]); }
+function arrow(c, x1, y1, x2, y2, col, w = 3) { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; line(c, x1, y1, x2 - 6 * Math.cos(a), y2 - 6 * Math.sin(a), col, w); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - h * Math.cos(a - .45), y2 - h * Math.sin(a - .45)); c.lineTo(x2 - h * Math.cos(a + .45), y2 - h * Math.sin(a + .45)); c.closePath(); c.fillStyle = col; c.fill(); }
+/* lab glassware */
+function beaker(c, x, y, w, h, liquid, level = .6, label) { // x,y = top-left
+  const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .75; c.fillRect(x + 3, y + h - lv, w - 6, lv - 3); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x - 6, y); c.lineTo(x, y + 6); c.lineTo(x, y + h); c.lineTo(x + w, y + h); c.lineTo(x + w, y); c.stroke();
+  if (label) txt(c, label, x + w / 2, y + h + 22, COL.ink(), '700 14px Inter', 'center');
+}
+function tube(c, x, y, w, h, liquid, level = .5, label) { const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .8; c.beginPath(); c.moveTo(x + 2, y + h - lv); c.lineTo(x + w - 2, y + h - lv); c.lineTo(x + w - 2, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2 - 2, 0, Math.PI); c.closePath(); c.fill(); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2, Math.PI, 0, true); c.lineTo(x + w, y); c.stroke(); if (label) txt(c, label, x + w / 2, y + h + 20, COL.ink(), '700 13px Inter', 'center'); }
+function flame(c, x, y, s = 1, col = '#38BDF8', t = 0) { const f = 1 + .08 * Math.sin(t * 12); c.save(); c.translate(x, y); c.scale(s, s * f); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(-18, -10, -10, -40, 0, -60); c.bezierCurveTo(10, -40, 18, -10, 0, 0); c.fillStyle = col; c.globalAlpha = .85; c.fill(); c.globalAlpha = 1; c.restore(); }
+function burette(c, x, y, h, fill, level) { rrect(c, x, y, 18, h, 4, null, COL.ink(), 2); c.fillStyle = fill; c.globalAlpha = .7; c.fillRect(x + 3, y + h * (1 - level), 12, h * level - 2); c.globalAlpha = 1; for (let i = 1; i < 10; i++) line(c, x, y + i * h / 10, x + 7, y + i * h / 10, COL.mute(), 1); line(c, x + 9, y + h, x + 9, y + h + 18, COL.ink(), 3); }
+function atom(c, x, y, r, fill, label, lc = '#0B0B1E') { const g = c.createRadialGradient(x - r / 3, y - r / 3, r / 6, x, y, r); g.addColorStop(0, '#ffffff'); g.addColorStop(.25, fill); g.addColorStop(1, fill); circ(c, x, y, r, g, 'rgba(0,0,0,.35)', 1.5); if (label) txt(c, label, x, y + 5, lc, `800 ${Math.max(11, r * .8)}px Inter`, 'center'); }
+function bars(c, x, y, w, h, vals, cols, labels, max) { const n = vals.length, bw = w / n * .62, m = max || Math.max(...vals.map(Math.abs), 1e-9); vals.forEach((v, i) => { const bx = x + i * w / n + (w / n - bw) / 2, bh = h * Math.abs(v) / m; rrect(c, bx, y + h - bh, bw, Math.max(bh, 1), 5, cols[i % cols.length]); if (labels) txt(c, labels[i], bx + bw / 2, y + h + 18, COL.ink(), '700 13px Inter', 'center'); }); line(c, x, y + h, x + w, y + h, COL.mute(), 2); }
+/* ---------- explorer ---------- */
+function expHTML(o, i) {
+  const ctl = (o.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="e${i}o-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  const btns = (o.btns || []).map((b, j) => `<button class="btn sm${j ? '' : ' pri'}" data-b="${j}">${b[0]}</button>`).join('');
+  return `<div class="card" id="ex${i}"><div class="grid2"><div class="stage">${cvs('ec' + i, o.W || 520, o.H || 320, o.title)}</div><div class="ctrl">${ctl}${btns ? `<div class="row">${btns}</div>` : ''}<div class="readout" id="er${i}"></div></div></div><div class="tip" id="et${i}">${o.tip || 'Change the controls and watch what happens.'}</div></div>`;
+}
+function expInit(o, i) {
+  const st = o.st = Object.assign({}, o.state || {}); (o.ctl || []).forEach(cc => { if (!(cc.k in st)) st[cc.k] = cc.v; }); let moves = 0;
+  const box = $('#ex' + i), cv = $('#ec' + i);
+  const draw = () => { if (!cv.offsetParent && cv.width) { /* hidden: still draw for first paint */ } const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { o.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); }
+    const r = o.read ? o.read(st) : []; $('#er' + i).innerHTML = r.map(([a, b]) => `<div class="ro"><small>${a}</small><div class="v">${b}</div></div>`).join('');
+    if (o.tipf) { const tp = o.tipf(st); if (tp) $('#et' + i).innerHTML = tp; }
+    const done = o.goal ? o.goal(st) : moves >= (o.moves || 3); if (done && o.key) award(o.key, o.xp || 15, o.label || o.title); };
+  $$('input[type=range]', box).forEach(r => r.oninput = () => { const k = r.dataset.k, cc = o.ctl.find(x => x.k === k); st[k] = +r.value; $(`#e${i}o-${k}`).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); moves++; draw(); });
+  $$('[data-g]', box).forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; moves++; draw(); }));
+  $$('[data-b]', box).forEach(b => b.onclick = () => { o.btns[+b.dataset.b][1](st); moves++; draw(); });
+  (o.ctl || []).filter(cc => !cc.opts && cc.fmt).forEach(cc => { $(`#e${i}o-${cc.k}`).textContent = cc.fmt(cc.v) + (cc.u ? ' ' + cc.u : ''); });
+  if (o.anim) { let last = 0; const loop = ts => { if (cv.isConnected && cv.offsetParent && !document.body.classList.contains('lite')) { st._t = (st._t || 0) + Math.min(.05, (ts - last) / 1000); draw(); } last = ts; requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+  draw(); K11.redraw.push(draw); o.redraw = draw;
+}
+/* ---------- rush game (timed MCQ rounds) ---------- */
+function rushInit(o, i) {
+  const box = $('#g' + i); const G = { q: [], i: 0, score: 0, streak: 0, tm: null, left: 0 };
+  const N = Math.min(o.n || 8, o.items.length), secs = o.secs || 15;
+  const start = () => { G.q = shuffle(o.items).slice(0, N); G.i = 0; G.score = 0; G.streak = 0; show(); };
+  const show = (msg = '') => { clearInterval(G.tm); if (G.i >= N) return end(); const it = G.q[G.i], opts = shuffle(it[1].map((t, j) => [t, j === it[2]]));
+    G.left = secs; box.innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Round ${G.i + 1} / ${N}</span><span class="pill">⭐ ${G.score} · 🔥 ${G.streak}</span><span class="pill mono" id="g${i}t">⏱ ${secs}s</span></div>${msg}<p class="numq" style="margin-top:10px">${it[0]}</p>${opts.map(([t, ok]) => `<button class="opt" data-ok="${ok ? 1 : 0}">${t}</button>`).join('')}<div id="g${i}f"></div>`;
+    $$('.opt', box).forEach(b => b.onclick = () => ans(b));
+    G.tm = setInterval(() => { G.left--; const t = $('#g' + i + 't'); if (t) t.textContent = '⏱ ' + G.left + 's'; if (G.left <= 0) ans(null); }, 1000); };
+  const ans = b => { clearInterval(G.tm); const it = G.q[G.i], ok = b && b.dataset.ok === '1'; $$('.opt', box).forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); }); if (b && !ok) b.classList.add('wrong');
+    if (ok) { G.score += 10 + G.left + 5 * G.streak; G.streak++; } else G.streak = 0;
+    $('#g' + i + 'f').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : b ? '✗ ' : '⏱ Time up. '}${it[3] || ''}</div><button class="btn pri sm" id="g${i}n">${G.i === N - 1 ? 'See score' : 'Next ▶'}</button>`;
+    $('#g' + i + 'n').onclick = () => { G.i++; show(); }; };
+  const end = () => { const best = Math.max(S['best_' + i] || 0, G.score); S['best_' + i] = best; save(); award(o.key || 'game', 20, o.title + ': ' + G.score + ' points');
+    box.innerHTML = `<h3>Score: ${G.score}</h3><p class="mute">Best: ${best}. Answer fast and keep a streak for bonus points.</p><button class="btn pri" id="g${i}s">Play again</button>`; $('#g' + i + 's').onclick = start; };
+  box.innerHTML = `<p>${o.intro || 'Ready?'}</p><button class="btn pri" id="g${i}s">▶ Start</button>`; $('#g' + i + 's').onclick = start;
+}
+/* ---------- match game (tap a left card, then its partner) ---------- */
+function matchInit(o, i) {
+  const box = $('#g' + i); let sel = null, got = 0, miss = 0;
+  const L = shuffle(o.pairs.map((p, j) => [p[0], j])), R = shuffle(o.pairs.map((p, j) => [p[1], j]));
+  box.innerHTML = `<div class="grid2"><div>${L.map(([t, j]) => `<button class="opt" data-l="${j}">${t}</button>`).join('')}</div><div>${R.map(([t, j]) => `<button class="opt" data-r="${j}">${t}</button>`).join('')}</div></div><div id="g${i}f"></div>`;
+  $$('[data-l]', box).forEach(b => b.onclick = () => { $$('[data-l]', box).forEach(x => x.style.outline = ''); sel = b; b.style.outline = '3px solid var(--hi)'; });
+  $$('[data-r]', box).forEach(b => b.onclick = () => { if (!sel) { toast('Tap a card on the left first'); return; }
+    if (sel.dataset.l === b.dataset.r) { sel.disabled = b.disabled = true; sel.classList.add('right'); b.classList.add('right'); sel.style.outline = ''; sel = null; got++;
+      if (got === o.pairs.length) { $('#g' + i + 'f').innerHTML = `<div class="tip ok">🎉 All ${got} matched with ${miss} miss${miss === 1 ? '' : 'es'}.</div>`; award(o.key || 'game', 20, o.title); } }
+    else { miss++; b.classList.add('wrong'); setTimeout(() => b.classList.remove('wrong'), 600); } });
+}
+/* ---------- step lab ---------- */
+function labHTML(L) {
+  const ctl = (L.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="lo-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  return `${SECT('🧪', 'Virtual Lab: ' + L.title, L.desc)}
+  <div class="card"><div class="grid2"><div class="stage"><span class="sim-label">${L.sim || 'SIMULATED READINGS'}</span>${cvs('lab', L.W || 520, L.H || 320, L.title)}</div>
+   <div class="ctrl">${L.aim ? `<div class="tip"><b>Aim:</b> ${L.aim}</div>` : ''}${ctl}<div class="row" id="labBtns">${L.acts.map((a, j) => `<button class="btn sm${j ? '' : ' pri'}" data-a="${j}">${a.b}</button>`).join('')}<button class="btn sm" id="labReset">↺ Reset</button></div><div id="labMsg"></div></div></div>
+   <div class="tablewrap" style="margin-top:12px"><table class="obs" id="labTb"><thead><tr>${(L.cols || ['Step', 'Observation', 'Inference']).map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody></tbody></table></div>
+   ${L.ask ? `<div id="labAsk" style="margin-top:12px"><p class="numq">${L.ask.q}</p>${L.ask.o.map((t, j) => `<button class="opt" data-q="${j}">${t}</button>`).join('')}<div id="labAskFb"></div></div>` : ''}
+   ${L.result ? `<div class="tip"><b>Result to write in your record:</b> <span id="labRes">${L.result}</span></div>` : ''}</div>`;
+}
+function labInit(L) {
+  const st = L.st = {}; const init = () => { Object.keys(st).forEach(k => delete st[k]); Object.assign(st, JSON.parse(JSON.stringify(L.state || {}))); (L.ctl || []).forEach(cc => st[cc.k] = cc.v); st.rows = []; };
+  init(); const cv = $('#lab');
+  const draw = () => { const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { L.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); } $('#labTb tbody').innerHTML = st.rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join(''); };
+  $$('#labBtns [data-a]').forEach(b => b.onclick = () => { const a = L.acts[+b.dataset.a]; const r = a.run(st); if (Array.isArray(r)) st.rows.push(r); else if (typeof r === 'string') $('#labMsg').innerHTML = `<div class="tip">${r}</div>`;
+    if (L.anim && a.anim) { const t0 = performance.now(); st._p = 0; const loop = ts => { st._p = Math.min(1, (ts - t0) / (a.anim * 1000)); draw(); if (st._p < 1) requestAnimationFrame(loop); }; requestAnimationFrame(loop); } else draw();
+    if (st.rows.length >= (L.minRows || 1) && !L.ask) award('lab', 30, 'Virtual lab done'); });
+  $('#labReset').onclick = () => { init(); $('#labMsg').innerHTML = ''; $$('#labBox input[type=range]').forEach(r => { const cc = L.ctl.find(x => x.k === r.dataset.k); r.value = cc.v; $('#lo-' + cc.k).textContent = cc.v + (cc.u ? ' ' + cc.u : ''); }); draw(); };
+  $$('#labBox input[type=range]').forEach(r => r.oninput = () => { const k = r.dataset.k, cc = L.ctl.find(x => x.k === k); st[k] = +r.value; $('#lo-' + k).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); if (L.onCtl) L.onCtl(st, k); draw(); });
+  $$('#labBox [data-g]').forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; if (L.onCtl) L.onCtl(st, g.dataset.g); draw(); }));
+  if (L.ask) $$('#labAsk [data-q]').forEach(b => b.onclick = () => { if (st.rows.length < (L.minRows || 1)) { toast('Do the experiment first: ' + (L.minRows || 1) + ' reading(s) needed'); return; } const ok = +b.dataset.q === L.ask.a; $$('#labAsk .opt').forEach(x => { x.disabled = true; if (+x.dataset.q === L.ask.a) x.classList.add('right'); }); if (!ok) b.classList.add('wrong');
+    $('#labAskFb').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : '✗ '}${L.ask.e}</div>`; award('lab', ok ? 30 : 15, 'Virtual lab done'); });
+  draw(); K11.redraw.push(draw);
+}
+/* ---------- build Explore + Lab ---------- */
+function contentInit() {
+  let h = '', n = 0;
+  EXPLORE.forEach((o, i) => { n++;
+    if (o.type === 'exp') h += SECT(n, o.title, o.desc) + expHTML(o, i);
+    else h += SECT(n, o.title, o.desc) + `<div class="card" id="g${i}"></div>`; });
+  if (typeof SCENE !== 'undefined') { n++; h += SECT(n, 'Motion scene: ' + SCENE.title, SCENE.desc || 'Press play. Captions explain each step; turn on the voice if you like.') + SCENE_HTML(SCENE.title, SCENE.explain); }
+  $('#exploreBox').innerHTML = h;
+  EXPLORE.forEach((o, i) => { if (o.type === 'exp') expInit(o, i); else if (o.type === 'rush') rushInit(o, i); else if (o.type === 'match') matchInit(o, i); else if (o.type === 'sort') tapSort($('#g' + i), o.items, o.bins, o.key || 'game', o.note); });
+  let sp = null;
+  if (typeof SCENE !== 'undefined') sp = scenePlayer(t => { const cv = $('#scene'); if (!cv) return; const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); SCENE.draw(c, cv.width, cv.height, t); }, SCENE.steps, SCENE.end);
+  $('#labBox').innerHTML = labHTML(LAB); labInit(LAB);
+  if (typeof FINAL !== 'undefined') addChapterFinal(FINAL, META.cert, META.chName);
+  if (!META.milestones) { const ms = ['hook', 'comic']; EXPLORE.forEach(o => { if (o.key && !ms.includes(o.key)) ms.push(o.key); }); if (typeof SCENE !== 'undefined') ms.push('scene'); ms.push('lab', 'num3', 'quiz', 'case'); META.milestones = ms; }
+  NF.onTab.explore = () => { K11.redraw.forEach(f => f()); if (sp) sp.redraw(); }; NF.onTab.lab = () => K11.redraw.forEach(f => f());
+}
+/* scene helpers: seg(t, a, b) = 0..1 progress of t between a and b */
+const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+const lerp = (a, b, p) => a + (b - a) * p;
+/* volumetric flask: neck top at (x,y), bulb radius r; lv = fill of bulb 0..1; neck = neck filled to mark */
+function vflask(c, x, y, r, lv, neck, liquid = 'rgba(186,230,253,.55)') { const nw = 34, nh = r * 1.6, cy = y + nh + r * .9;
+  c.save(); c.beginPath(); c.arc(x, cy, r, 0, 2 * Math.PI); c.clip(); if (lv > 0) { c.fillStyle = liquid; c.fillRect(x - r, cy + r - 2 * r * lv, 2 * r, 2 * r * lv); } c.restore();
+  if (neck) { c.fillStyle = liquid; c.fillRect(x - nw / 2 + 2, y + 24, nw - 4, nh); }
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; const a = Math.asin(nw / 2 / r); c.beginPath(); c.moveTo(x - nw / 2, y); c.lineTo(x - nw / 2, cy - r * Math.cos(a)); c.arc(x, cy, r, -Math.PI / 2 - a, -Math.PI / 2 + a + 2 * Math.PI, true); c.lineTo(x + nw / 2, y); c.stroke();
+  line(c, x - nw / 2 - 6, y + 24, x + nw / 2 + 6, y + 24, '#FACC15', 2); txt(c, 'mark', x + nw / 2 + 10, y + 29, '#FACC15', '700 13px Inter'); return cy + r; }
+const supN = n => String(n).split('').map(c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('');
+const subN = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[+c]).join('');
+const sci = (x, d = 3) => { if (x === 0) return '0'; const e = Math.floor(Math.log10(Math.abs(x))), m = x / 10 ** e; return `${m.toFixed(d)} × 10${supN(e)}`; };
+
+// TITLE: Chemical Bonding · Part 1 Ionic and Covalent Bonds · NotesFlix101
+/* ===== Chemistry XI · Unit 4 Chemical Bonding and Molecular Structure · Part 1: Kössel–Lewis approach, octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, polarity, dipole moment, covalent character of ionic bonds (Fajans) =====
+   Source: NCERT Chemistry Part I (rationalised) Unit 4; CBSE 2026-27. Lab: simulated activity (ionic or covalent? solubility and conductivity tests). */
+const META = {
+  part: 'chem11-4-1', crumb: 'Class 11 › Chemistry › Unit 4 Chemical Bonding › Part 1 Ionic and Covalent Bonds',
+  kicker: 'Unit 4 · Part 1 of 3 · Lego Molecule Studio', h1: 'Chemical Bonding and Molecular Structure', h2: 'Ionic and covalent bonds',
+  intro: 'Atoms snap together like Lego bricks, but only in certain ways. This part covers the <b>octet rule</b> and <b>Lewis structures</b>, <b>formal charge</b>, where the octet rule breaks, <b>ionic bonds</b> and <b>lattice enthalpy</b>, <b>bond parameters</b> (length, angle, enthalpy, order), <b>resonance</b>, <b>dipole moment</b> and <b>Fajans’ rules</b>.',
+  mins: 60, comicTitle: 'Comic: why do bricks click?', finishTitle: 'Finish Part 1', partName: 'Part 1', arcadeTitle: 'Notesflix Arcade game for Unit 4',
+  next: 'Part 2: VSEPR shapes, valence bond theory, σ and π bonds, and hybridisation.', conceptBadge: '🧱 Bond Builder',
+  floaties: `<svg class="floaty" style="right:5%;top:12%" width="230" height="44" viewBox="0 0 230 44"><text x="2" y="32" font-size="22" font-family="Sora" font-weight="800" fill="#FB923C">FC = V − L − ½S</text></svg><svg class="floaty" style="right:24%;bottom:12%;animation-delay:-4s" width="160" height="40" viewBox="0 0 160 40"><text x="2" y="30" font-size="22" font-family="Sora" font-weight="800" fill="#FACC15">μ = q × d</text></svg>`
+};
+const RIT = { skin: '#D4A27A', hair: '#2A1A10', shirt: '#FB923C', girl: true };
+const OM = { skin: '#8F6343', hair: '#111', shirt: '#22C55E' };
+const BOSE = { skin: '#C69168', hair: '#D1D5DB', shirt: '#6366F1', coat: true, glasses: true };
+const HOOK = { init() {
+  $('#hook').innerHTML = `<span class="pill" style="color:var(--hi)">START HERE · 1-minute challenge</span>
+   <div class="grid2" style="margin-top:12px;align-items:center"><div><h3>Both N–H and N–F bonds are polar, and NH₃ and NF₃ have the same pyramidal shape. Fluorine is far more electronegative than hydrogen. Which molecule has the bigger dipole moment?</h3><div id="hookOpts"></div><div id="hookMsg"></div></div>
+   <div class="stage"><svg viewBox="0 0 340 160" role="img" aria-label="NH3 and NF3">${[['NH₃', 90, 'H'], ['NF₃', 250, 'F']].map(([n, x, o]) => `<circle cx="${x}" cy="60" r="16" fill="#38BDF8"/>${T(x - 6, 65, 'N', 'ink', 13)}${[-40, 0, 40].map(dx => `<line x1="${x}" y1="60" x2="${x + dx}" y2="115" stroke="#94A3B8" stroke-width="3"/><circle cx="${x + dx}" cy="118" r="11" fill="${o === 'F' ? '#A3E635' : '#E2E8F0'}"/>`).join('')}<ellipse cx="${x}" cy="32" rx="8" ry="12" fill="#FACC15" opacity=".7"/>${T(x - 16, 152, n, 'ink', 14)}`).join('')}</svg></div></div>`;
+  const opts = [['NH₃ (1.47 D): its bond dipoles add to the lone-pair dipole', 1], ['NF₃, because F is more electronegative', 0], ['Both are zero: they are symmetrical', 0]];
+  $('#hookOpts').innerHTML = opts.map(([t, c]) => `<button class="opt" data-c="${c}">${t}</button>`).join('');
+  $$('#hookOpts .opt').forEach(b => b.onclick = () => { $$('#hookOpts .opt').forEach(x => { x.disabled = true; if (x.dataset.c === '1') x.classList.add('right'); }); if (b.dataset.c !== '1') b.classList.add('wrong');
+    $('#hookMsg').innerHTML = `<div class="tip ${b.dataset.c === '1' ? 'ok' : 'bad'}">${b.dataset.c === '1' ? 'Correct! ' : 'Surprise! '}In NH₃ the N–H dipoles point towards N, the same way as the lone pair, so they <b>add</b> (1.47 D). In NF₃ the N–F dipoles point away from N, against the lone pair, so they partly <b>cancel</b> (0.23 D). Shape matters as much as electronegativity.</div>`; award('hook', 10, 'Hook solved'); });
+} };
+const OBJ = ['Explain the Kössel–Lewis approach and the octet rule', 'Draw Lewis structures and calculate formal charges', 'State the limitations of the octet rule', 'Explain ionic bond formation and lattice enthalpy', 'Define bond length, bond angle, bond enthalpy and bond order', 'Explain resonance, dipole moment and the covalent character of ionic bonds'];
+const COMIC = [
+  { who: 'Om', say: 'Dr Bose, why do some Lego bricks click together and others just slide off?', art: `${person({ ...OM, x: 150, mouth: 'o', arm: 'up' })}` },
+  { who: 'Dr Bose', say: 'Atoms are the same. They click when each one ends up with a stable set of eight outer electrons, like a noble gas.', art: `${person({ ...BOSE, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Ritika', say: 'So sodium gives away one electron and chlorine takes it. That is one way to click.', art: `${person({ ...RIT, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Dr Bose and Om', say: 'Dr Bose: And two chlorines can share a pair instead. Giving is ionic, sharing is covalent.<br>Om: Give or share. Like my lunch.', art: `${person({ ...BOSE, x: 90, s: .8 })}${person({ ...OM, x: 215, mouth: 'smile', arm: 'up', s: .8 })}` }
+];
+const dots = (x, y, s, n) => { let o = `<text x="${x - 7}" y="${y + 6}" font-size="18" font-weight="800" fill="currentColor">${s}</text>`; const P = [[0, -16], [8, -16], [18, 0], [18, 8], [0, 22], [8, 22], [-12, 0], [-12, 8]]; for (let i = 0; i < n; i++) o += `<circle cx="${x + P[i][0] - 3}" cy="${y + P[i][1] - 2}" r="2.6" fill="#FB923C"/>`; return o; };
+const picLewis = `<svg viewBox="0 0 340 70" width="340" style="color:var(--ink)">${[['Li', 1], ['Be', 2], ['B', 3], ['C', 4], ['N', 5], ['O', 6], ['F', 7], ['Ne', 8]].map(([s, n], i) => dots(22 + i * 42, 34, s, n)).join('')}</svg>`;
+const CONCEPTS = [
+{ id: 'c1', title: 'Kössel–Lewis approach and the octet rule',
+  points: ['Noble gases (ns²np⁶) are very stable. <b>Kössel and Lewis (1916)</b> proposed that atoms combine to reach this stable <b>octet</b> of eight outer electrons (a <b>duplet</b> for H, Li, Be near He).',
+   '<b>Lewis symbols</b> show the symbol with its valence electrons as dots. The number of dots gives the <b>group valence</b>: commonly equal to the dots, or 8 minus the dots.',
+   '<b>Kössel</b>: an <b>electrovalent (ionic) bond</b> forms when electrons are <b>transferred</b> from an electropositive atom (metal) to an electronegative atom (non-metal), e.g. Na + Cl → Na⁺Cl⁻.',
+   '<b>Lewis–Langmuir</b>: a <b>covalent bond</b> forms when atoms <b>share</b> electron pairs. One shared pair = single bond (Cl–Cl), two = double (O=O), three = triple (N≡N).'],
+  picture: picLewis,
+  flips: [['Lewis symbol of N has how many dots?', 'Five (2s²2p³).'], ['How is an ionic bond formed?', 'By transfer of electrons from a metal to a non-metal.']],
+  mem: ['Give = Ionic, Share = Covalent', 'Both routes aim for the noble gas octet.'] },
+{ id: 'c2', title: 'Lewis structures and formal charge',
+  points: ['Steps: (1) add up valence electrons (add one per negative charge, subtract one per positive charge); (2) put the <b>least electronegative</b> atom in the centre (H and F always terminal); (3) draw single bonds; (4) complete octets of outer atoms; (5) use leftover pairs on the central atom, or make multiple bonds.',
+   'Examples: CO has 10 electrons → :C≡O:; NO₂⁻ has 18 → [O=N–O]⁻ with a lone pair on N; HNO₃ has one N=O, one N–O⁻ and one N–OH.',
+   '<b>Formal charge</b> on an atom = (valence electrons of the free atom) − (non-bonding electrons) − ½(bonding electrons). FC = V − L − ½S.',
+   'In <b>O₃</b>: central O = 6 − 2 − ½(6) = <b>+1</b>; double-bonded end O = 6 − 4 − ½(4) = <b>0</b>; single-bonded end O = 6 − 6 − ½(2) = <b>−1</b>.',
+   'The best structure has the <b>lowest formal charges</b>, with negative charge on the more electronegative atoms.'],
+  formula: 'Formal charge = V − L − ½S',
+  activity: 'fcCalc',
+  flips: [['Total valence electrons in CO₃²⁻?', '4 + 18 + 2 = 24.'], ['Formal charge on N in NH₄⁺?', '5 − 0 − ½(8) = +1.']],
+  mem: ['Valence minus Lone minus Half-Shared', 'FC = V − L − ½S. Lowest charges win.'] },
+{ id: 'c3', title: 'Limitations of the octet rule',
+  points: ['<b>Incomplete octet</b>: the central atom has fewer than eight electrons: LiCl (Li 2), BeH₂ (Be 4), BCl₃ (B 6), AlCl₃.',
+   '<b>Odd-electron molecules</b>: the total is odd, so some atom cannot have an octet: <b>NO</b> (11 valence electrons) and <b>NO₂</b> (17).',
+   '<b>Expanded octet</b>: elements of period 3 and beyond can use 3d orbitals and hold more than 8: PF₅ (10), SF₆ (12), H₂SO₄ (S has 12).',
+   'Other drawbacks: noble gases do form compounds (XeF₂, KrF₂, XeOF₂); the octet rule says nothing about molecular <b>shape</b> or the <b>energy</b> (relative stability) of molecules.'],
+  activity: 'sortOct',
+  flips: [['Why is BF₃ an exception?', 'B has only 6 electrons around it.'], ['Why is SF₆ an exception?', 'S has 12 electrons around it (expanded octet).']],
+  mem: ['Less, Odd, More', 'Incomplete (BCl₃), odd (NO), expanded (SF₆).'] },
+{ id: 'c4', title: 'Ionic bond and lattice enthalpy',
+  points: ['Ionic bonds form easily when the metal has a <b>low ionisation enthalpy</b>, the non-metal a <b>very negative electron gain enthalpy</b>, and the crystal a <b>high lattice enthalpy</b>.',
+   'For NaCl: Na(g) → Na⁺(g) + e⁻ needs +495.8 kJ mol⁻¹; Cl(g) + e⁻ → Cl⁻(g) releases −348.7. The net is <b>+147.1 kJ mol⁻¹</b>, still uphill!',
+   'The deciding energy is the <b>lattice enthalpy</b>: the energy needed to separate one mole of a solid ionic compound into gaseous ions. For NaCl it is <b>788 kJ mol⁻¹</b>. Its release when ions pack into a crystal makes NaCl stable.',
+   'Ionic compounds form crystal lattices (no separate molecules), have high melting points, dissolve in water, and conduct electricity when molten or dissolved.'],
+  formula: 'Na⁺Cl⁻: +495.8 − 348.7 = +147.1 kJ mol⁻¹; lattice enthalpy 788 kJ mol⁻¹ pays for it',
+  flips: [['Define lattice enthalpy.', 'Energy to separate 1 mol of an ionic solid into gaseous ions.'], ['Why is NaCl stable although +147 kJ is needed to form the ions?', 'The large lattice enthalpy (788 kJ mol⁻¹) is released.']],
+  mem: ['Low IE, Big EGE, Huge Lattice', 'Three conditions for a strong ionic bond.'] },
+{ id: 'c5', title: 'Bond parameters and resonance',
+  points: ['<b>Bond length</b>: the equilibrium distance between the nuclei of two bonded atoms (found by X-ray/electron diffraction). Covalent radius r(A) + r(B) estimates it.',
+   '<b>Bond angle</b>: the angle between the orbitals holding bonding pairs around the central atom (H–O–H in water: 104.5°). <b>Bond enthalpy</b>: energy needed to break one mole of bonds of a kind in gaseous molecules (H–H 435.8, O=O 498, N≡N 946 kJ mol⁻¹).',
+   '<b>Bond order</b> = number of bonds between two atoms (H₂ 1, O₂ 2, N₂ 3). Isoelectronic species have the same bond order (N₂, CO, NO⁺: 3). Higher bond order → <b>shorter</b> and <b>stronger</b> bond.',
+   '<b>Resonance</b>: when one Lewis structure cannot explain a molecule, it is a <b>resonance hybrid</b> of two or more <b>canonical structures</b>. In O₃ both O–O bonds are equal (128 pm), between O–O (148) and O=O (121). Canonical forms differ only in electron positions, never in atom positions.',
+   'In CO₃²⁻ all three C–O bonds are equal (bond order 1⅓). The hybrid is more stable than any canonical form.'],
+  activity: 'resQ',
+  flips: [['Bond order of C–O in CO₃²⁻?', '4/3 ≈ 1.33.'], ['Can resonance structures move atoms?', 'No, only electrons move.']],
+  mem: ['More bonds: Shorter, Stronger', 'Bond order up → length down, enthalpy up.'] },
+{ id: 'c6', title: 'Polarity, dipole moment and Fajans’ rules',
+  points: ['In H–F the shared pair is pulled towards F: H<sup>δ+</sup>–F<sup>δ−</sup>. Such a bond is <b>polar covalent</b>. Bonds between identical atoms (H₂, Cl₂) are non-polar.',
+   '<b>Dipole moment μ = charge × distance</b> (q × d). Units: debye, <b>1 D = 3.33564 × 10⁻³⁰ C m</b>. It is a <b>vector</b>; chemists draw a crossed arrow (+→) pointing to the negative end.',
+   'For a molecule, add the bond dipoles as vectors. Symmetrical CO₂ (linear), BF₃ (trigonal planar), CH₄ and CCl₄ (tetrahedral) have <b>μ = 0</b>. H₂O is bent: <b>1.85 D</b>.',
+   '<b>NH₃ (1.47 D) > NF₃ (0.23 D)</b>: in NH₃ the lone-pair dipole and the N–H bond dipoles point the same way; in NF₃ they oppose.',
+   '<b>Fajans’ rules</b>: an ionic bond gains <b>covalent character</b> when the cation is <b>small</b> and highly <b>charged</b>, the anion is <b>large</b> (easily polarised), and the cation has a non-noble gas (n−1)dⁿns⁰ configuration. So LiCl is more covalent than KCl, and AlCl₃ is largely covalent.'],
+  formula: 'μ = q × d;  1 D = 3.33564 × 10⁻³⁰ C m',
+  flips: [['Why is μ of CO₂ zero?', 'Linear: the two equal C=O dipoles cancel.'], ['More covalent: NaCl or MgCl₂?', 'MgCl₂ (smaller, more charged cation).']],
+  mem: ['Small Cation, Big Anion → Covalent', 'Fajans: polarising power of the cation, polarisability of the anion.'] }
+];
+const ACTIVITIES = {
+  fcCalc: box => { box.innerHTML = `<p class="numq">Formal charge on the <b>central N</b> in the nitrate ion NO₃⁻ (one N=O, two N–O)?</p>${['+1', '0', '−1', '+2'].map((t, j) => `<button class="opt" data-c="${j === 0 ? 1 : 0}">${t}</button>`).join('')}<div class="fcf"></div>`;
+    $$('.opt', box).forEach(b => b.onclick = () => { $$('.opt', box).forEach(x => { x.disabled = true; if (x.dataset.c === '1') x.classList.add('right'); }); if (b.dataset.c !== '1') b.classList.add('wrong'); $('.fcf', box).innerHTML = `<div class="tip">N: V = 5, L = 0, S = 8 (four bonds) → 5 − 0 − 4 = <b>+1</b>. The two single-bonded O atoms carry −1 each, so the total is −1.</div>`; award('fcCalc', 10, 'Formal charge'); }); },
+  sortOct: box => tapSort(box, [['BCl₃', 'less'], ['BeH₂', 'less'], ['NO', 'odd'], ['NO₂', 'odd'], ['SF₆', 'more'], ['PF₅', 'more'], ['LiCl', 'less'], ['H₂SO₄', 'more']],
+    [['less', 'Incomplete octet'], ['odd', 'Odd electron'], ['more', 'Expanded octet']], 'sortOct', 'Count electrons around the central atom.'),
+  resQ: box => tapSort(box, [['O₃', 'yes'], ['CO₃²⁻', 'yes'], ['NO₃⁻', 'yes'], ['CH₄', 'no'], ['H₂O', 'no'], ['C₆H₆ (benzene)', 'yes']],
+    [['yes', 'Needs resonance'], ['no', 'One structure is enough']], 'resQ', 'Resonance is needed when equal bonds cannot be shown by one Lewis structure.')
+};
+/* ===== Explore ===== */
+const DIP = { /* bonds: [angleDeg (0 = right, 90 = down), arrow points outward(+1)/inward(−1), magnitude]; lp: lone pair angle */
+  'CO₂': { c: 'C', o: 'O', b: [[0, 1, 1], [180, 1, 1]], mu: 0, shape: 'linear' }, 'H₂O': { c: 'O', o: 'H', b: [[52, -1, 1], [128, -1, 1]], lp: 270, lpm: .6, mu: 1.85, shape: 'bent' },
+  'BF₃': { c: 'B', o: 'F', b: [[90, 1, 1], [210, 1, 1], [330, 1, 1]], mu: 0, shape: 'trigonal planar' }, 'NH₃': { c: 'N', o: 'H', b: [[60, -1, .8], [90, -1, .8], [120, -1, .8]], lp: 270, lpm: .9, mu: 1.47, shape: 'pyramidal' },
+  'NF₃': { c: 'N', o: 'F', b: [[60, 1, .8], [90, 1, .8], [120, 1, .8]], lp: 270, lpm: .9, mu: 0.23, shape: 'pyramidal' }, 'CHCl₃': { c: 'C', o: 'Cl', b: [[60, 1, 1], [90, 1, 1], [120, 1, 1], [270, -1, .4]], top: 'H', mu: 1.04, shape: 'tetrahedral' } };
+const EXPLORE = [
+{ type: 'exp', key: 'dipole', title: 'Dipole Arrow Adder', desc: 'Pick a molecule. Small arrows are bond (and lone-pair) dipoles, pointing to the negative end. The thick yellow arrow is their vector sum. Compare NH₃ with NF₃.',
+  ctl: [{ k: 'm', l: 'Molecule', opts: Object.keys(DIP).map(k => [k, k]), v: 'H₂O' }], H: 320,
+  draw(c, W, H, st) { const d = DIP[st.m], cx = 200, cy = 150, L = 95; let sx = 0, sy = 0;
+    d.b.forEach(([a, s, m], i) => { const r = a * Math.PI / 180, x = cx + L * Math.cos(r), y = cy + L * Math.sin(r); line(c, cx, cy, x, y, '#94A3B8', 5); atom(c, x, y, 18, d.top && i === 3 ? '#E2E8F0' : d.o === 'H' ? '#E2E8F0' : d.o === 'F' ? '#A3E635' : d.o === 'Cl' ? '#4ADE80' : '#F87171', d.top && i === 3 ? 'H' : d.o);
+      const ux = Math.cos(r) * s, uy = Math.sin(r) * s, mx = cx + L * .5 * Math.cos(r) + Math.sin(r) * 16, my = cy + L * .5 * Math.sin(r) - Math.cos(r) * 16; arrow(c, mx - ux * 18, my - uy * 18, mx + ux * 18, my + uy * 18, '#F472B6', 3); sx += ux * m; sy += uy * m; });
+    if (d.lp != null) { const r = d.lp * Math.PI / 180; c.save(); c.globalAlpha = .6; c.fillStyle = '#FACC15'; c.beginPath(); c.ellipse(cx + 40 * Math.cos(r), cy + 40 * Math.sin(r), 12, 20, 0, 0, 7); c.fill(); c.restore(); sx += Math.cos(r) * d.lpm; sy += Math.sin(r) * d.lpm; arrow(c, cx + 22 * Math.cos(r) + 22, cy + 22 * Math.sin(r), cx + 58 * Math.cos(r) + 22, cy + 58 * Math.sin(r), '#FACC15', 3); }
+    atom(c, cx, cy, 24, '#38BDF8', d.c); const mag = Math.hypot(sx, sy); if (d.mu > 0 && mag > .05) arrow(c, 420, 160 - sy / mag * 50 * Math.min(1, d.mu / 1.5 + .3), 420, 160 + sy / mag * 50 * Math.min(1, d.mu / 1.5 + .3), '#FACC15', 6); else txt(c, 'μ = 0', 420, 165, '#FACC15', '800 22px Sora', 'center');
+    txt(c, 'net', 420, 260, COL.mute(), '700 13px Inter', 'center'); },
+  read: st => [['Shape', DIP[st.m].shape], ['Dipole moment', DIP[st.m].mu + ' D'], ['Polar molecule?', DIP[st.m].mu > 0 ? 'yes' : 'no']],
+  tipf: st => st.m === 'NF₃' ? '🎯 NF₃: N–F dipoles point down, the lone pair points up, so they nearly cancel: 0.23 D, much smaller than NH₃ (1.47 D).' : '', goal: st => st.m === 'NF₃', label: 'NH₃ vs NF₃' },
+{ type: 'exp', key: 'bo', title: 'Bond Order Slider', desc: 'Slide the bond order between two atoms from 1 to 3. Watch the bond get shorter and stronger. Real carbon–carbon data.',
+  ctl: [{ k: 'n', l: 'Bond order (C–C)', min: 1, max: 3, v: 1 }], H: 280,
+  draw(c, W, H, st) { const D = { 1: [154, 348, 'C–C (ethane)'], 2: [134, 614, 'C=C (ethene)'], 3: [120, 839, 'C≡C (ethyne)'] }[st.n], gap = D[0] * 1.2;
+    atom(c, 260 - gap / 2, 110, 34, '#64748B', 'C', '#fff'); atom(c, 260 + gap / 2, 110, 34, '#64748B', 'C', '#fff'); for (let k = 0; k < st.n; k++) line(c, 260 - gap / 2 + 34, 110 + (k - (st.n - 1) / 2) * 12, 260 + gap / 2 - 34, 110 + (k - (st.n - 1) / 2) * 12, '#FACC15', 4);
+    txt(c, D[2], 260, 40, COL.ink(), '800 18px Sora', 'center'); bars(c, 60, 180, 400, 60, [D[0], D[1] / 5], ['#38BDF8', '#F472B6'], ['length ' + D[0] + ' pm', 'enthalpy ' + D[1] + ' kJ mol⁻¹'], 180); },
+  read: st => { const D = { 1: [154, 348], 2: [134, 614], 3: [120, 839] }[st.n]; return [['Bond length', D[0] + ' pm'], ['Bond enthalpy', D[1] + ' kJ mol⁻¹']]; },
+  tipf: st => st.n === 3 ? '🎯 Triple bond: shortest (120 pm) and strongest (839 kJ mol⁻¹).' : '', goal: st => st.n === 3, label: 'Triple bond' },
+{ type: 'rush', key: 'game', title: 'Game: Brick Click Rush', desc: 'Quick calls on octets, formal charge, bond order and polarity. 15 seconds a round.', n: 8, secs: 15,
+  items: [['Which has an incomplete octet?', ['BCl₃', 'CCl₄', 'NH₃', 'H₂O'], 0, 'B has 6.'], ['Odd-electron molecule:', ['NO₂', 'CO₂', 'SO₂', 'N₂O'], 0, '17 electrons.'], ['Bond order of N₂:', ['3', '2', '1', '2.5'], 0, 'N≡N.'], ['Zero dipole moment:', ['CCl₄', 'CHCl₃', 'H₂O', 'NH₃'], 0, 'Symmetrical.'], ['Formal charge on central O in O₃:', ['+1', '0', '−1', '+2'], 0, '6 − 2 − 3.'], ['Most covalent:', ['LiI', 'LiF', 'NaF', 'KF'], 0, 'Small cation, large anion.'], ['1 debye =', ['3.336 × 10⁻³⁰ C m', '1.6 × 10⁻¹⁹ C', '10⁻¹⁰ m', '6.02 × 10²³'], 0, 'Unit of μ.'], ['Lattice enthalpy of NaCl:', ['788 kJ mol⁻¹', '147 kJ mol⁻¹', '496 kJ mol⁻¹', '349 kJ mol⁻¹'], 0, 'Makes NaCl stable.'], ['Expanded octet:', ['SF₆', 'BF₃', 'CH₄', 'NO'], 0, '12 electrons on S.'], ['Isoelectronic with N₂:', ['CO', 'O₂', 'NO', 'F₂'], 0, '14 electrons, BO 3.']] },
+{ type: 'match', key: 'pairs', title: 'Match the bond to its enthalpy', desc: 'Tap a bond, then its bond enthalpy (kJ mol⁻¹).', pairs: [['H–H', '435.8'], ['O=O', '498'], ['N≡N', '946'], ['C–C', '348'], ['C≡C', '839']] }
+];
+const SCENE = { title: 'how sodium chloride is made', explain: 'a sodium atom gives its 3s electron to a chlorine atom. Making the ions costs energy overall (+495.8 − 348.7 = +147.1 kJ mol⁻¹), but when millions of Na⁺ and Cl⁻ ions pack into a crystal, 788 kJ mol⁻¹ of lattice enthalpy is released, so NaCl is stable.',
+  end: 18, steps: [[0, 'A sodium atom (2, 8, 1) meets a chlorine atom (2, 8, 7).'], [4, 'Na gives its 3s electron to Cl: Na⁺ (2, 8) and Cl⁻ (2, 8, 8). Both now have noble gas octets.'], [8, 'Energy check: ionising Na costs 495.8, Cl releases 348.7. Net: +147.1 kJ mol⁻¹, still uphill.'], [12, 'The ions attract and pack into a cubic crystal lattice.'], [15, 'Lattice enthalpy released: 788 kJ mol⁻¹. This pays for everything: NaCl is stable.']],
+  draw(c, W, H, t) { if (t < 12) { const p = ease(seg(t, 4, 7)); atom(c, 250, 200, 60, '#C4B5FD', p > .5 ? 'Na⁺' : 'Na'); atom(c, 650, 200, p > .5 ? 72 : 64, '#86EFAC', p > .5 ? 'Cl⁻' : 'Cl');
+      const ex = lerp(310, 590, p), ey = 200 - Math.sin(p * Math.PI) * 120; circ(c, ex, ey, 9, '#FACC15'); txt(c, 'e⁻', ex + 12, ey - 10, '#FACC15', '800 16px Inter');
+      if (t >= 8) { rrect(c, 230, 320, 480, 70, 12, 'rgba(244,63,94,.15)', '#F43F5E', 2); txt(c, '+495.8 − 348.7 = +147.1 kJ mol⁻¹  (uphill)', 470, 362, COL.ink(), '700 18px Inter', 'center'); } }
+    else { const p = ease(seg(t, 12, 14.5)); for (let i = 0; i < 6; i++) for (let j = 0; j < 4; j++) { const na = (i + j) % 2 === 0, x = 300 + i * 62 * p + (1 - p) * (i * 90 - 60), y = 80 + j * 62 * p + (1 - p) * (j * 70 - 20); atom(c, x, y, na ? 18 : 26, na ? '#C4B5FD' : '#86EFAC', na ? 'Na⁺' : 'Cl⁻'); }
+      if (t >= 15) { rrect(c, 230, 350, 480, 56, 12, 'rgba(34,197,94,.15)', '#22C55E', 2); txt(c, 'lattice enthalpy: 788 kJ mol⁻¹ released', 470, 386, COL.ink(), '700 18px Inter', 'center'); } } } };
+const SUBS = { NaCl: ['dissolves', 'glows (solution)', 'high (801 °C)', 'Ionic'], Sugar: ['dissolves', 'does not glow', 'low (chars ~186 °C)', 'Covalent'], KNO3: ['dissolves', 'glows (solution)', 'high (334 °C)', 'Ionic'], Wax: ['does not dissolve', 'does not glow', 'low (~60 °C)', 'Covalent'], Urea: ['dissolves', 'does not glow', 'low (133 °C)', 'Covalent'] };
+const LAB = { title: 'ionic or covalent? solubility and conductivity', sim: 'SIMULATED ACTIVITY', desc: 'Simulated activity. Test each solid: shake a little with water, then dip the two electrodes of a bulb circuit into the liquid. Ionic compounds give free ions in water, so the bulb glows. Then compare melting points.',
+  aim: 'To classify compounds as ionic or covalent from simple tests.',
+  ctl: [{ k: 's', l: 'Solid', opts: [['NaCl', 'Salt'], ['Sugar', 'Sugar'], ['KNO3', 'KNO₃'], ['Wax', 'Wax'], ['Urea', 'Urea']], v: 'NaCl' }], state: {}, cols: ['Solid', 'In water', 'Bulb', 'Melting point', 'Bond type'], minRows: 4,
+  onCtl(st) { st.dip = 0; },
+  acts: [{ b: 'Dissolve + test with the bulb', run(st) { st.dip = 1; const d = SUBS[st.s]; return [st.s === 'KNO3' ? 'KNO₃' : st.s, d[0], d[1], d[2], `<b>${d[3]}</b>`]; } }],
+  draw(c, W, H, st) { const d = SUBS[st.s], glow = st.dip && d[1].startsWith('glows'); c.save(); c.translate(40, 20); beaker(c, 160, 130, 180, 160, d[0].startsWith('does not') && st.dip ? 'rgba(226,232,240,.4)' : 'rgba(186,230,253,.55)', .65);
+    if (st.dip && d[0].startsWith('does not')) for (let i = 0; i < 6; i++) rrect(c, 180 + i * 24, 250, 16, 10, 3, '#FDE68A'); line(c, 210, 40, 210, 260, '#94A3B8', 6); line(c, 290, 40, 290, 260, '#94A3B8', 6); line(c, 210, 40, 290, 40, '#475569', 3);
+    circ(c, 250, 40, 22, glow ? '#FDE047' : 'rgba(148,163,184,.35)', '#475569', 2); if (glow) for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4; line(c, 250 + 28 * Math.cos(a), 40 + 28 * Math.sin(a), 250 + 40 * Math.cos(a), 40 + 40 * Math.sin(a), '#FDE047', 3); }
+    c.restore(); txt(c, st.s === 'KNO3' ? 'KNO₃' : st.s, 450, 120, COL.ink(), '800 26px Sora', 'center'); if (st.dip) txt(c, d[3], 450, 170, d[3] === 'Ionic' ? '#C4B5FD' : '#FB923C', '800 22px Sora', 'center'); },
+  ask: { q: 'Urea dissolves in water but the bulb does not glow. What does this show?', o: ['It is covalent: it dissolves as molecules, not ions', 'It is ionic', 'Water is not a conductor', 'Urea is a metal'], a: 0, e: 'Dissolving is not enough; free ions are needed to conduct.' },
+  result: 'NaCl and KNO₃ dissolve, conduct in solution and melt at high temperatures: ionic. Sugar, urea and wax do not conduct and melt low: covalent.' };
+const REAL = [['🧂 Table salt', 'An ionic lattice held by 788 kJ mol⁻¹ of lattice enthalpy.'], ['💧 Water', 'Its bent shape and 1.85 D dipole make it a great solvent.'], ['🍳 Microwave ovens', 'They spin polar water molecules to heat food.'], ['🫧 Soap', 'One polar end, one non-polar tail: grabs grease and water.'], ['💎 Diamond', 'A giant covalent network: the hardest natural material.'], ['🫁 Ozone layer', 'O₃ resonance hybrid absorbs harmful UV.']];
+const MISC = [['“Resonance structures flip back and forth.”', 'The molecule is one hybrid all the time; canonical forms are only drawings.'], ['“A molecule with polar bonds is always polar.”', 'Symmetry can cancel bond dipoles (CO₂, BF₃, CCl₄).'], ['“Formal charge is the real charge on the atom.”', 'It is a bookkeeping tool to choose the best structure.'], ['“Every atom obeys the octet rule.”', 'BCl₃, NO and SF₆ do not.'], ['“Ionic compounds conduct as solids.”', 'Only when molten or dissolved, when ions can move.']];
+const VIVA = [['Why does solid NaCl not conduct?', 'Its ions are fixed in the lattice.'], ['Why does sugar solution not conduct?', 'Sugar dissolves as neutral molecules, not ions.'], ['Why do ionic compounds melt at high temperature?', 'Strong attraction between ions throughout the lattice.'], ['Name an ionic compound that is insoluble in water.', 'CaCO₃ or AgCl (lattice too strong).'], ['What does the bulb show?', 'The presence of free ions.']];
+const SOLVED = [
+  { q: 'Write the Lewis dot structure of the CO molecule.', s: ['Valence electrons: C 4 + O 6 = 10 (5 pairs)', 'A triple bond uses 3 pairs; one lone pair on each atom: <b>:C≡O:</b>'] },
+  { q: 'Write the Lewis structure of the nitrite ion, NO₂⁻.', s: ['Electrons: 5 + 2 × 6 + 1 = 18 (9 pairs)', 'N central: <b>[O=N–O]⁻</b> with one lone pair on N, two on the =O and three on the –O'] },
+  { q: 'Calculate the formal charges on each O atom of O₃ (O=O–O).', s: ['Central O: 6 − 2 − ½(6) = <b>+1</b>', 'Double-bonded end O: 6 − 4 − ½(4) = <b>0</b>; single-bonded end O: 6 − 6 − ½(2) = <b>−1</b>'] },
+  { q: 'Explain the structure of the CO₃²⁻ ion in terms of resonance.', s: ['One Lewis structure gives one C=O and two C–O bonds, but all three C–O bonds are found equal', 'CO₃²⁻ is a <b>resonance hybrid of three canonical forms</b>; each C–O bond order is 4/3'] }
+];
+const GEN = {
+  fc: { name: 'Formal charge', make() { const A = pick([['N in NH₄⁺', 5, 0, 8], ['O in H₃O⁺', 6, 2, 6], ['central O in O₃', 6, 2, 6], ['C in CO (triple bond, one lone pair)', 4, 2, 6], ['O in CO (triple bond, one lone pair)', 6, 2, 6], ['B in BF₄⁻', 3, 0, 8], ['single-bonded O in NO₃⁻', 6, 6, 2], ['N in NO₃⁻', 5, 0, 8]]), ans = A[1] - A[2] - A[3] / 2; return { q: `Find the formal charge on ${A[0]}. (V = ${A[1]}, lone-pair electrons L = ${A[2]}, bonding electrons S = ${A[3]})`, ans, unit: '', wrong: [[A[1] - A[2] - A[3], 'Take only HALF the bonding electrons.']], hint: 'FC = V − L − ½S', sol: [`${A[1]} − ${A[2]} − ½(${A[3]})`, `= <b>${ans > 0 ? '+' : ''}${ans}</b>`] }; } },
+  mu: { name: 'Dipole moment from charge and distance', make() { const q = pick([.1, .2, .25, .4, .5]), d = rnd(90, 160), ans = q * 1.602e-19 * d * 1e-12 / 3.33564e-30; return { q: `Partial charges ±${q}e sit ${d} pm apart in a diatomic molecule. Find its dipole moment in debye. (e = 1.602 × 10⁻¹⁹ C, 1 D = 3.336 × 10⁻³⁰ C m)`, ans, unit: 'D', wrong: [[ans * 3.33564, 'Divide by 3.336 × 10⁻³⁰ to change C m to D.']], hint: 'μ = q × d', sol: [`μ = ${q} × 1.602 × 10⁻¹⁹ × ${d} × 10⁻¹² = ${sci(q * 1.602e-19 * d * 1e-12, 3)} C m`, `÷ 3.336 × 10⁻³⁰ = <b>${fmt(ans, 3)} D</b>`] }; } },
+  bo: { name: 'Bond order in a resonance hybrid', make() { const R = pick([['C–O in CO₃²⁻', 4, 3], ['N–O in NO₃⁻', 4, 3], ['O–O in O₃', 3, 2], ['N–O in NO₂⁻', 3, 2], ['C–C in benzene', 9, 6]]), ans = R[1] / R[2]; return { q: `What is the average bond order of the ${R[0]} bond? (total bonds shared ÷ number of equivalent bond positions)`, ans, unit: '', wrong: [[1, 'Resonance spreads the extra π bond over all equal positions.']], hint: 'bonds ÷ positions', sol: [`${R[1]} bonds over ${R[2]} positions`, `= <b>${fmt(ans, 3)}</b>`] }; } },
+  ve: { name: 'Valence electrons in a species', make() { const S = pick([['CO₃²⁻', 24], ['NO₃⁻', 24], ['SO₄²⁻', 32], ['NH₄⁺', 8], ['CN⁻', 10], ['NO₂⁻', 18], ['O₃', 18], ['HNO₃', 24]]); return { q: `How many valence electrons are used in the Lewis structure of ${S[0]}?`, ans: S[1], unit: 'electrons', wrong: [[S[1] - 2, 'Add one electron for each negative charge; remove one for each positive charge.']], hint: 'Sum valence electrons; adjust for charge.', sol: ['Add the valence electrons of all atoms and adjust for charge', `= <b>${S[1]}</b>`] }; } }
+};
+const NQ = [
+  ['1', 'Define bond enthalpy.', 'Energy required to break one mole of bonds of a particular type between atoms in the gaseous state.'],
+  ['1', 'Why does BeH₂ have zero dipole moment though Be–H bonds are polar?', 'It is linear; the two equal bond dipoles cancel.'],
+  ['2', 'State the three limitations of the octet rule with an example each.', 'Incomplete octet (BCl₃), odd-electron molecules (NO), expanded octet (SF₆).'],
+  ['2', 'Arrange in increasing ionic character: LiF, K₂O, N₂, SO₂, ClF₃.', 'N₂ < SO₂ < ClF₃ < K₂O < LiF.'],
+  ['3', 'Write the favourable factors for ionic bond formation and define lattice enthalpy.', 'Low ionisation enthalpy of the metal, very negative electron gain enthalpy of the non-metal, high lattice enthalpy. Lattice enthalpy: energy to separate 1 mol of ionic solid into gaseous ions (NaCl 788 kJ mol⁻¹).'],
+  ['3', 'Explain why NH₃ has a higher dipole moment than NF₃.', 'In NH₃ the N–H bond dipoles point towards N, in the same direction as the lone-pair dipole, so they add (1.47 D). In NF₃ the N–F dipoles point away from N, opposing the lone pair (0.23 D).']
+];
+const QUIZ = [
+  { q: 'Covalent bond formation involves:', o: ['Sharing of electrons', 'Transfer of electrons', 'Sharing of protons', 'Transfer of neutrons'], a: 0, e: 'Lewis–Langmuir.' },
+  { q: 'Formal charge on N in NH₄⁺:', o: ['+1', '0', '−1', '+2'], a: 0, e: '5 − 0 − 4.' },
+  { q: 'Odd-electron molecule:', o: ['NO', 'CO', 'N₂', 'O₂'], a: 0, e: '11 electrons.' },
+  { q: 'Bond order of CO:', o: ['3', '2', '1', '2.5'], a: 0, e: 'Isoelectronic with N₂.' },
+  { q: 'Molecule with zero dipole moment:', o: ['BF₃', 'NH₃', 'H₂O', 'HCl'], a: 0, e: 'Trigonal planar.' },
+  { q: 'Which has the highest covalent character?', o: ['AlCl₃', 'NaCl', 'MgCl₂', 'KCl'], a: 0, e: 'Al³⁺: small and highly charged.' },
+  { q: 'Bond length decreases when bond order:', o: ['Increases', 'Decreases', 'Stays 1', 'Becomes zero'], a: 0, e: 'Shorter, stronger.' },
+  { q: 'Unit of dipole moment:', o: ['Debye', 'Joule', 'Pascal', 'Coulomb'], a: 0, e: '1 D = 3.336 × 10⁻³⁰ C m.' },
+  { q: '<b>Assertion (A):</b> All C–O bonds in CO₃²⁻ are equal.<br><b>Reason (R):</b> CO₃²⁻ is a resonance hybrid of three canonical forms.', o: AR_OPTS, a: 0, e: 'R explains A.' },
+  { q: '<b>Assertion (A):</b> CO₂ has polar bonds, so it is a polar molecule.<br><b>Reason (R):</b> CO₂ is linear.', o: AR_OPTS, a: 3, e: 'A false: linear shape cancels the dipoles.' }
+];
+const CASE = { text: 'In the Lego Molecule Studio, Ritika builds ozone, O₃. Her first model has one O=O and one O–O, but Dr Bose’s data sheet says both O–O bonds are 128 pm, between a single (148 pm) and a double (121 pm) bond. Om calculates formal charges on each O.',
+  qs: [{ q: '(i) Formal charge on the central O:', o: ['+1', '0', '−1', '+2'], a: 0, e: '6 − 2 − 3.' },
+    { q: '(ii) The equal bond lengths are explained by:', o: ['Resonance', 'Hybridisation', 'Hydrogen bonding', 'Lattice enthalpy'], a: 0, e: 'Hybrid of two forms.' },
+    { q: '(iii) Average O–O bond order:', o: ['1.5', '1', '2', '3'], a: 0, e: '3 bonds over 2 positions.' },
+    { q: '(iv) Total valence electrons in O₃:', o: ['18', '16', '24', '12'], a: 0, e: '3 × 6.' }] };
+const MINDMAP = `<details open class="root"><summary>Bonds</summary>
+ <details open><summary>Lewis</summary><div class="leaf">Octet rule</div><div class="leaf">Formal charge V − L − ½S</div><div class="leaf">Exceptions: BCl₃, NO, SF₆</div></details>
+ <details><summary>Ionic</summary><div class="leaf">Transfer of electrons</div><div class="leaf">Lattice enthalpy NaCl 788</div></details>
+ <details><summary>Bond parameters</summary><div class="leaf">Length, angle, enthalpy, order</div><div class="leaf">Resonance: O₃, CO₃²⁻</div></details>
+ <details><summary>Polarity</summary><div class="leaf">μ = q × d (debye)</div><div class="leaf">NH₃ 1.47 > NF₃ 0.23</div><div class="leaf">Fajans: small cation, big anion</div></details></details>`;
+const REV = [['Octet rule', '8 outer electrons like a noble gas'], ['Ionic bond', 'Transfer of electrons'], ['Covalent bond', 'Sharing of electron pairs'], ['Formal charge', 'V − L − ½S'], ['Octet exceptions', 'BCl₃, NO, SF₆'], ['Lattice enthalpy', 'NaCl 788 kJ mol⁻¹'], ['Bond order ↑', 'Length ↓, enthalpy ↑'], ['Resonance', 'Hybrid of canonical forms'], ['1 debye', '3.336 × 10⁻³⁰ C m'], ['Fajans', 'Small, highly charged cation + large anion → covalent']];
+
+
+/* ===== NotesFlix101 science engine: state, XP, theme, tabs, speech ===== */
+const KEY = 'nf_sci_' + META.part;
+let S = { xp: 0, ev: {}, done: {}, bm: {}, tab: 'learn', streak: { last: '', n: 0 }, theme: 'dark', lite: false, wrong: [], numOK: 0 };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const level = xp => Math.floor(xp / 500) + 1;
+(function streak() {
+  const today = new Date().toISOString().slice(0, 10);
+  if (S.streak.last === today) return;
+  const y = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  S.streak.n = S.streak.last === y ? S.streak.n + 1 : 1; S.streak.last = today;
+  S.xp += Math.min(70, 10 * S.streak.n); save();
+})();
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200); }
+function award(key, xp, label) {
+  if (S.ev[key]) return false;
+  S.ev[key] = Date.now(); S.xp += xp; save(); paintXP(); toast(`+${xp} XP · ${label}`); checkBadges(); return true;
+}
+function paintXP() {
+  $('#xpN').textContent = S.xp; $('#lvN').textContent = level(S.xp); $('#streakN').textContent = S.streak.n;
+  const keys = Object.keys(S.ev), ms = META.milestones;
+  const have = ms.filter(m => keys.includes(m)).length + Math.min(Object.keys(S.done).length, CONCEPTS.length);
+  const pct = Math.round(100 * have / (ms.length + CONCEPTS.length));
+  const bar = $('#partBar'); if (bar) { bar.style.width = pct + '%'; $('#partPct').textContent = pct; }
+}
+function applyTheme() { document.documentElement.dataset.theme = S.theme; }
+function applyLite() { document.body.classList.toggle('lite', S.lite); $('#liteBtn').setAttribute('aria-pressed', S.lite); }
+function redrawAll() { NF.redraws.forEach(f => { try { f(); } catch (e) { console.warn(e); } }); }
+$('#themeBtn').onclick = () => { S.theme = S.theme === 'dark' ? 'light' : 'dark'; applyTheme(); save(); redrawAll(); };
+$('#liteBtn').onclick = () => { S.lite = !S.lite; applyLite(); save(); toast(S.lite ? 'Lite mode on: 3D and effects off' : 'Lite mode off'); NF.onLite && NF.onLite(); };
+function showTab(name) {
+  $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === name));
+  $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
+  S.tab = name; save(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (NF.onTab[name]) setTimeout(NF.onTab[name], 30);
+}
+$$('#tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g) showTab(g.dataset.goto); });
+document.addEventListener('click', e => { const f = e.target.closest('.flip'); if (f) f.classList.toggle('on'); });
+let voice = null;
+function pickVoice() { const vs = speechSynthesis.getVoices(); voice = vs.find(v => v.lang === 'en-IN') || vs.find(v => /^en-GB/.test(v.lang)) || vs.find(v => /^en/.test(v.lang)) || null; }
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, onend) {
+  if (!('speechSynthesis' in window)) { toast('Read-aloud is not supported on this browser'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').replace(/×/g, ' times ').replace(/·/g, ' dot ').replace(/θ/g, 'theta').replace(/√/g, 'root of ').replace(/²/g, ' squared').replace(/₀/g, ' nought'));
+  if (voice) u.voice = voice; u.rate = +$('#rate').value || 1; if (onend) u.onend = onend;
+  speechSynthesis.speak(u);
+}
+function stopSpeech() { try { speechSynthesis.cancel(); } catch (e) {} }
+
+/* ===== NotesFlix101 science engine: renderers ===== */
+$('#crumb').textContent = META.crumb;
+$('#hero').innerHTML = `${META.floaties || ''}<span class="kicker">${META.kicker}</span><h1>${META.h1}</h1><h2 class="mute" style="font-weight:600">${META.h2}</h2><p style="max-width:640px">${META.intro}</p>
+ <div class="progressbar" style="max-width:420px" aria-label="Part progress"><i id="partBar"></i></div><p class="mute" style="font-size:13px;margin-top:6px"><span id="partPct">0</span>% of this part done · about ${META.mins} minutes</p>`;
+$('#comicTitle').textContent = META.comicTitle;
+$('#finishTitle').textContent = META.finishTitle;
+$('#arcadeTitle').textContent = META.arcadeTitle;
+$('#nextPart').textContent = META.next;
+$('#finishPart').textContent = `✓ Mark ${META.partName} complete (+50 XP)`;
+$('#objectives').innerHTML = OBJ.map((o, i) => `<div class="obj"><b>0${i + 1}</b><span>${o}</span></div>`).join('');
+
+/* comic */
+let comicI = -1;
+$('#comic').innerHTML = COMIC.map((c, i) => `<div class="panel" data-i="${i}"><svg viewBox="0 150 300 250"><rect y="330" width="300" height="70" fill="rgba(34,211,238,.12)"/>${c.art}</svg><div class="bubble"><b>${c.who}</b>${c.say}</div><span class="pno">${i + 1}</span></div>`).join('');
+function comicGo(d) {
+  comicI = Math.max(0, Math.min(COMIC.length - 1, comicI + d));
+  $$('#comic .panel').forEach((p, i) => p.classList.toggle('show', i <= comicI));
+  $('#comicNext').textContent = comicI === COMIC.length - 1 ? 'Done ✓' : 'Next panel ▶';
+  if (comicI === COMIC.length - 1) award('comic', 10, 'Comic read');
+}
+$('#comicNext').onclick = () => comicGo(1); $('#comicPrev').onclick = () => comicGo(-1);
+$('#comicRead').onclick = () => { speak(COMIC[comicI].who + ' says: ' + COMIC[comicI].say); };
+comicGo(1);
+
+/* concepts */
+$('#concepts').innerHTML = CONCEPTS.map((c, i) => `
+ <div class="secthead" id="${c.id}"><div class="num">${i + 1}</div><h2>${c.title}</h2></div>
+ <div class="card">
+  <ul class="pts">${c.points.map(p => `<li>${p}</li>`).join('')}</ul>
+  ${c.formula ? `<div class="fbox m">${c.formula}</div>` : ''}
+  ${c.picture ? `<div class="picture">${c.picture}</div>` : ''}
+  ${c.activity ? `<div id="act-${c.activity}"></div>` : ''}
+  <div class="flips">${c.flips.map(f => flipCard(f[0], f[1])).join('')}</div>
+  ${c.mem ? `<div class="memcode"><div><div class="tag">MEMORY CODE</div><div class="code">${c.mem[0]}</div></div><div>${c.mem[1]}</div></div>` : ''}
+  <div class="concept-tools"><button class="btn sm" data-read="${i}">🔊 Read aloud</button><button class="btn sm donebtn" data-done="${c.id}" aria-pressed="${!!S.done[c.id]}">✓ I understood this</button><button class="btn sm" data-bm="${c.id}" aria-pressed="${!!S.bm[c.id]}">🔖 Bookmark</button></div>
+ </div>`).join('');
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-read]'); if (r) { const c = CONCEPTS[+r.dataset.read]; speak(c.title + '. ' + c.points.join(' ')); }
+  const d = e.target.closest('[data-done]'); if (d) { const id = d.dataset.done; if (!S.done[id]) { S.done[id] = 1; d.setAttribute('aria-pressed', true); award('concept-' + id, 10, 'Concept understood'); } paintXP(); }
+  const b = e.target.closest('[data-bm]'); if (b) { const id = b.dataset.bm; S.bm[id] = !S.bm[id]; b.setAttribute('aria-pressed', S.bm[id]); save(); toast(S.bm[id] ? 'Bookmarked' : 'Bookmark removed'); }
+});
+$('#reallife').innerHTML = REAL.map(r => flipCard(r[0], r[1])).join('');
+$('#misc').innerHTML = MISC.map(r => flipCard('❌ ' + r[0], r[1], 'Tap to see why')).join('');
+$('#viva').innerHTML = VIVA.map(v => flipCard(v[0], v[1])).join('');
+
+/* tap-sort activity (generic): items [[label, binKey, wrongNote?]], bins [[key, title]] */
+function tapSort(box, items, bins, key, doneNote) {
+  items = items.map(a => ({ t: a[0], k: a[1], n: a[2], r: Math.random() })).sort((a, b) => a.r - b.r);
+  box._items = items;
+  box.innerHTML = `<div class="tip"><b>Quick sort:</b> tap an item, then tap the correct box.</div><div class="sortpool">${items.map((it, i) => `<button class="token" data-i="${i}">${it.t}</button>`).join('')}</div>
+   <div class="bins">${bins.map(b => `<div class="bin" role="button" tabindex="0" data-k="${b[0]}"><h4>${b[1]}</h4><div class="tokens"></div></div>`).join('')}</div><div class="sortMsg"></div>`;
+  let sel = null, placed = 0, miss = 0;
+  $$('.token', box).forEach(t => t.onclick = () => { $$('.token', box).forEach(x => x.classList.remove('sel')); sel = t; t.classList.add('sel'); });
+  $$('.bin', box).forEach(bin => { bin.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bin.click(); } };
+    bin.onclick = () => {
+      if (!sel) { toast('Tap an item first'); return; }
+      const it = items[+sel.dataset.i];
+      if (it.k === bin.dataset.k) { const sp = document.createElement('span'); sp.className = 'token okk'; sp.textContent = it.t; $('.tokens', bin).appendChild(sp); sel.remove(); sel = null;
+        if (++placed === items.length) { $('.sortMsg', box).innerHTML = `<div class="tip ok">All ${items.length} sorted with ${miss} mistake${miss === 1 ? '' : 's'}. ${doneNote || ''}</div>`; award(key, 15, 'Sorting game'); } }
+      else { miss++; sel.classList.remove('nok'); void sel.offsetWidth; sel.classList.add('nok'); $('.sortMsg', box).innerHTML = `<div class="tip bad">${it.n || `${it.t} goes in “${bins.find(b => b[0] === it.k)[1]}”.`}</div>`; }
+    }; });
+}
+
+/* solved examples */
+$('#solved').innerHTML = SOLVED.map((e, i) => `<div class="card"><span class="pill" style="color:var(--hi)">Example ${i + 1}</span><p class="numq" style="margin-top:8px">${e.q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show solution step by step</summary><div class="solution m" style="white-space:normal"><ol>${e.s.map(x => `<li>${x}</li>`).join('')}</ol></div></details></div>`).join('');
+
+/* numerical generator */
+let genType = Object.keys(GEN)[0], cur = null, tries = 0;
+$('#genTypes').innerHTML = Object.entries(GEN).map(([k, g]) => `<button class="btn sm" data-g="${k}" aria-pressed="${k === genType}">${g.name}</button>`).join('');
+$$('#genTypes button').forEach(b => b.onclick = () => { genType = b.dataset.g; $$('#genTypes button').forEach(x => x.setAttribute('aria-pressed', x === b)); newQ(); });
+const near = (x, y) => cur && cur.exact ? Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(y)) : Math.abs(x - y) <= Math.max(Math.abs(y) < 1 ? Math.abs(y) * 0.01 : 0.02, Math.abs(y) * 0.01);
+function newQ() {
+  cur = GEN[genType].make(); tries = 0;
+  $('#genBox').innerHTML = `<p class="numq">${cur.q}</p><form class="ans" id="genForm"><input id="genIn" inputmode="decimal" autocomplete="off" aria-label="Your answer"> <span class="mute">${cur.unit}</span><button class="btn pri sm">Check</button><button type="button" class="btn sm" id="genSkip">New question</button></form><div id="genFb"></div>`;
+  $('#genForm').onsubmit = e => { e.preventDefault(); checkQ(); }; $('#genSkip').onclick = newQ;
+}
+const solHTML = () => `<div class="solution"><b>Solution</b><ol>${cur.sol.map(x => `<li>${x}</li>`).join('')}</ol></div>`;
+function checkQ() {
+  const v = parseFloat($('#genIn').value.replace(',', '.')); if (isNaN(v)) { toast('Type a number'); return; }
+  const fb = $('#genFb');
+  if (near(v, cur.ans)) {
+    S.numOK++; const xp = tries === 0 ? 10 : 5; S.xp += xp; save(); paintXP(); toast(`+${xp} XP · Correct`);
+    fb.innerHTML = `<div class="tip ok">✓ Correct: ${fmt(cur.ans, cur.dp ?? 2)} ${cur.unit}.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Next question ▶</button>`;
+    $('#genNext').onclick = newQ; if (S.numOK >= 3) award('num3', 20, '3 numericals solved'); checkBadges(); return;
+  }
+  tries++; const w = cur.wrong.find(([x]) => near(v, x));
+  if (tries >= 2) { fb.innerHTML = `<div class="tip bad">${w ? w[1] + ' ' : ''}Here is the full working.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Try a new one ▶</button>`; $('#genNext').onclick = newQ; S.wrong.push({ q: cur.q, ans: fmt(cur.ans) }); save(); }
+  else fb.innerHTML = `<div class="tip bad">Not yet. ${w ? w[1] : 'Hint: ' + cur.hint}</div>`;
+}
+newQ();
+$('#ncertQs').innerHTML = NQ.map(([m, q, a], i) => `<div class="card"><span class="pill">${m} mark${m === '1' ? '' : 's'}</span><p style="margin-top:8px;font-weight:600">Q${i + 1}. ${q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show model answer</summary><div class="solution">${a}</div></details></div>`).join('');
+
+/* quiz */
+let qi = 0, qScore = 0, qStart = 0, qTimer = null, qWrong = [];
+function quizStart() { qi = 0; qScore = 0; qWrong = []; qStart = Date.now(); clearInterval(qTimer);
+  qTimer = setInterval(() => { const el = $('#qTime'); if (el) { const s = Math.floor((Date.now() - qStart) / 1000); el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; } }, 500); quizShow(); }
+function quizShow() {
+  const q = QUIZ[qi];
+  $('#quiz').innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Question ${qi + 1} of ${QUIZ.length}</span><span class="chip">⏱ <span id="qTime" class="mono">0:00</span></span></div>
+   <div class="progressbar" style="margin:12px 0"><i style="width:${100 * qi / QUIZ.length}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="qFb"></div>`;
+  $$('#quiz .opt').forEach(b => b.onclick = () => {
+    const i = +b.dataset.i; $$('#quiz .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+    if (i === q.a) qScore++; else { b.classList.add('wrong'); qWrong.push(qi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+    $('#qFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ Correct. ' : '✗ '}${q.e}</div><button class="btn pri sm" id="qNext">${qi === QUIZ.length - 1 ? 'See result' : 'Next ▶'}</button>`;
+    $('#qNext').onclick = () => { qi++; qi < QUIZ.length ? quizShow() : quizEnd(); };
+  });
+}
+function quizEnd() {
+  clearInterval(qTimer); const s = Math.floor((Date.now() - qStart) / 1000); S.quizBest = Math.max(S.quizBest || 0, qScore); save();
+  if (award('quiz', 5 * qScore, `Quiz: ${qScore}/${QUIZ.length}`) === false) toast(`Score ${qScore}/${QUIZ.length}. XP for this quiz was already earned.`);
+  $('#quiz').innerHTML = `<h3>You scored ${qScore} / ${QUIZ.length} in ${Math.floor(s / 60)} min ${s % 60} s</h3>${qWrong.length ? `<p>Review your wrong answers:</p>${qWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${QUIZ[i].q}<br><b>Answer:</b> ${QUIZ[i].o[QUIZ[i].a]}<br>${QUIZ[i].e}</div>`).join('')}` : '<div class="tip ok">Perfect score!</div>'}<button class="btn pri" id="qAgain">Try again</button>`;
+  $('#qAgain').onclick = quizStart; checkBadges();
+}
+$('#quiz').innerHTML = `<p>${QUIZ.length} questions, including Assertion-Reason. A timer runs while you answer. Wrong answers are saved for review.</p><button class="btn pri" id="qGo">Start challenge</button>`;
+$('#qGo').onclick = quizStart;
+
+/* case */
+let caseScore = 0, caseDone = 0;
+$('#caseq').innerHTML = `<p>${CASE.text}</p>${CASE.qs.map((q, j) => `<div style="margin-top:14px" data-cq="${j}"><p style="font-weight:600">${q.q} <span class="pill">1 mark</span></p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(97 + i)}) ${o}</button>`).join('')}<div class="cfb"></div></div>`).join('')}<div id="caseRes"></div>`;
+$$('#caseq [data-cq]').forEach(box => { const q = CASE.qs[+box.dataset.cq]; $$('.opt', box).forEach(b => b.onclick = () => {
+  $$('.opt', box).forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); }); if (+b.dataset.i === q.a) caseScore++; else b.classList.add('wrong');
+  $('.cfb', box).innerHTML = `<div class="tip">${q.e}</div>`;
+  if (++caseDone === CASE.qs.length) { $('#caseRes').innerHTML = `<div class="tip ok"><b>Case score: ${caseScore} / ${CASE.qs.length}</b></div>`; award('case', 5 * caseScore + 5, `Case study: ${caseScore}/${CASE.qs.length}`); }
+}); });
+$('#mindmap').innerHTML = MINDMAP;
+$('#revcards').innerHTML = REV.map(r => flipCard(r[0], r[1])).join('');
+
+/* badges and finish */
+const BADGES = [['quick', '⚡ Quick Learner', () => S.ev.part], ['concepts', META.conceptBadge, () => Object.keys(S.done).length >= CONCEPTS.length], ['lab', '🧪 Lab Scientist', () => S.ev.lab], ['ninja', '🥷 Numerical Ninja', () => S.numOK >= 10], ['master', '👑 Quiz Master', () => (S.quizBest || 0) >= QUIZ.length - 1]];
+function checkBadges() {
+  S.badges = S.badges || {};
+  BADGES.forEach(([k, n, f]) => { if (f() && !S.badges[k]) { S.badges[k] = 1; save(); setTimeout(() => toast('🏅 Badge unlocked: ' + n.slice(2)), 2300); } });
+  $('#badges').innerHTML = BADGES.map(([k, n]) => `<span class="badge ${S.badges[k] ? 'got' : ''}">${n}</span>`).join('');
+}
+$('#finishPart').onclick = () => {
+  const left = [];
+  if (Object.keys(S.done).length < CONCEPTS.length) left.push(`${CONCEPTS.length - Object.keys(S.done).length} concept(s) not marked as understood`);
+  if (!S.ev.quiz) left.push('the MCQ challenge');
+  if (left.length) toast('Still to do: ' + left.join(', ')); else if (!award('part', 50, META.partName + ' complete')) toast(META.partName + ' already completed');
+  checkBadges();
+};
+
+/* boot */
+applyTheme(); applyLite();
+HOOK.init();
+Object.entries(ACTIVITIES).forEach(([k, f]) => { const box = $('#act-' + k); if (box) f(box); });
+contentInit();
+paintXP(); checkBadges();
+if (S.tab && S.tab !== 'learn') showTab(S.tab);
+
+
+</script>
+</body></html>

@@ -1182,6 +1182,39 @@ The complete export and import journey, from the first enquiry to the payment la
 - Practice Arena (Pass) — Timed questions across the whole export-import chapter.
 - Trade Quest Practice (Pass) — Timed practice on internal trade, retail and GST, and international business.
 
+## Class 11 Chemistry
+
+Page: https://notesflix101.com/learn/xi-chemistry.html
+Syllabus: the CBSE syllabus and NCERT textbook for Class 11
+
+### Some Basic Concepts of Chemistry
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/some-basic-concepts-of-chemistry.html
+Matter, measurement, significant figures, laws of chemical combination, the mole, stoichiometry and concentration
+
+- Matter, measurement and significant figures (Part 1) (free): https://notesflix101.com/notes/chem11-1-1.html — Importance of chemistry, states and classification of matter, SI units, precision and accuracy, scientific notation and significant figures. Explore a thermometer converter and accuracy dartboard, play Sig-Fig Sprint, and do the virtual activity on density.
+
+### Structure of Atom
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/structure-of-atom.html
+Subatomic particles, atomic models, Bohr’s model, quantum numbers, orbitals and electronic configuration
+
+- Subatomic particles and atomic models (Part 1) (free): https://notesflix101.com/notes/chem11-2-1.html — Discovery of electron, proton and neutron, atomic number, mass number, isotopes and isobars, Thomson and Rutherford models. Build atoms in the Atom Builder, fire at the gold foil, and do Millikan’s oil drop in the virtual lab.
+
+### Classification of Elements and Periodicity in Properties
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/classification-of-elements-and-periodicity-in-properties.html
+Building the periodic table, IUPAC names, blocks, atomic size, ionisation enthalpy, electron gain, electronegativity and chemical trends
+
+- The periodic table: from triads to the long form (Part 1) (free): https://notesflix101.com/notes/chem11-3-1.html — Döbereiner, Newlands, Mendeleev and his predictions, modern periodic law, long form, IUPAC names of elements with Z > 100, and s, p, d, f blocks. Find seats with the Seat Finder, name elements in the IUPAC Name Machine, and predict a missing element like Mendeleev.
+
+### Chemical Bonding and Molecular Structure
+
+Chapter page: https://notesflix101.com/learn/xi-chemistry/chemical-bonding-and-molecular-structure.html
+Lewis structures, ionic and covalent bonds, dipole moment, VSEPR shapes, hybridisation, molecular orbitals and hydrogen bonding
+
+- Ionic and covalent bonds (Part 1) (free): https://notesflix101.com/notes/chem11-4-1.html — Octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, dipole moment and Fajans’ rules. Add dipole arrows, slide bond orders, and test ionic and covalent solids in the virtual lab.
+
 ## Class 11 Economics
 
 Page: https://notesflix101.com/learn/xi-eco.html
