@@ -9,8 +9,11 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   /* ---------- pass status from Firestore (students can read only their own pass) ---------- */
-  /* Students who joined before this moment (27 Nov 2026, IST) keep free access to every note. Matches firestore.rules. */
+  /* Students who joined before this moment (27 Nov 2026, IST) get a free week: every note opens till the end of 12 Dec 2026 (IST). Matches firestore.rules. */
   var GRANDFATHER_BEFORE = new Date("2026-11-26T18:30:00Z");
+  var FREE_WEEK_ENDS = new Date("2026-12-12T18:30:00Z");
+  function daysLeft() { return Math.max(1, Math.floor((until.getTime() - Date.now()) / 86400000)); }
+  function freeWeekText() { var n = daysLeft(); return "Free week · <b>" + n + (n === 1 ? " day" : " days") + " left</b> (till " + fmtDate(new Date(until.getTime() - 1)) + ")"; }
   var grand = false;
   function loadPass() {
     if (!on || !user || !window.firebase || !firebase.firestore) { until = null; grand = false; paintMenu(); fire(); return; }
@@ -26,8 +29,8 @@
           jd = made;
           firebase.firestore().collection("students").doc(user.uid).set({ joinedAt: firebase.firestore.Timestamp.fromDate(made) }, { merge: true }).catch(function () {});
         }
-        grand = !!(jd && jd < GRANDFATHER_BEFORE);
-        if (grand) until = new Date("2100-01-01T00:00:00Z");
+        grand = !!(jd && jd < GRANDFATHER_BEFORE) && Date.now() < FREE_WEEK_ENDS.getTime();
+        if (grand) until = FREE_WEEK_ENDS;
         paintMenu(); fire();
       });
     }).catch(function () { until = null; grand = false; paintMenu(); fire(); });
@@ -94,7 +97,7 @@
   }
 
   function showActive() {
-    show('<h2 id="nfpTitle">Your Pass is active ✅</h2><p>Valid till <b>' + fmtDate(until) + "</b>. Every locked part opens for you.</p>" +
+    show((grand ? '<h2 id="nfpTitle">Your free week is on ✅</h2><p>' + freeWeekText() + ". Every locked part opens for you. Get the Pass from ₹" + esc(((C.plans || [])[0] || {}).rupees || "") + " to keep access after that.</p>" : '<h2 id="nfpTitle">Your Pass is active ✅</h2><p>Valid till <b>' + fmtDate(until) + "</b>. Every locked part opens for you.</p>") +
       (pendingNote && afterPay ? '<button class="nfp-btn" type="button" id="nfpGo">Open “' + esc(pendingNote.title || "the note") + '” ▶</button>' : '<button class="nfp-btn" type="button" id="nfpGo">Start learning ▶</button>'));
     document.getElementById("nfpGo").onclick = function () { var cb = afterPay; close(); afterPay = null; if (cb) cb(); };
   }
@@ -151,7 +154,7 @@
     if (!el) { el = document.createElement("div"); el.id = "nfpMenu"; el.className = "nfp-menu"; var out = document.getElementById("acctOut"); menu.insertBefore(el, out || null); }
     if (!user) { el.hidden = true; return; }
     el.hidden = false;
-    el.innerHTML = grand ? "Existing student · <b>free access</b>" : active() ? "Pass: <b>active</b> till " + fmtDate(until) : 'No Pass yet · <a href="#getpass" style="color:#ff6b6b;font-weight:700">Get Pass from ₹' + esc(((C.plans || [])[0] || {}).rupees || "") + "</a>";
+    el.innerHTML = grand ? freeWeekText() : active() ? "Pass: <b>active</b> till " + fmtDate(until) : 'No Pass yet · <a href="#getpass" style="color:#ff6b6b;font-weight:700">Get Pass from ₹' + esc(((C.plans || [])[0] || {}).rupees || "") + "</a>";
   }
 
   /* ---------- wiring ---------- */
