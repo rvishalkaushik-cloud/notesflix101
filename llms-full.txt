@@ -1346,6 +1346,13 @@ What a partnership is, how profits are shared, and how the appropriation account
 - Partnership Fundamentals — Part 3 (Pass) — Fixing last year's mistakes: past adjustments shared among the partners.
 - Partnership Fundamentals — Part 4 (Pass) — A promise of minimum profit: how a guaranteed profit is met and who bears any shortfall.
 
+### Overview of Computerised Accounting System
+
+Chapter page: https://notesflix101.com/learn/xii-acc/overview-of-computerised-accounting-system.html
+What a CAS is, where it is used, its features, structure and types of software, with sorting games. Part B option, 20 marks.
+
+- Overview of Computerised Accounting System (free): https://notesflix101.com/notes/a12-ca-1-1.html — Meaning of CAS, applications, features, Input-Process-Output structure, ready-made vs customised vs tailored software, advantages and limitations, manual vs computerised accounting.
+
 ### Goodwill
 
 Chapter page: https://notesflix101.com/learn/xii-acc/goodwill.html
@@ -1354,6 +1361,22 @@ What a good name is worth: average profit, super profit and capitalisation metho
 
 - Goodwill — Part 1 (Pass) — What goodwill is, and how its value is worked out from average profit.
 - Goodwill — Part 2 (Pass) — Who pays for the good name: goodwill when partners change their profit-sharing ratio or a partner joins.
+
+### Electronic Spreadsheet
+
+Chapter page: https://notesflix101.com/learn/xii-acc/electronic-spreadsheet.html
+Live spreadsheets you can edit: formulas, functions and cell references, then BRS, depreciation, loan schedules, ratios and charts.
+
+- Spreadsheet Basics: Formulas, Functions and References (free): https://notesflix101.com/notes/a12-ca-2-1.html — Meaning, rows, columns, cells and addresses, features, formulas and operators, SUM, AVERAGE, MAX, MIN, IF, relative and absolute cell references on live sheets.
+- Spreadsheet in Accounting: BRS, Depreciation, Loans, Ratios, Charts (free): https://notesflix101.com/notes/a12-ca-2-2.html — Bank reconciliation statement, SLM and WDV depreciation schedules with SLN, loan repayment schedule with PMT, IPMT and PPMT, ratio analysis and column, bar, line and pie charts.
+
+### Using Computerised Accounting System
+
+Chapter page: https://notesflix101.com/learn/xii-acc/using-computerised-accounting-system.html
+Install, create a company, code and group accounts, then enter vouchers in a live practice screen and watch the final accounts build themselves.
+
+- Setting Up: Installation, Company, Codes and Ledgers (free): https://notesflix101.com/notes/a12-ca-3-1.html — Steps of installation, creating a company, codification of accounts (sequential, block, mnemonic), hierarchy of account heads and creating ledgers with opening balances.
+- Vouchers to Final Accounts, Closing Entries and Security (free): https://notesflix101.com/notes/a12-ca-3-2.html — Voucher types, data entry, validation and verification, adjusting entries, trial balance, P&L and balance sheet, closing and opening entries, need for security and security features.
 
 ### Financial Statements of a Company and Their Analysis
 
