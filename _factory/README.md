@@ -62,3 +62,9 @@ Before approval: publish the built page as a private Artifact preview, say in 3â
 `llms.txt`, `llms-full.txt`, `sitemap.xml`, the home-page subject list and FAQ, and the SEO tags on free notes.
 Pass prices come from `pay-config.js`; board questions from `pyq/data/`; sample MCQs from `marathon/*.free.json`.
 Run it whenever CHAPTERS in index.html changes, or the new notes stay invisible to Google and AI search.
+
+## Feedback box on every note
+
+`nf-feedback.js` adds the "Found something missing? Mail us at support@notesflix101.com" box at the end of every note.
+Locked notes get it from `nf-lock.js`; plain (free) notes need `<script src="../nf-feedback.js" defer></script>`,
+which `node _factory/tools/feedback.js` adds to any note missing it (safe to re-run). Change the wording, email or look in `nf-feedback.js` only.
