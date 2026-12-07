@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thermodynamics · Part 1 System, Work, Heat and the First Law · NotesFlix101</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<style>
+:root{--r:16px;--ease:cubic-bezier(.2,.8,.2,1)}
+[data-theme=dark]{--bg:#0B0B1E;--bg2:#15123A;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.13);--ink:#EEF0FF;--mute:#A9ACD6;--acc:#EC4899;--acc2:#A855F7;--va:#F472B6;--vb:#22D3EE;--vr:#FACC15;--hi:#FACC15;--ok:#22C55E;--bad:#F43F5E;--gold:#F59E0B;--shadow:0 18px 40px rgba(0,0,0,.45);--grid:rgba(255,255,255,.07)}
+[data-theme=light]{--bg:#F5F3FF;--bg2:#E9E5FF;--glass:rgba(255,255,255,.82);--glass2:#fff;--line:rgba(30,27,75,.14);--ink:#1E1B4B;--mute:#55557F;--acc:#DB2777;--acc2:#7C3AED;--va:#DB2777;--vb:#0891B2;--vr:#B45309;--hi:#A16207;--ok:#15803D;--bad:#E11D48;--gold:#B45309;--shadow:0 14px 30px rgba(49,46,129,.15);--grid:rgba(30,27,75,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 600px at 85% -10%,rgba(99,102,241,.35),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(34,211,238,.18),transparent 60%),radial-gradient(800px 600px at 50% 120%,rgba(236,72,153,.16),transparent 60%),var(--bg)}
+[data-theme=light] body::before{opacity:.55}
+h1,h2,h3,h4{font-family:Sora,Inter,sans-serif;line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(22px,3.6vw,30px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:.4em 0 .8em}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:8px}
+.mono{font-family:"JetBrains Mono",monospace}
+.mute{color:var(--mute)}
+.hi{color:var(--hi);font-weight:700}
+.ca{color:var(--va);font-weight:700}.cb{color:var(--vb);font-weight:700}.cr{color:var(--vr);font-weight:700}
+/* math */
+.m{font-family:"Cambria Math","Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+.m i{font-style:italic}
+.vec{position:relative;display:inline-block;font-style:italic;font-weight:600}
+.vec::after{content:"";position:absolute;left:8%;right:2%;top:-.08em;height:.22em;border-top:1.6px solid currentColor;}
+.vec::before{content:"";position:absolute;right:-1px;top:-.24em;border:.17em solid transparent;border-left:.3em solid currentColor;border-right:0}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em}
+.frac>span:first-child{border-bottom:1.4px solid currentColor;padding:0 .2em}
+.frac>span{line-height:1.2}
+.sqrt{display:inline-block;border-top:1.4px solid currentColor;padding:.05em .15em 0;line-height:1.15}
+.fbox{display:block;text-align:center;padding:14px 12px;margin:10px 0;border-radius:12px;background:rgba(250,204,21,.08);border:1px dashed rgba(250,204,21,.45);font-size:1.1em;overflow-x:auto}
+/* layout */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;font-size:18px;white-space:nowrap}
+.logo b{color:#E50914}
+.crumb{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.chips{display:flex;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap}
+.chip.xp{border-color:rgba(245,158,11,.5)}
+.chip select{background:transparent;border:0;font-weight:600}
+.chip select option{color:#111}
+.iconbtn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line)}
+.tabs{position:sticky;top:57px;z-index:40;display:flex;justify-content:center;gap:6px;padding:10px;margin:0 auto}
+.tabs button{display:flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass);font-weight:600;transition:.25s var(--ease)}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border-color:transparent;box-shadow:0 0 22px rgba(34,211,238,.45)}
+.tabs svg{width:18px;height:18px}
+main{max-width:1120px;margin:0 auto;padding:8px 16px 120px}
+.tab{display:none;animation:in .4s var(--ease)}
+.tab.active{display:block}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:18px 0;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow)}
+.card.hero{border-radius:24px;padding:28px;position:relative;overflow:hidden}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:rgba(34,211,238,.14);color:var(--acc);border:1px solid rgba(34,211,238,.35);margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:600;transition:transform .15s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;border:0;box-shadow:0 8px 22px rgba(34,211,238,.35)}
+.btn.go{background:var(--ok);color:#04220f;border:0}
+.btn.sm{padding:6px 12px;font-size:14px;border-radius:10px}
+.btn[aria-pressed=true]{outline:2px solid var(--acc);background:rgba(34,211,238,.18)}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--glass2);border:1px solid var(--line)}
+.secthead{display:flex;align-items:center;gap:12px;margin:34px 0 4px}
+.secthead .num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:Sora;font-weight:800;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0B0B1E;flex:none}
+.secthead h2{margin:0}
+ul.pts{margin:6px 0 10px;padding-left:0;list-style:none}
+ul.pts li{position:relative;padding:6px 0 6px 28px}
+ul.pts li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:3px;background:var(--acc);transform:rotate(45deg);box-shadow:0 0 10px var(--acc)}
+.objectives{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.obj{display:flex;gap:10px;padding:12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.obj b{color:var(--hi);font-family:Sora}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0}
+.flip{perspective:900px;min-height:150px;border:0;background:none;padding:0;text-align:left}
+.flip .in{position:relative;width:100%;height:100%;min-height:150px;transition:transform .6s var(--ease);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:16px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.flip .f{background:linear-gradient(145deg,rgba(99,102,241,.28),rgba(34,211,238,.12));font-family:Sora;font-weight:700;font-size:17px}
+.flip .f small{font-family:Inter;font-weight:500;font-size:12px;color:var(--mute);margin-top:8px}
+.flip .b{background:var(--glass2);transform:rotateY(180deg);font-size:14.5px;overflow:auto}
+.memcode{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(250,204,21,.16),rgba(244,114,182,.12));border:1px solid rgba(250,204,21,.4);margin:12px 0}
+.memcode .tag{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--hi)}
+.memcode .code{font-family:Sora;font-weight:800;font-size:22px;letter-spacing:.04em}
+.concept-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.picture{display:flex;justify-content:center;margin:8px 0}
+.picture svg{max-width:100%;height:auto}
+/* comic */
+.comic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.panel{position:relative;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:linear-gradient(180deg,#1d1b52,#2b1f5c);display:flex;flex-direction:column;opacity:.25;transform:scale(.96);transition:.45s var(--ease)}
+[data-theme=light] .panel{background:linear-gradient(180deg,#e0e7ff,#fae8ff)}
+.panel.show{opacity:1;transform:none}
+.panel svg{display:block;width:100%;height:auto}
+.bubble{position:relative;margin:8px;flex:1;background:#fff;color:#1e1b4b;border-radius:14px;padding:8px 10px;font-size:13px;font-weight:600;line-height:1.35;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.bubble b{display:block;font-size:11px;letter-spacing:.06em;color:#7c3aed;text-transform:uppercase}
+.panel .pno{position:absolute;bottom:6px;right:8px;font:800 12px Sora;color:var(--hi)}
+/* sim */
+.stage{position:relative;border-radius:14px;background:rgba(0,0,0,.25);border:1px solid var(--line);overflow:hidden;touch-action:none}
+[data-theme=light] .stage{background:rgba(255,255,255,.7)}
+.stage svg{display:block;width:100%;height:auto;user-select:none}
+.readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.ro{padding:10px 12px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.ro small{display:block;color:var(--mute);font-size:12px}
+.ro .v{font-family:"JetBrains Mono";font-weight:700;font-size:17px}
+.ctrl{display:grid;gap:12px}
+.slider label{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.slider output{font-family:"JetBrains Mono";color:var(--hi)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.tip{padding:12px 14px;border-radius:12px;border-left:4px solid var(--hi);background:rgba(250,204,21,.08);font-size:14.5px;margin:10px 0}
+.tip.ok{border-color:var(--ok);background:rgba(34,197,94,.1)}
+.tip.bad{border-color:var(--bad);background:rgba(244,63,94,.1)}
+.sim-label{position:absolute;top:10px;left:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(244,63,94,.18);color:#fda4af;border:1px solid rgba(244,63,94,.4)}
+#three-wrap{height:360px;position:relative}
+#three-wrap canvas{width:100%!important;height:100%!important;display:block}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
+.spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:sp 1s linear infinite;margin:0 auto 8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* scene */
+.caption{min-height:56px;padding:12px 14px;margin-top:10px;border-radius:12px;background:var(--glass);border:1px solid var(--line);font-weight:600;text-align:center}
+.steps{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.steps i{width:28px;height:6px;border-radius:4px;background:var(--line);transition:.3s}
+.steps i.on{background:var(--acc)}
+/* tables */
+table.obs{width:100%;border-collapse:collapse;font-size:14px}
+table.obs th,table.obs td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+table.obs th{background:var(--glass2);font-family:Sora;font-size:13px}
+.tablewrap{overflow-x:auto}
+/* quiz */
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-weight:500;transition:.2s}
+.opt:hover{border-color:var(--acc)}
+.opt.right{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.opt.wrong{background:rgba(244,63,94,.18);border-color:var(--bad)}
+.progressbar{height:8px;border-radius:6px;background:var(--line);overflow:hidden}
+.progressbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .4s var(--ease)}
+.numq{font-size:17px;font-weight:600}
+.ans{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.ans input{width:150px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--glass2);font-family:"JetBrains Mono";font-size:16px}
+.solution{border-radius:12px;padding:12px 14px;background:var(--glass);border:1px solid var(--line);margin-top:10px}
+.solution ol{margin:4px 0;padding-left:20px}
+.solution li{margin:6px 0}
+/* tap sort */
+.sortpool{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;margin:10px 0}
+.token{padding:8px 14px;border-radius:999px;background:var(--glass2);border:1px solid var(--line);font-weight:600;font-size:14px}
+.token.sel{outline:2px solid var(--hi);transform:translateY(-2px)}
+.token.okk{background:rgba(34,197,94,.2);border-color:var(--ok)}
+.token.nok{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bin{min-height:110px;border-radius:14px;border:2px dashed var(--line);padding:10px;background:var(--glass);text-align:left}
+.bin h4{margin:0 0 8px;font-size:15px}
+.bin .tokens{display:flex;flex-wrap:wrap;gap:6px}
+/* mind map */
+.mm{padding-left:4px}
+.mm details{margin:4px 0 4px 14px;border-left:2px solid var(--line);padding-left:12px}
+.mm summary{cursor:pointer;font-weight:600;padding:4px 0}
+.mm .root>summary{font-family:Sora;font-size:18px;color:var(--hi)}
+.mm .leaf{font-size:14.5px;color:var(--mute);margin:3px 0 3px 14px}
+/* revision */
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.rev .flip{flex:0 0 260px;scroll-snap-align:start;min-height:170px}
+.rev .flip .in{min-height:170px}
+/* toast */
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,40px);opacity:0;pointer-events:none;z-index:99;padding:12px 18px;border-radius:14px;background:linear-gradient(135deg,#F59E0B,#FACC15);color:#2a1800;font-weight:800;box-shadow:0 10px 30px rgba(245,158,11,.5);transition:.35s var(--ease)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.lock{display:flex;gap:12px;align-items:center;padding:16px;border-radius:14px;border:1px dashed var(--line);background:var(--glass)}
+.badgegrid{display:flex;gap:10px;flex-wrap:wrap}
+.badge{padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--glass);font-size:13px;font-weight:700;opacity:.4}
+.badge.got{opacity:1;border-color:var(--gold);box-shadow:0 0 14px rgba(245,158,11,.35)}
+.floaty{position:absolute;opacity:.5;animation:fl 9s ease-in-out infinite;pointer-events:none}
+@keyframes fl{50%{transform:translateY(-14px) rotate(8deg)}}
+.lite .floaty{display:none}
+.donebtn[aria-pressed=true]{background:rgba(34,197,94,.2);border-color:var(--ok)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:860px){
+ .grid2,.grid3{grid-template-columns:1fr}
+ .comic{grid-template-columns:1fr 1fr}
+ .crumb{display:none}
+ .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:space-around;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+ .tabs button{flex-direction:column;gap:2px;padding:6px 8px;font-size:11px;border:0;background:none;border-radius:12px}
+ .tabs button[aria-selected=true]{box-shadow:none}
+ .chip.hide-m{display:none}
+ .card{padding:16px}
+ .card.hero{padding:20px}
+ .bins{grid-template-columns:1fr}
+}
+.excard{overflow-wrap:anywhere}
+</style>
+<!--nf-seo--><meta name="description" content="Class 11 Chemistry · Thermodynamics: System and surroundings, state functions, internal energy, the first law, pV work (irreversible, reversible, free expansion), enthalpy, ΔH = ΔU + ΔngRT, extensive and intensive properties and heat capacity. Push a piston in the work meter and expand a gas in the "><link rel="canonical" href="https://notesflix101.com/notes/chem11-5-1.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Thermodynamics — System, first law and enthalpy (Part 1)","description":"Class 11 Chemistry · Thermodynamics: System and surroundings, state functions, internal energy, the first law, pV work (irreversible, reversible, free expansion), enthalpy, ΔH = ΔU + ΔngRT, extensive and intensive properties and heat capacity. Push a piston in the work meter and expand a gas in the ","url":"https://notesflix101.com/notes/chem11-5-1.html","inLanguage":"en-IN","educationalLevel":"Class 11 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT45M","about":"Thermodynamics","isPartOf":{"@type":"Course","name":"Class 11 Chemistry notes","url":"https://notesflix101.com/learn/xi-chemistry.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<header class="top">
+ <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs><path d="M5 3l16 9-16 9z" fill="url(#lg)"/></svg>Notes<b>Flix</b>101</div>
+ <div class="crumb" id="crumb"></div>
+ <div class="chips">
+  <span class="chip hide-m" title="Daily learning streak">🔥 <span id="streakN">1</span> day</span>
+  <span class="chip xp" title="Experience points"><span style="color:var(--gold)">XP</span> <span id="xpN" class="mono">0</span> · Lv <span id="lvN">1</span></span>
+  <label class="chip hide-m" title="Read-aloud speed">🔊 <select id="rate" aria-label="Read-aloud speed"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+  <button class="iconbtn" id="liteBtn" title="Lite mode: turn off 3D and floating effects" aria-pressed="false">⚡</button>
+  <button class="iconbtn" id="themeBtn" title="Switch light or dark theme">◐</button>
+ </div>
+</header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Part sections">
+ <button role="tab" data-tab="learn" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-5a3 3 0 00-3 3"/></svg>Learn</button>
+ <button role="tab" data-tab="explore" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12l9-5M12 12L3 7"/></svg>Explore</button>
+ <button role="tab" data-tab="lab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-6 10a2 2 0 002 2h12a2 2 0 002-2l-6-10V3"/></svg>Lab</button>
+ <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg>Practice</button>
+ <button role="tab" data-tab="test" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM17 6h3a3 3 0 01-3 4M7 6H4a3 3 0 003 4"/></svg>Test</button>
+</nav>
+<main>
+<section class="tab active" id="tab-learn" role="tabpanel">
+ <div class="card hero" id="hero"></div>
+ <div class="card" id="hook"></div>
+ <div class="secthead"><div class="num">🎯</div><h2>What you will be able to do</h2></div>
+ <div class="objectives" id="objectives"></div>
+ <div class="secthead"><div class="num">💬</div><h2 id="comicTitle">Comic</h2></div>
+ <div class="card">
+  <div class="comic" id="comic"></div>
+  <div class="row" style="margin-top:12px;justify-content:center">
+   <button class="btn sm" id="comicPrev">◀ Back</button><button class="btn sm pri" id="comicNext">Next panel ▶</button><button class="btn sm" id="comicRead">🔊 Read aloud</button>
+  </div>
+ </div>
+ <div id="concepts"></div>
+ <div class="card" style="text-align:center"><h3>Theory done? Now try it yourself.</h3><button class="btn pri" data-goto="explore">Go to Explore ▶</button></div>
+</section>
+<section class="tab" id="tab-explore" role="tabpanel"><div id="exploreBox"></div>
+ <div class="secthead"><div class="num">🌍</div><h2>In real life</h2></div><div class="flips" id="reallife"></div>
+ <div class="secthead"><div class="num">⚠</div><h2>Common misconceptions</h2></div><p class="mute">Each card states a wrong idea. Tap it to see why it is wrong.</p><div class="flips" id="misc"></div>
+</section>
+<section class="tab" id="tab-lab" role="tabpanel"><div id="labBox"></div>
+ <div class="secthead"><div class="num">?</div><h2>Viva questions</h2></div><div class="flips" id="viva"></div>
+</section>
+<section class="tab" id="tab-practice" role="tabpanel">
+ <div class="secthead"><div class="num">✍</div><h2>Solved examples</h2></div><div id="solved"></div>
+ <div class="secthead"><div class="num">∞</div><h2>Numerical generator</h2></div>
+ <p class="mute">Every question has fresh numbers. A wrong answer gets a hint matched to the likely mistake. After two tries the full solution opens.</p>
+ <div class="card"><div class="seg" id="genTypes"></div><div id="genBox" style="margin-top:14px"></div></div>
+ <div class="secthead"><div class="num">📘</div><h2>Important questions (NCERT pattern)</h2></div><div id="ncertQs"></div>
+</section>
+<section class="tab" id="tab-test" role="tabpanel">
+ <div class="secthead"><div class="num">⚡</div><h2>MCQ and Assertion-Reason challenge</h2></div><div class="card" id="quiz"></div>
+ <div class="secthead"><div class="num">📰</div><h2>Case-based question (4 marks)</h2></div><div class="card" id="caseq"></div>
+ <div class="secthead"><div class="num">🧠</div><h2>Mind map</h2></div><div class="card mm" id="mindmap"></div>
+ <div class="secthead"><div class="num">🃏</div><h2>Quick revision cards</h2></div><div class="rev" id="revcards"></div>
+ <div class="secthead"><div class="num">🏆</div><h2 id="finishTitle">Finish this part</h2></div>
+ <div class="card">
+  <div class="badgegrid" id="badges"></div>
+  <div class="row" style="margin-top:14px"><button class="btn go" id="finishPart">✓ Mark this part complete (+50 XP)</button></div>
+  <div class="lock" style="margin-top:14px"><span style="font-size:28px">🎮</span><div><b id="arcadeTitle">Notesflix Arcade game</b><br><span class="mute">Unlocks when every part of the chapter is complete.</span></div></div>
+  <p class="mute" style="font-size:13px;margin-top:10px" id="nextPart"></p>
+ </div>
+</section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+
+/* ===== NotesFlix101 science engine: helpers usable inside content data ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const V = s => `<span class="vec">${s}</span>`;
+const FR = (a, b) => `<span class="frac"><span>${a}</span><span>${b}</span></span>`;
+const SQ = s => `√<span class="sqrt">${s}</span>`;
+const D2R = Math.PI / 180, R2D = 180 / Math.PI;
+const fmt = (x, d = 2) => { const v = Math.abs(x) < 1e-9 ? 0 : x; return (+v.toFixed(d)).toString(); };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const rnd = (a, b, st = 1) => a + st * Math.floor(Math.random() * ((b - a) / st + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+/* svg arrow markers and lines for concept pictures */
+const MK = id => `<defs>${['va', 'vb', 'vr'].map(c => `<marker id="${id}${c}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--${c})"/></marker>`).join('')}</defs>`;
+const L = (id, c, x1, y1, x2, y2, dash) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--${c})" stroke-width="3.5" ${dash ? 'stroke-dasharray="7 5"' : ''} marker-end="url(#${id}${c})"/>`;
+const T = (x, y, t, c = 'ink', s = 15) => `<text x="${x}" y="${y}" fill="var(--${c})" font-size="${s}" font-weight="700" font-family="Inter">${t}</text>`;
+const ARR = (x1, y1, x2, y2, c) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 14; return `<line x1="${x1}" y1="${y1}" x2="${x2 - 8 * Math.cos(a)}" y2="${y2 - 8 * Math.sin(a)}" stroke="${c}" stroke-width="5"/><path d="M${x2} ${y2} L${x2 - h * Math.cos(a - .45)} ${y2 - h * Math.sin(a - .45)} L${x2 - h * Math.cos(a + .45)} ${y2 - h * Math.sin(a + .45)}Z" fill="${c}"/>`; };
+/* coded comic characters (replaced by uploaded illustrations when available) */
+function person(o) {
+  const { x = 150, skin = '#F2C9A0', hair = '#2B1B12', shirt = '#22D3EE', coat = false, glasses = false, mouth = 'smile', arm = 'down', girl = false, s = 1 } = o;
+  const mouthP = mouth === 'o' ? `<ellipse cx="0" cy="-118" rx="6" ry="8" fill="#5b1a1a"/>` : mouth === 'talk' ? `<path d="M-9 -121 Q0 -108 9 -121 Z" fill="#5b1a1a"/>` : `<path d="M-9 -121 Q0 -112 9 -121" stroke="#5b1a1a" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  const armR = arm === 'up' ? `<path d="M30 -70 Q55 -100 52 -140" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : arm === 'point' ? `<path d="M30 -70 Q60 -78 88 -96" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>` : `<path d="M30 -70 Q42 -40 38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>`;
+  return `<g transform="translate(${x} 380) scale(${s})">
+   <rect x="-32" y="-82" width="64" height="86" rx="22" fill="${coat ? '#F8FAFC' : shirt}"/>
+   ${coat ? `<rect x="-10" y="-82" width="20" height="86" fill="${shirt}"/><path d="M-10 -82 L0 -60 L10 -82" fill="#F8FAFC"/>` : ''}
+   <path d="M-30 -70 Q-42 -40 -38 -12" stroke="${skin}" stroke-width="13" fill="none" stroke-linecap="round"/>${armR}
+   <rect x="-8" y="-98" width="16" height="18" fill="${skin}"/><ellipse cx="0" cy="-138" rx="34" ry="38" fill="${skin}"/>
+   <path d="M-36 -140 Q-38 -186 0 -182 Q38 -186 36 -140 Q30 -166 0 -164 Q-28 -166 -36 -140Z" fill="${hair}"/>
+   ${girl ? `<path d="M-36 -146 Q-46 -100 -30 -88 L-28 -140Z M36 -146 Q46 -100 30 -88 L28 -140Z" fill="${hair}"/>` : ''}
+   <circle cx="-12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="12" cy="-140" r="4.5" fill="#1e1b4b"/><circle cx="-10.5" cy="-141.5" r="1.4" fill="#fff"/><circle cx="13.5" cy="-141.5" r="1.4" fill="#fff"/>
+   ${glasses ? `<circle cx="-12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><circle cx="12" cy="-140" r="10" fill="none" stroke="#1e1b4b" stroke-width="2.5"/><line x1="-2" y1="-140" x2="2" y2="-140" stroke="#1e1b4b" stroke-width="2.5"/>` : ''}
+   <ellipse cx="-20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/><ellipse cx="20" cy="-126" rx="6" ry="3.5" fill="#F9A8D4" opacity=".55"/>${mouthP}</g>`;
+}
+function flipCard(front, back, hint = 'Tap to flip') {
+  return `<button class="flip" aria-label="Flip card: ${front.replace(/<[^>]+>/g, '').replace(/"/g, '')}"><div class="in"><div class="f">${front}<small>${hint}</small></div><div class="b">${back}</div></div></button>`;
+}
+const AR_OPTS = ['Both A and R are true, and R is the correct explanation of A.', 'Both A and R are true, but R is not the correct explanation of A.', 'A is true, but R is false.', 'A is false, but R is true.'];
+const NF = { redraws: [], onTab: {} };
+
+/* ===== chapter final assessment + certificate (used by the last part of a chapter) =====
+   call addChapterFinal(FINAL, 'Class 11 Physics · Chapter 3: Motion in a Plane', 'Chapter 3') inside contentInit */
+function addChapterFinal(FINAL, certLine, chName) {
+  const N = FINAL.length, pass = Math.ceil(N * 0.6);
+  const fin = $('#finishTitle').closest('.secthead');
+  fin.insertAdjacentHTML('beforebegin', `<div class="secthead"><div class="num">🎓</div><h2>${chName} final assessment</h2></div><div class="card" id="finalA"></div>
+   <div class="secthead"><div class="num">📜</div><h2>Completion certificate</h2></div><div class="card" id="certBox"><div class="lock"><span style="font-size:28px">🔒</span><div><b>Score at least ${pass} out of ${N} in the final assessment</b><br><span class="mute">Your certificate unlocks here.</span></div></div></div>`);
+  let fi = 0, fScore = 0, fWrong = [];
+  const show = () => { const q = FINAL[fi];
+    $('#finalA').innerHTML = `<span class="pill">Question ${fi + 1} of ${N}</span><div class="progressbar" style="margin:12px 0"><i style="width:${100 * fi / N}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="fFb"></div>`;
+    $$('#finalA .opt').forEach(b => b.onclick = () => { const i = +b.dataset.i; $$('#finalA .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+      if (i === q.a) fScore++; else { b.classList.add('wrong'); fWrong.push(fi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+      $('#fFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ ' : '✗ '}${q.e}</div><button class="btn pri sm" id="fNext">${fi === N - 1 ? 'See result' : 'Next ▶'}</button>`;
+      $('#fNext').onclick = () => { fi++; fi < N ? show() : end(); }; }); };
+  const start = () => { fi = 0; fScore = 0; fWrong = []; show(); };
+  const end = () => { S.finalBest = Math.max(S.finalBest || 0, fScore); save(); award('final', 2 * Math.round(100 * fScore / N), `Final assessment: ${fScore}/${N}`); if (fScore >= pass) award('chapter', 200, chName + ' complete!');
+    $('#finalA').innerHTML = `<h3>You scored ${fScore} / ${N} (${Math.round(100 * fScore / N)}%)</h3>${fScore >= pass ? '<div class="tip ok">🎉 Passed! Your certificate is unlocked below.</div>' : `<div class="tip bad">You need ${pass} or more for the certificate. Review the wrong answers and try again.</div>`}${fWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${FINAL[i].q}<br><b>Answer:</b> ${FINAL[i].o[FINAL[i].a]}. ${FINAL[i].e}</div>`).join('')}<button class="btn pri" id="fAgain">Try again</button>`;
+    $('#fAgain').onclick = start; if (fScore >= pass) cert(); checkBadges(); };
+  const cert = () => { $('#certBox').innerHTML = `<div class="ans"><input id="certName" placeholder="Your full name" maxlength="40" style="width:240px;font-family:Inter" value="${(S.certName || '').replace(/"/g, '')}"><button class="btn pri sm" id="certMake">Make my certificate</button></div><div id="certOut"></div>`;
+    $('#certMake').onclick = () => { const name = $('#certName').value.trim(); if (!name) { toast('Type your name first'); return; } S.certName = name; save();
+      const c = document.createElement('canvas'); c.width = 1400; c.height = 990; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 0, 1400, 990); g.addColorStop(0, '#0B0B1E'); g.addColorStop(1, '#2B1F5C'); x.fillStyle = g; x.fillRect(0, 0, 1400, 990);
+      x.strokeStyle = '#22D3EE'; x.lineWidth = 6; x.strokeRect(40, 40, 1320, 910); x.strokeStyle = '#FACC15'; x.lineWidth = 2; x.strokeRect(60, 60, 1280, 870); x.textAlign = 'center';
+      const line = (t, y, f, c) => { x.fillStyle = c; x.font = f; let s = 1; while (x.measureText(t).width > 1200 && s > .5) { s -= .05; x.font = f.replace(/(\d+)px/, (m, n) => Math.round(n * s) + 'px'); } x.fillText(t, 700, y); };
+      line('NotesFlix101', 150, '800 44px Sora, Inter, sans-serif', '#EEF0FF'); line('CERTIFICATE OF COMPLETION', 230, '700 30px Inter, sans-serif', '#FACC15'); line('This certifies that', 330, '500 28px Inter, sans-serif', '#A9ACD6');
+      line(name, 430, '800 64px Sora, Inter, sans-serif', '#FFFFFF'); line('has completed', 510, '500 28px Inter, sans-serif', '#A9ACD6'); line(certLine, 590, '800 44px Sora, Inter, sans-serif', '#22D3EE');
+      line(`Final assessment score: ${S.finalBest} / ${N}  ·  XP: ${S.xp}`, 680, '600 30px Inter, sans-serif', '#EEF0FF'); line(new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }), 760, '500 24px Inter, sans-serif', '#A9ACD6'); x.font = '60px serif'; x.fillText('🏆', 700, 870);
+      const url = c.toDataURL('image/png');
+      $('#certOut').innerHTML = `<img src="${url}" alt="Certificate for ${name.replace(/"/g, '')}" style="width:100%;max-width:700px;border-radius:12px;margin-top:12px;display:block"><div class="row" style="margin-top:10px"><a class="btn pri sm" href="${url}" download="NotesFlix101-Certificate.png">⬇ Download PNG</a><span class="mute" style="font-size:13px">On a phone, you can also long-press the image to save it.</span></div>`;
+      award('cert', 10, 'Certificate made'); }; };
+  $('#finalA').innerHTML = `<p>${N} questions covering the whole chapter. Score ${pass} or more to unlock your certificate. Your best score is saved.</p>${S.finalBest != null ? `<p class="mute">Best score so far: ${S.finalBest} / ${N}</p>` : ''}<button class="btn pri" id="fGo">Start final assessment</button>`;
+  $('#fGo').onclick = start; if ((S.finalBest || 0) >= pass) cert();
+}
+
+/* ===== generic motion-scene player: drawFn(t) draws frame; SCENES [[t, caption]], end time ===== */
+function scenePlayer(drawFn, SCENES, END) {
+  let t = 0, playing = false, last = 0, idx = -1;
+  $('#sceneSteps').innerHTML = SCENES.map(() => '<i></i>').join('');
+  const frame = () => { drawFn(t); let i = 0; SCENES.forEach((s, j) => { if (t >= s[0]) i = j; });
+    if (i !== idx && (playing || t > 0)) { idx = i; $('#sceneCap').textContent = SCENES[i][1]; if (playing && $('#scVoice').checked) speak(SCENES[i][1]); }
+    $$('#sceneSteps i').forEach((el, j) => el.classList.toggle('on', j <= i && t > 0)); };
+  const loop = ts => { if (!playing) return; t += (ts - last) / 1000 * +$('#scSpeed').value; last = ts;
+    if (t >= END) { t = END; playing = false; $('#scPlay').textContent = '▶ Play'; award('scene', 15, 'Motion scene watched'); } frame(); if (playing) requestAnimationFrame(loop); };
+  $('#scPlay').onclick = () => { if (t >= END) { t = 0; idx = -1; } playing = !playing; $('#scPlay').textContent = playing ? '❚❚ Pause' : '▶ Play'; if (playing) { last = performance.now(); requestAnimationFrame(loop); } else stopSpeech(); };
+  $('#scReplay').onclick = () => { t = 0; idx = -1; if (!playing) { playing = true; $('#scPlay').textContent = '❚❚ Pause'; last = performance.now(); requestAnimationFrame(loop); } };
+  frame(); NF.redraws.push(frame); return { redraw: frame };
+}
+const SCENE_HTML = (label, explain) => `<div class="card"><div class="stage"><canvas id="scene" width="960" height="440" style="width:100%;display:block" aria-label="${label}"></canvas></div>
+ <div class="caption" id="sceneCap" aria-live="polite">Press Play to start the scene.</div><div class="steps" id="sceneSteps"></div>
+ <div class="row" style="justify-content:center;margin-top:10px"><button class="btn pri sm" id="scPlay">▶ Play</button><button class="btn sm" id="scReplay">↺ Replay</button><label class="chip"><input type="checkbox" id="scVoice"> Narrate</label><label class="chip">Speed <select id="scSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label></div>
+ <div class="tip" style="margin-top:12px"><b>What the scene shows:</b> ${explain}</div></div>`;
+/* canvas helpers */
+function cvArrow(x, x1, y1, dx, dy, col, w = 4) { const l = Math.hypot(dx, dy); if (l < 3) return; const a = Math.atan2(dy, dx), h = Math.min(18, l * .5); x.strokeStyle = col; x.fillStyle = col; x.lineWidth = w; x.beginPath(); x.moveTo(x1, y1); x.lineTo(x1 + dx - h * .7 * Math.cos(a), y1 + dy - h * .7 * Math.sin(a)); x.stroke(); x.beginPath(); x.moveTo(x1 + dx, y1 + dy); x.lineTo(x1 + dx - h * Math.cos(a - .4), y1 + dy - h * Math.sin(a - .4)); x.lineTo(x1 + dx - h * Math.cos(a + .4), y1 + dy - h * Math.sin(a + .4)); x.closePath(); x.fill(); }
+function cvText(x, t, X, Y, col, f = '700 16px Inter') { x.fillStyle = col; x.font = f; x.fillText(t, X, Y); }
+function cvGrid(x, W, H, s = 60) { x.strokeStyle = css('--grid'); x.lineWidth = 1; for (let i = 0; i < W; i += s) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, H); x.stroke(); } for (let j = 0; j < H; j += s) { x.beginPath(); x.moveTo(0, j); x.lineTo(W, j); x.stroke(); } }
+/* simple live x-y plot on a canvas: series [{pts:[[x,y]], col, label}] */
+function cvPlot(cv, series, o = {}) { const x = cv.getContext('2d'), W = cv.width, H = cv.height, L0 = 70, B0 = H - 40, R0 = W - 24, T0 = 20; x.clearRect(0, 0, W, H);
+  const all = series.flatMap(s => s.pts); const xmin = o.xmin ?? 0, xmax = o.xmax ?? Math.max(1e-9, ...all.map(p => p[0])), ymin = o.ymin ?? Math.min(0, ...all.map(p => p[1])), ymax = o.ymax ?? Math.max(1e-9, ...all.map(p => p[1])) * 1.1;
+  const X = v => L0 + (v - xmin) / (xmax - xmin || 1) * (R0 - L0), Y = v => B0 - (v - ymin) / (ymax - ymin || 1) * (B0 - T0);
+  const mu = css('--mute'), gr = css('--grid'); x.strokeStyle = gr; x.lineWidth = 1; for (let i = 0; i <= 5; i++) { const yy = T0 + i * (B0 - T0) / 5; x.beginPath(); x.moveTo(L0, yy); x.lineTo(R0, yy); x.stroke(); }
+  x.strokeStyle = mu; x.lineWidth = 2; x.beginPath(); x.moveTo(L0, T0 - 6); x.lineTo(L0, B0); x.lineTo(R0, B0); x.stroke(); if (ymin < 0) { x.beginPath(); x.moveTo(L0, Y(0)); x.lineTo(R0, Y(0)); x.stroke(); }
+  x.fillStyle = mu; x.font = '600 13px Inter'; for (let i = 0; i <= 5; i++) { const v = ymin + (ymax - ymin) * i / 5; x.fillText(fmt(v, Math.abs(ymax - ymin) < 5 ? 2 : 0), 6, Y(v) + 4); }
+  for (let i = 0; i <= 5; i++) { const v = xmin + (xmax - xmin) * i / 5; x.fillText(fmt(v, Math.abs(xmax - xmin) < 5 ? 2 : 0), X(v) - 10, B0 + 20); }
+  if (o.xl) x.fillText(o.xl, R0 - x.measureText(o.xl).width, B0 - 8); if (o.yl) x.fillText(o.yl, L0 + 6, T0 + 4);
+  series.forEach((s, k) => { x.strokeStyle = s.col; x.fillStyle = s.col; x.lineWidth = 3; if (s.dots) s.pts.forEach(p => { x.beginPath(); x.arc(X(p[0]), Y(p[1]), 5, 0, 7); x.fill(); }); else { x.beginPath(); s.pts.forEach((p, i) => i ? x.lineTo(X(p[0]), Y(p[1])) : x.moveTo(X(p[0]), Y(p[1]))); x.stroke(); }
+    if (s.label) { x.font = '700 13px Inter'; x.fillText(s.label, R0 - 160, T0 + 18 + 18 * k); } }); }
+
+/* ===== Class 11 Chemistry kit: declarative Explore + Lab (explorers, games, motion scene, step labs) =====
+   A part defines EXPLORE = [ {type:'exp'|'rush'|'match'|'sort', ...} ], SCENE = {...}, LAB = {...};
+   contentInit() below builds the Explore and Lab tabs from them. */
+const K11 = { exps: [], redraw: [] };
+const cvs = (id, W, H, lbl) => `<canvas id="${id}" width="${W}" height="${H}" style="width:100%;display:block" aria-label="${lbl || ''}"></canvas>`;
+const SECT = (n, t, d) => `<div class="secthead"><div class="num">${n}</div><h2>${t}</h2></div>${d ? `<p class="mute">${d}</p>` : ''}`;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+/* drawing helpers (canvas) */
+const COL = { ink: () => css('--ink'), mute: () => css('--mute'), a: () => css('--va'), b: () => css('--vb'), c: () => css('--vr'), ok: () => css('--ok'), bad: () => css('--bad'), line: () => css('--line') };
+function wrapT(c, txt, x, y, maxW, lh = 20, col, f = '600 15px Inter', align = 'left') {
+  c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; const words = String(txt).split(' '); let line = '', yy = y;
+  words.forEach(w => { const t = line ? line + ' ' + w : w; if (c.measureText(t).width > maxW && line) { c.fillText(line, x, yy); line = w; yy += lh; } else line = t; });
+  if (line) c.fillText(line, x, yy); c.textAlign = 'left'; return yy;
+}
+function txt(c, t, x, y, col, f = '700 15px Inter', align = 'left') { c.fillStyle = col || COL.ink(); c.font = f; c.textAlign = align; c.fillText(t, x, y); c.textAlign = 'left'; }
+function rrect(c, x, y, w, h, r, fill, stroke, lw = 2) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function circ(c, x, y, r, fill, stroke, lw = 2) { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, 2 * Math.PI); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } }
+function line(c, x1, y1, x2, y2, col, w = 3, dash) { c.beginPath(); c.setLineDash(dash || []); c.moveTo(x1, y1); c.lineTo(x2, y2); c.strokeStyle = col; c.lineWidth = w; c.stroke(); c.setLineDash([]); }
+function arrow(c, x1, y1, x2, y2, col, w = 3) { const a = Math.atan2(y2 - y1, x2 - x1), h = 11; line(c, x1, y1, x2 - 6 * Math.cos(a), y2 - 6 * Math.sin(a), col, w); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - h * Math.cos(a - .45), y2 - h * Math.sin(a - .45)); c.lineTo(x2 - h * Math.cos(a + .45), y2 - h * Math.sin(a + .45)); c.closePath(); c.fillStyle = col; c.fill(); }
+/* lab glassware */
+function beaker(c, x, y, w, h, liquid, level = .6, label) { // x,y = top-left
+  const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .75; c.fillRect(x + 3, y + h - lv, w - 6, lv - 3); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x - 6, y); c.lineTo(x, y + 6); c.lineTo(x, y + h); c.lineTo(x + w, y + h); c.lineTo(x + w, y); c.stroke();
+  if (label) txt(c, label, x + w / 2, y + h + 22, COL.ink(), '700 14px Inter', 'center');
+}
+function tube(c, x, y, w, h, liquid, level = .5, label) { const lv = h * level; c.fillStyle = liquid; c.globalAlpha = .8; c.beginPath(); c.moveTo(x + 2, y + h - lv); c.lineTo(x + w - 2, y + h - lv); c.lineTo(x + w - 2, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2 - 2, 0, Math.PI); c.closePath(); c.fill(); c.globalAlpha = 1;
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + h - w / 2); c.arc(x + w / 2, y + h - w / 2, w / 2, Math.PI, 0, true); c.lineTo(x + w, y); c.stroke(); if (label) txt(c, label, x + w / 2, y + h + 20, COL.ink(), '700 13px Inter', 'center'); }
+function flame(c, x, y, s = 1, col = '#38BDF8', t = 0) { const f = 1 + .08 * Math.sin(t * 12); c.save(); c.translate(x, y); c.scale(s, s * f); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(-18, -10, -10, -40, 0, -60); c.bezierCurveTo(10, -40, 18, -10, 0, 0); c.fillStyle = col; c.globalAlpha = .85; c.fill(); c.globalAlpha = 1; c.restore(); }
+function burette(c, x, y, h, fill, level) { rrect(c, x, y, 18, h, 4, null, COL.ink(), 2); c.fillStyle = fill; c.globalAlpha = .7; c.fillRect(x + 3, y + h * (1 - level), 12, h * level - 2); c.globalAlpha = 1; for (let i = 1; i < 10; i++) line(c, x, y + i * h / 10, x + 7, y + i * h / 10, COL.mute(), 1); line(c, x + 9, y + h, x + 9, y + h + 18, COL.ink(), 3); }
+function atom(c, x, y, r, fill, label, lc = '#0B0B1E') { const g = c.createRadialGradient(x - r / 3, y - r / 3, r / 6, x, y, r); g.addColorStop(0, '#ffffff'); g.addColorStop(.25, fill); g.addColorStop(1, fill); circ(c, x, y, r, g, 'rgba(0,0,0,.35)', 1.5); if (label) txt(c, label, x, y + 5, lc, `800 ${Math.max(11, r * .8)}px Inter`, 'center'); }
+function bars(c, x, y, w, h, vals, cols, labels, max) { const n = vals.length, bw = w / n * .62, m = max || Math.max(...vals.map(Math.abs), 1e-9); vals.forEach((v, i) => { const bx = x + i * w / n + (w / n - bw) / 2, bh = h * Math.abs(v) / m; rrect(c, bx, y + h - bh, bw, Math.max(bh, 1), 5, cols[i % cols.length]); if (labels) txt(c, labels[i], bx + bw / 2, y + h + 18, COL.ink(), '700 13px Inter', 'center'); }); line(c, x, y + h, x + w, y + h, COL.mute(), 2); }
+/* ---------- explorer ---------- */
+function expHTML(o, i) {
+  const ctl = (o.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="e${i}o-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  const btns = (o.btns || []).map((b, j) => `<button class="btn sm${j ? '' : ' pri'}" data-b="${j}">${b[0]}</button>`).join('');
+  return `<div class="card" id="ex${i}"><div class="grid2"><div class="stage">${cvs('ec' + i, o.W || 520, o.H || 320, o.title)}</div><div class="ctrl">${ctl}${btns ? `<div class="row">${btns}</div>` : ''}<div class="readout" id="er${i}"></div></div></div><div class="tip" id="et${i}">${o.tip || 'Change the controls and watch what happens.'}</div></div>`;
+}
+function expInit(o, i) {
+  const st = o.st = Object.assign({}, o.state || {}); (o.ctl || []).forEach(cc => { if (!(cc.k in st)) st[cc.k] = cc.v; }); let moves = 0;
+  const box = $('#ex' + i), cv = $('#ec' + i);
+  const draw = () => { if (!cv.offsetParent && cv.width) { /* hidden: still draw for first paint */ } const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { o.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); }
+    const r = o.read ? o.read(st) : []; $('#er' + i).innerHTML = r.map(([a, b]) => `<div class="ro"><small>${a}</small><div class="v">${b}</div></div>`).join('');
+    if (o.tipf) { const tp = o.tipf(st); if (tp) $('#et' + i).innerHTML = tp; }
+    const done = o.goal ? o.goal(st) : moves >= (o.moves || 3); if (done && o.key) award(o.key, o.xp || 15, o.label || o.title); };
+  $$('input[type=range]', box).forEach(r => r.oninput = () => { const k = r.dataset.k, cc = o.ctl.find(x => x.k === k); st[k] = +r.value; $(`#e${i}o-${k}`).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); moves++; draw(); });
+  $$('[data-g]', box).forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; moves++; draw(); }));
+  $$('[data-b]', box).forEach(b => b.onclick = () => { o.btns[+b.dataset.b][1](st); moves++; draw(); });
+  (o.ctl || []).filter(cc => !cc.opts && cc.fmt).forEach(cc => { $(`#e${i}o-${cc.k}`).textContent = cc.fmt(cc.v) + (cc.u ? ' ' + cc.u : ''); });
+  if (o.anim) { let last = 0; const loop = ts => { if (cv.isConnected && cv.offsetParent && !document.body.classList.contains('lite')) { st._t = (st._t || 0) + Math.min(.05, (ts - last) / 1000); draw(); } last = ts; requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+  draw(); K11.redraw.push(draw); o.redraw = draw;
+}
+/* ---------- rush game (timed MCQ rounds) ---------- */
+function rushInit(o, i) {
+  const box = $('#g' + i); const G = { q: [], i: 0, score: 0, streak: 0, tm: null, left: 0 };
+  const N = Math.min(o.n || 8, o.items.length), secs = o.secs || 15;
+  const start = () => { G.q = shuffle(o.items).slice(0, N); G.i = 0; G.score = 0; G.streak = 0; show(); };
+  const show = (msg = '') => { clearInterval(G.tm); if (G.i >= N) return end(); const it = G.q[G.i], opts = shuffle(it[1].map((t, j) => [t, j === it[2]]));
+    G.left = secs; box.innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Round ${G.i + 1} / ${N}</span><span class="pill">⭐ ${G.score} · 🔥 ${G.streak}</span><span class="pill mono" id="g${i}t">⏱ ${secs}s</span></div>${msg}<p class="numq" style="margin-top:10px">${it[0]}</p>${opts.map(([t, ok]) => `<button class="opt" data-ok="${ok ? 1 : 0}">${t}</button>`).join('')}<div id="g${i}f"></div>`;
+    $$('.opt', box).forEach(b => b.onclick = () => ans(b));
+    G.tm = setInterval(() => { G.left--; const t = $('#g' + i + 't'); if (t) t.textContent = '⏱ ' + G.left + 's'; if (G.left <= 0) ans(null); }, 1000); };
+  const ans = b => { clearInterval(G.tm); const it = G.q[G.i], ok = b && b.dataset.ok === '1'; $$('.opt', box).forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); }); if (b && !ok) b.classList.add('wrong');
+    if (ok) { G.score += 10 + G.left + 5 * G.streak; G.streak++; } else G.streak = 0;
+    $('#g' + i + 'f').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : b ? '✗ ' : '⏱ Time up. '}${it[3] || ''}</div><button class="btn pri sm" id="g${i}n">${G.i === N - 1 ? 'See score' : 'Next ▶'}</button>`;
+    $('#g' + i + 'n').onclick = () => { G.i++; show(); }; };
+  const end = () => { const best = Math.max(S['best_' + i] || 0, G.score); S['best_' + i] = best; save(); award(o.key || 'game', 20, o.title + ': ' + G.score + ' points');
+    box.innerHTML = `<h3>Score: ${G.score}</h3><p class="mute">Best: ${best}. Answer fast and keep a streak for bonus points.</p><button class="btn pri" id="g${i}s">Play again</button>`; $('#g' + i + 's').onclick = start; };
+  box.innerHTML = `<p>${o.intro || 'Ready?'}</p><button class="btn pri" id="g${i}s">▶ Start</button>`; $('#g' + i + 's').onclick = start;
+}
+/* ---------- match game (tap a left card, then its partner) ---------- */
+function matchInit(o, i) {
+  const box = $('#g' + i); let sel = null, got = 0, miss = 0;
+  const L = shuffle(o.pairs.map((p, j) => [p[0], j])), R = shuffle(o.pairs.map((p, j) => [p[1], j]));
+  box.innerHTML = `<div class="grid2"><div>${L.map(([t, j]) => `<button class="opt" data-l="${j}">${t}</button>`).join('')}</div><div>${R.map(([t, j]) => `<button class="opt" data-r="${j}">${t}</button>`).join('')}</div></div><div id="g${i}f"></div>`;
+  $$('[data-l]', box).forEach(b => b.onclick = () => { $$('[data-l]', box).forEach(x => x.style.outline = ''); sel = b; b.style.outline = '3px solid var(--hi)'; });
+  $$('[data-r]', box).forEach(b => b.onclick = () => { if (!sel) { toast('Tap a card on the left first'); return; }
+    if (sel.dataset.l === b.dataset.r) { sel.disabled = b.disabled = true; sel.classList.add('right'); b.classList.add('right'); sel.style.outline = ''; sel = null; got++;
+      if (got === o.pairs.length) { $('#g' + i + 'f').innerHTML = `<div class="tip ok">🎉 All ${got} matched with ${miss} miss${miss === 1 ? '' : 'es'}.</div>`; award(o.key || 'game', 20, o.title); } }
+    else { miss++; b.classList.add('wrong'); setTimeout(() => b.classList.remove('wrong'), 600); } });
+}
+/* ---------- step lab ---------- */
+function labHTML(L) {
+  const ctl = (L.ctl || []).map(cc => cc.opts
+    ? `<div class="seg" data-g="${cc.k}">${cc.l ? `<span class="mute" style="font-size:13px;align-self:center">${cc.l}</span>` : ''}${cc.opts.map(([v, l]) => `<button class="btn sm${v === cc.v ? ' pri' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`
+    : `<div class="slider"><label>${cc.l} <output id="lo-${cc.k}">${cc.v}${cc.u ? ' ' + cc.u : ''}</output></label><input type="range" data-k="${cc.k}" min="${cc.min}" max="${cc.max}" step="${cc.step || 1}" value="${cc.v}"></div>`).join('');
+  return `${SECT('🧪', 'Virtual Lab: ' + L.title, L.desc)}
+  <div class="card"><div class="grid2"><div class="stage"><span class="sim-label">${L.sim || 'SIMULATED READINGS'}</span>${cvs('lab', L.W || 520, L.H || 320, L.title)}</div>
+   <div class="ctrl">${L.aim ? `<div class="tip"><b>Aim:</b> ${L.aim}</div>` : ''}${ctl}<div class="row" id="labBtns">${L.acts.map((a, j) => `<button class="btn sm${j ? '' : ' pri'}" data-a="${j}">${a.b}</button>`).join('')}<button class="btn sm" id="labReset">↺ Reset</button></div><div id="labMsg"></div></div></div>
+   <div class="tablewrap" style="margin-top:12px"><table class="obs" id="labTb"><thead><tr>${(L.cols || ['Step', 'Observation', 'Inference']).map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody></tbody></table></div>
+   ${L.ask ? `<div id="labAsk" style="margin-top:12px"><p class="numq">${L.ask.q}</p>${L.ask.o.map((t, j) => `<button class="opt" data-q="${j}">${t}</button>`).join('')}<div id="labAskFb"></div></div>` : ''}
+   ${L.result ? `<div class="tip"><b>Result to write in your record:</b> <span id="labRes">${L.result}</span></div>` : ''}</div>`;
+}
+function labInit(L) {
+  const st = L.st = {}; const init = () => { Object.keys(st).forEach(k => delete st[k]); Object.assign(st, JSON.parse(JSON.stringify(L.state || {}))); (L.ctl || []).forEach(cc => st[cc.k] = cc.v); st.rows = []; };
+  init(); const cv = $('#lab');
+  const draw = () => { const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); try { L.draw(c, cv.width, cv.height, st); } catch (e) { console.warn(e); } $('#labTb tbody').innerHTML = st.rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join(''); };
+  $$('#labBtns [data-a]').forEach(b => b.onclick = () => { const a = L.acts[+b.dataset.a]; const r = a.run(st); if (Array.isArray(r)) st.rows.push(r); else if (typeof r === 'string') $('#labMsg').innerHTML = `<div class="tip">${r}</div>`;
+    if (L.anim && a.anim) { const t0 = performance.now(); st._p = 0; const loop = ts => { st._p = Math.min(1, (ts - t0) / (a.anim * 1000)); draw(); if (st._p < 1) requestAnimationFrame(loop); }; requestAnimationFrame(loop); } else draw();
+    if (st.rows.length >= (L.minRows || 1) && !L.ask) award('lab', 30, 'Virtual lab done'); });
+  $('#labReset').onclick = () => { init(); $('#labMsg').innerHTML = ''; $$('#labBox input[type=range]').forEach(r => { const cc = L.ctl.find(x => x.k === r.dataset.k); r.value = cc.v; $('#lo-' + cc.k).textContent = cc.v + (cc.u ? ' ' + cc.u : ''); }); draw(); };
+  $$('#labBox input[type=range]').forEach(r => r.oninput = () => { const k = r.dataset.k, cc = L.ctl.find(x => x.k === k); st[k] = +r.value; $('#lo-' + k).textContent = (cc.fmt ? cc.fmt(+r.value) : r.value) + (cc.u ? ' ' + cc.u : ''); if (L.onCtl) L.onCtl(st, k); draw(); });
+  $$('#labBox [data-g]').forEach(g => $$('[data-v]', g).forEach(b => b.onclick = () => { $$('[data-v]', g).forEach(x => x.classList.remove('pri')); b.classList.add('pri'); const v = b.dataset.v; st[g.dataset.g] = isNaN(+v) ? v : +v; if (L.onCtl) L.onCtl(st, g.dataset.g); draw(); }));
+  if (L.ask) $$('#labAsk [data-q]').forEach(b => b.onclick = () => { if (st.rows.length < (L.minRows || 1)) { toast('Do the experiment first: ' + (L.minRows || 1) + ' reading(s) needed'); return; } const ok = +b.dataset.q === L.ask.a; $$('#labAsk .opt').forEach(x => { x.disabled = true; if (+x.dataset.q === L.ask.a) x.classList.add('right'); }); if (!ok) b.classList.add('wrong');
+    $('#labAskFb').innerHTML = `<div class="tip ${ok ? 'ok' : 'bad'}">${ok ? '✓ ' : '✗ '}${L.ask.e}</div>`; award('lab', ok ? 30 : 15, 'Virtual lab done'); });
+  draw(); K11.redraw.push(draw);
+}
+/* ---------- build Explore + Lab ---------- */
+function contentInit() {
+  if (!META.milestones) { const ms = ['hook', 'comic']; EXPLORE.forEach(o => { if (o.key && !ms.includes(o.key)) ms.push(o.key); }); if (typeof SCENE !== 'undefined') ms.push('scene'); ms.push('lab', 'num3', 'quiz', 'case'); META.milestones = ms; }
+  let h = '', n = 0;
+  EXPLORE.forEach((o, i) => { n++;
+    if (o.type === 'exp') h += SECT(n, o.title, o.desc) + expHTML(o, i);
+    else h += SECT(n, o.title, o.desc) + `<div class="card" id="g${i}"></div>`; });
+  if (typeof SCENE !== 'undefined') { n++; h += SECT(n, 'Motion scene: ' + SCENE.title, SCENE.desc || 'Press play. Captions explain each step; turn on the voice if you like.') + SCENE_HTML(SCENE.title, SCENE.explain); }
+  $('#exploreBox').innerHTML = h;
+  EXPLORE.forEach((o, i) => { if (o.type === 'exp') expInit(o, i); else if (o.type === 'rush') rushInit(o, i); else if (o.type === 'match') matchInit(o, i); else if (o.type === 'sort') tapSort($('#g' + i), o.items, o.bins, o.key || 'game', o.note); });
+  let sp = null;
+  if (typeof SCENE !== 'undefined') sp = scenePlayer(t => { const cv = $('#scene'); if (!cv) return; const c = cv.getContext('2d'); c.clearRect(0, 0, cv.width, cv.height); SCENE.draw(c, cv.width, cv.height, t); }, SCENE.steps, SCENE.end);
+  $('#labBox').innerHTML = labHTML(LAB); labInit(LAB);
+  if (typeof FINAL !== 'undefined') addChapterFinal(FINAL, META.cert, META.chName);
+  NF.onTab.explore = () => { K11.redraw.forEach(f => f()); if (sp) sp.redraw(); }; NF.onTab.lab = () => K11.redraw.forEach(f => f());
+}
+/* scene helpers: seg(t, a, b) = 0..1 progress of t between a and b */
+const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+const lerp = (a, b, p) => a + (b - a) * p;
+/* volumetric flask: neck top at (x,y), bulb radius r; lv = fill of bulb 0..1; neck = neck filled to mark */
+function vflask(c, x, y, r, lv, neck, liquid = 'rgba(186,230,253,.55)', mark = true) { const nw = 34, nh = r * 1.6, cy = y + nh + r * .9;
+  c.save(); c.beginPath(); c.arc(x, cy, r, 0, 2 * Math.PI); c.clip(); if (lv > 0) { c.fillStyle = liquid; c.fillRect(x - r, cy + r - 2 * r * lv, 2 * r, 2 * r * lv); } c.restore();
+  if (neck) { c.fillStyle = liquid; c.fillRect(x - nw / 2 + 2, y + 24, nw - 4, nh); }
+  c.strokeStyle = COL.ink(); c.lineWidth = 3; const a = Math.asin(nw / 2 / r); c.beginPath(); c.moveTo(x - nw / 2, y); c.lineTo(x - nw / 2, cy - r * Math.cos(a)); c.arc(x, cy, r, -Math.PI / 2 - a, -Math.PI / 2 + a + 2 * Math.PI, true); c.lineTo(x + nw / 2, y); c.stroke();
+  if (mark) line(c, x - nw / 2 - 6, y + 24, x + nw / 2 + 6, y + 24, '#FACC15', 2); if (mark) txt(c, 'mark', x + nw / 2 + 10, y + 29, '#FACC15', '700 13px Inter'); return cy + r; }
+const supN = n => String(n).split('').map(c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('');
+const subN = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[+c]).join('');
+const sci = (x, d = 3) => { if (x === 0) return '0'; const e = Math.floor(Math.log10(Math.abs(x))), m = x / 10 ** e; return `${m.toFixed(d)} × 10${supN(e)}`; };
+
+// TITLE: Thermodynamics · Part 1 System, Work, Heat and the First Law · NotesFlix101
+/* ===== Chemistry XI · Unit 5 Thermodynamics · Part 1: system and surroundings, types of systems, state and state functions, internal energy, work and heat, sign convention, first law, pressure–volume work (irreversible, reversible isothermal, free expansion), enthalpy, ΔH = ΔU + ΔngRT, extensive and intensive properties, heat capacity, Cp − Cv = R =====
+   Source: NCERT Chemistry Part I (rationalised) Unit 5; CBSE 2026-27. Lab: simulated activity (gas in a piston: work of expansion). */
+const META = {
+  part: 'chem11-5-1', crumb: 'Class 11 › Chemistry › Unit 5 Thermodynamics › Part 1 System, Work, Heat and the First Law',
+  kicker: 'Unit 5 · Part 1 of 3 · Mountain Expedition Kitchen', h1: 'Thermodynamics', h2: 'System, work, heat and the first law',
+  intro: 'At a high-altitude camp, every gram of fuel counts. Thermodynamics tracks where the energy goes. This part covers <b>systems and surroundings</b>, <b>state functions</b>, <b>internal energy</b>, <b>work and heat</b> with their signs, the <b>first law</b>, <b>pressure–volume work</b>, <b>enthalpy</b> and the link <b>ΔH = ΔU + Δn<sub>g</sub>RT</b>, and <b>heat capacity</b>.',
+  mins: 50, comicTitle: 'Comic: where did the stove’s energy go?', finishTitle: 'Finish Part 1', partName: 'Part 1', arcadeTitle: 'Notesflix Arcade game for Unit 5',
+  next: 'Part 2: measuring ΔU and ΔH with calorimeters, thermochemical equations, Hess’s law and the many enthalpies of reaction.', conceptBadge: '🔥 Energy Accountant',
+  floaties: `<svg class="floaty" style="right:5%;top:12%" width="170" height="44" viewBox="0 0 170 44"><text x="2" y="32" font-size="26" font-family="Sora" font-weight="800" fill="#F87171">ΔU = q + w</text></svg><svg class="floaty" style="right:24%;bottom:12%;animation-delay:-4s" width="230" height="40" viewBox="0 0 230 40"><text x="2" y="30" font-size="22" font-family="Sora" font-weight="800" fill="#FACC15">ΔH = ΔU + Δn₉RT</text></svg>`
+};
+const NAV = { skin: '#D6A47C', hair: '#1E140D', shirt: '#EF4444', girl: true };
+const PAR = { skin: '#94664A', hair: '#121010', shirt: '#0EA5E9' };
+const RAO = { skin: '#B5835C', hair: '#E5E7EB', shirt: '#84CC16', coat: true, glasses: true };
+const HOOK = { init() {
+  $('#hook').innerHTML = `<span class="pill" style="color:var(--hi)">START HERE · 1-minute challenge</span>
+   <div class="grid2" style="margin-top:12px;align-items:center"><div><h3>Two climbers reach the same summit: one by the short steep path, one by the long winding road. Which quantity is the SAME for both?</h3><div id="hookOpts"></div><div id="hookMsg"></div></div>
+   <div class="stage"><svg viewBox="0 0 340 160" role="img" aria-label="Two paths up a mountain"><path d="M20 150 L170 20 L320 150 Z" fill="rgba(132,204,22,.2)" stroke="#84CC16" stroke-width="2"/><path d="M60 150 L170 22" stroke="#EF4444" stroke-width="3"/><path d="M60 150 C200 140 90 100 230 95 C110 80 220 50 170 22" stroke="#0EA5E9" stroke-width="3" fill="none"/>${T(40, 158, 'camp', 'ink', 12)}${T(178, 18, 'summit', 'ink', 12)}</svg></div></div>`;
+  const opts = [['The change in height (altitude): it depends only on start and end', 1], ['The distance walked', 0], ['The energy their legs used', 0]];
+  $('#hookOpts').innerHTML = opts.map(([t, c]) => `<button class="opt" data-c="${c}">${t}</button>`).join('');
+  $$('#hookOpts .opt').forEach(b => b.onclick = () => { $$('#hookOpts .opt').forEach(x => { x.disabled = true; if (x.dataset.c === '1') x.classList.add('right'); }); if (b.dataset.c !== '1') b.classList.add('wrong');
+    $('#hookMsg').innerHTML = `<div class="tip ${b.dataset.c === '1' ? 'ok' : 'bad'}">${b.dataset.c === '1' ? 'Correct! ' : 'Not quite. '}Altitude is a <b>state function</b>: its change depends only on the start and end. Distance and effort are <b>path functions</b>. In thermodynamics, U, H, p, V, T are state functions; <b>work and heat</b> are path functions.</div>`; award('hook', 10, 'Hook solved'); });
+} };
+const OBJ = ['Define system, surroundings and the types of system', 'Distinguish state functions from path functions', 'State the sign convention for work and heat, and the first law', 'Calculate pressure–volume work for irreversible, reversible and free expansion', 'Define enthalpy and use ΔH = ΔU + ΔnᵍRT', 'Distinguish extensive and intensive properties; use heat capacity and Cp − Cv = R'];
+const COMIC = [
+  { who: 'Parth', say: 'Dr Rao, we burned a whole canister of gas and the soup is only warm. Where did the energy go?', art: `${person({ ...PAR, x: 150, mouth: 'o', arm: 'up' })}` },
+  { who: 'Dr Rao', say: 'Some heated the pot, some heated the cold mountain air, some even pushed the lid up. Energy is never lost; it just moves.', art: `${person({ ...RAO, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Navya', say: 'So if we draw a line around the pot, we can count energy going in as heat and out as work?', art: `${person({ ...NAV, x: 150, mouth: 'talk', arm: 'point' })}` },
+  { who: 'Dr Rao and Parth', say: 'Dr Rao: That line separates the system from the surroundings. The bookkeeping is the first law.<br>Parth: An energy accountant for soup. Love it.', art: `${person({ ...RAO, x: 90, s: .8 })}${person({ ...PAR, x: 215, mouth: 'smile', arm: 'up', s: .8 })}` }
+];
+const picSys = `<svg viewBox="0 0 340 110" width="340">${[['Open', 'matter + energy', '#0EA5E9', 1], ['Closed', 'energy only', '#84CC16', 0], ['Isolated', 'neither', '#F87171', 0]].map(([n, d, c, o], i) => `<rect x="${12 + i * 110}" y="18" width="90" height="60" rx="10" fill="none" stroke="${c}" stroke-width="3" ${i === 2 ? 'stroke-dasharray="0"' : ''}/>${o ? `<rect x="${40 + i * 110}" y="14" width="34" height="8" fill="var(--bg,#0b0b1e)"/>` : ''}${T(28 + i * 110, 52, n, 'ink', 14)}${T(18 + i * 110, 98, d, 'mute', 11)}`).join('')}</svg>`;
+const CONCEPTS = [
+{ id: 'c1', title: 'System, surroundings and state functions',
+  points: ['The <b>system</b> is the part of the universe we study; everything else is the <b>surroundings</b>. They are separated by a real or imaginary <b>boundary</b>. System + surroundings = universe.',
+   '<b>Open system</b>: exchanges matter and energy (an open pot of soup). <b>Closed system</b>: exchanges energy but not matter (a sealed tin being heated). <b>Isolated system</b>: exchanges neither (a perfect thermos flask).',
+   'The <b>state</b> of a system is described by measurable variables such as p, V, T and amount n. A <b>state function</b> depends only on the state, not on how the state was reached: p, V, T, U, H, S, G.',
+   '<b>Path functions</b> depend on the route: <b>work (w)</b> and <b>heat (q)</b>. Their sum, however, equals ΔU, which is a state function.'],
+  picture: picSys,
+  flips: [['Type of system: tea in a closed thermos?', 'Isolated (ideally).'], ['Is work a state function?', 'No, it depends on the path.']],
+  mem: ['Open, Closed, Isolated: matter-energy, energy, nothing', 'The thermos isolates; the sealed tin is closed.'] },
+{ id: 'c2', title: 'Internal energy, work, heat and the first law',
+  points: ['<b>Internal energy (U)</b> is the total energy of a system: chemical, electrical, mechanical and other forms. We cannot measure U itself, only its change ΔU.',
+   'ΔU can change by <b>work</b>: adiabatic work (no heat exchange) on a system raises U: ΔU = w<sub>ad</sub>. Or by <b>heat</b>: heating at constant volume, ΔU = q.',
+   'IUPAC sign convention: <b>w is positive when work is done ON the system</b>; <b>q is positive when heat is ABSORBED by the system</b>. Work done by the system and heat released are negative.',
+   '<b>First law of thermodynamics</b>: the energy of an isolated system is constant (energy can be neither created nor destroyed). Mathematically: <b>ΔU = q + w</b>.',
+   'For an isolated system q = 0 and w = 0, so ΔU = 0.'],
+  formula: 'ΔU = q + w',
+  activity: 'signQ',
+  flips: [['A gas absorbs 300 J and does 200 J of work. ΔU?', '+300 + (−200) = +100 J.'], ['Sign of w when a gas expands?', 'Negative (work done by the system).']],
+  mem: ['IN is Positive', 'Heat in (+q), work done on (+w).'] },
+{ id: 'c3', title: 'Pressure–volume work',
+  points: ['A gas in a cylinder with a frictionless piston, expanding against a constant external pressure p<sub>ex</sub>: <b>w = −p<sub>ex</sub> ΔV</b>. For compression ΔV is negative, so w is positive.',
+   '<b>Reversible</b> process: carried out in infinitely small steps, always almost at equilibrium (p<sub>ex</sub> = p<sub>in</sub> ± dp). For a reversible <b>isothermal</b> expansion of an ideal gas: <b>w<sub>rev</sub> = −2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>)</b>. It is the maximum work.',
+   '<b>Free expansion</b> (into a vacuum, p<sub>ex</sub> = 0): no work is done, w = 0, whether reversible or irreversible.',
+   'For an ideal gas at constant temperature, ΔU = 0, so q = −w: isothermal irreversible q = p<sub>ex</sub>(V<sub>f</sub> − V<sub>i</sub>); isothermal reversible q = 2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>); free expansion q = 0. For an adiabatic change q = 0, ΔU = w<sub>ad</sub>.'],
+  formula: 'w = −p<sub>ex</sub>ΔV;  w<sub>rev</sub> = −2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>)',
+  flips: [['Work in free expansion?', 'Zero (no opposing pressure).'], ['Which gives more work: reversible or irreversible expansion?', 'Reversible (maximum work).']],
+  mem: ['Vacuum = Zero work', 'Nothing pushes back, nothing is done.'] },
+{ id: 'c4', title: 'Enthalpy H',
+  points: ['Most reactions happen at <b>constant pressure</b> (open to air). Then heat absorbed q<sub>p</sub> = ΔU + pΔV. We define <b>enthalpy H = U + pV</b>, so <b>ΔH = ΔU + pΔV = q<sub>p</sub></b>. H is a state function.',
+   'ΔH < 0: <b>exothermic</b> (heat released). ΔH > 0: <b>endothermic</b> (heat absorbed). At constant volume, ΔU = q<sub>v</sub>.',
+   'For reactions with gases, pΔV = Δn<sub>g</sub>RT, so <b>ΔH = ΔU + Δn<sub>g</sub>RT</b>, where Δn<sub>g</sub> = moles of gaseous products − moles of gaseous reactants.',
+   'For solids and liquids the volume change is tiny, so ΔH ≈ ΔU.',
+   'Example: vaporising 1 mol water at 373 K (ΔH = 41 kJ mol⁻¹, Δn<sub>g</sub> = 1): ΔU = 41 − (8.314 × 10⁻³ × 373) = <b>37.9 kJ mol⁻¹</b>.'],
+  formula: 'ΔH = ΔU + Δn<sub>g</sub>RT',
+  activity: 'dngQ',
+  flips: [['Δn<sub>g</sub> for N₂(g) + 3H₂(g) → 2NH₃(g)?', '2 − 4 = −2.'], ['When is ΔH = ΔU?', 'When Δn<sub>g</sub> = 0 (or only solids/liquids).']],
+  mem: ['Gas count decides', 'ΔH − ΔU = (gas products − gas reactants) × RT.'] },
+{ id: 'c5', title: 'Extensive and intensive properties, heat capacity',
+  points: ['<b>Extensive</b> properties depend on the amount of matter: mass, volume, U, H, heat capacity. <b>Intensive</b> properties do not: temperature, pressure, density, molar heat capacity, boiling point. A ratio of two extensive properties is intensive (density = mass/volume).',
+   '<b>Heat capacity C</b>: heat needed to raise the temperature by 1 K: q = C ΔT. <b>Molar heat capacity</b> C<sub>m</sub> = C/n; <b>specific heat capacity</b> c is per gram: <b>q = m c ΔT</b>.',
+   'Water has c = 4.18 J g⁻¹ K⁻¹ (very high), so it warms slowly and is used to store heat.',
+   'For an ideal gas: q<sub>v</sub> = C<sub>V</sub>ΔT = ΔU, q<sub>p</sub> = C<sub>p</sub>ΔT = ΔH, and <b>C<sub>p</sub> − C<sub>V</sub> = R</b> (per mole).'],
+  formula: 'q = m c ΔT;  C<sub>p</sub> − C<sub>V</sub> = R',
+  activity: 'sortExt',
+  flips: [['Is molar heat capacity extensive or intensive?', 'Intensive.'], ['Heat to warm 100 g water by 10 K?', '100 × 4.18 × 10 = 4180 J.']],
+  mem: ['Extensive Expands with amount', 'Double the soup: double the volume and energy, same temperature.'] }
+];
+const ACTIVITIES = {
+  signQ: box => tapSort(box, [['Gas is compressed', 'pos'], ['Gas expands', 'neg'], ['Ice melts in your hand (ice = system)', 'pos'], ['Burning fuel heats the room', 'neg'], ['Stirring water (work on water)', 'pos'], ['Steam escapes and cools the pot', 'neg']],
+    [['pos', 'Positive (energy into the system)'], ['neg', 'Negative (energy out of the system)']], 'signQ', 'Energy in: positive. Energy out: negative.'),
+  dngQ: box => { box.innerHTML = `<p class="numq">For C(graphite) + O₂(g) → CO₂(g), how do ΔH and ΔU compare?</p>${['ΔH = ΔU (Δn<sub>g</sub> = 0)', 'ΔH > ΔU', 'ΔH < ΔU', 'Cannot tell'].map((t, j) => `<button class="opt" data-c="${j === 0 ? 1 : 0}">${t}</button>`).join('')}<div class="dnf"></div>`;
+    $$('.opt', box).forEach(b => b.onclick = () => { $$('.opt', box).forEach(x => { x.disabled = true; if (x.dataset.c === '1') x.classList.add('right'); }); if (b.dataset.c !== '1') b.classList.add('wrong'); $('.dnf', box).innerHTML = `<div class="tip">Gas moles: 1 (CO₂) − 1 (O₂) = 0. Carbon is solid, so it is not counted. ΔH = ΔU.</div>`; award('dngQ', 10, 'Δn<sub>g</sub> counted'); }); },
+  sortExt: box => tapSort(box, [['Mass', 'ext'], ['Volume', 'ext'], ['Enthalpy', 'ext'], ['Temperature', 'int'], ['Density', 'int'], ['Pressure', 'int'], ['Heat capacity', 'ext'], ['Molar heat capacity', 'int']],
+    [['ext', 'Extensive'], ['int', 'Intensive']], 'sortExt', 'Does it double when you double the amount?')
+};
+/* ===== Explore ===== */
+const EXPLORE = [
+{ type: 'exp', key: 'piston', title: 'Piston Work Meter', desc: 'One mole of ideal gas at 300 K expands from 10 L. Choose the way it expands and set the final volume. The shaded area under the p–V curve is the work done by the gas. Which path gives the most work?',
+  ctl: [{ k: 'vf', l: 'Final volume', min: 12, max: 40, v: 20, u: 'L' }, { k: 'm', l: 'Path', opts: [['irr', 'One step (irreversible)'], ['rev', 'Reversible'], ['free', 'Into vacuum']], v: 'irr' }], H: 320,
+  draw(c, W, H, st) { const R = .08314, T = 300, vi = 10, X = v => 50 + (v - 5) * 11, Y = p => 290 - p * 100; const pf = R * T / st.vf;
+    line(c, 50, 290, 500, 290, COL.mute(), 2); line(c, 50, 290, 50, 20, COL.mute(), 2); txt(c, 'V (L)', 470, 312, COL.mute(), '700 12px Inter'); txt(c, 'p (bar)', 56, 22, COL.mute(), '700 12px Inter');
+    c.beginPath(); for (let v = 6; v <= 42; v += .5) { const p = R * T / v; v === 6 ? c.moveTo(X(v), Y(p)) : c.lineTo(X(v), Y(p)); } c.strokeStyle = 'rgba(148,163,184,.6)'; c.lineWidth = 2; c.stroke();
+    c.fillStyle = 'rgba(248,113,113,.35)'; if (st.m === 'irr') c.fillRect(X(vi), Y(pf), X(st.vf) - X(vi), 290 - Y(pf)); else if (st.m === 'rev') { c.beginPath(); c.moveTo(X(vi), 290); for (let v = vi; v <= st.vf; v += .2) c.lineTo(X(v), Y(R * T / v)); c.lineTo(X(st.vf), 290); c.fill(); }
+    circ(c, X(vi), Y(R * T / vi), 6, '#0EA5E9'); circ(c, X(st.vf), Y(pf), 6, '#FACC15'); txt(c, 'start', X(vi) + 8, Y(R * T / vi) - 6, COL.ink(), '700 12px Inter'); },
+  read: st => { const R = 8.314, T = 300, w = st.m === 'free' ? 0 : st.m === 'irr' ? -(R * T / st.vf) * (st.vf - 10) : -2.303 * R * T * Math.log10(st.vf / 10); return [['Work w', fmt(w / 1000, 3) + ' kJ'], ['ΔU (isothermal)', '0'], ['Heat q = −w', fmt(-w / 1000, 3) + ' kJ']]; },
+  tipf: st => st.m === 'rev' ? '🎯 Reversible expansion follows the curve, so the shaded area (work) is the largest possible: w = −2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>).' : st.m === 'free' ? 'Into a vacuum p<sub>ex</sub> = 0: no area, no work.' : '', goal: st => st.m === 'rev', label: 'Maximum work found' },
+{ type: 'exp', key: 'dh', title: 'ΔH vs ΔU Converter', desc: 'Pick a reaction at 298 K. The converter counts gas moles and changes ΔU into ΔH. Find a reaction where they are equal.',
+  ctl: [{ k: 'r', l: 'Reaction', opts: [['nh3', 'N₂ + 3H₂ → 2NH₃'], ['co', 'C + ½O₂ → CO'], ['h2o', 'H₂ + ½O₂ → H₂O(l)'], ['hi', 'H₂ + I₂(g) → 2HI']], v: 'nh3' }], H: 260,
+  draw(c, W, H, st) { const D = RX[st.r]; txt(c, D[0], W / 2, 40, COL.ink(), '800 20px Sora', 'center'); txt(c, 'gas moles: ' + D[2] + ' → ' + D[3], W / 2, 80, '#0EA5E9', '700 16px Inter', 'center');
+    bars(c, 80, 110, 360, 100, [Math.abs(D[1]), Math.abs(D[1] + (D[3] - D[2]) * 8.314e-3 * 298)], ['#F87171', '#FACC15'], ['ΔU', 'ΔH'], Math.max(Math.abs(D[1]), Math.abs(D[1] + (D[3] - D[2]) * 8.314e-3 * 298)) * 1.1); },
+  read: st => { const D = RX[st.r], dn = D[3] - D[2], dh = D[1] + dn * 8.314e-3 * 298; return [['Δn<sub>g</sub>', dn], ['ΔU', fmt(D[1], 4) + ' kJ'], ['ΔH = ΔU + Δn<sub>g</sub>RT', fmt(dh, 4) + ' kJ']]; },
+  tipf: st => st.r === 'hi' ? '🎯 H₂(g) + I₂(g) → 2HI(g): 2 gas moles on each side, Δn<sub>g</sub> = 0, so ΔH = ΔU.' : '', goal: st => st.r === 'hi', label: 'ΔH = ΔU found' },
+{ type: 'rush', key: 'game', title: 'Game: Base Camp Energy Rush', desc: 'Signs, systems and state functions. 12 seconds a round.', n: 8, secs: 12,
+  items: [['A sealed hot tin is a ___ system', ['Closed', 'Open', 'Isolated', 'Adiabatic'], 0, 'Energy only.'], ['Which is a state function?', ['Enthalpy', 'Work', 'Heat', 'Distance walked'], 0, 'Depends on state only.'], ['Gas does 50 J of work: w =', ['−50 J', '+50 J', '0', '−100 J'], 0, 'Work by the system.'], ['Work in expansion into vacuum:', ['0', 'Maximum', 'Negative', 'Positive'], 0, 'p<sub>ex</sub> = 0.'], ['ΔU for an isolated system:', ['0', 'q', 'w', '−q'], 0, 'No exchange.'], ['Intensive property:', ['Temperature', 'Volume', 'Mass', 'Enthalpy'], 0, 'Independent of amount.'], ['C<sub>p</sub> − C<sub>V</sub> =', ['R', '0', 'RT', '2R'], 0, 'Ideal gas, per mole.'], ['Exothermic means ΔH is', ['Negative', 'Positive', 'Zero', 'Infinite'], 0, 'Heat released.'], ['Δn<sub>g</sub> for 2H₂(g) + O₂(g) → 2H₂O(l):', ['−3', '−1', '0', '+3'], 0, 'Liquid not counted.'], ['ΔU = ', ['q + w', 'q − w', 'q × w', 'w − q'], 0, 'First law (IUPAC signs).']] },
+{ type: 'match', key: 'pairs', title: 'Match the process to its condition', desc: 'Tap a process, then what stays constant or zero.', pairs: [['Isothermal', 'Temperature constant'], ['Isobaric', 'Pressure constant'], ['Isochoric', 'Volume constant'], ['Adiabatic', 'No heat exchange (q = 0)'], ['Cyclic', 'ΔU = 0']] }
+];
+const RX = { nh3: ['N₂(g) + 3H₂(g) → 2NH₃(g)', -87.1, 4, 2], co: ['C(s) + ½O₂(g) → CO(g)', -111.8, .5, 1], h2o: ['H₂(g) + ½O₂(g) → H₂O(l)', -282.1, 1.5, 0], hi: ['H₂(g) + I₂(g) → 2HI(g)', 52.5, 2, 2] };
+const SCENE = { title: 'the first law in a pressure cooker', explain: 'the stove gives heat q to the cooker (the system). The gas inside warms (U rises). When the pressure lifts the whistle weight, the system does work on the surroundings (w negative). Every joule is accounted for: ΔU = q + w.',
+  end: 16, steps: [[0, 'The pressure cooker (system) sits on the stove. Its boundary is the steel wall.'], [3, 'Heat flows in from the flame: q is positive. The water and steam inside get hotter: U increases.'], [8, 'Steam pushes the whistle weight up: the system does work on the surroundings, so w is negative.'], [12, 'Energy bookkeeping: ΔU = q + w. Heat in, minus work out, equals the rise in internal energy.']],
+  draw(c, W, H, t) { const cx = 450; rrect(c, cx - 140, 170, 280, 170, 26, '#94A3B8', '#475569', 4); rrect(c, cx - 150, 150, 300, 30, 10, '#64748B'); const lift = t >= 8 ? Math.abs(Math.sin((t - 8) * 6)) * 18 : 0; rrect(c, cx - 14, 110 - lift, 28, 40, 6, '#334155');
+    if (t >= 3) flame(c, cx, 370, 1.4, '#F97316', t); if (t >= 3) for (let k = 0; k < 4; k++) arrow(c, cx - 90 + k * 60, 400, cx - 90 + k * 60, 345, '#F87171', 3);
+    const heat = seg(t, 3, 8); rrect(c, cx - 120, 250 - heat * 40, 240, 80 + heat * 40, 16, `rgba(${Math.round(56 + 190 * heat)},${Math.round(189 - 80 * heat)},248,.55)`);
+    if (t >= 8) { for (let k = 0; k < 6; k++) circ(c, cx + Math.sin(k * 2 + t * 5) * 16, 90 - lift - ((t * 60 + k * 17) % 70), 6, 'rgba(255,255,255,.55)'); arrow(c, cx + 40, 120, cx + 40, 70, '#0EA5E9', 4); txt(c, 'w < 0', cx + 50, 90, '#0EA5E9', '800 18px Inter'); }
+    if (t >= 3) txt(c, 'q > 0', cx - 230, 380, '#F87171', '800 20px Inter'); if (t >= 12) txt(c, 'ΔU = q + w', 140, 120, '#FACC15', '800 30px Sora', 'center'); } };
+const LAB = { title: 'gas in a piston: work of expansion', sim: 'SIMULATED ACTIVITY', desc: 'Simulated activity. Two moles of an ideal gas at 300 K are held in a cylinder at 10 L by pins. Choose the external pressure on the piston, release the pins and let the gas expand to 20 L. Record the work done. Then try a slow, reversible expansion.',
+  aim: 'To show that work depends on the path (external pressure), while ΔU of an ideal gas at constant T is zero.',
+  ctl: [{ k: 'pex', l: 'External pressure', opts: [['0', '0 bar (vacuum)'], ['1', '1 bar'], ['2', '2 bar'], ['rev', 'Reversible']], v: '1' }], state: {}, cols: ['p<sub>ex</sub>', 'ΔV (L)', 'w (J)', 'q (J)'], minRows: 3, anim: true,
+  onCtl(st) { st.go = 0; },
+  acts: [{ b: 'Release the pins', anim: 1.5, run(st) { st.go = 1; const n = 2, R = 8.314, T = 300; let w; if (st.pex === 'rev') w = -2.303 * n * R * T * Math.log10(2); else w = -(+st.pex) * 1e5 * 10e-3; return [st.pex === 'rev' ? 'reversible' : st.pex + ' bar', 10, fmt(w, 4), fmt(-w, 4)]; } }],
+  draw(c, W, H, st) { const p = st.go ? (st._p == null ? 1 : st._p) : 0, V = 10 + 10 * ease(p), x0 = 60, len = 14 * V; rrect(c, x0, 110, 330, 110, 6, 'rgba(14,165,233,.12)', '#94A3B8', 3); rrect(c, x0 + 4, 114, len, 102, 4, 'rgba(14,165,233,.35)');
+    rrect(c, x0 + len, 100, 16, 130, 4, '#475569'); line(c, x0 + len + 16, 165, x0 + len + 60, 165, '#475569', 6);
+    for (let k = 0; k < 14; k++) circ(c, x0 + 14 + (k * 37 % Math.max(20, len - 20)), 125 + (k * 23 % 80), 4, '#0EA5E9');
+    if (!st.go) { circ(c, x0 + len + 30, 92, 6, '#F87171'); circ(c, x0 + len + 30, 238, 6, '#F87171'); }
+    txt(c, 'V = ' + V.toFixed(1) + ' L', 225, 270, COL.ink(), '800 18px Inter', 'center'); txt(c, 'p<sub>ex</sub>'.replace(/<[^>]+>/g, '') + ' = ' + (st.pex === 'rev' ? 'p(gas) − dp' : st.pex + ' bar'), 225, 300, '#FACC15', '700 15px Inter', 'center'); },
+  ask: { q: 'Which expansion did the most work, and why?', o: ['Reversible: the opposing pressure was always nearly equal to the gas pressure', '0 bar: the gas moved fastest', '1 bar: it was in the middle', 'All did the same work'], a: 0, e: 'Reversible work is maximum (3.46 kJ here).' },
+  result: 'w = −p<sub>ex</sub>ΔV: 0 J (vacuum), −1000 J (1 bar), −2000 J (2 bar), −3458 J (reversible). Work depends on the path; ΔU = 0 at constant T, so q = −w.' };
+const REAL = [['🍲 Pressure cooker', 'Heat in, work out through the whistle: the first law in your kitchen.'], ['🧊 Ice box', 'A good cool-box is almost an isolated system.'], ['🚗 Car engine', 'Burning fuel pushes pistons: pV work drives the wheels.'], ['🌊 Coastal climate', 'Water’s high specific heat keeps seaside towns mild.'], ['🫁 Breathing', 'Your lungs do pV work every breath.'], ['🏔 Camping stoves', 'Fuel enthalpy decides how much water you can boil.']];
+const MISC = [['“Heat and temperature are the same.”', 'Heat is energy transferred; temperature is an intensive property.'], ['“Work and heat are state functions.”', 'They depend on the path; only their sum ΔU is a state function.'], ['“A gas expanding into vacuum does work.”', 'With p<sub>ex</sub> = 0, w = 0.'], ['“ΔH is always bigger than ΔU.”', 'It depends on the sign of Δn<sub>g</sub>.'], ['“Count solids in Δn<sub>g</sub>.”', 'Only gases are counted.']];
+const VIVA = [['Why is no work done against vacuum?', 'There is no external pressure to push against.'], ['Why is ΔU zero in these expansions?', 'Ideal gas at constant temperature.'], ['Formula for irreversible work?', 'w = −p<sub>ex</sub>ΔV.'], ['Why is reversible work the largest?', 'The gas always pushes against the highest possible opposing pressure.'], ['1 L bar in joules?', '100 J.']];
+const SOLVED = [
+  { q: 'Two litres of an ideal gas at 10 atm expand isothermally against a constant external pressure of 1 atm until the volume is 10 L. Find the work and heat.', s: ['w = −p<sub>ex</sub>(V<sub>f</sub> − V<sub>i</sub>) = −1 × (10 − 2) = −8 L atm = −8 × 101.3 = <b>−810.4 J</b>', 'Isothermal ideal gas: ΔU = 0 → q = −w = <b>+810.4 J</b>'] },
+  { q: 'Repeat the expansion reversibly (2 L to 10 L at 10 atm initially, isothermal).', s: ['nRT = p<sub>i</sub>V<sub>i</sub> = 10 × 2 = 20 L atm', 'w = −2.303 × 20 × log 5 = −32.2 L atm = <b>−3263 J</b>; q = +3263 J'] },
+  { q: 'If water vapour is an ideal gas, the molar enthalpy of vaporisation at 1 bar and 100 °C is 41 kJ mol⁻¹. Find ΔU.', s: ['H₂O(l) → H₂O(g): Δn<sub>g</sub> = 1', 'ΔU = ΔH − Δn<sub>g</sub>RT = 41 − (8.314 × 10⁻³ × 373) = <b>37.9 kJ mol⁻¹</b>'] },
+  { q: 'A 60.0 g iron block (c = 0.45 J g⁻¹ °C⁻¹) cools from 50 °C to 25 °C. How much heat is released?', s: ['q = m c ΔT = 60.0 × 0.45 × (25 − 50)', '= −675 J: <b>675 J released</b>'] }
+];
+const GEN = {
+  first: { name: 'First law: ΔU = q + w', make() { const q = rnd(1, 9) * 100 * pick([1, -1]), w = rnd(1, 9) * 50 * pick([1, -1]), ans = q + w; return { q: `A system ${q > 0 ? 'absorbs' : 'releases'} ${Math.abs(q)} J of heat and ${w > 0 ? 'has' : 'does'} ${Math.abs(w)} J of work ${w > 0 ? 'done on it' : 'on the surroundings'}. Find ΔU (J).`, ans, unit: 'J', wrong: [[q - w, 'Use IUPAC signs: ΔU = q + w with the right signs.']], hint: 'ΔU = q + w', sol: [`q = ${q}, w = ${w}`, `ΔU = <b>${ans} J</b>`] }; } },
+  wirr: { name: 'Irreversible pV work', make() { const p = rnd(1, 5), vi = rnd(1, 5), vf = vi + rnd(2, 10), ans = -p * (vf - vi) * 101.3; return { q: `A gas expands from ${vi} L to ${vf} L against a constant external pressure of ${p} atm. Find w in joules. (1 L atm = 101.3 J)`, ans, unit: 'J', wrong: [[-ans, 'Expansion: work is done BY the gas, so w is negative.']], hint: 'w = −p<sub>ex</sub>ΔV', sol: [`w = −${p} × (${vf} − ${vi}) = −${p * (vf - vi)} L atm`, `× 101.3 = <b>${fmt(ans, 4)} J</b>`] }; } },
+  wrev: { name: 'Reversible isothermal work', make() { const n = rnd(1, 3), T = pick([298, 300, 350]), r = pick([2, 3, 5, 10]), ans = -2.303 * n * 8.314 * T * Math.log10(r) / 1000; return { q: `${n} mol of an ideal gas expands reversibly and isothermally at ${T} K to ${r} times its volume. Find w (kJ).`, ans, unit: 'kJ', wrong: [[-ans, 'Expansion work is negative.']], hint: 'w = −2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>)', sol: [`w = −2.303 × ${n} × 8.314 × ${T} × log ${r}`, `= <b>${fmt(ans, 4)} kJ</b>`] }; } },
+  dhdu: { name: 'ΔH from ΔU', make() { const R = pick([['C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)', -3, -2213], ['N₂(g) + 3H₂(g) → 2NH₃(g)', -2, -87.1], ['CaCO₃(s) → CaO(s) + CO₂(g)', 1, 175.6], ['2H₂(g) + O₂(g) → 2H₂O(l)', -3, -564.3]]), ans = R[2] + R[1] * 8.314e-3 * 298; return { q: `For ${R[0]}, ΔU = ${R[2]} kJ at 298 K. Find ΔH (kJ).`, ans, unit: 'kJ', wrong: [[R[2] - R[1] * 8.314e-3 * 298, 'ΔH = ΔU + Δn<sub>g</sub>RT (add, with the sign of Δn<sub>g</sub>).']], hint: 'ΔH = ΔU + Δn<sub>g</sub>RT', sol: [`Δn<sub>g</sub> = ${R[1]}`, `ΔH = ${R[2]} + (${R[1]})(8.314 × 10⁻³)(298) = <b>${fmt(ans, 5)} kJ</b>`] }; } },
+  mct: { name: 'Heat from q = mcΔT', make() { const m = rnd(5, 50) * 10, dT = rnd(5, 60), ans = m * 4.18 * dT / 1000; return { q: `How much heat (kJ) is needed to warm ${m} g of water by ${dT} °C at a mountain camp? (c = 4.18 J g⁻¹ °C⁻¹)`, ans, unit: 'kJ', wrong: [[ans * 1000, 'Convert J to kJ.']], hint: 'q = m c ΔT', sol: [`q = ${m} × 4.18 × ${dT} = ${fmt(m * 4.18 * dT, 4)} J`, `= <b>${fmt(ans, 4)} kJ</b>`] }; } }
+};
+const NQ = [
+  ['1', 'State the first law of thermodynamics.', 'The energy of an isolated system is constant; ΔU = q + w.'],
+  ['1', 'Give one example each of an extensive and an intensive property.', 'Extensive: volume (or mass, enthalpy). Intensive: temperature (or density, pressure).'],
+  ['2', 'What are state functions? Give two examples and one non-example.', 'Properties that depend only on the state of the system: U, H (or p, V, T). Work and heat are not.'],
+  ['2', 'Derive the relation ΔH = ΔU + Δn<sub>g</sub>RT.', 'H = U + pV; at constant p, ΔH = ΔU + pΔV; for ideal gases pΔV = Δn<sub>g</sub>RT.'],
+  ['3', 'Calculate w for 1 mol of an ideal gas expanding isothermally and reversibly at 300 K from 10 L to 20 L.', 'w = −2.303 × 1 × 8.314 × 300 × log 2 = −1729 J.'],
+  ['3', 'Explain why work is zero in free expansion and why ΔU = 0 for isothermal expansion of an ideal gas.', 'Free expansion: p<sub>ex</sub> = 0, so w = −p<sub>ex</sub>ΔV = 0. For an ideal gas U depends only on T; constant T means ΔU = 0 (and then q = −w).']
+];
+const QUIZ = [
+  { q: 'Which is a state function?', o: ['Internal energy', 'Work', 'Heat', 'Path length'], a: 0, e: 'Depends on state.' },
+  { q: 'A thermos flask is ideally a(n):', o: ['Isolated system', 'Open system', 'Closed system', 'Adiabatic wall only'], a: 0, e: 'No exchange.' },
+  { q: 'First law (IUPAC):', o: ['ΔU = q + w', 'ΔU = q − w', 'ΔH = q − w', 'ΔU = w − q'], a: 0, e: 'w on system positive.' },
+  { q: 'Work in free expansion:', o: ['Zero', 'Maximum', 'Negative', 'Positive'], a: 0, e: 'p<sub>ex</sub> = 0.' },
+  { q: 'For N₂ + 3H₂ → 2NH₃ (all gases):', o: ['ΔH < ΔU', 'ΔH > ΔU', 'ΔH = ΔU', 'ΔH = 0'], a: 0, e: 'Δn<sub>g</sub> = −2.' },
+  { q: 'Intensive property:', o: ['Density', 'Mass', 'Volume', 'Enthalpy'], a: 0, e: 'Ratio of two extensive.' },
+  { q: 'At constant pressure, heat absorbed equals:', o: ['ΔH', 'ΔU', 'w', 'ΔS'], a: 0, e: 'q<sub>p</sub> = ΔH.' },
+  { q: 'C<sub>p</sub> − C<sub>V</sub> for an ideal gas (per mole):', o: ['R', '0', '2R', 'R/2'], a: 0, e: 'Mayer relation.' },
+  { q: '<b>Assertion (A):</b> Reversible isothermal expansion gives the maximum work.<br><b>Reason (R):</b> The external pressure is always only infinitesimally less than the gas pressure.', o: AR_OPTS, a: 0, e: 'R explains A.' },
+  { q: '<b>Assertion (A):</b> Heat is a state function.<br><b>Reason (R):</b> The sum q + w is a state function.', o: AR_OPTS, a: 3, e: 'A false: q is a path function.' }
+];
+const CASE = { text: 'At the base camp, Navya heats a sealed steel bottle of air (a closed system) with 500 J of heat. Parth then opens a valve that lets the air push a small piston, doing 150 J of work. Dr Rao asks them to do the energy bookkeeping.',
+  qs: [{ q: '(i) Sign of q for the heating:', o: ['Positive', 'Negative', 'Zero', 'Depends on volume'], a: 0, e: 'Heat absorbed.' },
+    { q: '(ii) Sign of w when the air pushes the piston:', o: ['Negative', 'Positive', 'Zero', 'Undefined'], a: 0, e: 'Work by the system.' },
+    { q: '(iii) ΔU of the air overall:', o: ['+350 J', '+650 J', '−350 J', '0 J'], a: 0, e: '500 − 150.' },
+    { q: '(iv) If the bottle were perfectly insulated and sealed, it would be:', o: ['Isolated', 'Open', 'Closed but not isolated', 'Isobaric'], a: 0, e: 'No matter or energy exchange.' }] };
+const MINDMAP = `<details open class="root"><summary>First law</summary>
+ <details open><summary>Basics</summary><div class="leaf">Open, closed, isolated</div><div class="leaf">State vs path functions</div><div class="leaf">Extensive vs intensive</div></details>
+ <details><summary>Energy</summary><div class="leaf">ΔU = q + w</div><div class="leaf">+q absorbed, +w on system</div></details>
+ <details><summary>pV work</summary><div class="leaf">w = −p<sub>ex</sub>ΔV</div><div class="leaf">w<sub>rev</sub> = −2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>)</div><div class="leaf">Free expansion w = 0</div></details>
+ <details><summary>Enthalpy</summary><div class="leaf">H = U + pV, ΔH = q<sub>p</sub></div><div class="leaf">ΔH = ΔU + Δn<sub>g</sub>RT</div><div class="leaf">q = mcΔT, C<sub>p</sub> − C<sub>V</sub> = R</div></details></details>`;
+const REV = [['System types', 'Open, closed, isolated'], ['State functions', 'U, H, p, V, T'], ['Path functions', 'q, w'], ['First law', 'ΔU = q + w'], ['Sign', '+ into the system'], ['Irreversible work', '−p<sub>ex</sub>ΔV'], ['Reversible work', '−2.303 nRT log(V<sub>f</sub>/V<sub>i</sub>)'], ['Enthalpy', 'ΔH = ΔU + Δn<sub>g</sub>RT'], ['Heat', 'q = mcΔT'], ['Ideal gas', 'C<sub>p</sub> − C<sub>V</sub> = R']];
+
+
+/* ===== NotesFlix101 science engine: state, XP, theme, tabs, speech ===== */
+const KEY = 'nf_sci_' + META.part;
+let S = { xp: 0, ev: {}, done: {}, bm: {}, tab: 'learn', streak: { last: '', n: 0 }, theme: 'dark', lite: false, wrong: [], numOK: 0 };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const level = xp => Math.floor(xp / 500) + 1;
+(function streak() {
+  const today = new Date().toISOString().slice(0, 10);
+  if (S.streak.last === today) return;
+  const y = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  S.streak.n = S.streak.last === y ? S.streak.n + 1 : 1; S.streak.last = today;
+  S.xp += Math.min(70, 10 * S.streak.n); save();
+})();
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200); }
+function award(key, xp, label) {
+  if (S.ev[key]) return false;
+  S.ev[key] = Date.now(); S.xp += xp; save(); paintXP(); toast(`+${xp} XP · ${label}`); checkBadges(); return true;
+}
+function paintXP() {
+  $('#xpN').textContent = S.xp; $('#lvN').textContent = level(S.xp); $('#streakN').textContent = S.streak.n;
+  const keys = Object.keys(S.ev), ms = META.milestones;
+  const have = ms.filter(m => keys.includes(m)).length + Math.min(Object.keys(S.done).length, CONCEPTS.length);
+  const pct = Math.round(100 * have / (ms.length + CONCEPTS.length));
+  const bar = $('#partBar'); if (bar) { bar.style.width = pct + '%'; $('#partPct').textContent = pct; }
+}
+function applyTheme() { document.documentElement.dataset.theme = S.theme; }
+function applyLite() { document.body.classList.toggle('lite', S.lite); $('#liteBtn').setAttribute('aria-pressed', S.lite); }
+function redrawAll() { NF.redraws.forEach(f => { try { f(); } catch (e) { console.warn(e); } }); }
+$('#themeBtn').onclick = () => { S.theme = S.theme === 'dark' ? 'light' : 'dark'; applyTheme(); save(); redrawAll(); };
+$('#liteBtn').onclick = () => { S.lite = !S.lite; applyLite(); save(); toast(S.lite ? 'Lite mode on: 3D and effects off' : 'Lite mode off'); NF.onLite && NF.onLite(); };
+function showTab(name) {
+  $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === name));
+  $$('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
+  S.tab = name; save(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (NF.onTab[name]) setTimeout(NF.onTab[name], 30);
+}
+$$('#tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g) showTab(g.dataset.goto); });
+document.addEventListener('click', e => { const f = e.target.closest('.flip'); if (f) f.classList.toggle('on'); });
+let voice = null;
+function pickVoice() { const vs = speechSynthesis.getVoices(); voice = vs.find(v => v.lang === 'en-IN') || vs.find(v => /^en-GB/.test(v.lang)) || vs.find(v => /^en/.test(v.lang)) || null; }
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, onend) {
+  if (!('speechSynthesis' in window)) { toast('Read-aloud is not supported on this browser'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').replace(/×/g, ' times ').replace(/·/g, ' dot ').replace(/θ/g, 'theta').replace(/√/g, 'root of ').replace(/²/g, ' squared').replace(/₀/g, ' nought'));
+  if (voice) u.voice = voice; u.rate = +$('#rate').value || 1; if (onend) u.onend = onend;
+  speechSynthesis.speak(u);
+}
+function stopSpeech() { try { speechSynthesis.cancel(); } catch (e) {} }
+
+/* ===== NotesFlix101 science engine: renderers ===== */
+$('#crumb').textContent = META.crumb;
+$('#hero').innerHTML = `${META.floaties || ''}<span class="kicker">${META.kicker}</span><h1>${META.h1}</h1><h2 class="mute" style="font-weight:600">${META.h2}</h2><p style="max-width:640px">${META.intro}</p>
+ <div class="progressbar" style="max-width:420px" aria-label="Part progress"><i id="partBar"></i></div><p class="mute" style="font-size:13px;margin-top:6px"><span id="partPct">0</span>% of this part done · about ${META.mins} minutes</p>`;
+$('#comicTitle').textContent = META.comicTitle;
+$('#finishTitle').textContent = META.finishTitle;
+$('#arcadeTitle').textContent = META.arcadeTitle;
+$('#nextPart').textContent = META.next;
+$('#finishPart').textContent = `✓ Mark ${META.partName} complete (+50 XP)`;
+$('#objectives').innerHTML = OBJ.map((o, i) => `<div class="obj"><b>0${i + 1}</b><span>${o}</span></div>`).join('');
+
+/* comic */
+let comicI = -1;
+$('#comic').innerHTML = COMIC.map((c, i) => `<div class="panel" data-i="${i}"><svg viewBox="0 150 300 250"><rect y="330" width="300" height="70" fill="rgba(34,211,238,.12)"/>${c.art}</svg><div class="bubble"><b>${c.who}</b>${c.say}</div><span class="pno">${i + 1}</span></div>`).join('');
+function comicGo(d) {
+  comicI = Math.max(0, Math.min(COMIC.length - 1, comicI + d));
+  $$('#comic .panel').forEach((p, i) => p.classList.toggle('show', i <= comicI));
+  $('#comicNext').textContent = comicI === COMIC.length - 1 ? 'Done ✓' : 'Next panel ▶';
+  if (comicI === COMIC.length - 1) award('comic', 10, 'Comic read');
+}
+$('#comicNext').onclick = () => comicGo(1); $('#comicPrev').onclick = () => comicGo(-1);
+$('#comicRead').onclick = () => { speak(COMIC[comicI].who + ' says: ' + COMIC[comicI].say); };
+comicGo(1);
+
+/* concepts */
+$('#concepts').innerHTML = CONCEPTS.map((c, i) => `
+ <div class="secthead" id="${c.id}"><div class="num">${i + 1}</div><h2>${c.title}</h2></div>
+ <div class="card">
+  <ul class="pts">${c.points.map(p => `<li>${p}</li>`).join('')}</ul>
+  ${c.formula ? `<div class="fbox m">${c.formula}</div>` : ''}
+  ${c.picture ? `<div class="picture">${c.picture}</div>` : ''}
+  ${c.activity ? `<div id="act-${c.activity}"></div>` : ''}
+  <div class="flips">${c.flips.map(f => flipCard(f[0], f[1])).join('')}</div>
+  ${c.mem ? `<div class="memcode"><div><div class="tag">MEMORY CODE</div><div class="code">${c.mem[0]}</div></div><div>${c.mem[1]}</div></div>` : ''}
+  <div class="concept-tools"><button class="btn sm" data-read="${i}">🔊 Read aloud</button><button class="btn sm donebtn" data-done="${c.id}" aria-pressed="${!!S.done[c.id]}">✓ I understood this</button><button class="btn sm" data-bm="${c.id}" aria-pressed="${!!S.bm[c.id]}">🔖 Bookmark</button></div>
+ </div>`).join('');
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-read]'); if (r) { const c = CONCEPTS[+r.dataset.read]; speak(c.title + '. ' + c.points.join(' ')); }
+  const d = e.target.closest('[data-done]'); if (d) { const id = d.dataset.done; if (!S.done[id]) { S.done[id] = 1; d.setAttribute('aria-pressed', true); award('concept-' + id, 10, 'Concept understood'); } paintXP(); }
+  const b = e.target.closest('[data-bm]'); if (b) { const id = b.dataset.bm; S.bm[id] = !S.bm[id]; b.setAttribute('aria-pressed', S.bm[id]); save(); toast(S.bm[id] ? 'Bookmarked' : 'Bookmark removed'); }
+});
+$('#reallife').innerHTML = REAL.map(r => flipCard(r[0], r[1])).join('');
+$('#misc').innerHTML = MISC.map(r => flipCard('❌ ' + r[0], r[1], 'Tap to see why')).join('');
+$('#viva').innerHTML = VIVA.map(v => flipCard(v[0], v[1])).join('');
+
+/* tap-sort activity (generic): items [[label, binKey, wrongNote?]], bins [[key, title]] */
+function tapSort(box, items, bins, key, doneNote) {
+  items = items.map(a => ({ t: a[0], k: a[1], n: a[2], r: Math.random() })).sort((a, b) => a.r - b.r);
+  box._items = items;
+  box.innerHTML = `<div class="tip"><b>Quick sort:</b> tap an item, then tap the correct box.</div><div class="sortpool">${items.map((it, i) => `<button class="token" data-i="${i}">${it.t}</button>`).join('')}</div>
+   <div class="bins">${bins.map(b => `<div class="bin" role="button" tabindex="0" data-k="${b[0]}"><h4>${b[1]}</h4><div class="tokens"></div></div>`).join('')}</div><div class="sortMsg"></div>`;
+  let sel = null, placed = 0, miss = 0;
+  $$('.token', box).forEach(t => t.onclick = () => { $$('.token', box).forEach(x => x.classList.remove('sel')); sel = t; t.classList.add('sel'); });
+  $$('.bin', box).forEach(bin => { bin.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bin.click(); } };
+    bin.onclick = () => {
+      if (!sel) { toast('Tap an item first'); return; }
+      const it = items[+sel.dataset.i];
+      if (it.k === bin.dataset.k) { const sp = document.createElement('span'); sp.className = 'token okk'; sp.textContent = it.t; $('.tokens', bin).appendChild(sp); sel.remove(); sel = null;
+        if (++placed === items.length) { $('.sortMsg', box).innerHTML = `<div class="tip ok">All ${items.length} sorted with ${miss} mistake${miss === 1 ? '' : 's'}. ${doneNote || ''}</div>`; award(key, 15, 'Sorting game'); } }
+      else { miss++; sel.classList.remove('nok'); void sel.offsetWidth; sel.classList.add('nok'); $('.sortMsg', box).innerHTML = `<div class="tip bad">${it.n || `${it.t} goes in “${bins.find(b => b[0] === it.k)[1]}”.`}</div>`; }
+    }; });
+}
+
+/* solved examples */
+$('#solved').innerHTML = SOLVED.map((e, i) => `<div class="card"><span class="pill" style="color:var(--hi)">Example ${i + 1}</span><p class="numq" style="margin-top:8px">${e.q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show solution step by step</summary><div class="solution m" style="white-space:normal"><ol>${e.s.map(x => `<li>${x}</li>`).join('')}</ol></div></details></div>`).join('');
+
+/* numerical generator */
+let genType = Object.keys(GEN)[0], cur = null, tries = 0;
+$('#genTypes').innerHTML = Object.entries(GEN).map(([k, g]) => `<button class="btn sm" data-g="${k}" aria-pressed="${k === genType}">${g.name}</button>`).join('');
+$$('#genTypes button').forEach(b => b.onclick = () => { genType = b.dataset.g; $$('#genTypes button').forEach(x => x.setAttribute('aria-pressed', x === b)); newQ(); });
+const near = (x, y) => cur && cur.exact ? Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(y)) : Math.abs(x - y) <= Math.max(Math.abs(y) < 1 ? Math.abs(y) * 0.01 : 0.02, Math.abs(y) * 0.01);
+function newQ() {
+  cur = GEN[genType].make(); tries = 0;
+  $('#genBox').innerHTML = `<p class="numq">${cur.q}</p><form class="ans" id="genForm"><input id="genIn" inputmode="decimal" autocomplete="off" aria-label="Your answer"> <span class="mute">${cur.unit}</span><button class="btn pri sm">Check</button><button type="button" class="btn sm" id="genSkip">New question</button></form><div id="genFb"></div>`;
+  $('#genForm').onsubmit = e => { e.preventDefault(); checkQ(); }; $('#genSkip').onclick = newQ;
+}
+const solHTML = () => `<div class="solution"><b>Solution</b><ol>${cur.sol.map(x => `<li>${x}</li>`).join('')}</ol></div>`;
+function checkQ() {
+  const v = parseFloat($('#genIn').value.replace(',', '.')); if (isNaN(v)) { toast('Type a number'); return; }
+  const fb = $('#genFb');
+  if (near(v, cur.ans)) {
+    S.numOK++; const xp = tries === 0 ? 10 : 5; S.xp += xp; save(); paintXP(); toast(`+${xp} XP · Correct`);
+    fb.innerHTML = `<div class="tip ok">✓ Correct: ${fmt(cur.ans, cur.dp ?? 2)} ${cur.unit}.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Next question ▶</button>`;
+    $('#genNext').onclick = newQ; if (S.numOK >= 3) award('num3', 20, '3 numericals solved'); checkBadges(); return;
+  }
+  tries++; const w = cur.wrong.find(([x]) => near(v, x));
+  if (tries >= 2) { fb.innerHTML = `<div class="tip bad">${w ? w[1] + ' ' : ''}Here is the full working.</div>${solHTML()}<button class="btn pri sm" style="margin-top:10px" id="genNext">Try a new one ▶</button>`; $('#genNext').onclick = newQ; S.wrong.push({ q: cur.q, ans: fmt(cur.ans) }); save(); }
+  else fb.innerHTML = `<div class="tip bad">Not yet. ${w ? w[1] : 'Hint: ' + cur.hint}</div>`;
+}
+newQ();
+$('#ncertQs').innerHTML = NQ.map(([m, q, a], i) => `<div class="card"><span class="pill">${m} mark${m === '1' ? '' : 's'}</span><p style="margin-top:8px;font-weight:600">Q${i + 1}. ${q}</p><details><summary class="btn sm" style="display:inline-flex;list-style:none">Show model answer</summary><div class="solution">${a}</div></details></div>`).join('');
+
+/* quiz */
+let qi = 0, qScore = 0, qStart = 0, qTimer = null, qWrong = [];
+function quizStart() { qi = 0; qScore = 0; qWrong = []; qStart = Date.now(); clearInterval(qTimer);
+  qTimer = setInterval(() => { const el = $('#qTime'); if (el) { const s = Math.floor((Date.now() - qStart) / 1000); el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; } }, 500); quizShow(); }
+function quizShow() {
+  const q = QUIZ[qi];
+  $('#quiz').innerHTML = `<div class="row" style="justify-content:space-between"><span class="pill">Question ${qi + 1} of ${QUIZ.length}</span><span class="chip">⏱ <span id="qTime" class="mono">0:00</span></span></div>
+   <div class="progressbar" style="margin:12px 0"><i style="width:${100 * qi / QUIZ.length}%"></i></div><p class="numq">${q.q}</p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}<div id="qFb"></div>`;
+  $$('#quiz .opt').forEach(b => b.onclick = () => {
+    const i = +b.dataset.i; $$('#quiz .opt').forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); });
+    if (i === q.a) qScore++; else { b.classList.add('wrong'); qWrong.push(qi); S.wrong.push({ q: q.q.replace(/<[^>]+>/g, ''), ans: q.o[q.a] }); save(); }
+    $('#qFb').innerHTML = `<div class="tip ${i === q.a ? 'ok' : 'bad'}">${i === q.a ? '✓ Correct. ' : '✗ '}${q.e}</div><button class="btn pri sm" id="qNext">${qi === QUIZ.length - 1 ? 'See result' : 'Next ▶'}</button>`;
+    $('#qNext').onclick = () => { qi++; qi < QUIZ.length ? quizShow() : quizEnd(); };
+  });
+}
+function quizEnd() {
+  clearInterval(qTimer); const s = Math.floor((Date.now() - qStart) / 1000); S.quizBest = Math.max(S.quizBest || 0, qScore); save();
+  if (award('quiz', 5 * qScore, `Quiz: ${qScore}/${QUIZ.length}`) === false) toast(`Score ${qScore}/${QUIZ.length}. XP for this quiz was already earned.`);
+  $('#quiz').innerHTML = `<h3>You scored ${qScore} / ${QUIZ.length} in ${Math.floor(s / 60)} min ${s % 60} s</h3>${qWrong.length ? `<p>Review your wrong answers:</p>${qWrong.map(i => `<div class="tip bad"><b>Q${i + 1}.</b> ${QUIZ[i].q}<br><b>Answer:</b> ${QUIZ[i].o[QUIZ[i].a]}<br>${QUIZ[i].e}</div>`).join('')}` : '<div class="tip ok">Perfect score!</div>'}<button class="btn pri" id="qAgain">Try again</button>`;
+  $('#qAgain').onclick = quizStart; checkBadges();
+}
+$('#quiz').innerHTML = `<p>${QUIZ.length} questions, including Assertion-Reason. A timer runs while you answer. Wrong answers are saved for review.</p><button class="btn pri" id="qGo">Start challenge</button>`;
+$('#qGo').onclick = quizStart;
+
+/* case */
+let caseScore = 0, caseDone = 0;
+$('#caseq').innerHTML = `<p>${CASE.text}</p>${CASE.qs.map((q, j) => `<div style="margin-top:14px" data-cq="${j}"><p style="font-weight:600">${q.q} <span class="pill">1 mark</span></p>${q.o.map((o, i) => `<button class="opt" data-i="${i}">${String.fromCharCode(97 + i)}) ${o}</button>`).join('')}<div class="cfb"></div></div>`).join('')}<div id="caseRes"></div>`;
+$$('#caseq [data-cq]').forEach(box => { const q = CASE.qs[+box.dataset.cq]; $$('.opt', box).forEach(b => b.onclick = () => {
+  $$('.opt', box).forEach(x => { x.disabled = true; if (+x.dataset.i === q.a) x.classList.add('right'); }); if (+b.dataset.i === q.a) caseScore++; else b.classList.add('wrong');
+  $('.cfb', box).innerHTML = `<div class="tip">${q.e}</div>`;
+  if (++caseDone === CASE.qs.length) { $('#caseRes').innerHTML = `<div class="tip ok"><b>Case score: ${caseScore} / ${CASE.qs.length}</b></div>`; award('case', 5 * caseScore + 5, `Case study: ${caseScore}/${CASE.qs.length}`); }
+}); });
+$('#mindmap').innerHTML = MINDMAP;
+$('#revcards').innerHTML = REV.map(r => flipCard(r[0], r[1])).join('');
+
+/* badges and finish */
+const BADGES = [['quick', '⚡ Quick Learner', () => S.ev.part], ['concepts', META.conceptBadge, () => Object.keys(S.done).length >= CONCEPTS.length], ['lab', '🧪 Lab Scientist', () => S.ev.lab], ['ninja', '🥷 Numerical Ninja', () => S.numOK >= 10], ['master', '👑 Quiz Master', () => (S.quizBest || 0) >= QUIZ.length - 1]];
+function checkBadges() {
+  S.badges = S.badges || {};
+  BADGES.forEach(([k, n, f]) => { if (f() && !S.badges[k]) { S.badges[k] = 1; save(); setTimeout(() => toast('🏅 Badge unlocked: ' + n.slice(2)), 2300); } });
+  $('#badges').innerHTML = BADGES.map(([k, n]) => `<span class="badge ${S.badges[k] ? 'got' : ''}">${n}</span>`).join('');
+}
+$('#finishPart').onclick = () => {
+  const left = [];
+  if (Object.keys(S.done).length < CONCEPTS.length) left.push(`${CONCEPTS.length - Object.keys(S.done).length} concept(s) not marked as understood`);
+  if (!S.ev.quiz) left.push('the MCQ challenge');
+  if (left.length) toast('Still to do: ' + left.join(', ')); else if (!award('part', 50, META.partName + ' complete')) toast(META.partName + ' already completed');
+  checkBadges();
+};
+
+/* boot */
+applyTheme(); applyLite();
+HOOK.init();
+Object.entries(ACTIVITIES).forEach(([k, f]) => { const box = $('#act-' + k); if (box) f(box); });
+contentInit();
+paintXP(); checkBadges();
+if (S.tab && S.tab !== 'learn') showTab(S.tab);
+
+
+</script>
+</body></html>
