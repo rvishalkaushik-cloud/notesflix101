@@ -1,0 +1,21 @@
+{
+ "built": "2026-12-07",
+ "series": [
+  {
+   "slug": "xii-bst",
+   "cls": "XII",
+   "subject": "Business Studies",
+   "papers": 2,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-ent",
+   "cls": "XII",
+   "subject": "Entrepreneurship",
+   "papers": 2,
+   "marks": 70,
+   "minutes": 180
+  }
+ ]
+}

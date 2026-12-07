@@ -119,9 +119,9 @@ a{color:var(--gold)}
     await ref.set(data, { merge: true });
   }
 
-  // ?next=notes/<id>.html: after signing in, go straight back to the note the student came from (same site only).
-  const next = (() => { try { const n = new URLSearchParams(location.search).get('next') || ''; return /^notes\/[A-Za-z0-9._-]+\.html$/.test(n) ? n : ''; } catch (e) { return ''; } })();
-  if (next) { const a = document.querySelector('#done a.btn'); if (a) { a.href = next; a.textContent = 'Back to your note'; } }
+  // ?next=notes/<id>.html (or samples.html?s=<slug>): after signing in, go straight back to the note the student came from (same site only).
+  const next = (() => { try { const n = new URLSearchParams(location.search).get('next') || ''; return /^(notes\/[A-Za-z0-9._-]+\.html|samples\.html\?s=[a-z0-9-]+)$/.test(n) ? n : ''; } catch (e) { return ''; } })();
+  if (next) { const a = document.querySelector('#done a.btn'); if (a) { a.href = next; a.textContent = /^samples/.test(next) ? 'Back to your sample paper' : 'Back to your note'; } }
 
   auth.onAuthStateChanged(user => {
     if (window.gtag) gtag('set', { user_id: user ? user.uid : undefined });
