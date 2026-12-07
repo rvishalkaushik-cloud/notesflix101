@@ -599,3 +599,5 @@ document.querySelectorAll('.an').forEach(el=>{const a=ANS[el.id],n=a.caps.length
  if('IntersectionObserver' in window)new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!seen){seen=true;play();o.disconnect()}},{threshold:.6}).observe(el);
 });
 </script>
+
+<script src="../nf-feedback.js" defer></script>
