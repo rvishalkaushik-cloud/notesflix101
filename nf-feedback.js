@@ -6,7 +6,7 @@
   "use strict";
   if (window.__nfFeedback) return; window.__nfFeedback = 1;
   var EMAIL = "support@notesflix101.com";
-  var STYLE = "card"; // chosen look: "card"
+  var STYLE = "sticky"; // chosen look (6 Dec 2026): "sticky". Others: "card", "soft"
 
   function run() {
     if (document.getElementById("nf-feedback")) return;
