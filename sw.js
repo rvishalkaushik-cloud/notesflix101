@@ -1,6 +1,6 @@
 /* Notesflix 101 — keeps the site readable without a connection.
    Bump CACHE when you change index.html so students get the new version. */
-const CACHE = "notesflix-v768";
+const CACHE = "notesflix-v788";
 const CORE = ["./", "./index.html", "./auth-config.js", "./login.html", "./updates.json", "./manifest.json", "./img/icon-192.png"];
 
 self.addEventListener("install", (e) => {
@@ -23,7 +23,7 @@ self.addEventListener("fetch", (e) => {
   if (/\.mp4$/i.test(new URL(req.url).pathname) || req.headers.has("range")) return;
 
   // CBSE updates: always try the network first so students see the latest, cached when offline
-  if (new URL(req.url).pathname.endsWith("/updates.json") || new URL(req.url).pathname.endsWith("/pay-config.js") || new URL(req.url).pathname.endsWith("/nf-promo.js") || new URL(req.url).pathname.endsWith("/nf-lock.js") || new URL(req.url).pathname.endsWith("/nf-lock.css") || new URL(req.url).pathname.endsWith("/auth-config.js") || new URL(req.url).pathname.includes("/marathon/") || new URL(req.url).pathname.includes("/tests/") || new URL(req.url).pathname.includes("/arcade/") || new URL(req.url).pathname.includes("/arena/") || new URL(req.url).pathname.includes("/lab/") || new URL(req.url).pathname.includes("/writing") || new URL(req.url).pathname.includes("/pyq") || new URL(req.url).pathname.includes("/comics/")) {
+  if (new URL(req.url).pathname.endsWith("/updates.json") || new URL(req.url).pathname.endsWith("/pay-config.js") || new URL(req.url).pathname.endsWith("/nf-promo.js") || new URL(req.url).pathname.endsWith("/nf-lock.js") || new URL(req.url).pathname.endsWith("/nf-lock.css") || new URL(req.url).pathname.endsWith("/nf-feedback.js") || new URL(req.url).pathname.endsWith("/auth-config.js") || new URL(req.url).pathname.endsWith("/home-auth.js") || new URL(req.url).pathname.includes("/marathon/") || new URL(req.url).pathname.includes("/tests/") || new URL(req.url).pathname.includes("/arcade/") || new URL(req.url).pathname.includes("/arena/") || new URL(req.url).pathname.includes("/lab/") || new URL(req.url).pathname.includes("/writing") || new URL(req.url).pathname.includes("/pyq") || new URL(req.url).pathname.includes("/samples") || new URL(req.url).pathname.includes("/comics/")) {
     e.respondWith(
       fetch(req)
         .then((res) => {

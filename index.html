@@ -27,9 +27,9 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0a0a0a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Luckiest+Guy&family=Caveat:wght@600;700&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preload" href="pay-config.js" as="script"><link rel="preload" href="nf-promo.js" as="script">
+<link rel="preload" href="fonts/poppins-800-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style id="nf-fonts">@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bebasneue-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bebasneue-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/caveat-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/caveat-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Luckiest Guy';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/luckiestguy-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Luckiest Guy';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/luckiestguy-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-600-devanagari.woff2) format('woff2');unicode-range:U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-700-devanagari.woff2) format('woff2');unicode-range:U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A}@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-800-devanagari.woff2) format('woff2');unicode-range:U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A}@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-800-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
 <style>
 /* Layout: a cinema billboard on top, then horizontal shelves of hand-drawn note posters. */
 :root{
@@ -596,6 +596,8 @@ footer{border-top:1px dashed rgba(255,255,255,.14)}
 .adbox video{width:100%;height:100%;object-fit:cover;display:block}
 .ad-sound{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:6px;padding:7px 13px;font:700 13px var(--body);cursor:pointer}
 .ad-sound[aria-pressed="true"]{background:#e50914;border-color:#e50914}
+.ad-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.3);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.ad-play svg{width:30px;height:30px;margin-left:3px}.ad-play[hidden]{display:none}
 
 .classbar .classtab[aria-selected="true"]{color:#111 !important}
 .classbar .hint{font-family:var(--body)}
@@ -857,6 +859,9 @@ body.nx-lock{overflow:hidden}
 .nx-mara.nx-write .nx-mg{background:#f5b301;color:#2a1c00}
 .nx-mara.nx-pyq{background:linear-gradient(120deg,rgba(20,214,195,.18),rgba(77,163,255,.16));border-color:rgba(77,163,255,.5);box-shadow:0 0 30px -14px rgba(77,163,255,.9)}
 .nx-mara.nx-pyq .nx-mg{background:#4da3ff;color:#04152a}
+.nx-mara.nx-sp{background:linear-gradient(120deg,rgba(163,230,53,.2),rgba(20,214,195,.14));border-color:rgba(163,230,53,.5);box-shadow:0 0 30px -14px rgba(163,230,53,.9)}
+.nx-mara.nx-sp:hover{box-shadow:0 0 40px -10px rgba(163,230,53,1)}
+.nx-mara.nx-sp .nx-mg{background:#a3e635;color:#1a2e05}
 .nf-hub{max-width:1180px;margin:30px auto 0;padding:0 16px;color:var(--paper)}
 .nf-hub h2{font:400 30px/1 var(--display);letter-spacing:.02em;margin:0 0 14px}
 .nf-hub .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 26px}
@@ -1168,6 +1173,8 @@ body.nz-landing .premium h2,body.nz-landing .access .row-head h2,body.nz-landing
 </style>
 </head>
 <body>
+<script src="pay-config.js"></script>
+<script src="nf-promo.js"></script>
 
 <!-- =====================================================================
      EDIT THIS BLOCK TO ADD OR MOVE NOTES.
@@ -2766,6 +2773,206 @@ const CHAPTERS = [
         url:"notes/h10-15-1.html", keys:"Main kyon likhta hoon मैं क्यों लिखता हूँ Agyeya अज्ञेय हिरोशिमा अनुभूति Kritika Class 10 Hindi A" }
     ] },
 
+  { id:"hin10-ch16", cls:"X", subject:"Hindi", num:"V1", title:"रचना के आधार पर वाक्य भेद (व्याकरण)",
+    tagline:"सरल, संयुक्त, मिश्र वाक्य और आश्रित उपवाक्य: पहचान और रूपांतरण।",
+    art:"documents", thumb:"img/hin10-ch16.jpg", episodes:[
+      { id:"h10-16-1", title:"रचना के आधार पर वाक्य भेद", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"नियम, तालिकाएँ, सरल-संयुक्त-मिश्र रूपांतरण, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-16-1.html", keys:"Rachna ke aadhar par vakya bhed सरल संयुक्त मिश्र वाक्य उपवाक्य Class 10 Hindi A grammar vyakaran" }
+    ] },
+
+  { id:"hin10-ch17", cls:"X", subject:"Hindi", num:"V2", title:"वाच्य (व्याकरण)",
+    tagline:"कर्तृवाच्य, कर्मवाच्य, भाववाच्य: पहचान और एक से दूसरे में बदलना।",
+    art:"documents", thumb:"img/hin10-ch17.jpg", episodes:[
+      { id:"h10-17-1", title:"वाच्य: कर्तृ, कर्म, भाव", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"नियम, बदलने के चरण, तुलना तालिका, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-17-1.html", keys:"Vachya वाच्य कर्तृवाच्य कर्मवाच्य भाववाच्य voice Class 10 Hindi A grammar vyakaran" }
+    ] },
+
+  { id:"hin10-ch18", cls:"X", subject:"Hindi", num:"V3", title:"पद परिचय (व्याकरण)",
+    tagline:"संज्ञा, सर्वनाम, विशेषण, क्रिया और अव्यय का पूरा पद परिचय।",
+    art:"documents", thumb:"img/hin10-ch18.jpg", episodes:[
+      { id:"h10-18-1", title:"पद परिचय", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"हर पद का ढाँचा, उदाहरण तालिकाएँ, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-18-1.html", keys:"Pad parichay पद परिचय संज्ञा सर्वनाम विशेषण क्रिया अव्यय Class 10 Hindi A grammar vyakaran" }
+    ] },
+
+  { id:"hin10-ch19", cls:"X", subject:"Hindi", num:"V4", title:"अलंकार (व्याकरण)",
+    tagline:"उपमा, रूपक, उत्प्रेक्षा, अतिशयोक्ति और मानवीकरण: पहचान के संकेत और उदाहरण।",
+    art:"documents", thumb:"img/hin10-ch19.jpg", episodes:[
+      { id:"h10-19-1", title:"अलंकार: पाँच अर्थालंकार", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"नियम, कविता के उदाहरण, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-19-1.html", keys:"Alankar अलंकार उपमा रूपक उत्प्रेक्षा अतिशयोक्ति मानवीकरण Class 10 Hindi A grammar vyakaran" }
+    ] },
+
+  { id:"hin10-ch20", cls:"X", subject:"Hindi", num:"SP1", title:"बड़े भाई साहब (स्पर्श)",
+    tagline:"बड़े भाई की रटंत पढ़ाई, छोटे भाई का खेल और \"अनुभव\" का पाठ।",
+    art:"documents", thumb:"img/hin10-ch20.jpg", episodes:[
+      { id:"h10-20-1", title:"बड़े भाई साहब: प्रेमचंद", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-20-1.html", keys:"Bade bhai sahab बड़े भाई साहब Premchand प्रेमचंद Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch21", cls:"X", subject:"Hindi", num:"SP2", title:"डायरी का एक पन्ना (स्पर्श)",
+    tagline:"26 जनवरी 1931 का कलकत्ता: झंडे, जुलूस, स्त्रियों का साहस।",
+    art:"documents", thumb:"img/hin10-ch21.jpg", episodes:[
+      { id:"h10-21-1", title:"डायरी का एक पन्ना: सीताराम सेकसरिया", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-21-1.html", keys:"Diary ka ek panna डायरी का एक पन्ना Sitaram Seksaria सुभाष बोस Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch22", cls:"X", subject:"Hindi", num:"SP3", title:"तताँरा-वामीरो कथा (स्पर्श)",
+    tagline:"अंडमान-निकोबार की लोककथा: प्रेम, रूढ़ि और बँटा द्वीप।",
+    art:"documents", thumb:"img/hin10-ch22.jpg", episodes:[
+      { id:"h10-22-1", title:"तताँरा-वामीरो कथा: लीलाधर मंडलोई", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-22-1.html", keys:"Tatara Vamiro katha तताँरा वामीरो Leeladhar Mandloi निकोबार Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch23", cls:"X", subject:"Hindi", num:"SP4", title:"तीसरी कसम के शिल्पकार शैलेंद्र (स्पर्श)",
+    tagline:"शैलेंद्र की इकलौती फ़िल्म, राजकपूर की दोस्ती और कलाकार का दायित्व।",
+    art:"documents", thumb:"img/hin10-ch23.jpg", episodes:[
+      { id:"h10-23-1", title:"तीसरी कसम के शिल्पकार शैलेंद्र: प्रह्लाद अग्रवाल", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-23-1.html", keys:"Teesri kasam ke shilpkar Shailendra तीसरी कसम राजकपूर Prahlad Agrawal Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch24", cls:"X", subject:"Hindi", num:"SP5", title:"अब कहाँ दूसरे के दुख से दुखी होने वाले (स्पर्श)",
+    tagline:"सुलेमान, नूह, लेखक की माँ और वर्सोवा का समुद्र: घटती संवेदना।",
+    art:"documents", thumb:"img/hin10-ch24.jpg", episodes:[
+      { id:"h10-24-1", title:"अब कहाँ दूसरे के दुख से दुखी होने वाले: निदा फ़ाज़ली", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-24-1.html", keys:"Ab kahan doosre ke dukh se dukhi hone wale Nida Fazli निदा फ़ाज़ली पर्यावरण Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch25", cls:"X", subject:"Hindi", num:"SP6", title:"पतझर में टूटी पत्तियाँ (स्पर्श)",
+    tagline:"गिन्नी का सोना (आदर्श बनाम व्यवहार) और झेन की देन (वर्तमान में जीना)।",
+    art:"documents", thumb:"img/hin10-ch25.jpg", episodes:[
+      { id:"h10-25-1", title:"पतझर में टूटी पत्तियाँ: रवींद्र केलेकर", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-25-1.html", keys:"Patjhar mein tooti pattiyan Ravindra Kelekar गिन्नी का सोना झेन की देन Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch26", cls:"X", subject:"Hindi", num:"SP7", title:"कारतूस (स्पर्श)",
+    tagline:"वज़ीर अली की निडरता: कर्नल के खेमे से कारतूस लेकर निकल जाना।",
+    art:"documents", thumb:"img/hin10-ch26.jpg", episodes:[
+      { id:"h10-26-1", title:"कारतूस: हबीब तनवीर (एकांकी)", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-26-1.html", keys:"Kartoos कारतूस Habib Tanvir वज़ीर अली एकांकी Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch27", cls:"X", subject:"Hindi", num:"SP8", title:"कबीर की साखी (स्पर्श)",
+    tagline:"आठ साखियाँ: मीठी वाणी, कस्तूरी, अहंकार, निंदक, प्रेम का एक अक्षर।",
+    art:"documents", thumb:"img/hin10-ch27.jpg", episodes:[
+      { id:"h10-27-1", title:"साखी: कबीर", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-27-1.html", keys:"Kabir sakhi कबीर साखी dohe Sparsh Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch28", cls:"X", subject:"Hindi", num:"SP9", title:"मीरा के पद (स्पर्श)",
+    tagline:"हरि आप हरो जन री भीर; स्याम म्हाने चाकर राखो जी।",
+    art:"documents", thumb:"img/hin10-ch28.jpg", episodes:[
+      { id:"h10-28-1", title:"पद: मीरा", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-28-1.html", keys:"Meera ke pad मीरा के पद Sparsh Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch29", cls:"X", subject:"Hindi", num:"SP10", title:"मनुष्यता (स्पर्श)",
+    tagline:"\"वही मनुष्य है कि जो मनुष्य के लिए मरे\": आठों पद।",
+    art:"documents", thumb:"img/hin10-ch29.jpg", episodes:[
+      { id:"h10-29-1", title:"मनुष्यता: मैथिलीशरण गुप्त", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-29-1.html", keys:"Manushyata मनुष्यता Maithilisharan Gupt मैथिलीशरण गुप्त Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch30", cls:"X", subject:"Hindi", num:"SP11", title:"पर्वत प्रदेश में पावस (स्पर्श)",
+    tagline:"पल-पल बदलती पहाड़ी प्रकृति, मानवीकरण और इंद्रजाल।",
+    art:"documents", thumb:"img/hin10-ch30.jpg", episodes:[
+      { id:"h10-30-1", title:"पर्वत प्रदेश में पावस: सुमित्रानंदन पंत", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-30-1.html", keys:"Parvat pradesh mein pavas Sumitranandan Pant पंत Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch31", cls:"X", subject:"Hindi", num:"SP12", title:"तोप (स्पर्श)",
+    tagline:"कंपनी बाग़ की तोप: विरासत, और अत्याचार का अंत।",
+    art:"documents", thumb:"img/hin10-ch31.jpg", episodes:[
+      { id:"h10-31-1", title:"तोप: वीरेन डंगवाल", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-31-1.html", keys:"Top तोप Viren Dangwal वीरेन डंगवाल कंपनी बाग Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch32", cls:"X", subject:"Hindi", num:"SP13", title:"कर चले हम फ़िदा (स्पर्श)",
+    tagline:"\"अब तुम्हारे हवाले वतन साथियो\": शहीदों का संदेश।",
+    art:"documents", thumb:"img/hin10-ch32.jpg", episodes:[
+      { id:"h10-32-1", title:"कर चले हम फ़िदा: कैफ़ी आज़मी", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-32-1.html", keys:"Kar chale hum fida Kaifi Azmi कैफ़ी आज़मी हक़ीक़त Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch33", cls:"X", subject:"Hindi", num:"SP14", title:"आत्मत्राण (स्पर्श)",
+    tagline:"दुखों से बचाव नहीं, उनसे लड़ने की शक्ति की प्रार्थना।",
+    art:"documents", thumb:"img/hin10-ch33.jpg", episodes:[
+      { id:"h10-33-1", title:"आत्मत्राण: रवींद्रनाथ ठाकुर", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-33-1.html", keys:"Aatmatran आत्मत्राण Rabindranath Tagore टैगोर Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch34", cls:"X", subject:"Hindi", num:"SN1", title:"हरिहर काका (संचयन)",
+    tagline:"15 बीघे ज़मीन, महंत और भाइयों का लालच, काका का मौन।",
+    art:"documents", thumb:"img/hin10-ch34.jpg", episodes:[
+      { id:"h10-34-1", title:"हरिहर काका: मिथिलेश्वर", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-34-1.html", keys:"Harihar kaka हरिहर काका Mithileshwar Sanchayan Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch35", cls:"X", subject:"Hindi", num:"SN2", title:"सपनों के-से दिन (संचयन)",
+    tagline:"बचपन, छुट्टियाँ, पीटी मास्टर प्रीतमचंद और हेडमास्टर शर्मा जी।",
+    art:"documents", thumb:"img/hin10-ch35.jpg", episodes:[
+      { id:"h10-35-1", title:"सपनों के-से दिन: गुरदयाल सिंह", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-35-1.html", keys:"Sapno ke se din सपनों के से दिन Gurdial Singh Sanchayan Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch36", cls:"X", subject:"Hindi", num:"SN3", title:"टोपी शुक्ला (संचयन)",
+    tagline:"टोपी, इफ़्फ़न और दादी: धर्म से ऊपर प्रेम।",
+    art:"documents", thumb:"img/hin10-ch36.jpg", episodes:[
+      { id:"h10-36-1", title:"टोपी शुक्ला: राही मासूम रज़ा", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"भाग-दर-भाग: सार, व्याख्या, NCERT प्रश्न-उत्तर, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-36-1.html", keys:"Topi Shukla टोपी शुक्ला Rahi Masoom Raza Sanchayan Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch37", cls:"X", subject:"Hindi", num:"BV1", title:"पदबंध (व्याकरण)",
+    tagline:"संज्ञा, सर्वनाम, विशेषण, क्रिया, क्रियाविशेषण पदबंध: पहचान के नियम।",
+    art:"documents", thumb:"img/hin10-ch37.jpg", episodes:[
+      { id:"h10-37-1", title:"पदबंध", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"व्याकरण नियम, तालिकाएँ, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-37-1.html", keys:"Padbandh पदबंध phrase Class 10 Hindi B grammar vyakaran Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch38", cls:"X", subject:"Hindi", num:"BV2", title:"रचना के आधार पर वाक्य रूपांतरण (व्याकरण)",
+    tagline:"सरल, संयुक्त, मिश्र वाक्य: पहचान और एक से दूसरे में बदलना।",
+    art:"documents", thumb:"img/hin10-ch38.jpg", episodes:[
+      { id:"h10-38-1", title:"रचना के आधार पर वाक्य रूपांतरण", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"व्याकरण नियम, तालिकाएँ, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-38-1.html", keys:"Vakya roopantaran वाक्य रूपांतरण सरल संयुक्त मिश्र Class 10 Hindi B grammar Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch39", cls:"X", subject:"Hindi", num:"BV3", title:"समास (व्याकरण)",
+    tagline:"अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि: विग्रह और भेद।",
+    art:"documents", thumb:"img/hin10-ch39.jpg", episodes:[
+      { id:"h10-39-1", title:"समास", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"व्याकरण नियम, तालिकाएँ, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-39-1.html", keys:"Samas समास vigrah Class 10 Hindi B grammar vyakaran Class 10 Hindi B" }
+    ] },
+
+  { id:"hin10-ch40", cls:"X", subject:"Hindi", num:"BV4", title:"मुहावरे (व्याकरण)",
+    tagline:"अर्थ, वाक्य-प्रयोग और रिक्त स्थान: पाठों के मुहावरे भी।",
+    art:"documents", thumb:"img/hin10-ch40.jpg", episodes:[
+      { id:"h10-40-1", title:"मुहावरे", mins:20, tier:"free", art:"documents", added:"2026-12-06",
+        desc:"व्याकरण नियम, तालिकाएँ, बोर्ड प्रश्न और मेमोरी कोड।",
+        url:"notes/h10-40-1.html", keys:"Muhavare मुहावरे idioms Class 10 Hindi B grammar vyakaran Class 10 Hindi B" }
+    ] },
+
   { id:"ent-u5", cls:"XII", subject:"Entrepreneurship", unit:"Unit", num:"5", title:"Business Arithmetic",
     tagline:"Break-even, cash flow, working capital, EOQ and returns: the numbers every founder must know.",
     art:"coins", thumb:"img/ent-u5.jpg", episodes:[
@@ -4334,7 +4541,8 @@ CHAPTERS.forEach(function(c){
       <div class="hx-laptop">
        <div class="hx-screen">
         <div class="adbox" id="adbox">
-         <video id="adVid" src="media/intro.mp4" poster="media/intro-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Notesflix 101 intro video"></video>
+         <video id="adVid" data-src="media/intro.mp4" poster="media/intro-poster.jpg" muted loop playsinline preload="none" aria-label="Notesflix 101 intro video"></video>
+         <button type="button" id="adPlay" class="ad-play" aria-label="Play intro video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
          <button type="button" id="adSound" class="ad-sound" aria-pressed="false" aria-label="Turn sound on">🔇 Sound off</button>
         </div>
        </div>
@@ -4437,7 +4645,7 @@ CHAPTERS.forEach(function(c){
   </div>
 </section>
 
-<!--nf-subjects--><section class="nf-hub" id="subjects" aria-label="All subjects"><h2>Browse notes by subject</h2><div class="g"><a href="learn/ix-english.html"><b>Class 9 English (Kaveri)</b><small>8 chapters · 16 parts · 16 free</small></a><a href="learn/ix-hindi.html"><b>Class 9 Hindi (Ganga)</b><small>12 chapters · 24 parts · 12 free</small></a><a href="learn/ix-science.html"><b>Class 9 Science</b><small>13 chapters · 25 parts · 13 free</small></a><a href="learn/ix-sst.html"><b>Class 9 Social Science (SST)</b><small>15 chapters · 29 parts · 15 free</small></a></div><div class="g"><a href="learn/x-english.html"><b>Class 10 English</b><small>28 chapters · 28 parts · 28 free</small></a><a href="learn/x-hindi.html"><b>Class 10 Hindi</b><small>15 chapters · 15 parts · 15 free</small></a><a href="learn/x-maths.html"><b>Class 10 Mathematics</b><small>8 chapters · 16 parts · 8 free</small></a><a href="learn/x-science.html"><b>Class 10 Science</b><small>13 chapters · 23 parts · 1 free</small></a><a href="learn/x-sst.html"><b>Class 10 Social Science (SST)</b><small>21 chapters · 36 parts · 0 free</small></a></div><div class="g"><a href="learn/xi-bst.html"><b>Class 11 Business Studies</b><small>10 chapters · 43 parts · 0 free</small></a><a href="learn/xi-chemistry.html"><b>Class 11 Chemistry</b><small>9 chapters · 36 parts · 9 free</small></a><a href="learn/xi-eco.html"><b>Class 11 Economics</b><small>7 chapters · 20 parts · 0 free</small></a><a href="learn/xi-legal-studies.html"><b>Class 11 Legal Studies</b><small>5 chapters · 9 parts · 9 free</small></a><a href="learn/xi-physics.html"><b>Class 11 Physics</b><small>14 chapters · 55 parts · 14 free</small></a></div><div class="g"><a href="learn/xii-acc.html"><b>Class 12 Accountancy</b><small>7 chapters · 19 parts · 2 free</small></a><a href="learn/xii-biology.html"><b>Class 12 Biology</b><small>13 chapters · 22 parts · 20 free</small></a><a href="learn/xii-bst.html"><b>Class 12 Business Studies</b><small>12 chapters · 43 parts · 3 free</small></a><a href="learn/xii-chemistry.html"><b>Class 12 Chemistry</b><small>10 chapters · 40 parts · 10 free</small></a><a href="learn/xii-eco.html"><b>Class 12 Economics</b><small>9 chapters · 28 parts · 1 free</small></a><a href="learn/xii-english.html"><b>Class 12 English</b><small>20 chapters · 24 parts · 20 free</small></a><a href="learn/xii-ent.html"><b>Class 12 Entrepreneurship</b><small>6 chapters · 15 parts · 2 free</small></a><a href="learn/xii-geography.html"><b>Class 12 Geography</b><small>17 chapters · 36 parts · 17 free</small></a><a href="learn/xii-history.html"><b>Class 12 History</b><small>12 chapters · 24 parts · 12 free</small></a><a href="learn/xii-legal-studies.html"><b>Class 12 Legal Studies</b><small>13 chapters · 16 parts · 16 free</small></a><a href="learn/xii-maths.html"><b>Class 12 Mathematics</b><small>13 chapters · 25 parts · 13 free</small></a><a href="learn/xii-physics.html"><b>Class 12 Physics</b><small>14 chapters · 21 parts · 14 free</small></a><a href="learn/xii-political-science.html"><b>Class 12 Political Science</b><small>15 chapters · 30 parts · 15 free</small></a><a href="learn/xii-psychology.html"><b>Class 12 Psychology</b><small>7 chapters · 14 parts · 7 free</small></a></div><h2>Frequently asked questions</h2><details><summary>What is Notesflix 101?</summary><p>Notesflix 101 is a website of interactive CBSE notes for Classes 9 to 12, founded by Vishal Kaushik (C&amp;S Classes, Gurugram). Each chapter is split into short parts with simple explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers.</p></details><details><summary>Which classes and subjects are covered?</summary><p>Class 9: English (Kaveri), Hindi (Ganga), Science, Social Science (SST). Class 10: English, Hindi, Mathematics, Science, Social Science (SST). Class 11: Business Studies, Chemistry, Economics, Legal Studies, Physics. Class 12: Accountancy, Biology, Business Studies, Chemistry, Economics, English, Entrepreneurship, Geography, History, Legal Studies, Mathematics, Physics, Political Science, Psychology.</p></details><details><summary>Are the notes free?</summary><p>Many parts are free and open with no sign-up; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with the Notesflix Pass: ₹37 for a month, ₹179 for six months or ₹299 for a year.</p></details><details><summary>Where can I find CBSE previous year questions chapter-wise?</summary><p>The free Previous Year Questions section (https://notesflix101.com/pyq.html) has real CBSE board questions from 2023 to 2026, sorted chapter by chapter, with the year, set and how often each chapter is asked. Every chapter page on Notesflix 101 also lists its most repeated board questions.</p></details><details><summary>Do the notes follow the latest syllabus?</summary><p>Yes. Class 9 notes follow the new NCERT books for 2026-27: Exploration (Science), Understanding Society: India and Beyond (Social Science), Kaveri (English) and Ganga (Hindi). Classes 10, 11 and 12 follow the CBSE syllabus and NCERT textbooks.</p></details><details><summary>What is a practice marathon?</summary><p>Every subject has a Practice Marathon of multiple-choice questions taken from the notes (6,835 questions in all): a weekly marathon of 30 questions in 20 minutes with the same set for everyone that week, a 10-question sprint, a 100-question mega marathon and chapter practice. Results show chapter-wise accuracy and the questions you missed.</p></details><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Notesflix 101?","acceptedAnswer":{"@type":"Answer","text":"Notesflix 101 is a website of interactive CBSE notes for Classes 9 to 12, founded by Vishal Kaushik (C&S Classes, Gurugram). Each chapter is split into short parts with simple explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers."}},{"@type":"Question","name":"Which classes and subjects are covered?","acceptedAnswer":{"@type":"Answer","text":"Class 9: English (Kaveri), Hindi (Ganga), Science, Social Science (SST). Class 10: English, Hindi, Mathematics, Science, Social Science (SST). Class 11: Business Studies, Chemistry, Economics, Legal Studies, Physics. Class 12: Accountancy, Biology, Business Studies, Chemistry, Economics, English, Entrepreneurship, Geography, History, Legal Studies, Mathematics, Physics, Political Science, Psychology."}},{"@type":"Question","name":"Are the notes free?","acceptedAnswer":{"@type":"Answer","text":"Many parts are free and open with no sign-up; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with the Notesflix Pass: ₹37 for a month, ₹179 for six months or ₹299 for a year."}},{"@type":"Question","name":"Where can I find CBSE previous year questions chapter-wise?","acceptedAnswer":{"@type":"Answer","text":"The free Previous Year Questions section (https://notesflix101.com/pyq.html) has real CBSE board questions from 2023 to 2026, sorted chapter by chapter, with the year, set and how often each chapter is asked. Every chapter page on Notesflix 101 also lists its most repeated board questions."}},{"@type":"Question","name":"Do the notes follow the latest syllabus?","acceptedAnswer":{"@type":"Answer","text":"Yes. Class 9 notes follow the new NCERT books for 2026-27: Exploration (Science), Understanding Society: India and Beyond (Social Science), Kaveri (English) and Ganga (Hindi). Classes 10, 11 and 12 follow the CBSE syllabus and NCERT textbooks."}},{"@type":"Question","name":"What is a practice marathon?","acceptedAnswer":{"@type":"Answer","text":"Every subject has a Practice Marathon of multiple-choice questions taken from the notes (6,835 questions in all): a weekly marathon of 30 questions in 20 minutes with the same set for everyone that week, a 10-question sprint, a 100-question mega marathon and chapter practice. Results show chapter-wise accuracy and the questions you missed."}}]}</script></section><!--/nf-subjects-->
+<!--nf-subjects--><section class="nf-hub" id="subjects" aria-label="All subjects"><h2>Browse notes by subject</h2><div class="g"><a href="learn/ix-english.html"><b>Class 9 English (Kaveri)</b><small>8 chapters · 16 parts · 16 free</small></a><a href="learn/ix-hindi.html"><b>Class 9 Hindi (Ganga)</b><small>12 chapters · 24 parts · 12 free</small></a><a href="learn/ix-science.html"><b>Class 9 Science</b><small>13 chapters · 25 parts · 13 free</small></a><a href="learn/ix-sst.html"><b>Class 9 Social Science (SST)</b><small>15 chapters · 29 parts · 15 free</small></a></div><div class="g"><a href="learn/x-english.html"><b>Class 10 English</b><small>28 chapters · 28 parts · 28 free</small></a><a href="learn/x-hindi.html"><b>Class 10 Hindi</b><small>40 chapters · 40 parts · 40 free</small></a><a href="learn/x-maths.html"><b>Class 10 Mathematics</b><small>8 chapters · 16 parts · 8 free</small></a><a href="learn/x-science.html"><b>Class 10 Science</b><small>13 chapters · 23 parts · 1 free</small></a><a href="learn/x-sst.html"><b>Class 10 Social Science (SST)</b><small>21 chapters · 36 parts · 0 free</small></a></div><div class="g"><a href="learn/xi-bst.html"><b>Class 11 Business Studies</b><small>10 chapters · 43 parts · 0 free</small></a><a href="learn/xi-chemistry.html"><b>Class 11 Chemistry</b><small>9 chapters · 36 parts · 9 free</small></a><a href="learn/xi-eco.html"><b>Class 11 Economics</b><small>7 chapters · 20 parts · 0 free</small></a><a href="learn/xi-legal-studies.html"><b>Class 11 Legal Studies</b><small>5 chapters · 9 parts · 9 free</small></a><a href="learn/xi-physics.html"><b>Class 11 Physics</b><small>14 chapters · 55 parts · 14 free</small></a></div><div class="g"><a href="learn/xii-acc.html"><b>Class 12 Accountancy</b><small>7 chapters · 19 parts · 2 free</small></a><a href="learn/xii-biology.html"><b>Class 12 Biology</b><small>13 chapters · 22 parts · 20 free</small></a><a href="learn/xii-bst.html"><b>Class 12 Business Studies</b><small>12 chapters · 43 parts · 3 free</small></a><a href="learn/xii-chemistry.html"><b>Class 12 Chemistry</b><small>10 chapters · 40 parts · 10 free</small></a><a href="learn/xii-eco.html"><b>Class 12 Economics</b><small>9 chapters · 28 parts · 1 free</small></a><a href="learn/xii-english.html"><b>Class 12 English</b><small>20 chapters · 24 parts · 20 free</small></a><a href="learn/xii-ent.html"><b>Class 12 Entrepreneurship</b><small>6 chapters · 15 parts · 2 free</small></a><a href="learn/xii-geography.html"><b>Class 12 Geography</b><small>17 chapters · 36 parts · 17 free</small></a><a href="learn/xii-history.html"><b>Class 12 History</b><small>12 chapters · 24 parts · 12 free</small></a><a href="learn/xii-legal-studies.html"><b>Class 12 Legal Studies</b><small>13 chapters · 16 parts · 16 free</small></a><a href="learn/xii-maths.html"><b>Class 12 Mathematics</b><small>13 chapters · 25 parts · 13 free</small></a><a href="learn/xii-physics.html"><b>Class 12 Physics</b><small>14 chapters · 21 parts · 14 free</small></a><a href="learn/xii-political-science.html"><b>Class 12 Political Science</b><small>15 chapters · 30 parts · 15 free</small></a><a href="learn/xii-psychology.html"><b>Class 12 Psychology</b><small>7 chapters · 14 parts · 7 free</small></a></div><h2>Frequently asked questions</h2><details><summary>What is Notesflix 101?</summary><p>Notesflix 101 is a website of interactive CBSE notes for Classes 9 to 12, founded by Vishal Kaushik (C&amp;S Classes, Gurugram). Each chapter is split into short parts with simple explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers.</p></details><details><summary>Which classes and subjects are covered?</summary><p>Class 9: English (Kaveri), Hindi (Ganga), Science, Social Science (SST). Class 10: English, Hindi, Mathematics, Science, Social Science (SST). Class 11: Business Studies, Chemistry, Economics, Legal Studies, Physics. Class 12: Accountancy, Biology, Business Studies, Chemistry, Economics, English, Entrepreneurship, Geography, History, Legal Studies, Mathematics, Physics, Political Science, Psychology.</p></details><details><summary>Are the notes free?</summary><p>Many parts are free and open with no sign-up; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with the Notesflix Pass: ₹37 for a month, ₹179 for six months or ₹299 for a year.</p></details><details><summary>Where can I find CBSE previous year questions chapter-wise?</summary><p>The free Previous Year Questions section (https://notesflix101.com/pyq.html) has real CBSE board questions from 2023 to 2026, sorted chapter by chapter, with the year, set and how often each chapter is asked. Every chapter page on Notesflix 101 also lists its most repeated board questions.</p></details><details><summary>Do the notes follow the latest syllabus?</summary><p>Yes. Class 9 notes follow the new NCERT books for 2026-27: Exploration (Science), Understanding Society: India and Beyond (Social Science), Kaveri (English) and Ganga (Hindi). Classes 10, 11 and 12 follow the CBSE syllabus and NCERT textbooks.</p></details><details><summary>What is a practice marathon?</summary><p>Every subject has a Practice Marathon of multiple-choice questions taken from the notes (6,835 questions in all): a weekly marathon of 30 questions in 20 minutes with the same set for everyone that week, a 10-question sprint, a 100-question mega marathon and chapter practice. Results show chapter-wise accuracy and the questions you missed.</p></details><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Notesflix 101?","acceptedAnswer":{"@type":"Answer","text":"Notesflix 101 is a website of interactive CBSE notes for Classes 9 to 12, founded by Vishal Kaushik (C&S Classes, Gurugram). Each chapter is split into short parts with simple explanations, picture stories, flash cards, quizzes and board-style exam questions with model answers."}},{"@type":"Question","name":"Which classes and subjects are covered?","acceptedAnswer":{"@type":"Answer","text":"Class 9: English (Kaveri), Hindi (Ganga), Science, Social Science (SST). Class 10: English, Hindi, Mathematics, Science, Social Science (SST). Class 11: Business Studies, Chemistry, Economics, Legal Studies, Physics. Class 12: Accountancy, Biology, Business Studies, Chemistry, Economics, English, Entrepreneurship, Geography, History, Legal Studies, Mathematics, Physics, Political Science, Psychology."}},{"@type":"Question","name":"Are the notes free?","acceptedAnswer":{"@type":"Answer","text":"Many parts are free and open with no sign-up; in Class 9, Part 1 of every chapter is free. Each subject page shows exactly which parts are free. The other parts open with the Notesflix Pass: ₹37 for a month, ₹179 for six months or ₹299 for a year."}},{"@type":"Question","name":"Where can I find CBSE previous year questions chapter-wise?","acceptedAnswer":{"@type":"Answer","text":"The free Previous Year Questions section (https://notesflix101.com/pyq.html) has real CBSE board questions from 2023 to 2026, sorted chapter by chapter, with the year, set and how often each chapter is asked. Every chapter page on Notesflix 101 also lists its most repeated board questions."}},{"@type":"Question","name":"Do the notes follow the latest syllabus?","acceptedAnswer":{"@type":"Answer","text":"Yes. Class 9 notes follow the new NCERT books for 2026-27: Exploration (Science), Understanding Society: India and Beyond (Social Science), Kaveri (English) and Ganga (Hindi). Classes 10, 11 and 12 follow the CBSE syllabus and NCERT textbooks."}},{"@type":"Question","name":"What is a practice marathon?","acceptedAnswer":{"@type":"Answer","text":"Every subject has a Practice Marathon of multiple-choice questions taken from the notes (6,835 questions in all): a weekly marathon of 30 questions in 20 minutes with the same set for everyone that week, a 10-question sprint, a 100-question mega marathon and chapter practice. Results show chapter-wise accuracy and the questions you missed."}}]}</script></section><!--/nf-subjects-->
 <footer>
   <div class="wrap">
     <div class="foot-top">
@@ -5085,6 +5293,8 @@ CHAPTERS.forEach(function(c){
 
     if(activeSubject && !filter){
       host.appendChild(backBar());
+      var spb = sampleBanner(activeSubject, activeClass || pickedClass);
+      if(spb) host.appendChild(spb);
       var tb = testBanner(activeSubject, activeClass || pickedClass);
       if(tb) host.appendChild(tb);
       var wb = writeBanner(activeSubject, activeClass || pickedClass);
@@ -5906,6 +6116,18 @@ CHAPTERS.forEach(function(c){
   fetch("tests/index.json", { cache:"no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
     if(d && d.series){ TESTS = d.series; if(activeSubject && !filter) render(); }
   }).catch(function(){});
+  /* ---------- Sample Paper Practice: full sample papers in the CBSE pattern with marking scheme (samples.html) ---------- */
+  function sampleBanner(sub, cl){
+    var S = {"XII|Business Studies":"xii-bst","XII|Entrepreneurship":"xii-ent"};
+    var slug = S[(cl || "XII") + "|" + sub];
+    if(!slug) return null;
+    var a = document.createElement("a");
+    a.className = "nx-mara nx-sp";
+    a.href = "samples.html?s=" + slug;
+    a.innerHTML = '<span class="nx-mi">🧾</span><span class="nx-mt"><b>Sample Paper Practice · ' + esc(sub) + '</b>'
+      + '<span>2 full sample papers · CBSE 2026-27 pattern · marking scheme for every answer · Paper 1 free</span></span><span class="nx-mg">Practise →</span>';
+    return a;
+  }
   function pyqBanner(sub, cl){
     var P = {"XII|Business Studies":"xii-bst","XII|Accountancy":"xii-acc","XII|Economics":"xii-eco","XII|Entrepreneurship":"xii-ent","XII|Chemistry":"xii-chem","XII|Legal Studies":"xii-legal","X|Science":"x-sci","X|Social Science (SST)":"x-sst"};
     var slug = cl ? P[cl + "|" + sub] : null;
@@ -6851,147 +7073,28 @@ CHAPTERS.forEach(function(c){
   }).catch(function(){});
 })();
 </script>
-<script src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-app-compat.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-auth-compat.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-firestore-compat.js"></script>
-<script src="auth-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-app-compat.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-auth-compat.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-firestore-compat.js"></script>
+<script defer src="auth-config.js"></script>
+<script defer src="home-auth.js"></script>
+<script defer src="pay.js"></script>
 <script>
-/* Corner sign-in: Google sign-in right on the home screen. Students stay signed in on this device. */
+/* Intro video: the poster shows first and the 3 MB video is not part of the page load.
+   Phones, Data Saver and low-memory devices: it loads when the student taps play.
+   Big screens: it starts by itself once the page has finished loading. */
 (function(){
-  const cfg = window.NF_AUTH || {};
-  if (!cfg.requireLogin) return;
-  const $ = id => document.getElementById(id);
-  const wrap = $('acctWrap'), btn = $('acct'), menu = $('acctMenu'), mail = $('acctMail'), out = $('acctOut');
-  let auth, db, user = null;
-  try {
-    if (!firebase.apps.length) firebase.initializeApp(cfg.firebase);
-    auth = firebase.auth();
-    db = firebase.firestore();
-    auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(() => {});
-    wrap.hidden = false;
-  } catch (e) { return; }   // home page still works without sign-in
-
-  function render(){
-    if (user) {
-      var nm = (user.displayName || user.email || 'Student').trim();
-      var ini = nm.split(/[\s@.]+/).filter(Boolean).slice(0, 2).map(function(w){ return w.charAt(0).toUpperCase(); }).join('');
-      btn.innerHTML = '<span class="hx-av">' + ini.replace(/[^A-Z0-9]/g, '') + '</span><span class="hx-hi">Hi, ' + nm.split(' ')[0].replace(/[<>&"]/g, '') + '</span>';
-      mail.textContent = user.email || '';
-    } else {
-      btn.textContent = 'Sign in';
-      menu.hidden = true;
-    }
-  }
-  async function saveStudent(u){
-    // joinedAt decides "existing student" free access, so it is written only once (never on later sign-ins).
-    try {
-      const ref = db.collection('students').doc(u.uid);
-      const data = { name: u.displayName || '', email: u.email || '', lastSeen: firebase.firestore.FieldValue.serverTimestamp() };
-      let has = false;
-      try { const d = await ref.get(); has = !!(d.exists && d.data().joinedAt); } catch (_) {}
-      if (!has) {
-        const c = u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime) : null;
-        data.joinedAt = c && !isNaN(c) ? firebase.firestore.Timestamp.fromDate(c) : firebase.firestore.FieldValue.serverTimestamp();
-      }
-      await ref.set(data, { merge: true });
-    } catch (e) { /* signing in still worked */ }
-  }
-  // progress: the home page reads and writes the student's own record once signed in
-  async function loadProgress(u){
-    try {
-      const d = await db.collection('students').doc(u.uid).get();
-      const progress = d.exists && d.data().progress ? d.data().progress : null;
-      document.dispatchEvent(new CustomEvent('nf:progress', { detail: { uid: u.uid, progress } }));
-    } catch (e) {
-      document.dispatchEvent(new CustomEvent('nf:progress', { detail: { uid: u.uid, progress: null, error: true } }));
-    }
-    try {
-      const x = await db.collection('xp').doc(u.uid).get();
-      if (!x.exists || !x.data().first || !x.data().cls) askProfile(u);
-    } catch (e) { /* board stays hidden for this student only */ }
-  }
-  // the last two days of XP, summed per subject: this is what the public XP board reads
-  function xpDays(x){
-    const out = {};
-    Object.keys(x || {}).sort().slice(-2).forEach(day => {
-      const sums = {};
-      Object.keys(x[day]).forEach(k => { const v = x[day][k]; sums[v.s] = (sums[v.s] || 0) + v.x; });
-      out[day] = sums;
-    });
-    return out;
-  }
-  window.nfSaveProgress = function(p){
-    if (!user) return;
-    db.collection('students').doc(user.uid).set({
-      progress: p,
-      progressAt: firebase.firestore.FieldValue.serverTimestamp()
-    }, { merge: true }).catch(() => {});
-    db.collection('xp').doc(user.uid).set({
-      days: xpDays(p.xp),
-      updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-    }, { merge: true }).catch(() => {});
-  };
-  // public read of the XP board: only first name, class and daily XP sums; no email, no full progress
-  window.nfLeaderboard = async function(){
-    const snap = await db.collection('xp').get();
-    return snap.docs.map(d => Object.assign({ uid: d.id }, d.data()));
-  };
-  function askProfile(u){
-    if (document.getElementById('xpProfile')) return;
-    const first = ((u.displayName || '').trim().split(' ')[0]) || '';
-    const m = document.createElement('div');
-    m.className = 'xp-modal'; m.id = 'xpProfile';
-    m.innerHTML = '<div class="xp-card"><h3>One quick step</h3>'
-      + '<p>Your first name and class appear on the Today\u2019s XP board. Only these two are shown.</p>'
-      + '<label for="xpFirst">First name</label><input id="xpFirst" maxlength="20" value="' + first.replace(/"/g, '') + '">'
-      + '<label for="xpCls">Class</label><select id="xpCls"><option value="">Choose</option><option value="XI">Class XI</option><option value="XII">Class XII</option></select>'
-      + '<button class="btn btn-light btn-lg" id="xpSave" type="button">Save</button></div>';
-    document.body.appendChild(m);
-    document.getElementById('xpSave').addEventListener('click', async () => {
-      const f = document.getElementById('xpFirst').value.trim().slice(0, 20);
-      const c = document.getElementById('xpCls').value;
-      if (!f || !c) return;
-      try {
-        await db.collection('xp').doc(u.uid).set({ first: f, cls: c }, { merge: true });
-        m.remove();
-        document.dispatchEvent(new CustomEvent('nf:profile'));
-      } catch (e) { /* keep the box open so they can try again */ }
-    });
-  }
-  auth.onAuthStateChanged(u => {
-    user = u; render();
-    if (window.gtag) gtag('set', { user_id: u ? u.uid : undefined });
-    document.dispatchEvent(new CustomEvent('nf:user', { detail: { uid: u ? u.uid : null } }));
-    if (u) loadProgress(u);
-  });
-
-  btn.addEventListener('click', async () => {
-    if (user) { menu.hidden = !menu.hidden; return; }
-    btn.disabled = true; btn.textContent = 'Signing in…';
-    try {
-      const provider = new firebase.auth.GoogleAuthProvider();
-      provider.setCustomParameters({ prompt: 'select_account' });
-      const res = await auth.signInWithPopup(provider);
-      try { if (window.gtag) gtag('event', (res.additionalUserInfo && res.additionalUserInfo.isNewUser) ? 'sign_up' : 'login', { method: 'Google', page: 'home' }); } catch (_) {}
-      await saveStudent(res.user);
-    } catch (e) {
-      // pop-up blocked (common on phones): use the full sign-in page instead
-      if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) { location.href = 'login.html'; return; }
-    } finally { btn.disabled = false; render(); }
-  });
-  out.addEventListener('click', () => { auth.signOut(); menu.hidden = true; });
-  document.addEventListener('click', e => { if (!wrap.contains(e.target)) menu.hidden = true; });
-})();
-</script>
-<script src="pay-config.js"></script>
-<script src="nf-promo.js"></script>
-<script src="pay.js"></script>
-<script>
-(function(){
-  var v=document.getElementById('adVid'),b=document.getElementById('adSound');if(!v||!b)return;
+  var v=document.getElementById('adVid'),b=document.getElementById('adSound'),pl=document.getElementById('adPlay');if(!v||!b)return;
+  var c=navigator.connection||{},want=false;
+  var auto=window.matchMedia&&matchMedia('(min-width:1024px)').matches&&c.saveData!==true&&!(navigator.deviceMemory&&navigator.deviceMemory<=2);
+  function load(){if(!v.getAttribute('src')){v.preload='auto';v.src=v.getAttribute('data-src')}}
+  function play(){want=true;load();if(pl)pl.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
   function paint(){var on=!v.muted;b.textContent=on?'🔊 Sound on':'🔇 Sound off';b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Turn sound off':'Turn sound on')}
-  b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.volume=0.8;var p=v.play();if(p&&p.catch)p.catch(function(){})}paint()});
-  if('IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.2}).observe(v)}
+  b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.volume=0.8;play()}paint()});
+  if(pl)pl.addEventListener('click',play);
+  if('IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){if(want)play()}else v.pause()})},{threshold:.2}).observe(v)}
+  if(auto){var go=function(){setTimeout(function(){if(!want)play()},1200)};if(document.readyState==='complete')go();else window.addEventListener('load',go)}
+  else if(pl)pl.hidden=false;
   paint();
 })();
 </script>

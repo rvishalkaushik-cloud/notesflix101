@@ -64,7 +64,7 @@ var NF_WHATSAPP = "918130122362";
     var base = new URL(".", location.href).href;
     var inject = '<base href="' + base + '" target="_top">' + protectHead();
     var doc = /<head[^>]*>/i.test(html) ? html.replace(/<head([^>]*)>/i, function (m) { return m + inject; }) : inject + html;
-    doc = doc.replace(/<\/body>/i, protectBody() + '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=\\"#\\"]");if(!a)return;var id=a.getAttribute("href").slice(1);var el=id&&document.getElementById(id);e.preventDefault();if(el)el.scrollIntoView({behavior:"smooth"});else if(id){try{location.hash=id}catch(x){}}});<\/script></body>');
+    doc = doc.replace(/<\/body>/i, protectBody() + '<script src="../nf-feedback.js" defer><\/script><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=\\"#\\"]");if(!a)return;var id=a.getAttribute("href").slice(1);var el=id&&document.getElementById(id);e.preventDefault();if(el)el.scrollIntoView({behavior:"smooth"});else if(id){try{location.hash=id}catch(x){}}});<\/script></body>');
     var t = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i); if (t) document.title = t[1].replace(/<[^>]*>/g, "").trim();
     var f = document.createElement("iframe");
     f.title = document.title || "Note"; f.setAttribute("allow", "fullscreen; autoplay; clipboard-write; encrypted-media"); f.allowFullscreen = true;
