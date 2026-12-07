@@ -1193,6 +1193,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/some-basic-concepts-of
 Matter, measurement, significant figures, laws of chemical combination, the mole, stoichiometry and concentration
 
 - Matter, measurement and significant figures (Part 1) (free): https://notesflix101.com/notes/chem11-1-1.html — Importance of chemistry, states and classification of matter, SI units, precision and accuracy, scientific notation and significant figures. Explore a thermometer converter and accuracy dartboard, play Sig-Fig Sprint, and do the virtual activity on density.
+- Laws of chemical combination, atomic mass and the mole (Part 2) (Pass) — Laws of chemical combination, Dalton’s theory, atomic and molecular mass, average atomic mass, the mole and molar mass, percentage composition, empirical and molecular formulae. Explore the Mole Machine, play Molar Mass Rush, and prepare a standard oxalic acid solution in the virtual lab.
+- Stoichiometry, limiting reagent and concentration (Part 3) (Pass) — Balanced equations, stoichiometric calculations, limiting reagent, molarity, molality, mole fraction and mass percent. Explore the Reactor, titrate NaOH against oxalic acid in the virtual lab, and finish with the Unit 1 final test.
+- NCERT Exercises Solved (Pass) — All 36 end-of-unit NCERT exercises of Some Basic Concepts of Chemistry, solved step by step, with hints and an answer checker for numericals.
 
 ### Structure of Atom
 
@@ -1200,6 +1203,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/structure-of-atom.html
 Subatomic particles, atomic models, Bohr’s model, quantum numbers, orbitals and electronic configuration
 
 - Subatomic particles and atomic models (Part 1) (free): https://notesflix101.com/notes/chem11-2-1.html — Discovery of electron, proton and neutron, atomic number, mass number, isotopes and isobars, Thomson and Rutherford models. Build atoms in the Atom Builder, fire at the gold foil, and do Millikan’s oil drop in the virtual lab.
+- Light, spectra and Bohr’s model (Part 2) (Pass) — Wave nature of light, Planck’s quantum theory, photoelectric effect, line spectrum of hydrogen and Bohr’s model. Explore the photoelectric lab and Bohr jumps, play Photon Rush, and do flame tests in the virtual lab.
+- Quantum model, orbitals and configuration (Part 3) (Pass) — Dual nature, Heisenberg’s uncertainty principle, quantum numbers, shapes of orbitals, Aufbau, Pauli and Hund, electronic configuration and stability of half-filled orbitals. Build configurations, view orbitals, and finish with the Unit 2 final test.
+- NCERT Exercises Solved (Pass) — All 67 end-of-unit NCERT exercises of Structure of Atom, solved step by step, with hints and an answer checker for numericals.
 
 ### Classification of Elements and Periodicity in Properties
 
@@ -1207,6 +1213,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/classification-of-elem
 Building the periodic table, IUPAC names, blocks, atomic size, ionisation enthalpy, electron gain, electronegativity and chemical trends
 
 - The periodic table: from triads to the long form (Part 1) (free): https://notesflix101.com/notes/chem11-3-1.html — Döbereiner, Newlands, Mendeleev and his predictions, modern periodic law, long form, IUPAC names of elements with Z > 100, and s, p, d, f blocks. Find seats with the Seat Finder, name elements in the IUPAC Name Machine, and predict a missing element like Mendeleev.
+- Atomic size and ionisation enthalpy (Part 2) (Pass) — Atomic and ionic radii, isoelectronic species, ionisation enthalpy, shielding and penetration, the Be/B and N/O exceptions, and successive ionisation enthalpies. Explore the size chart and the ionisation enthalpy mountain, and find groups from successive IEs in the virtual lab.
+- Electron gain, electronegativity and chemical trends (Part 3) (Pass) — Electron gain enthalpy, electronegativity, metallic character, valence, nature of oxides, anomalous second period and diagonal relationship. Play the electronegativity tug of war, test period 3 oxides in the virtual lab, and finish with the Unit 3 final test.
+- NCERT Exercises Solved (Pass) — All 40 end-of-unit NCERT exercises of Classification of Elements and Periodicity in Properties, solved step by step, with hints and an answer checker for numericals.
 
 ### Chemical Bonding and Molecular Structure
 
@@ -1214,6 +1223,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/chemical-bonding-and-m
 Lewis structures, ionic and covalent bonds, dipole moment, VSEPR shapes, hybridisation, molecular orbitals and hydrogen bonding
 
 - Ionic and covalent bonds (Part 1) (free): https://notesflix101.com/notes/chem11-4-1.html — Octet rule, Lewis structures, formal charge, limitations of the octet rule, ionic bond and lattice enthalpy, bond parameters, resonance, dipole moment and Fajans’ rules. Add dipole arrows, slide bond orders, and test ionic and covalent solids in the virtual lab.
+- Shapes, VSEPR and hybridisation (Part 2) (Pass) — VSEPR theory and shapes with and without lone pairs, valence bond theory, σ and π bonds, and sp, sp², sp³, sp³d and sp³d² hybridisation. Spin 3-D models in the VSEPR Shape Machine, mix hybrid orbitals, and measure bond angles in the virtual lab.
+- Molecular orbitals and hydrogen bonding (Part 3) (Pass) — LCAO, bonding and antibonding orbitals, energy level diagrams, bond order and magnetism of H₂ to Ne₂ and O₂ ions, and hydrogen bonding. Fill MO diagrams, plot hydride boiling points in the virtual lab, and finish with the Unit 4 final test.
+- NCERT Exercises Solved (Pass) — All 40 end-of-unit NCERT exercises of Chemical Bonding and Molecular Structure, solved step by step, with hints and an answer checker for numericals.
 
 ### Thermodynamics
 
@@ -1221,6 +1233,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/thermodynamics.html
 System and surroundings, first law, work, enthalpy, calorimetry, Hess’s law, bond and lattice enthalpies, entropy and Gibbs energy
 
 - System, first law and enthalpy (Part 1) (free): https://notesflix101.com/notes/chem11-5-1.html — System and surroundings, state functions, internal energy, the first law, pV work (irreversible, reversible, free expansion), enthalpy, ΔH = ΔU + ΔngRT, extensive and intensive properties and heat capacity. Push a piston in the work meter and expand a gas in the virtual lab.
+- Calorimetry, Hess’s law and enthalpies of reaction (Part 2) (Pass) — Bomb and coffee-cup calorimeters, thermochemical equations, standard states, Hess’s law, enthalpy of formation, combustion, atomisation, bond enthalpy, lattice enthalpy (Born–Haber cycle), solution and phase changes. Compare camp fuels and measure the enthalpy of neutralisation in the virtual lab.
+- Spontaneity, entropy and Gibbs energy (Part 3) (Pass) — Spontaneous processes, entropy and the second law, Gibbs energy ΔG = ΔH − TΔS, the four sign cases, crossover temperature and ΔG° = −RT ln K. Play the Gibbs tug-of-war, heat limestone in the virtual lab, and finish with the Unit 5 final test.
+- NCERT Exercises Solved (Pass) — All 22 end-of-unit NCERT exercises of Thermodynamics, solved step by step, with hints and an answer checker for numericals.
 
 ### Equilibrium
 
@@ -1228,6 +1243,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/equilibrium.html
 Physical and chemical equilibrium, Kc and Kp, reaction quotient, Le Chatelier’s principle, acids and bases, pH, weak acids, buffers and solubility product
 
 - Chemical equilibrium and equilibrium constants (Part 1) (free): https://notesflix101.com/notes/chem11-6-1.html — Physical equilibria and Henry’s law, dynamic chemical equilibrium, the law of chemical equilibrium, Kc and Kp, Kp = Kc(RT)^Δn, heterogeneous equilibria, the reaction quotient Q, ICE-table calculations and ΔG° = −RT ln K. Race to equilibrium, balance Q against K, and measure Kc for the HI equilibrium in the virtual lab.
+- Le Chatelier’s principle, acids, bases and pH (Part 2) (Pass) — Le Chatelier’s principle for concentration, pressure, inert gas, temperature and catalyst, strong and weak electrolytes, Arrhenius, Brønsted–Lowry and Lewis acids and bases, conjugate pairs, ionic product of water and the pH scale. Run the Haber plant control room and shift the iron thiocyanate colour in the virtual lab.
+- Weak acids, buffers and solubility product (Part 3) (Pass) — Ka, Kb, degree of ionisation, Ka × Kb = Kw, polybasic acids, acid strength, common ion effect, hydrolysis of salts, buffer solutions and the Henderson equation, solubility product and precipitation. Compare a buffer with water, test salt solutions in the virtual lab, and finish with the Unit 6 final test.
+- NCERT Exercises Solved (Pass) — All 73 end-of-unit NCERT exercises of Equilibrium, solved step by step, with hints and an answer checker for numericals.
 
 ### Redox Reactions
 
@@ -1235,6 +1253,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/redox-reactions.html
 Oxidation and reduction, electron transfer, oxidation numbers, types of redox reactions, balancing redox equations, redox titrations and electrode potentials
 
 - Oxidation, reduction and oxidation number (Part 1) (free): https://notesflix101.com/notes/chem11-7-1.html — Classical and electronic ideas of oxidation and reduction, oxidising and reducing agents, competitive electron transfer between metals, rules for oxidation numbers, Stock notation and redox in terms of oxidation number. Scan oxidation numbers and dip metal strips into salt solutions in the virtual lab.
+- Types of redox reactions and balancing (Part 2) (Pass) — Combination, decomposition, metal, hydrogen and halogen displacement, disproportionation, and balancing redox equations by the oxidation number and half-reaction methods in acidic and basic media. Step through the balancing bench and run halogen displacement in the virtual lab.
+- Redox titrations and electrode processes (Part 3) (Pass) — Redox titrations with KMnO₄, K₂Cr₂O₇ and iodine, the Daniell cell, salt bridge, electrode potential, standard hydrogen electrode, standard electrode potentials and the electrochemical series. Build cells, titrate Fe²⁺ with KMnO₄ in the virtual lab, and finish with the Unit 7 final test.
+- NCERT Exercises Solved (Pass) — All 30 end-of-unit NCERT exercises of Redox Reactions, solved step by step, with hints and an answer checker for numericals.
 
 ### Organic Chemistry: Some Basic Principles and Techniques
 
@@ -1242,6 +1263,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/organic-chemistry-some
 Tetravalence and shapes, structural formulas, classification, IUPAC names, isomerism, electronic effects, reaction mechanism, purification and analysis
 
 - Structure, classification, IUPAC names and isomerism (Part 1) (free): https://notesflix101.com/notes/chem11-8-1.html — Tetravalence and catenation, sp³, sp² and sp carbon, σ and π bonds, complete, condensed, bond-line and wedge-dash formulas, classification, functional groups, homologous series, IUPAC rules and chain, position, functional and metamerism isomers. Build names in the IUPAC Name Machine and build molecular models in the virtual lab.
+- Reaction mechanism and electronic effects (Part 2) (Pass) — Homolytic and heterolytic fission, carbocations, carbanions and free radicals, electrophiles and nucleophiles, curved arrows, inductive, resonance, mesomeric and electromeric effects, hyperconjugation and types of organic reactions. Rank carbocations in the stability meter and measure the pH of chloroacetic acids in the virtual lab.
+- Purification and analysis of organic compounds (Part 3) (Pass) — Sublimation, crystallisation, simple, fractional, reduced pressure and steam distillation, differential extraction, chromatography and Rf, Lassaigne’s test for N, S, halogens and P, and estimation of C, H, N (Dumas and Kjeldahl), halogens (Carius), S, P and O. Separate rose oil on a TLC plate, run Lassaigne’s test in the virtual lab, and finish with the Unit 8 final test.
+- NCERT Exercises Solved (Pass) — All 40 end-of-unit NCERT exercises of Organic Chemistry: Some Basic Principles and Techniques, solved step by step, with hints and an answer checker for numericals.
 
 ### Hydrocarbons
 
@@ -1249,6 +1273,9 @@ Chapter page: https://notesflix101.com/learn/xi-chemistry/hydrocarbons.html
 Alkanes, conformations, alkenes, Markovnikov’s rule, alkynes, benzene, aromaticity and electrophilic substitution
 
 - Alkanes (Part 1) (free): https://notesflix101.com/notes/chem11-9-1.html — Classification of hydrocarbons, preparation of alkanes by hydrogenation, Wurtz reaction, decarboxylation and Kolbe’s electrolysis, boiling point trends, free radical halogenation, combustion, oxidation, isomerisation, aromatisation, pyrolysis and the conformations of ethane. Rotate ethane in the Newman lab and make alkanes with soda lime in the virtual lab.
+- Alkenes and alkynes (Part 2) (Pass) — Structure of C=C and C≡C, geometrical isomerism, preparation, addition of H₂, halogens, HX and water, Markovnikov’s rule and the peroxide effect, Baeyer’s test, ozonolysis, polymerisation, acidic character of alkynes and hydration of alkynes. Use the Markovnikov Machine and test hydrocarbons for unsaturation in the virtual lab.
+- Aromatic hydrocarbons (Part 3) (Pass) — Structure and resonance of benzene, Hückel’s rule, preparation of benzene, nitration, halogenation, sulphonation, Friedel–Crafts alkylation and acylation and their mechanism, addition reactions, directive influence of groups and carcinogenicity. Steer substituents with the Ring GPS, run substitutions in the virtual lab, and finish with the Unit 9 final test.
+- NCERT Exercises Solved (Pass) — All 25 end-of-unit NCERT exercises of Hydrocarbons, solved step by step, with hints and an answer checker for numericals.
 
 ## Class 11 Economics
 
