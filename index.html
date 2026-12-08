@@ -862,6 +862,29 @@ body.nx-lock{overflow:hidden}
 .nx-mara.nx-sp{background:linear-gradient(120deg,rgba(163,230,53,.2),rgba(20,214,195,.14));border-color:rgba(163,230,53,.5);box-shadow:0 0 30px -14px rgba(163,230,53,.9)}
 .nx-mara.nx-sp:hover{box-shadow:0 0 40px -10px rgba(163,230,53,1)}
 .nx-mara.nx-sp .nx-mg{background:#a3e635;color:#1a2e05}
+/* Sample Paper card: 3D lift, glowing border, "Paper 1 Free" badge (motion off under .nf-lite) */
+.nx-mara.nx-sp{position:relative;isolation:isolate;transform-style:preserve-3d;margin-top:18px;border-color:transparent;
+  background:linear-gradient(120deg,rgba(163,230,53,.24),rgba(20,214,195,.16) 60%,rgba(253,224,71,.12));
+  box-shadow:0 14px 30px -12px rgba(0,0,0,.8),0 0 34px -10px rgba(163,230,53,.85);animation:spIn .7s cubic-bezier(.23,1,.32,1) both}
+.nx-sp::before{content:"";position:absolute;inset:-1px;z-index:-1;border-radius:inherit;padding:2px;pointer-events:none;
+  background:linear-gradient(90deg,#a3e635,#14d6c3,#fde047,#a3e635,#14d6c3);background-size:300% 100%;animation:spRing 5s linear infinite;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+.nx-sp-fx{position:absolute;inset:0;z-index:-1;border-radius:inherit;overflow:hidden;pointer-events:none}
+.nx-sp-fx::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:translateX(-120%) skewX(-18deg);animation:spShine 4.5s ease-in-out 1s infinite}
+.nx-sp .nx-mi{font-size:36px;transform:translateZ(36px);animation:spFloat 3s ease-in-out infinite;filter:drop-shadow(0 6px 6px rgba(0,0,0,.5))}
+.nx-sp .nx-mt{transform:translateZ(18px)}
+.nx-sp .nx-mt b{font-size:19px}
+.nx-sp .nx-mg{transform:translateZ(28px);box-shadow:0 6px 16px -4px rgba(163,230,53,.8)}
+.nx-sp-badge{position:absolute;top:-11px;right:14px;z-index:2;transform:translateZ(46px) rotate(3deg);background:linear-gradient(135deg,#fde047,#a3e635);color:#1a2e05;
+  font:900 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.55),0 0 14px rgba(253,224,71,.6);animation:spPulse 2.4s ease-in-out infinite}
+@keyframes spIn{from{opacity:0;transform:perspective(900px) translateY(18px) rotateX(-24deg)}to{opacity:1;transform:none}}
+@keyframes spRing{to{background-position:300% 0}}
+@keyframes spShine{0%,55%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(300%) skewX(-18deg)}}
+@keyframes spFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+@keyframes spPulse{0%,100%{scale:1}50%{scale:1.08}}
+@media (max-width:600px){.nx-sp .nx-mt b{font-size:17px}.nx-sp .nx-mg{width:100%;text-align:center}}
+.nf-lite .nx-sp,.nf-lite .nx-sp::before,.nf-lite .nx-sp-fx::after,.nf-lite .nx-sp .nx-mi,.nf-lite .nx-sp-badge{animation:none !important}
+.nf-lite .nx-sp-fx{display:none}
 .nf-hub{max-width:1180px;margin:30px auto 0;padding:0 16px;color:var(--paper)}
 .nf-hub h2{font:400 30px/1 var(--display);letter-spacing:.02em;margin:0 0 14px}
 .nf-hub .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 26px}
@@ -5971,7 +5994,7 @@ CHAPTERS.forEach(function(c){
     var a = document.createElement("a");
     a.className = "nx-mara nx-sp";
     a.href = "samples.html?s=" + slug;
-    a.innerHTML = '<span class="nx-mi">🧾</span><span class="nx-mt"><b>Sample Paper Practice · ' + esc(sub) + '</b>'
+    a.innerHTML = '<span class="nx-sp-fx" aria-hidden="true"></span><span class="nx-sp-badge">Paper 1 Free</span><span class="nx-mi">🧾</span><span class="nx-mt"><b>Sample Paper Practice · ' + esc(sub) + '</b>'
       + '<span>2 full sample papers · CBSE 2026-27 pattern · marking scheme for every answer · Paper 1 free</span></span><span class="nx-mg">Practise →</span>';
     return a;
   }
@@ -6963,7 +6986,7 @@ CHAPTERS.forEach(function(c){
   function lite(){ return root.classList.contains("nf-lite"); }
 
   /* ---------- A: 3D tilt with a moving shine ---------- */
-  var SEL = ".card, .rcard, .hx-sc, .nx-card";
+  var SEL = ".card, .rcard, .hx-sc, .nx-card, .nx-sp";
   var cur = null;
   function glare(el){
     if(el.classList.contains("nx-card")) return null;    // class cards already carry their own shine
