@@ -1,11 +1,27 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-10",
  "series": [
   {
    "slug": "xii-bst",
    "cls": "XII",
    "subject": "Business Studies",
    "papers": 2,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-acc",
+   "cls": "XII",
+   "subject": "Accountancy",
+   "papers": 10,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-eco",
+   "cls": "XII",
+   "subject": "Economics",
+   "papers": 10,
    "marks": 80,
    "minutes": 180
   },

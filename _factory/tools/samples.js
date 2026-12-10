@@ -1,6 +1,6 @@
 // Sample Paper Practice builder: writes samples/<slug>.json for samples.html.
 //   NF_PASS="<pass key>" node _factory/tools/samples.js <source folder>        (run from the repo root)
-// The source folder holds bst1.js, bst2.js, ent1.js, ent2.js (kept OUTSIDE the repo, so locked papers stay private;
+// The source folder holds bst1-10.js, acc1-10.js, eco1-10.js, ent1.js, ent2.js (kept OUTSIDE the repo, so locked papers stay private;
 // Vishal's copy is in the project files: build-kit/samples/src/).
 // A paper with free:true is written in plain text. Any other paper is AES-GCM sealed with NF_PASS (the Pass key, the
 // same key that vault/pass holds), so Pass holders and free-week students open it after Google sign-in.
@@ -11,10 +11,13 @@ const fs = require("fs"), path = require("path"), { webcrypto: c } = require("cr
 const ROOT = process.cwd();
 const SRC = path.resolve(process.argv[2] || "");
 const PASS = process.env.NF_PASS || "";
+// NF_ONLY="xii-acc,xii-eco" rebuilds just those subjects and keeps the others as they are in samples/index.json.
+const ONLY = (process.env.NF_ONLY || "").split(",").map(x => x.trim()).filter(Boolean);
 if (!process.argv[2] || !fs.existsSync(SRC)) { console.error("usage: node _factory/tools/samples.js <source folder>"); process.exit(1); }
 
 const SUBJECTS = [
-  { slug: "xii-bst", cls: "XII", subject: "Business Studies", code: "054", marks: 80, mins: 180, files: ["bst1.js", "bst2.js"],
+  { slug: "xii-bst", cls: "XII", subject: "Business Studies", code: "054", marks: 80, mins: 180,
+    files: ["bst1.js", "bst2.js", "bst3.js", "bst4.js", "bst5.js", "bst6.js", "bst7.js", "bst8.js", "bst9.js", "bst10.js"],
     chapters: { ch01: "Nature and Significance of Management", ch02: "Principles of Management", ch03: "Business Environment", ch04: "Planning",
       ch05: "Organising", ch06: "Staffing", ch07: "Directing", ch08: "Controlling", ch09: "Financial Management", ch10: "Financial Markets",
       ch11: "Marketing Management", ch12: "Consumer Protection" },
@@ -29,6 +32,51 @@ const SUBJECTS = [
       "Answers to the questions carrying 4 marks may be about 150 words.", "Answers to the questions carrying 6 marks may be about 200 words.",
       "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices.",
       "Attempt all parts of a question together."] },
+  { slug: "xii-acc", cls: "XII", subject: "Accountancy", code: "055", marks: 80, mins: 180,
+    files: ["acc1.js", "acc2.js", "acc3.js", "acc4.js", "acc5.js", "acc6.js", "acc7.js", "acc8.js", "acc9.js", "acc10.js"],
+    chapters: { a01: "Accounting for Partnership: Fundamentals and Goodwill", a02: "Change in Profit-Sharing Ratio", a03: "Admission of a Partner",
+      a04: "Retirement and Death of a Partner", a05: "Dissolution of a Partnership Firm", a06: "Accounting for Share Capital", a07: "Issue of Debentures",
+      a08: "Financial Statements of a Company", a09: "Tools of Financial Analysis", a10: "Accounting Ratios", a11: "Cash Flow Statement" },
+    groups: [["Part A · Partnership (Ch 1–5)", ["a01", "a02", "a03", "a04", "a05"], 36], ["Part A · Company Accounts (Ch 6–7)", ["a06", "a07"], 24],
+      ["Part B · Analysis of Financial Statements (Ch 8–10)", ["a08", "a09", "a10"], 12], ["Part B · Cash Flow Statement", ["a11"], 8]],
+    sections: [{ name: "Part A · Questions 1–16", sub: "1 mark each · multiple-choice, assertion-reason and statement-based", from: 1, to: 16 },
+      { name: "Part A · Questions 17–20", sub: "3 marks each", from: 17, to: 20 },
+      { name: "Part A · Questions 21–22", sub: "4 marks each", from: 21, to: 22 },
+      { name: "Part A · Questions 23–26", sub: "6 marks each", from: 23, to: 26 },
+      { name: "Part B · Questions 27–30", sub: "1 mark each · Analysis of Financial Statements", from: 27, to: 30 },
+      { name: "Part B · Questions 31–32", sub: "3 marks each", from: 31, to: 32 },
+      { name: "Part B · Question 33", sub: "4 marks", from: 33, to: 33 },
+      { name: "Part B · Question 34", sub: "6 marks · Cash Flow Statement", from: 34, to: 34 }],
+    rules: ["This question paper contains 34 questions. All questions are compulsory.",
+      "The paper has two parts: Part A (Accounting for Partnership Firms and Companies) and Part B (Analysis of Financial Statements).",
+      "Questions 1 to 16 and 27 to 30 carry 1 mark each.", "Questions 17 to 20, 31 and 32 carry 3 marks each.",
+      "Questions 21, 22 and 33 carry 4 marks each.", "Questions 23 to 26 and 34 carry 6 marks each.",
+      "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices.",
+      "Show working notes clearly wherever needed. They form part of your answer."] },
+  { slug: "xii-eco", cls: "XII", subject: "Economics", code: "030", marks: 80, mins: 180,
+    files: ["eco1.js", "eco2.js", "eco3.js", "eco4.js", "eco5.js", "eco6.js", "eco7.js", "eco8.js", "eco9.js", "eco10.js"],
+    chapters: { m1: "National Income and Related Aggregates", m2: "Money and Banking", m3: "Determination of Income and Employment",
+      m4: "Government Budget and the Economy", m5: "Balance of Payments", i1: "Indian Economy on the Eve of Independence",
+      i2: "Indian Economy 1950–1990", i3: "Liberalisation, Privatisation and Globalisation", i4: "Human Capital Formation in India",
+      i5: "Rural Development", i6: "Employment: Growth, Informalisation and Other Issues", i7: "Environment and Sustainable Development",
+      i8: "Development Experiences of India and its Neighbours" },
+    groups: [["Macro · National Income", ["m1"], 10], ["Macro · Money and Banking", ["m2"], 6], ["Macro · Income and Employment", ["m3"], 12],
+      ["Macro · Government Budget", ["m4"], 6], ["Macro · Balance of Payments", ["m5"], 6],
+      ["IED · Development 1947–1990 and Reforms since 1991", ["i1", "i2", "i3"], 12], ["IED · Current Challenges", ["i4", "i5", "i6", "i7"], 20],
+      ["IED · India and its Neighbours", ["i8"], 8]],
+    sections: [{ name: "Section A (Macroeconomics) · Questions 1–10", sub: "1 mark each · multiple-choice, assertion-reason and statement-based", from: 1, to: 10 },
+      { name: "Section A · Questions 11–12", sub: "3 marks each · about 60–80 words", from: 11, to: 12 },
+      { name: "Section A · Questions 13–15", sub: "4 marks each · about 80–100 words", from: 13, to: 15 },
+      { name: "Section A · Questions 16–17", sub: "6 marks each · about 100–150 words", from: 16, to: 17 },
+      { name: "Section B (Indian Economic Development) · Questions 18–27", sub: "1 mark each · multiple-choice, assertion-reason and statement-based", from: 18, to: 27 },
+      { name: "Section B · Questions 28–29", sub: "3 marks each · about 60–80 words", from: 28, to: 29 },
+      { name: "Section B · Questions 30–32", sub: "4 marks each · about 80–100 words", from: 30, to: 32 },
+      { name: "Section B · Questions 33–34", sub: "6 marks each · about 100–150 words", from: 33, to: 34 }],
+    rules: ["This question paper contains two sections: Section A – Macroeconomics and Section B – Indian Economic Development.",
+      "This paper contains 20 multiple-choice questions of 1 mark each.", "This paper contains 4 short answer questions of 3 marks each, to be answered in 60 to 80 words.",
+      "This paper contains 6 short answer questions of 4 marks each, to be answered in 80 to 100 words.",
+      "This paper contains 4 long answer questions of 6 marks each, to be answered in 100 to 150 words.",
+      "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices."] },
   { slug: "xii-ent", cls: "XII", subject: "Entrepreneurship", code: "066", marks: 70, mins: 180, files: ["ent1.js", "ent2.js"],
     chapters: { u1: "Entrepreneurial Opportunity", u2: "Entrepreneurial Planning", u3: "Enterprise Marketing", u4: "Enterprise Growth Strategies",
       u5: "Business Arithmetic", u6: "Resource Mobilization" },
@@ -84,7 +132,10 @@ async function seal(text, pw) {
 (async () => {
   const dir = path.join(ROOT, "samples"); fs.mkdirSync(dir, { recursive: true });
   const index = [];
+  let keep = [];
+  if (ONLY.length) { try { keep = JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8")).series || []; } catch (e) { keep = []; } }
   for (const S of SUBJECTS) {
+    if (ONLY.length && !ONLY.includes(S.slug)) { const old = keep.find(x => x.slug === S.slug); if (old) index.push(old); continue; }
     const papers = [];
     for (const f of S.files) {
       const file = path.join(SRC, f); delete require.cache[require.resolve(file)];
