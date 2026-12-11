@@ -89,7 +89,7 @@ const SUBJECTS = [
       "Section A: Questions 1 to 18 are multiple-choice questions of 1 mark each.", "Section B: Questions 19 to 24 are short answer type I questions of 2 marks each.",
       "Section C: Questions 25 to 29 are short answer type II questions of 3 marks each.", "Section D: Questions 30 to 34 are long answer questions of 5 marks each.",
       "There is no overall choice. However, an internal choice has been provided in some questions of Sections B, C and D. Attempt only one of the choices."] },
-  { slug: "x-maths", cls: "X", subject: "Mathematics (Standard)", code: "041", marks: 80, mins: 180, files: ["xm1.js"],
+  { slug: "x-maths", cls: "X", shuffle: true, subject: "Mathematics (Standard)", code: "041", marks: 80, mins: 180, files: ["xm1.js", "xm2.js", "xm3.js", "xm4.js", "xm5.js"],
     chapters: { c1: "Real Numbers", c2: "Polynomials", c3: "Pair of Linear Equations in Two Variables", c4: "Quadratic Equations",
       c5: "Arithmetic Progressions", c6: "Triangles", c7: "Coordinate Geometry", c8: "Introduction to Trigonometry",
       c9: "Some Applications of Trigonometry", c10: "Circles", c11: "Areas Related to Circles", c12: "Surface Areas and Volumes",
@@ -109,7 +109,7 @@ const SUBJECTS = [
       "Section E: Questions 36 to 38 are case-based questions of 4 marks each, with sub-parts of 1, 1 and 2 marks.",
       "There is no overall choice. However, internal choice has been given in 2 questions of Section B, 2 of Section C, 2 of Section D and in the 2-mark part of each case study.",
       "Draw neat figures wherever required. Take π = 22/7 wherever required, unless stated otherwise.", "Use of a calculator is not allowed."] },
-  { slug: "x-sci", cls: "X", subject: "Science", code: "086", marks: 80, mins: 180, files: ["xs1.js"],
+  { slug: "x-sci", cls: "X", shuffle: true, subject: "Science", code: "086", marks: 80, mins: 180, files: ["xs1.js", "xs2.js", "xs3.js", "xs4.js", "xs5.js"],
     chapters: { s1: "Chemical Reactions and Equations", s2: "Acids, Bases and Salts", s3: "Metals and Non-metals", s4: "Carbon and its Compounds",
       s5: "Life Processes", s6: "Control and Coordination", s7: "How do Organisms Reproduce?", s8: "Heredity", s9: "Light: Reflection and Refraction",
       s10: "The Human Eye and the Colourful World", s11: "Electricity", s12: "Magnetic Effects of Electric Current", s13: "Our Environment" },
@@ -128,7 +128,7 @@ const SUBJECTS = [
       "Answers to 2-mark questions should be about 30 words, 3-mark questions about 50 to 80 words and 5-mark questions about 80 to 120 words.",
       "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices.",
       "Draw neat, labelled diagrams wherever required."] },
-  { slug: "x-sst", cls: "X", subject: "Social Science", code: "087", marks: 80, mins: 180, files: ["xss1.js"],
+  { slug: "x-sst", cls: "X", shuffle: true, subject: "Social Science", code: "087", marks: 80, mins: 180, files: ["xss1.js", "xss2.js", "xss3.js", "xss4.js", "xss5.js"],
     chapters: { h1: "The Rise of Nationalism in Europe", h2: "Nationalism in India", h3: "The Making of a Global World", h4: "The Age of Industrialisation",
       h5: "Print Culture and the Modern World", g1: "Resources and Development", g2: "Forest and Wildlife Resources", g3: "Water Resources",
       g4: "Agriculture", g5: "Minerals and Energy Resources", g6: "Manufacturing Industries", g7: "Lifelines of National Economy",
@@ -147,6 +147,19 @@ const SUBJECTS = [
       "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices."] }
 ];
 
+// Class X sources list each MCQ's right answer first; the builder mixes the options in a fixed, repeatable order
+// so the right answer is spread over (a)–(d). Assertion-reason options keep their standard order.
+function seedOf(str) { let h = 2166136261; for (const ch of str) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function mixOptions(S, P) {
+  return P.qs.map(q => {
+    if (!S.shuffle || !q.o || /^Both Assertion/.test(q.o[0])) return q;
+    let x = seedOf(S.slug + "|" + P.id + "|" + q.n);
+    const rnd = () => { x = (x + 0x6D2B79F5) >>> 0; let t = x; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const idx = q.o.map((_, i) => i);
+    for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+    return Object.assign({}, q, { o: idx.map(i => q.o[i]), a: idx.indexOf(q.a) });
+  });
+}
 function fail(msg) { console.error("✗ " + msg); process.exitCode = 1; }
 function msTotal(ms) { return ms.reduce((t, p) => t + p[1], 0); }
 function check(S, P) {
@@ -200,7 +213,7 @@ async function seal(text, pw) {
       const P = require(file);
       const per = check(S, P);
       const blueprint = S.groups.map(g => [g[0], g[2], g[1]]);
-      const body = { id: P.id, title: P.title, qs: P.qs };
+      const body = { id: P.id, title: P.title, qs: mixOptions(S, P) };
       const entry = { id: P.id, title: P.title, free: !!P.free, blueprint, chMarks: per };
       if (P.level) entry.level = P.level;
       if (P.free) entry.paper = body;
