@@ -17,7 +17,7 @@ if (!process.argv[2] || !fs.existsSync(SRC)) { console.error("usage: node _facto
 
 const SUBJECTS = [
   { slug: "xii-bst", cls: "XII", subject: "Business Studies", code: "054", marks: 80, mins: 180,
-    files: ["bst1.js", "bst2.js", "bst3.js", "bst4.js", "bst5.js", "bst6.js", "bst7.js", "bst8.js", "bst9.js", "bst10.js"],
+    files: ["bst1.js", "bst2.js", "bst3.js", "bst4.js", "bst5.js", "bst6.js", "bst7.js", "bst8.js", "bst9.js", "bst10.js", "bst11.js", "bst12.js"],
     chapters: { ch01: "Nature and Significance of Management", ch02: "Principles of Management", ch03: "Business Environment", ch04: "Planning",
       ch05: "Organising", ch06: "Staffing", ch07: "Directing", ch08: "Controlling", ch09: "Financial Management", ch10: "Financial Markets",
       ch11: "Marketing Management", ch12: "Consumer Protection" },
