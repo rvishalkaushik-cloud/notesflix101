@@ -297,7 +297,7 @@ table.mt th{background:var(--panel2)}
     var fw = freeWeekOn();
     if(!user) return '<div class="lockbox"><p>' + (fw ? '🎉 <b>Free this week.</b> Sign in with Google to open this paper.' : 'This paper is part of the <b>Notesflix Pass</b>. Sign in if you have the Pass.') + '</p>'
       + '<button class="btn small" id="signin" type="button">Sign in with Google</button>' + (fw ? '' : ' <a class="btn ghost small" href="index.html#getpass">Get the Pass</a>') + '</div>';
-    return '<div class="lockbox"><p>Signed in as ' + esc(user.email || "") + '. This paper opens with the <b>Notesflix Pass</b> (₹37 a month).</p><a class="btn small" href="index.html#getpass">Get the Pass</a></div>';
+    return '<div class="lockbox"><p>Signed in as ' + esc(user.email || "") + '. This paper opens with the <b>Notesflix Pass</b> (₹29 a month, was ₹37).</p><a class="btn small" href="index.html#getpass">Get the Pass</a></div>';
   }
   function signIn(){
     try {

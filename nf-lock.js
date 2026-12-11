@@ -180,7 +180,7 @@ var NF_WHATSAPP = "918130122362";
       var sub = p.days <= 31 ? "≈ ₹" + perDay(p) + " a day" : "≈ ₹" + perMonth(p) + " a month";
       return '<a role="listitem" class="plan' + (p.best ? " best" : "") + '" href="../index.html#getpass" data-plan="' + esc(p.id) + '">' +
         "<span><b>" + esc(p.name) + "</b>" + (p.best ? '<em class="tag">BEST VALUE</em>' : "") + "<small>" + esc(sub) + "</small></span>" +
-        '<span class="pr">₹' + esc(p.rupees) + "</span></a>";
+        '<span class="pr">' + (p.was ? '<s class="was">₹' + esc(p.was) + "</s> " : "") + "₹" + esc(p.rupees) + "</span></a>";
     }).join("") + "</div>";
   }
   function passBlock() {
@@ -195,7 +195,7 @@ var NF_WHATSAPP = "918130122362";
       '<h2 class="h2">Unlock this note' + (nPass > 1 ? " and " + (nPass - 1) + " more in this chapter" : "") + "</h2>" +
       '<ul class="perks">' + perks.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
       planRows() +
-      '<a class="btn" id="buy" href="../index.html#getpass">Get the Pass' + (cheapest ? " · ₹" + esc(cheapest.rupees) : "") + "</a>" +
+      '<a class="btn" id="buy" href="../index.html#getpass">Get the Pass' + (cheapest ? " · " + (cheapest.was ? "<s>₹" + esc(cheapest.was) + "</s> " : "") + "₹" + esc(cheapest.rupees) : "") + "</a>" +
       '<ul class="trust"><li>Pay once, no auto-renewal</li><li>UPI, cards or net banking</li><li>Opens instantly on every device you sign in with</li></ul>';
   }
   function previewBlock() {
