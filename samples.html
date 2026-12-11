@@ -263,12 +263,12 @@ table.mt th{background:var(--panel2)}
     backBtn.textContent = "← Home"; backBtn.href = "index.html";
     document.title = "Sample Paper Practice · Class 10 and Class 12 | Notesflix 101";
     var h = '<div class="kick">Class 10 and Class 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
-      + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks and internal choices. Some papers are at board level and some are tougher on purpose. Attempt a paper, check each answer against its marking scheme and see where you lose marks. Paper 1 of every subject is free.</p>';
+      + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks and internal choices. Papers tagged Tougher than board go above exam level on purpose. Attempt a paper, check each answer against its marking scheme and see where you lose marks. Paper 1 of every subject is free.</p>';
     [["XII", "Class 12"], ["X", "Class 10"]].forEach(function(c){
       h += '<h2 class="clsh" id="c' + c[0].toLowerCase() + '">' + c[1] + '</h2><div class="subs">';
       SERIES.filter(function(s){ return s.cls === c[0]; }).forEach(function(s){
         var b = BUILT[s.slug];
-        if(b) h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · ' + b.papers + ' sample papers · Paper 1 free</span></a>';
+        if(b) h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · ' + (b.papers === 1 ? '1 free sample paper · more coming' : b.papers + ' sample papers · Paper 1 free') + '</span></a>';
         else h += '<div class="sub soon"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · coming soon</span></div>';
       });
       h += '</div>';
@@ -282,7 +282,7 @@ table.mt th{background:var(--panel2)}
     backBtn.textContent = "← Back to notes"; backBtn.href = "index.html";
     var st = load()[slug] || {};
     var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + ' (' + esc(D.code) + ')</div><h1>Sample Paper Practice</h1>'
-      + '<p class="lead">Original sample papers made by Notesflix 101 in the CBSE 2026-27 pattern, with the same unit weightage, question types, internal choices and difficulty as the board paper. Every question comes with a marking scheme, so you can mark yourself the way an examiner would.</p>'
+      + '<p class="lead">Original sample papers made by Notesflix 101 in the CBSE 2026-27 pattern, with the same unit weightage, question types and internal choices as the board paper. Papers tagged Tougher than board go above exam level on purpose. Every question comes with a marking scheme, so you can mark yourself the way an examiner would.</p>'
       + '<div class="chips"><span class="chip"><b>' + nq() + '</b> questions</span><span class="chip"><b>' + D.marks + '</b> marks</span><span class="chip"><b>' + hrs() + '</b> hours</span><span class="chip">CBSE 2026-27 pattern</span></div>'
       + '<div class="papers">';
     D.papers.forEach(function(p){
@@ -378,7 +378,7 @@ table.mt th{background:var(--panel2)}
     });
     h += '<div class="card noprint" id="finish"><h2>Finished?</h2><p class="note">MCQs are marked for you. For written answers, open the marking scheme and give yourself marks. Questions you have not marked count as 0.</p><button class="btn lime" id="finB" type="button">See my result</button></div>'
       + '<div id="result"></div>'
-      + '<p class="disclaim">Practice paper by Notesflix 101 in the CBSE 2026-27 board pattern. Not an official CBSE paper.</p>';
+      + '<p class="disclaim">Practice paper by Notesflix 101 in the CBSE 2026-27 board pattern. Not an official CBSE paper. Spotted a mistake? Write to <a href="mailto:support@notesflix101.com?subject=' + encodeURIComponent('Mistake in ' + CLS[D.cls] + ' ' + D.subject + ' ' + p.title) + '">support@notesflix101.com</a> with the question number and we will fix it.</p>';
     app.innerHTML = h; CUR = p;
     if(r.result) showResult(p, false);
     wire(p);
