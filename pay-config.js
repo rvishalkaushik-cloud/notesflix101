@@ -9,7 +9,7 @@ window.NF_PAY = {
   plans: [
     { id: "m1", name: "Monthly", rupees: 29, was: 37, days: 30, note: "Try it for a month" },
     { id: "m6", name: "6 months", rupees: 139, was: 179, days: 182, note: "≈ ₹23 a month" },
-    { id: "y1", name: "Yearly", rupees: 239, was: 299, days: 365, note: "≈ ₹20 a month · best value", best: true }
+    { id: "y1", name: "Yearly", rupees: 229, was: 299, days: 365, note: "≈ ₹19 a month · best value", best: true }
   ]
 };
 

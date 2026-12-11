@@ -14,7 +14,7 @@
 const PLANS = {
   m1: { name: "Monthly", rupees: 29, days: 30 },
   m6: { name: "6 months", rupees: 139, days: 182 },
-  y1: { name: "Yearly", rupees: 239, days: 365 },
+  y1: { name: "Yearly", rupees: 229, days: 365 },
 };
 
 export default {
