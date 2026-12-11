@@ -3,8 +3,8 @@
 <head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sample Paper Practice · Class 12 | Notesflix 101</title>
-<meta name="description" content="CBSE Class 12 sample paper practice for Accountancy, Business Studies, Economics and Entrepreneurship: full papers in the 2026-27 board pattern with marking scheme, self-scoring and a chapter-wise result.">
+<title>Sample Paper Practice · Class 10 and Class 12 | Notesflix 101</title>
+<meta name="description" content="CBSE Class 10 and Class 12 sample paper practice (Class 12 Accountancy, Business Studies, Economics, Entrepreneurship; Class 10 Maths, Science, Social Science): full papers in the 2026-27 board pattern with marking scheme, self-scoring and a chapter-wise result.">
 <meta name="theme-color" content="#0b0b0f">
 <link rel="canonical" href="https://notesflix101.com/samples.html">
 <link rel="icon" href="img/icon-192.png">
@@ -48,6 +48,10 @@ h2{font:800 22px/1.25 var(--body);margin:0 0 12px}
 .sub::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--lime)}
 .sub b{display:block;font:800 17px/1.3 var(--body)}
 .sub span{display:block;color:var(--dim);font-size:13px;margin-top:4px}
+.sub.soon{opacity:.55}.sub.soon::before{background:var(--dim)}
+.clsh{margin:26px 0 12px}
+.tag.lvl{background:rgba(77,163,255,.16);color:#bfdbfe;border:1px solid rgba(77,163,255,.4)}
+.tag.lvl.hard{background:rgba(229,9,20,.16);color:#fecaca;border-color:rgba(229,9,20,.45)}
 .papers{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin:0 0 18px}
 .paper{margin:0;display:flex;flex-direction:column;gap:12px}
 .paper .pt{display:flex;gap:12px;align-items:center}
@@ -166,8 +170,18 @@ table.mt th{background:var(--panel2)}
     { slug:"xii-bst", cls:"XII", subject:"Business Studies", code:"054" },
     { slug:"xii-acc", cls:"XII", subject:"Accountancy", code:"055" },
     { slug:"xii-eco", cls:"XII", subject:"Economics", code:"030" },
-    { slug:"xii-ent", cls:"XII", subject:"Entrepreneurship", code:"066" }
+    { slug:"xii-ent", cls:"XII", subject:"Entrepreneurship", code:"066" },
+    { slug:"x-maths", cls:"X", subject:"Mathematics (Standard)", code:"041" },
+    { slug:"x-sci", cls:"X", subject:"Science", code:"086" },
+    { slug:"x-sst", cls:"X", subject:"Social Science", code:"087" }
   ];
+  var BUILT = {};
+  fetch("samples/index.json", { cache:"no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    (d && d.series || []).forEach(function(x){ BUILT[x.slug] = x; });
+    if(!slug) hub();
+  }).catch(function(){});
+  function nq(){ var sc = D.sections; return sc[sc.length - 1].to; }
+  function hrs(){ var h = D.mins / 60; return h === Math.round(h) ? String(h) : h.toFixed(1); }
   var CLS = { IX:"Class 9", X:"Class 10", XI:"Class 11", XII:"Class 12" };
   var STORE = "notesflix101.samples", KEY = "nf101.pass";
   var AUTH = window.NF_AUTH || {}, PROMO = window.NF_PROMO || null;
@@ -247,11 +261,19 @@ table.mt th{background:var(--panel2)}
 
   function hub(){
     backBtn.textContent = "← Home"; backBtn.href = "index.html";
-    document.title = "Sample Paper Practice · Class 12 | Notesflix 101";
-    var h = '<div class="kick">Class 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
-      + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks, internal choices and difficulty. Attempt a paper, check each answer against its marking scheme and see where you lose marks.</p><div class="subs">';
-    SERIES.forEach(function(s){ h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(CLS[s.cls] + " " + s.subject) + '</b><span>Subject code ' + s.code + ' · 2 sample papers with marking scheme</span></a>'; });
-    app.innerHTML = h + '</div>';
+    document.title = "Sample Paper Practice · Class 10 and Class 12 | Notesflix 101";
+    var h = '<div class="kick">Class 10 and Class 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
+      + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks and internal choices. Some papers are at board level and some are tougher on purpose. Attempt a paper, check each answer against its marking scheme and see where you lose marks. Paper 1 of every subject is free.</p>';
+    [["XII", "Class 12"], ["X", "Class 10"]].forEach(function(c){
+      h += '<h2 class="clsh" id="c' + c[0].toLowerCase() + '">' + c[1] + '</h2><div class="subs">';
+      SERIES.filter(function(s){ return s.cls === c[0]; }).forEach(function(s){
+        var b = BUILT[s.slug];
+        if(b) h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · ' + b.papers + ' sample papers · Paper 1 free</span></a>';
+        else h += '<div class="sub soon"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · coming soon</span></div>';
+      });
+      h += '</div>';
+    });
+    app.innerHTML = h;
   }
 
   /* ---------- subject home ---------- */
@@ -261,13 +283,14 @@ table.mt th{background:var(--panel2)}
     var st = load()[slug] || {};
     var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + ' (' + esc(D.code) + ')</div><h1>Sample Paper Practice</h1>'
       + '<p class="lead">Original sample papers made by Notesflix 101 in the CBSE 2026-27 pattern, with the same unit weightage, question types, internal choices and difficulty as the board paper. Every question comes with a marking scheme, so you can mark yourself the way an examiner would.</p>'
-      + '<div class="chips"><span class="chip"><b>34</b> questions</span><span class="chip"><b>' + D.marks + '</b> marks</span><span class="chip"><b>3</b> hours</span><span class="chip">CBSE 2026-27 pattern</span></div>'
+      + '<div class="chips"><span class="chip"><b>' + nq() + '</b> questions</span><span class="chip"><b>' + D.marks + '</b> marks</span><span class="chip"><b>' + hrs() + '</b> hours</span><span class="chip">CBSE 2026-27 pattern</span></div>'
       + '<div class="papers">';
     D.papers.forEach(function(p){
       var open = !!p.paper, r = st[p.id], done = r && r.result;
       h += '<div class="card paper' + (open ? '' : ' locked') + '"><div class="pt"><span class="num">' + p.id + '</span><div><b>' + esc(p.title) + '</b>'
         + (p.free ? '<span class="tag">FREE</span>' : open ? '<span class="tag pass">PASS ✓ UNLOCKED</span>' : '<span class="tag lock">🔒 PASS</span>')
-        + '<div class="note">' + D.marks + ' marks · 3 hours</div></div></div>'
+        + (p.level ? '<span class="tag lvl' + (/tough|hard/i.test(p.level) ? ' hard' : '') + '">' + esc(p.level) + '</span>' : '')
+        + '<div class="note">' + D.marks + ' marks · ' + hrs() + ' hours</div></div></div>'
         + '<ul class="bp">' + p.blueprint.map(function(b){ return '<li><span>' + esc(b[0]) + '</span><b>' + b[1] + ' marks</b></li>'; }).join("") + '</ul>'
         + (done ? '<div class="best">Last result: ' + half(done.score) + ' / ' + D.marks + ' (' + Math.round(done.score / D.marks * 100) + '%)</div>' : '');
       if(open){
@@ -282,7 +305,7 @@ table.mt th{background:var(--panel2)}
     });
     h += '</div>'
       + '<h2>How to practise</h2><div class="how">'
-      + '<div class="card"><span class="n">1</span><b>Attempt like the board</b><p>Start the 3-hour clock, write answers in your notebook and tap your MCQ options.</p></div>'
+      + '<div class="card"><span class="n">1</span><b>Attempt like the board</b><p>Start the ' + hrs() + '-hour clock, write answers in your notebook and tap your MCQ options.</p></div>'
       + '<div class="card"><span class="n">2</span><b>Check with the scheme</b><p>Open the marking scheme under each question and see the value points.</p></div>'
       + '<div class="card"><span class="n">3</span><b>Mark yourself</b><p>Give yourself marks for each answer. MCQs are marked for you.</p></div>'
       + '<div class="card"><span class="n">4</span><b>See your result</b><p>Score, percentage and unit-wise marks show what to revise.</p></div></div>'
@@ -297,7 +320,7 @@ table.mt th{background:var(--panel2)}
     var fw = freeWeekOn();
     if(!user) return '<div class="lockbox"><p>' + (fw ? '🎉 <b>Free this week.</b> Sign in with Google to open this paper.' : 'This paper is part of the <b>Notesflix Pass</b>. Sign in if you have the Pass.') + '</p>'
       + '<button class="btn small" id="signin" type="button">Sign in with Google</button>' + (fw ? '' : ' <a class="btn ghost small" href="index.html#getpass">Get the Pass</a>') + '</div>';
-    return '<div class="lockbox"><p>Signed in as ' + esc(user.email || "") + '. This paper opens with the <b>Notesflix Pass</b> (₹37 a month).</p><a class="btn small" href="index.html#getpass">Get the Pass</a></div>';
+    return '<div class="lockbox"><p>Signed in as ' + esc(user.email || "") + '. This paper opens with the <b>Notesflix Pass</b> (₹' + esc(((((window.NF_PAY || {}).plans || [])[0]) || {}).rupees || 37) + ' a month' + ((window.NF_PAY || {}).offer ? ', ' + esc(window.NF_PAY.offer.toLowerCase()) : '') + ').</p><a class="btn small" href="index.html#getpass">Get the Pass</a></div>';
   }
   function signIn(){
     try {
@@ -343,8 +366,8 @@ table.mt th{background:var(--panel2)}
     backBtn.textContent = "← All papers"; backBtn.href = "samples.html?s=" + slug;
     var P = p.paper, rr = rec(p.id), r = rr.r;
     var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + ' (' + esc(D.code) + ')</div><h1>' + esc(p.title) + '</h1>'
-      + '<p class="lead">Time allowed: 3 hours · Maximum marks: ' + D.marks + '</p>'
-      + '<div class="bar noprint"><button class="btn lime small" id="clockB" type="button">' + (r.t0 && !r.result ? '⏱ Clock running' : '⏱ Start 3-hour clock') + '</button>'
+      + '<p class="lead">Time allowed: ' + hrs() + ' hours · Maximum marks: ' + D.marks + '</p>'
+      + '<div class="bar noprint"><button class="btn lime small" id="clockB" type="button">' + (r.t0 && !r.result ? '⏱ Clock running' : '⏱ Start ' + hrs() + '-hour clock') + '</button>'
       + '<button class="btn ghost small" id="allMs" type="button">Show all marking schemes</button>'
       + '<button class="btn ghost small" id="prQ" type="button">🖨 Print paper</button><button class="btn ghost small" id="prA" type="button">🖨 Print with marking scheme</button>'
       + '<button class="btn ghost small" id="reset" type="button">Start again</button></div>'
@@ -409,7 +432,7 @@ table.mt th{background:var(--panel2)}
   function paintScore(p){
     var t = tally(p);
     scoreBar.classList.remove("hide");
-    scoreBar.querySelector(".in").innerHTML = '<span class="v">' + half(t.got) + ' <small>/ ' + D.marks + ' so far</small></span><span class="note">' + t.answered + ' of 34 marked</span><span class="sp"></span>'
+    scoreBar.querySelector(".in").innerHTML = '<span class="v">' + half(t.got) + ' <small>/ ' + D.marks + ' so far</small></span><span class="note">' + t.answered + ' of ' + nq() + ' marked</span><span class="sp"></span>'
       + '<a class="btn small lime" href="#finish">Result</a>';
   }
   function showResult(p, fresh){
@@ -418,7 +441,7 @@ table.mt th{background:var(--panel2)}
     var res = rr.r.result, pct = Math.round(res.score / D.marks * 100);
     var weak = Object.keys(t.unit).filter(function(k){ return t.unit[k].max && t.unit[k].got / t.unit[k].max < 0.6; });
     var h = '<div class="card res"><h2>Your result · ' + esc(p.title) + '</h2><div class="big">' + half(res.score) + ' / ' + D.marks + '</div><p class="note">' + pct + '%'
-      + (res.secs ? ' · time taken ' + hms(res.secs) : '') + ' · ' + t.answered + ' of 34 questions marked</p>'
+      + (res.secs ? ' · time taken ' + hms(res.secs) : '') + ' · ' + t.answered + ' of ' + nq() + ' questions marked</p>'
       + '<table><thead><tr><th>Unit group</th><th class="n">Marks</th><th></th></tr></thead><tbody>';
     Object.keys(t.unit).forEach(function(k){ var u = t.unit[k]; h += '<tr><td>' + esc(k) + '</td><td class="n">' + half(u.got) + ' / ' + u.max + '</td><td><div class="bar2"><i style="width:' + Math.round(u.got / u.max * 100) + '%"></i></div></td></tr>'; });
     h += '</tbody></table>' + (weak.length ? '<p>📌 <b>Revise next:</b> ' + weak.map(esc).join(", ") + ' (below 60%).</p>' : '<p>🌟 60% or more in every unit group. Try the other paper next.</p>')

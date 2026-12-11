@@ -42,7 +42,9 @@
     ".nfp-x{float:right;background:none;border:0;color:#bbb;font-size:26px;line-height:1;cursor:pointer;padding:0 4px}" +
     ".nfp-plan{display:flex;align-items:center;gap:12px;width:100%;margin:8px 0;padding:14px;border-radius:12px;border:2px solid rgba(255,255,255,.18);background:#1c1c1c;color:#fff;text-align:left;cursor:pointer;font:inherit}" +
     ".nfp-plan:hover,.nfp-plan:focus-visible{border-color:#e50914;outline:none}.nfp-plan.best{border-color:#ffd23f}" +
-    ".nfp-plan b{font-size:17px}.nfp-plan small{display:block;color:#bdbdbd;font-size:13px}.nfp-plan .pr{margin-left:auto;font-size:22px;font-weight:800;white-space:nowrap}" +
+    ".nfp-plan b{font-size:17px}.nfp-plan small{display:block;color:#bdbdbd;font-size:13px}.nfp-plan .pr{margin-left:auto;font-size:22px;font-weight:800;white-space:nowrap;text-align:right}" +
+    ".nfp-plan .nfp-was{font-size:14px;font-weight:600;color:#9a9a9a;margin-right:4px}" +
+    ".nfp-offer{display:block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#1a2e05;background:#a3e635;border-radius:999px;padding:3px 7px;margin:0 0 4px auto;width:max-content}" +
     ".nfp-tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#ffd23f;color:#111;font-size:11px;font-weight:800;vertical-align:middle}" +
     ".nfp-btn{display:block;width:100%;margin-top:10px;padding:13px;border:0;border-radius:10px;background:#e50914;color:#fff;font:700 16px system-ui,sans-serif;cursor:pointer;text-align:center;text-decoration:none}" +
     ".nfp-btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.3)}" +
@@ -69,7 +71,7 @@
     track("view_item_list", { item_list_id: "pass_plans", note_id: note ? note.id : "" });
     if (active()) { showActive(); return true; }
     var plans = (C.plans || []).map(function (p) {
-      return '<button class="nfp-plan' + (p.best ? " best" : "") + '" type="button" data-plan="' + esc(p.id) + '"><span><b>' + esc(p.name) + "</b>" + (p.best ? '<span class="nfp-tag">BEST VALUE</span>' : "") + "<small>" + esc(p.note || "") + '</small></span><span class="pr">₹' + esc(p.rupees) + "</span></button>";
+      return '<button class="nfp-plan' + (p.best ? " best" : "") + '" type="button" data-plan="' + esc(p.id) + '"><span><b>' + esc(p.name) + "</b>" + (p.best ? '<span class="nfp-tag">BEST VALUE</span>' : "") + "<small>" + esc(p.note || "") + '</small></span><span class="pr">' + (C.offer ? '<span class="nfp-offer">' + esc(C.offer) + "</span>" : "") + (p.was ? '<s class="nfp-was">₹' + esc(p.was) + "</s> " : "") + "₹" + esc(p.rupees) + "</span></button>";
     }).join("");
     show('<h2 id="nfpTitle">Get the Notesflix Pass</h2>' +
       (note ? "<p>“" + esc(note.title || "This part") + "” is part of the Pass.</p>" : "<p>Unlock every part of every chapter.</p>") +
