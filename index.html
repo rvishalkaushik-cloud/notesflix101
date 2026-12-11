@@ -1202,6 +1202,92 @@ body.nz-landing .premium h2,body.nz-landing .access .row-head h2,body.nz-landing
 .nf-lite .nf-rise{opacity:1 !important;transform:none !important;transition:none !important}
 .nf-lite .nf-glare{display:none}
 </style>
+<style id="nf-coins">
+/* ---------- catchy hero: offer badge, free paper CTA, spinning practice coins, ticker ----------
+   Every practice entry point is a gold coin that turns to show "Try your preparation".
+   Motion stops under .nf-lite (reduce motion, Save-Data or a low-memory phone) and prefers-reduced-motion. */
+.bb-bg{overflow:hidden}
+.bb-bg::before{content:"";position:absolute;inset:-20%;background:radial-gradient(420px 300px at 30% 40%,rgba(245,197,24,.16),transparent 65%),radial-gradient(520px 360px at 70% 60%,rgba(242,13,25,.28),transparent 65%);animation:hxDrift 14s ease-in-out infinite alternate;will-change:transform}
+@keyframes hxDrift{from{transform:translate3d(-4%,-2%,0) scale(1)}to{transform:translate3d(5%,3%,0) scale(1.08)}}
+
+.hx-offer{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;position:relative;overflow:hidden;margin:0 0 18px;padding:7px 16px 7px 7px;border-radius:999px;text-decoration:none;color:#fff;font:600 15px/1.2 var(--body);background:linear-gradient(90deg,rgba(242,13,25,.35),rgba(245,197,24,.18));border:1px solid rgba(245,197,24,.55);box-shadow:0 0 30px -10px rgba(245,197,24,.7)}
+.hx-offer::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:hxShine 3.2s ease-in-out infinite}
+@keyframes hxShine{0%,55%{left:-40%}100%{left:130%}}
+.hx-offer-tag{background:linear-gradient(135deg,#ffe066,#f5c518 55%,#e0a100);color:#3a1d00;font:900 11.5px/1 var(--body);letter-spacing:.08em;padding:7px 10px;border-radius:999px;white-space:nowrap}
+.hx-offer s{opacity:.7;font-weight:700}
+.hx-offer b{font:900 20px/1 var(--hx-display);color:#ffd23f;letter-spacing:-.01em}
+.hx-offer small{font:600 13px var(--body);color:#e6e6e6}
+
+.hx-coinsec{margin:0 0 22px}
+.hx-coinhead{display:flex;align-items:center;gap:10px;font:800 12.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#ffd23f;margin:0 0 6px}
+.hx-coinhead::after{content:"";flex:1;max-width:120px;height:1px;background:linear-gradient(90deg,rgba(245,197,24,.6),transparent)}
+.hx-coins{display:flex;align-items:flex-start;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:8px 2px 4px;margin:0 -2px}
+.hx-coins::-webkit-scrollbar{display:none}
+
+/* the coin */
+.cn{--d:100px;--c:#f5c518;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:8px;width:calc(var(--d) + 22px);text-decoration:none;color:#fff;text-align:center;scroll-snap-align:start;perspective:800px;position:relative}
+.cn-spin{position:relative;display:block;width:var(--d);height:var(--d);transform-style:preserve-3d;animation:cnSpin 7s cubic-bezier(.65,0,.35,1) infinite;animation-delay:var(--dl,0s)}
+@keyframes cnSpin{0%,36%{transform:rotateY(0deg)}50%,86%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.cn-face{position:absolute;inset:0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:17%;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden}
+.cn-face::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(#b98200 0 4deg,#ffe489 4deg 8deg);-webkit-mask:radial-gradient(circle,transparent calc(50% - 7px),#000 calc(50% - 6px));mask:radial-gradient(circle,transparent calc(50% - 7px),#000 calc(50% - 6px))}
+.cn-face::after{content:"";position:absolute;inset:9px;border-radius:50%;border:1.5px dashed rgba(90,50,0,.45);pointer-events:none}
+.cn-front{transform:translateZ(4px);color:#4a2a00;background:radial-gradient(circle at 34% 28%,#fffbe0 0,#ffe066 18%,#f5c518 44%,#d89a00 72%,#9c6400 100%);box-shadow:inset 0 -6px 14px rgba(110,60,0,.45),inset 0 5px 10px rgba(255,255,255,.55)}
+.cn-back{transform:rotateY(180deg) translateZ(4px);color:#ffe066;background:radial-gradient(circle at 34% 28%,#ff6a6f 0,#f20d19 40%,#a1060e 100%);box-shadow:inset 0 -6px 14px rgba(60,0,0,.5),inset 0 5px 10px rgba(255,255,255,.3)}
+.cn-back::after{border-color:rgba(255,224,102,.55)}
+.cn-edge{position:absolute;left:50%;top:3%;width:8px;height:94%;margin-left:-4px;border-radius:4px;background:repeating-linear-gradient(180deg,#ffe489 0 3px,#a86d00 3px 6px);transform:rotateY(90deg)}
+.cn-ic{position:relative;width:30%;height:30%;display:block;color:#5a3300}
+.cn-ic svg{width:100%;height:100%;stroke-width:2}
+.cn-face b{position:relative;display:block;font:800 calc(var(--d) * .118)/1.02 var(--hx-display,'Poppins',sans-serif);letter-spacing:-.01em;text-transform:uppercase;text-shadow:0 1px 0 rgba(255,255,255,.45)}
+.cn-back b{text-shadow:0 1px 0 rgba(0,0,0,.35);font-size:calc(var(--d) * .108)}
+.cn-face small{position:relative;display:block;font:700 calc(var(--d) * .095)/1.1 var(--body);opacity:.92}
+.cn-cap{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 12.5px/1.3 var(--body);color:#d4d4d4;max-width:100%}
+.cn-cap i{font-style:normal;font:900 10px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#1a2e05;background:linear-gradient(135deg,#fde047,#a3e635);padding:4px 8px;border-radius:999px;white-space:nowrap}
+.cn::before{content:"";position:absolute;top:calc(var(--d) * .08);left:50%;width:var(--d);height:var(--d);margin-left:calc(var(--d) / -2);border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 55%,transparent),transparent 68%);filter:blur(10px);opacity:.55;pointer-events:none}
+.cn-lead{--d:124px}
+.cn-lead::before{opacity:.9;animation:cnGlow 2.6s ease-in-out infinite}
+@keyframes cnGlow{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.12);opacity:1}}
+/* hover, focus or press: face forward so the name can be read */
+.cn:hover .cn-spin,.cn:focus-visible .cn-spin,.cn:active .cn-spin{animation:none;transform:rotateY(0deg) scale(1.06);transition:transform .25s ease}
+.cn:focus-visible{outline:none}
+.cn:focus-visible .cn-front{outline:3px solid #fff;outline-offset:3px}
+
+.hx-btn-gold{background:linear-gradient(180deg,#ffe066,#f5c518 55%,#e0a100);color:#2b1700;box-shadow:0 12px 30px -10px rgba(245,197,24,.95),inset 0 1px 0 rgba(255,255,255,.5);animation:hxPulse 2.4s ease-in-out infinite}
+.hx-btn-gold:hover{transform:translateY(-2px)}
+@keyframes hxPulse{0%,100%{box-shadow:0 12px 30px -10px rgba(245,197,24,.95),0 0 0 0 rgba(245,197,24,.55)}60%{box-shadow:0 12px 30px -10px rgba(245,197,24,.95),0 0 0 12px rgba(245,197,24,0)}}
+.hx-btn-gold small{font:800 11px var(--body);background:#2b1700;color:#ffe066;border-radius:999px;padding:3px 7px;letter-spacing:.05em}
+
+/* ticker under the hero */
+.hx-tick{position:relative;z-index:2;overflow:hidden;border-block:1px solid rgba(245,197,24,.28);background:linear-gradient(90deg,rgba(242,13,25,.22),rgba(245,197,24,.1),rgba(242,13,25,.22))}
+.hx-tick-in{display:flex;width:max-content;animation:hxTick 38s linear infinite}
+.hx-tick span{display:inline-flex;align-items:center;gap:10px;padding:9px 22px;font:700 13.5px var(--body);color:#fff;white-space:nowrap}
+.hx-tick span::before{content:"★";color:#ffd23f}
+@keyframes hxTick{to{transform:translateX(-50%)}}
+
+/* subject page: practice tools as coins */
+.nx-tools{justify-items:center;align-items:start;row-gap:16px}
+.nx-tools .cn{--d:104px;width:100%;max-width:150px}
+
+@media (max-width:980px){.hx-coins{gap:4px}}
+@media (max-width:640px){
+  .hx-offer{font-size:14px;gap:8px}
+  .hx-offer b{font-size:18px}
+  .cn{--d:84px;width:calc(var(--d) + 16px)}
+  .cn-lead{--d:100px}
+  .cn-cap{font-size:11.5px}
+  .cn-face{padding:15%}
+  .nx-tools .cn{--d:92px}
+  .hx-tick span{font-size:12.5px;padding:8px 16px}
+}
+@media (max-width:520px){.nx-tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nf-lite .bb-bg::before,.nf-lite .hx-offer::after,.nf-lite .cn-spin,.nf-lite .cn-lead::before,.nf-lite .hx-btn-gold,.nf-lite .hx-tick-in{animation:none !important}
+.nf-lite .hx-tick-in{width:auto;flex-wrap:wrap;justify-content:center}
+.nf-lite .hx-tick-in span[aria-hidden]{display:none}
+@media (prefers-reduced-motion:reduce){
+  .bb-bg::before,.hx-offer::after,.cn-spin,.cn-lead::before,.hx-btn-gold,.hx-tick-in{animation:none !important}
+  .hx-tick-in{width:auto;flex-wrap:wrap;justify-content:center}
+  .hx-tick-in span[aria-hidden]{display:none}
+}
+</style>
 </head>
 <body>
 <script src="pay-config.js"></script>
@@ -4401,12 +4487,38 @@ CHAPTERS.forEach(function(c){
   <div class="wrap">
    <div class="bb-grid">
     <div class="bb-inner">
+      <a class="hx-offer" href="#getpass" aria-label="Launch offer: the Pass for 37 rupees a month, regular price 49 rupees"><span class="hx-offer-tag">LAUNCH OFFER</span><span>Pass <s>₹49</s> <b>₹37</b> <small>/ month</small></span></a>
       <div class="kicker hx-kick">CBSE CLASSES 9 – 12</div>
       <h1 class="hx-h1">Notes You Can <em>Binge.</em></h1>
-      <p class="bb-sub hx-sub">Interactive, chapter-wise CBSE notes, practice, case studies, revision tools and more — for Classes 9 to 12.</p>
+      <p class="bb-sub hx-sub">Interactive CBSE notes, sample papers, board tests and practice that feel like your favourite series. Classes 9 to 12.</p>
+      <div class="hx-coinsec">
+        <div class="hx-coinhead">Practice zone · tap a coin</div>
+        <div class="hx-coins" role="list">
+          <a class="cn cn-lead" role="listitem" href="samples.html" style="--c:#f5c518;--dl:0s" aria-label="Sample Papers: try your preparation. Paper 1 free.">
+            <span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><b>Sample Papers</b></span><span class="cn-face cn-back"><b>Try your preparation</b><small>Paper 1 free</small></span><span class="cn-edge"></span></span>
+            <span class="cn-cap"><i>Paper 1 free</i>Class 10 &amp; 12</span>
+          </a>
+          <a class="cn" role="listitem" href="marathon.html" style="--c:#ff5470;--dl:-1.4s" aria-label="Practice Marathon: MCQs and case questions">
+            <span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><b>Practice Marathon</b></span><span class="cn-face cn-back"><b>Try your preparation</b><small>Start →</small></span><span class="cn-edge"></span></span>
+            <span class="cn-cap">MCQs and cases</span>
+          </a>
+          <a class="cn" role="listitem" href="pyq.html" style="--c:#4da3ff;--dl:-2.8s" aria-label="Previous Year Questions: board questions chapter-wise">
+            <span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/></svg></span><b>Previous Year Qs</b></span><span class="cn-face cn-back"><b>Try your preparation</b><small>Open →</small></span><span class="cn-edge"></span></span>
+            <span class="cn-cap">Board questions</span>
+          </a>
+          <a class="cn" role="listitem" href="writing.html" style="--c:#f5b301;--dl:-4.2s" aria-label="Answer Writing: see what earns every mark">
+            <span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span><b>Answer Writing</b></span><span class="cn-face cn-back"><b>Try your preparation</b><small>Practise →</small></span><span class="cn-edge"></span></span>
+            <span class="cn-cap">What earns marks</span>
+          </a>
+          <a class="cn" role="listitem" href="tests.html" style="--c:#14d6c3;--dl:-5.6s" aria-label="Board Test Series: timed papers with a result report">
+            <span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/></svg></span><b>Board Tests</b></span><span class="cn-face cn-back"><b>Try your preparation</b><small>Take a test →</small></span><span class="cn-edge"></span></span>
+            <span class="cn-cap">Timed papers</span>
+          </a>
+        </div>
+      </div>
       <div class="bb-actions hx-actions">
+        <a class="hx-btn hx-btn-gold" href="samples.html"><span aria-hidden="true">🎁</span>Try Free Paper 1 <small>FREE</small></a>
         <a class="hx-btn hx-btn-red" href="#nxClasses" id="startRead"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>Start Reading</a>
-        <a class="hx-btn hx-btn-line" href="#premium"><span aria-hidden="true">👑</span>Get the Complete Set</a>
       </div>
       <div class="bb-meta hx-meta">
         <span class="pill">CLASS 9 – 12</span>
@@ -4441,6 +4553,7 @@ CHAPTERS.forEach(function(c){
    </div>
   </div>
 </section>
+<div class="hx-tick" aria-label="Highlights"><div class="hx-tick-in"><span>Free Paper 1 in Class 10 Maths, Science and Social Science</span><span>Board-level and tougher-than-board papers</span><span>Full marking schemes</span><span>Class 12 Accountancy, BST, Economics papers</span><span>Launch offer: Pass at ₹37 a month</span><span>Interactive notes for Classes 9 to 12</span><span aria-hidden="true">Free Paper 1 in Class 10 Maths, Science and Social Science</span><span aria-hidden="true">Board-level and tougher-than-board papers</span><span aria-hidden="true">Full marking schemes</span><span aria-hidden="true">Class 12 Accountancy, BST, Economics papers</span><span aria-hidden="true">Launch offer: Pass at ₹37 a month</span><span aria-hidden="true">Interactive notes for Classes 9 to 12</span></div></div>
 
 <div class="classbar" id="browse">
   <div class="wrap">
@@ -5991,15 +6104,23 @@ CHAPTERS.forEach(function(c){
     if(d && d.series){ TESTS = d.series; if(activeSubject && !filter) render(); }
   }).catch(function(){});
   /* ---------- Sample Paper Practice: full sample papers in the CBSE pattern with marking scheme (samples.html) ---------- */
+  var coinN = 0;
   function toolCard(href, icon, color, title, line, go, badge){
+    /* every practice tool is a spinning gold coin: name on the front, "Try your preparation" on the back */
     var a = document.createElement("a");
-    a.className = "hx-sc nx-tc"; a.href = href; a.style.setProperty("--c", color);
-    a.innerHTML = (badge ? '<span class="nx-tc-badge">' + esc(badge) + '</span>' : '') + '<span class="hx-sic">' + nxIco(icon) + '</span><b>' + esc(title) + '</b><small>' + esc(line) + '</small><span class="hx-go">' + esc(go) + '</span>';
+    a.className = "cn nx-tc"; a.href = href;
+    a.style.setProperty("--c", color);
+    a.style.setProperty("--dl", (-(coinN++ * 1.4) % 7).toFixed(1) + "s");
+    a.setAttribute("aria-label", title + ": " + line + (badge ? ". " + badge : ""));
+    a.innerHTML = '<span class="cn-spin" aria-hidden="true"><span class="cn-face cn-front"><span class="cn-ic">' + nxIco(icon) + '</span><b>' + esc(title) + '</b></span>'
+      + '<span class="cn-face cn-back"><b>Try your preparation</b><small>' + esc(go) + '</small></span><span class="cn-edge"></span></span>'
+      + '<span class="cn-cap">' + (badge ? '<i>' + esc(badge) + '</i>' : '') + esc(line) + '</span>';
     return a;
   }
   function sampleBanner(sub, cl){
-    var S = {"XII|Business Studies":"xii-bst","XII|Accountancy":"xii-acc","XII|Economics":"xii-eco","XII|Entrepreneurship":"xii-ent"};
-    var N = {"xii-bst":12,"xii-acc":10,"xii-eco":10,"xii-ent":2};
+    var S = {"XII|Business Studies":"xii-bst","XII|Accountancy":"xii-acc","XII|Economics":"xii-eco","XII|Entrepreneurship":"xii-ent",
+      "X|Mathematics":"x-maths","X|Science":"x-sci","X|Social Science (SST)":"x-sst"};
+    var N = {"xii-bst":12,"xii-acc":10,"xii-eco":10,"xii-ent":2,"x-maths":5,"x-sci":5,"x-sst":5};
     var slug = S[(cl || "XII") + "|" + sub];
     if(!slug) return null;
     return toolCard("samples.html?s=" + slug, "stack", "#a3e635", "Sample Papers", N[slug] + " papers · marking scheme", "Practise →", "Paper 1 free");
@@ -6040,7 +6161,7 @@ CHAPTERS.forEach(function(c){
     d.className = "hx-feat";
     [["bolt","Interactive Notes","Learn, Practise, Revise","#nxClasses"],
      ["pad","Chapter Games","Learn with Fun","#nxClasses"],
-     ["target","Practice Arenas","MCQs, Case Studies & More","marathon.html"],
+     ["abook","Comics","Chapters as Stories","comics/"],
      ["chart","CBSE Updates","Datesheets, Circulars & Samples","#updates"]].forEach(function(f){
       var a = document.createElement("a");
       a.className = "hx-fi"; a.href = f[3];
