@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "series": [
   {
    "slug": "xii-bst",
@@ -31,6 +31,30 @@
    "subject": "Entrepreneurship",
    "papers": 2,
    "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "x-maths",
+   "cls": "X",
+   "subject": "Mathematics (Standard)",
+   "papers": 1,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "x-sci",
+   "cls": "X",
+   "subject": "Science",
+   "papers": 1,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "x-sst",
+   "cls": "X",
+   "subject": "Social Science",
+   "papers": 1,
+   "marks": 80,
    "minutes": 180
   }
  ]

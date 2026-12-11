@@ -88,14 +88,72 @@ const SUBJECTS = [
     rules: ["This question paper contains 34 questions. All questions are compulsory.", "The paper is divided into four sections: A, B, C and D.",
       "Section A: Questions 1 to 18 are multiple-choice questions of 1 mark each.", "Section B: Questions 19 to 24 are short answer type I questions of 2 marks each.",
       "Section C: Questions 25 to 29 are short answer type II questions of 3 marks each.", "Section D: Questions 30 to 34 are long answer questions of 5 marks each.",
-      "There is no overall choice. However, an internal choice has been provided in some questions of Sections B, C and D. Attempt only one of the choices."] }
+      "There is no overall choice. However, an internal choice has been provided in some questions of Sections B, C and D. Attempt only one of the choices."] },
+  { slug: "x-maths", cls: "X", subject: "Mathematics (Standard)", code: "041", marks: 80, mins: 180, files: ["xm1.js"],
+    chapters: { c1: "Real Numbers", c2: "Polynomials", c3: "Pair of Linear Equations in Two Variables", c4: "Quadratic Equations",
+      c5: "Arithmetic Progressions", c6: "Triangles", c7: "Coordinate Geometry", c8: "Introduction to Trigonometry",
+      c9: "Some Applications of Trigonometry", c10: "Circles", c11: "Areas Related to Circles", c12: "Surface Areas and Volumes",
+      c13: "Statistics", c14: "Probability" },
+    groups: [["Number Systems", ["c1"], 6], ["Algebra", ["c2", "c3", "c4", "c5"], 20], ["Coordinate Geometry", ["c7"], 6],
+      ["Geometry", ["c6", "c10"], 15], ["Trigonometry", ["c8", "c9"], 12], ["Mensuration", ["c11", "c12"], 10],
+      ["Statistics and Probability", ["c13", "c14"], 11]],
+    sections: [{ name: "Section A · Questions 1–20", sub: "1 mark each · 18 multiple-choice and 2 assertion-reason", from: 1, to: 20 },
+      { name: "Section B · Questions 21–25", sub: "2 marks each · very short answer", from: 21, to: 25 },
+      { name: "Section C · Questions 26–31", sub: "3 marks each · short answer", from: 26, to: 31 },
+      { name: "Section D · Questions 32–35", sub: "5 marks each · long answer", from: 32, to: 35 },
+      { name: "Section E · Questions 36–38", sub: "4 marks each · case-based (1 + 1 + 2)", from: 36, to: 38 }],
+    rules: ["This question paper contains 38 questions. All questions are compulsory.", "The paper is divided into five sections: A, B, C, D and E.",
+      "Section A: Questions 1 to 18 are multiple-choice questions and 19 and 20 are assertion-reason questions, 1 mark each.",
+      "Section B: Questions 21 to 25 are very short answer questions of 2 marks each.", "Section C: Questions 26 to 31 are short answer questions of 3 marks each.",
+      "Section D: Questions 32 to 35 are long answer questions of 5 marks each.",
+      "Section E: Questions 36 to 38 are case-based questions of 4 marks each, with sub-parts of 1, 1 and 2 marks.",
+      "There is no overall choice. However, internal choice has been given in 2 questions of Section B, 2 of Section C, 2 of Section D and in the 2-mark part of each case study.",
+      "Draw neat figures wherever required. Take π = 22/7 wherever required, unless stated otherwise.", "Use of a calculator is not allowed."] },
+  { slug: "x-sci", cls: "X", subject: "Science", code: "086", marks: 80, mins: 180, files: ["xs1.js"],
+    chapters: { s1: "Chemical Reactions and Equations", s2: "Acids, Bases and Salts", s3: "Metals and Non-metals", s4: "Carbon and its Compounds",
+      s5: "Life Processes", s6: "Control and Coordination", s7: "How do Organisms Reproduce?", s8: "Heredity", s9: "Light: Reflection and Refraction",
+      s10: "The Human Eye and the Colourful World", s11: "Electricity", s12: "Magnetic Effects of Electric Current", s13: "Our Environment" },
+    groups: [["Biology · World of Living (Ch 5–8)", ["s5", "s6", "s7", "s8"], 25], ["Biology · Our Environment", ["s13"], 5],
+      ["Chemistry · Chemical Substances (Ch 1–4)", ["s1", "s2", "s3", "s4"], 25], ["Physics · Light (Ch 9–10)", ["s9", "s10"], 12],
+      ["Physics · Effects of Current (Ch 11–12)", ["s11", "s12"], 13]],
+    sections: [{ name: "Section A (Biology) · Questions 1–9", sub: "1 mark each · 7 multiple-choice and 2 assertion-reason", from: 1, to: 9 },
+      { name: "Section A (Biology) · Questions 10–16", sub: "2 marks (10–12), 3 marks (13–14), 4-mark case (15), 5 marks (16)", from: 10, to: 16 },
+      { name: "Section B (Chemistry) · Questions 17–24", sub: "1 mark each · 7 multiple-choice and 1 assertion-reason", from: 17, to: 24 },
+      { name: "Section B (Chemistry) · Questions 25–29", sub: "2 marks (25), 3 marks (26–27), 4-mark case (28), 5 marks (29)", from: 25, to: 29 },
+      { name: "Section C (Physics) · Questions 30–32", sub: "1 mark each · 2 multiple-choice and 1 assertion-reason", from: 30, to: 32 },
+      { name: "Section C (Physics) · Questions 33–39", sub: "2 marks (33–34), 3 marks (35–37), 4-mark case (38), 5 marks (39)", from: 33, to: 39 }],
+    rules: ["This question paper contains 39 questions. All questions are compulsory.",
+      "The paper has three sections: Section A Biology (30 marks), Section B Chemistry (25 marks) and Section C Physics (25 marks).",
+      "Each section has multiple-choice and assertion-reason questions of 1 mark, short answer questions of 2 and 3 marks, one case-based question of 4 marks and one long answer question of 5 marks.",
+      "Answers to 2-mark questions should be about 30 words, 3-mark questions about 50 to 80 words and 5-mark questions about 80 to 120 words.",
+      "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices.",
+      "Draw neat, labelled diagrams wherever required."] },
+  { slug: "x-sst", cls: "X", subject: "Social Science", code: "087", marks: 80, mins: 180, files: ["xss1.js"],
+    chapters: { h1: "The Rise of Nationalism in Europe", h2: "Nationalism in India", h3: "The Making of a Global World", h4: "The Age of Industrialisation",
+      h5: "Print Culture and the Modern World", g1: "Resources and Development", g2: "Forest and Wildlife Resources", g3: "Water Resources",
+      g4: "Agriculture", g5: "Minerals and Energy Resources", g6: "Manufacturing Industries", g7: "Lifelines of National Economy",
+      p1: "Power-sharing", p2: "Federalism", p3: "Gender, Religion and Caste", p4: "Political Parties", p5: "Outcomes of Democracy",
+      e1: "Development", e2: "Sectors of the Indian Economy", e3: "Money and Credit", e4: "Globalisation and the Indian Economy" },
+    groups: [["Section A · History", ["h1", "h2", "h3", "h4", "h5"], 20], ["Section B · Geography", ["g1", "g2", "g3", "g4", "g5", "g6", "g7"], 20],
+      ["Section C · Political Science", ["p1", "p2", "p3", "p4", "p5"], 20], ["Section D · Economics", ["e1", "e2", "e3", "e4"], 20]],
+    sections: [{ name: "Section A (History) · Questions 1–9", sub: "MCQ 1–4 · 2 marks (5) · 3 marks (6) · 5 marks (7) · case 4 marks (8) · map 2 marks (9)", from: 1, to: 9 },
+      { name: "Section B (Geography) · Questions 10–19", sub: "MCQ and assertion-reason 10–15 · 2 marks (16) · 5 marks (17) · case 4 marks (18) · map 3 marks (19)", from: 10, to: 19 },
+      { name: "Section C (Political Science) · Questions 20–28", sub: "MCQ 20–23 · 2 marks (24–25) · 3 marks (26) · 5 marks (27) · case 4 marks (28)", from: 20, to: 28 },
+      { name: "Section D (Economics) · Questions 29–38", sub: "MCQ and assertion-reason 29–34 · 3 marks (35–37) · 5 marks (38)", from: 29, to: 38 }],
+    rules: ["This question paper contains 38 questions. All questions are compulsory.",
+      "The paper has four sections of 20 marks each: A History, B Geography, C Political Science and D Economics.",
+      "Answer 2-mark questions in up to 40 words, 3-mark questions in up to 60 words, 5-mark questions in up to 120 words and case-based questions in up to 100 words.",
+      "Map questions: History has a 2-mark map question and Geography a 3-mark map question. Practise them on a printed outline map of India.",
+      "There is no overall choice. However, an internal choice has been provided in some questions. Attempt only one of the choices."] }
 ];
 
 function fail(msg) { console.error("✗ " + msg); process.exitCode = 1; }
 function msTotal(ms) { return ms.reduce((t, p) => t + p[1], 0); }
 function check(S, P) {
   const nums = P.qs.map(q => q.n).join(",");
-  if (nums !== Array.from({ length: 34 }, (_, i) => i + 1).join(",")) fail(S.slug + " P" + P.id + ": questions must be 1..34 in order");
+  const N = S.sections[S.sections.length - 1].to;
+  if (nums !== Array.from({ length: N }, (_, i) => i + 1).join(",")) fail(S.slug + " P" + P.id + ": questions must be 1.." + N + " in order");
+  if (P.level !== undefined && (typeof P.level !== "string" || P.level.length > 24)) fail(S.slug + " P" + P.id + ": level must be a short label");
   const total = P.qs.reduce((t, q) => t + q.m, 0);
   if (total !== S.marks) fail(S.slug + " P" + P.id + ": total " + total + " ≠ " + S.marks);
   const per = {};
@@ -144,6 +202,7 @@ async function seal(text, pw) {
       const blueprint = S.groups.map(g => [g[0], g[2], g[1]]);
       const body = { id: P.id, title: P.title, qs: P.qs };
       const entry = { id: P.id, title: P.title, free: !!P.free, blueprint, chMarks: per };
+      if (P.level) entry.level = P.level;
       if (P.free) entry.paper = body;
       else if (PASS) entry.sealed = await seal(JSON.stringify(body), PASS);
       else { entry.pending = true; console.warn("! " + S.slug + " P" + P.id + " left out (shows 'coming soon'): set NF_PASS to seal and publish it"); }
