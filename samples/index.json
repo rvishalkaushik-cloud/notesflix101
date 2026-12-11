@@ -37,7 +37,7 @@
    "slug": "x-maths",
    "cls": "X",
    "subject": "Mathematics (Standard)",
-   "papers": 1,
+   "papers": 5,
    "marks": 80,
    "minutes": 180
   },
@@ -45,7 +45,7 @@
    "slug": "x-sci",
    "cls": "X",
    "subject": "Science",
-   "papers": 1,
+   "papers": 5,
    "marks": 80,
    "minutes": 180
   },
@@ -53,7 +53,7 @@
    "slug": "x-sst",
    "cls": "X",
    "subject": "Social Science",
-   "papers": 1,
+   "papers": 5,
    "marks": 80,
    "minutes": 180
   }
