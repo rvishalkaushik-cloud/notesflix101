@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11",
+ "built": "2026-12-13",
  "series": [
   {
    "slug": "xii-bst",
@@ -54,6 +54,102 @@
    "cls": "X",
    "subject": "Social Science",
    "papers": 10,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-eng",
+   "cls": "XII",
+   "subject": "English Core",
+   "papers": 6,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-phy",
+   "cls": "XII",
+   "subject": "Physics",
+   "papers": 8,
+   "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-chem",
+   "cls": "XII",
+   "subject": "Chemistry (Theory)",
+   "papers": 8,
+   "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-maths",
+   "cls": "XII",
+   "subject": "Mathematics",
+   "papers": 4,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-bio",
+   "cls": "XII",
+   "subject": "Biology",
+   "papers": 6,
+   "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-his",
+   "cls": "XII",
+   "subject": "History",
+   "papers": 4,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-geo",
+   "cls": "XII",
+   "subject": "Geography",
+   "papers": 5,
+   "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-pol",
+   "cls": "XII",
+   "subject": "Political Science",
+   "papers": 5,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-psy",
+   "cls": "XII",
+   "subject": "Psychology",
+   "papers": 5,
+   "marks": 70,
+   "minutes": 180
+  },
+  {
+   "slug": "xii-legal",
+   "cls": "XII",
+   "subject": "Legal Studies",
+   "papers": 4,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "x-eng",
+   "cls": "X",
+   "subject": "English Language and Literature",
+   "papers": 8,
+   "marks": 80,
+   "minutes": 180
+  },
+  {
+   "slug": "x-hin",
+   "cls": "X",
+   "subject": "हिंदी (पाठ्यक्रम – अ)",
+   "papers": 8,
    "marks": 80,
    "minutes": 180
   }
