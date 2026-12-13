@@ -300,7 +300,7 @@ table.mt th{background:var(--panel2)}
     D.papers.forEach(function(p){
       var open = !!p.paper, r = st[p.id], done = r && r.result;
       h += '<div class="card paper' + (open ? '' : ' locked') + '"><div class="pt"><span class="num">' + p.id + '</span><div><b>' + esc(p.title) + '</b>'
-        + (p.free ? '<span class="tag">FREE</span>' : open ? '<span class="tag pass">PASS ✓ UNLOCKED</span>' : '<span class="tag lock">🔒 PASS</span>')
+        + (p.free ? '<span class="tag">FREE</span>' : open ? '<span class="tag pass">PASS ✓ UNLOCKED</span>' : p.pending ? '<span class="tag lock">⏳ COMING SOON</span>' : '<span class="tag lock">🔒 PASS</span>')
         + (p.level ? '<span class="tag lvl' + (/tough|hard/i.test(p.level) ? ' hard' : '') + '">' + esc(p.level) + '</span>' : '')
         + '<div class="note">' + D.marks + ' marks · ' + hrs() + ' hours</div></div></div>'
         + '<ul class="bp">' + p.blueprint.map(function(b){ return '<li><span>' + esc(b[0]) + '</span><b>' + b[1] + ' marks</b></li>'; }).join("") + '</ul>'
@@ -309,7 +309,7 @@ table.mt th{background:var(--panel2)}
         h += '<div class="acts"><a class="btn lime small" href="#p' + p.id + '">' + (r && !done && (Object.keys(r.mcq).length || Object.keys(r.self).length) ? 'Continue paper' : 'Start paper') + '</a>'
           + '<button class="btn ghost small" type="button" data-print="' + p.id + '">🖨 Print paper</button></div>';
       } else if(p.pending){
-        h += '<div class="lockbox"><p>⏳ <b>Coming very soon.</b> This paper is being added for Pass holders.</p></div>';
+        h += '<div class="lockbox"><p>⏳ <b>Not uploaded yet.</b> This paper is still being added, so nobody can open it yet, Pass holders included. It will open here with the Notesflix Pass as soon as it is up.</p></div>';
       } else {
         h += lockBox();
       }
