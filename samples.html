@@ -3,7 +3,7 @@
 <head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sample Paper Practice · Class 10 and Class 12 | Notesflix 101</title>
+<title>Sample Paper Practice · Class 10, 11 and 12 | Notesflix 101</title>
 <meta name="description" content="CBSE Class 10 and Class 12 sample paper practice (Class 12 Accountancy, Business Studies, Economics, Entrepreneurship; Class 10 Maths, Science, Social Science): full papers in the 2026-27 board pattern with marking scheme, self-scoring and a chapter-wise result.">
 <meta name="theme-color" content="#0b0b0f">
 <link rel="canonical" href="https://notesflix101.com/samples.html">
@@ -185,7 +185,8 @@ table.mt th{background:var(--panel2)}
     { slug:"xii-psy", cls:"XII", subject:"Psychology", code:"037" },
     { slug:"xii-legal", cls:"XII", subject:"Legal Studies", code:"074" },
     { slug:"x-eng", cls:"X", subject:"English Language and Literature", code:"184" },
-    { slug:"x-hin", cls:"X", subject:"Hindi Course A", code:"002" }
+    { slug:"x-hin", cls:"X", subject:"Hindi Course A", code:"002" },
+    { slug:"xi-bst", cls:"XI", subject:"Business Studies", code:"054" }
   ];
   var BUILT = {};
   fetch("samples/index.json", { cache:"no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
@@ -273,10 +274,10 @@ table.mt th{background:var(--panel2)}
 
   function hub(){
     backBtn.textContent = "← Home"; backBtn.href = "index.html";
-    document.title = "Sample Paper Practice · Class 10 and Class 12 | Notesflix 101";
-    var h = '<div class="kick">Class 10 and Class 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
+    document.title = "Sample Paper Practice · Class 10, 11 and 12 | Notesflix 101";
+    var h = '<div class="kick">Class 10, 11 and 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
       + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks and internal choices. Papers tagged Tougher than board go above exam level on purpose. Attempt a paper, check each answer against its marking scheme and see where you lose marks. Paper 1 of every subject is free.</p>';
-    [["XII", "Class 12"], ["X", "Class 10"]].forEach(function(c){
+    [["XII", "Class 12"], ["XI", "Class 11"], ["X", "Class 10"]].forEach(function(c){
       h += '<h2 class="clsh" id="c' + c[0].toLowerCase() + '">' + c[1] + '</h2><div class="subs">';
       SERIES.filter(function(s){ return s.cls === c[0]; }).forEach(function(s){
         var b = BUILT[s.slug];
