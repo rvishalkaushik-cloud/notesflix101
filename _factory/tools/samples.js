@@ -17,7 +17,7 @@ if (!process.argv[2] || !fs.existsSync(SRC)) { console.error("usage: node _facto
 
 const SUBJECTS = [
   { slug: "xii-bst", cls: "XII", subject: "Business Studies", code: "054", marks: 80, mins: 180,
-    files: ["bst1.js", "bst2.js", "bst3.js", "bst4.js", "bst5.js", "bst6.js", "bst7.js", "bst8.js", "bst9.js", "bst10.js", "bst11.js", "bst12.js"],
+    files: ["bst1.js", "bst2.js", "bst3.js", "bst4.js", "bst5.js", "bst6.js", "bst7.js", "bst8.js", "bst9.js", "bst10.js", "bst11.js", "bst12.js", "bst13.js", "bst14.js", "bst15.js", "bst16.js", "bst17.js"],
     chapters: { ch01: "Nature and Significance of Management", ch02: "Principles of Management", ch03: "Business Environment", ch04: "Planning",
       ch05: "Organising", ch06: "Staffing", ch07: "Directing", ch08: "Controlling", ch09: "Financial Management", ch10: "Financial Markets",
       ch11: "Marketing Management", ch12: "Consumer Protection" },
@@ -221,8 +221,16 @@ async function seal(text, pw) {
   for (const S of SUBJECTS) {
     if (ONLY.length && !ONLY.includes(S.slug)) { const old = keep.find(x => x.slug === S.slug); if (old) index.push(old); continue; }
     const papers = [];
+    let before = []; try { before = JSON.parse(fs.readFileSync(path.join(dir, S.slug + ".json"), "utf8")).papers || []; } catch (e) { before = []; }
     for (const f of S.files) {
-      const file = path.join(SRC, f); delete require.cache[require.resolve(file)];
+      const file = path.join(SRC, f);
+      if (!fs.existsSync(file)) {
+        // No source here (it was locked earlier from another copy): keep the locked paper already on the site.
+        const n = +(f.match(/(\d+)\.js$/) || [])[1], old = before.find(p => p.id === n && p.sealed);
+        if (old) { papers.push(old); console.warn("= " + S.slug + " P" + n + " kept as already locked (no source file)"); continue; }
+        throw new Error("missing source " + f + " and no locked copy on the site");
+      }
+      delete require.cache[require.resolve(file)];
       const P = require(file);
       const per = check(S, P);
       const blueprint = S.groups.map(g => [g[0], g[2], g[1]]);
