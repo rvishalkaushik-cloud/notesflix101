@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/vim2-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Lines and Angles · Class 6 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 6 Maths, Ganita Prakash Chapter 2 Lines and Angles, with Riya and Kabir. It shows points, line segments, lines and rays, what an angle is (arms, vertex, naming), comparing angles, angles as turns, straight, right, acute, obtuse and reflex angles, measuring with a protractor in degrees, drawing angles, and angles in clocks, letters and shapes, through animations, drag-and-turn games, an Angle Arcade and exam questions.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+/* drag and drop */
+.bld{position:relative;margin:4px auto 0;max-width:360px}
+.slot{position:absolute;width:32px;height:32px;margin-left:-16px;border:3px dashed #B9A8F0;border:3px dashed color-mix(in srgb,var(--c) 70%,#fff);border-radius:50%;background:#fff}
+.slot.sq{border-radius:9px}
+.slot.hot{background:color-mix(in srgb,var(--c) 30%,#fff);transform:scale(1.15)}
+.slot.full{border-color:transparent;background:transparent}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.pc{width:32px;height:32px;border-radius:50%;border:0;padding:0;background:var(--c);box-shadow:inset -4px -4px 0 rgba(0,0,0,.15),0 3px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative}
+.pc.sq{border-radius:9px}
+.slot .pc{position:absolute;left:-3px;top:-3px;animation:pop .35s cubic-bezier(.3,1.7,.5,1);cursor:default}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* rhythm */
+.track{display:flex;height:54px;border-radius:16px;background:repeating-linear-gradient(90deg,#F1ECFF 0 calc(25% - 3px),#fff calc(25% - 3px) 25%);border:3px solid var(--c);overflow:hidden;padding:4px;gap:4px}
+.blk{border-radius:12px;display:grid;place-items:center;font:700 18px Fredoka,sans-serif;color:#fff;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+.blk.s{background:var(--pink)}.blk.l{background:var(--orange)}
+.blk.lit{filter:brightness(1.3);transform:scale(1.06)}
+.found{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.found .fr{display:flex;gap:3px;height:22px;width:60%;margin:0 auto}
+.found .fr .blk{font-size:12px;border-radius:7px}
+/* odd one out / quiz / pattern */
+.tok{width:46px;height:46px;display:inline-block}
+.tok svg{width:100%;height:100%;display:block}
+.tbtn{border:0;background:#fff;border-radius:16px;padding:4px;box-shadow:0 4px 0 rgba(42,26,74,.2);cursor:pointer;border:3px solid #EEE8FF}
+.tbtn.ok{border-color:var(--lime);transform:scale(1.1)}
+.tbtn.no{animation:shake .4s;border-color:#bbb}
+.oo{min-width:64px;height:64px;border-radius:20px;border:0;font:700 24px Fredoka,sans-serif;color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.25);padding:0 8px}
+.oo:nth-child(4n+1){background:var(--sky)}.oo:nth-child(4n+2){background:var(--pink)}.oo:nth-child(4n+3){background:var(--orange)}.oo:nth-child(4n){background:var(--purple)}
+.oo.ok{background:var(--lime)!important;animation:pulseb .6s 2}
+.oo.no{animation:shake .4s;opacity:.5}
+/* race */
+.race{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.lane{display:grid;grid-template-columns:86px 1fr;gap:6px;align-items:center;font-weight:700;font-size:14px}
+.barw{background:#F1ECFF;border-radius:999px;height:30px;overflow:hidden}
+.bar{height:100%;border-radius:999px;min-width:38px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font:700 15px Fredoka,sans-serif;transition:width .6s cubic-bezier(.35,1.3,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+/* part 2 additions */
+.pc.pre{background:#CFC4F7;box-shadow:inset -3px -3px 0 rgba(0,0,0,.08);cursor:default}
+.jd svg{touch-action:none;-webkit-user-select:none;user-select:none}
+.jp,.tct{cursor:pointer;outline:none}
+.jp.sel .jpc{stroke:#2A1A4A;stroke-width:5}
+.jp:focus-visible .jpc,.tct:focus-visible circle{stroke:#9B5CF6;stroke-width:5;stroke-opacity:1}
+.tgl{margin-top:6px}
+.draw{stroke-dasharray:1 1;animation:draw .9s ease-out both;animation-delay:var(--d,0s)}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.chip.pic{background:#fff;border:3px solid var(--purple);padding:2px;min-width:58px;height:58px}
+.chip.pic svg{width:48px;height:48px;display:block;pointer-events:none}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.pic{min-width:44px;height:44px;padding:1px}.bin .chip.pic svg{width:36px;height:36px}
+.bin .chip.tx{font-size:12px;height:auto;min-height:30px;padding:3px 6px}
+.apic svg{width:96px;height:96px;display:block;margin:4px auto;background:#fff;border-radius:20px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 16px/1.2 'Baloo 2',sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.pic{width:auto;flex-direction:column;padding:4px 6px;gap:2px}.ordi svg{width:62px;height:62px;display:block}
+.ordb.bump{animation:bump .4s}
+.prt,.amh{cursor:grab}.jd svg[role=slider]{cursor:pointer}
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+<!--nf-seo--><meta name="description" content="Class 6 Mathematics · Lines and Angles: Animated lesson: points, lines and rays, naming and comparing angles, right, straight, acute, obtuse and reflex angles, measuring and drawing with a protractor, angles around us."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Lines and Angles — Angle Adventure","description":"Class 6 Mathematics · Lines and Angles: Animated lesson: points, lines and rays, naming and comparing angles, right, straight, acute, obtuse and reflex angles, measuring and drawing with a protractor, angles around us.","url":"https://notesflix101.com/notes/vim2-1.html","inLanguage":"en-IN","educationalLevel":"Class 6 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Lines and Angles","isPartOf":{"@type":"Course","name":"Class 6 Mathematics notes","url":"https://notesflix101.com/learn/vi-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+
+/* ---------- PICTURE RENDERERS: (n, options) -> {items, aria} ----------
+   Each item {k:key, x, y, s:svg, a:anim}. Items with a new key pop in,
+   items with a known key slide to their new place, missing keys fade out. */
+const D = J.D = {};
+D.ones = n => { const it=[]; const g=Math.min(50,290/n); for(let i=0;i<n;i++) it.push({k:'o'+i,x:160+(i-(n-1)/2)*g,y:92,s:S.chip(0,0,1,PAL.sun,Math.min(40,g-8),PAL.ink)}); it.push(lbl('1, 1, 1, 1, …',170,22)); return {items:it,aria:'Four tiles, each showing 1'}; };
+D.stair = (n,o) => { o=o||{}; const m=o.max||6; const s=Math.min(26,140/m); const cw=s+4; const it=[]; const x0=160-(n-1)*cw/2;
+  for(let i=1;i<=n;i++){ const x=x0+(i-1)*cw; for(let j=0;j<i;j++) it.push({k:`b${i}-${j}`,x,y:172-j*s-s/2,s:S.tile(0,0,s-2,RAIN[(i-1)%8]),a:'drop'}); it.push({k:'n'+i,x,y:172-i*s-8,s:S.text(0,0,i,Math.max(12,Math.min(18,s*.75)))}); }
+  const list = n<=7 ? Array.from({length:n},(_,i)=>i+1).join(', ') : '1, 2, 3, …, '+n;
+  it.push(lbl(list,194,18)); return {items:it,aria:`Stairs of ${n} columns, column heights 1 to ${n}`}; };
+D.chips = (n,o) => { const rows=o.rows; const it=[]; const R=rows.length;
+  rows.forEach((row,r)=>{ const arr=row.arr; const m=arr.length; const gap=Math.min(46,300/m); const w=Math.min(38,gap-6); const y=R===1?112:62+r*86; const show=Math.min(arr.length,n||arr.length);
+    if(row.name) it.push({k:`nm${r}:${row.name}`,x:0,y:0,s:S.text(160,y-48,row.name,18,shade(row.c,-.35)),a:'pop'});
+    for(let i=0;i<show;i++){ const x=160+(i-(m-1)/2)*gap; it.push({k:`c${r}-${i}`,x,y,s:S.chip(0,0,arr[i],row.c,w)});
+      const hop=row.hops?row.hops[i]:row.hop; if(hop&&i<show-1) it.push({k:`h${r}-${i}`,x:x+gap/2,y:y-27,s:S.text(0,0,hop,13,shade(row.c,-.4))}); } });
+  return {items:it,aria:rows.map(r=>(r.name?r.name+': ':'')+r.arr.join(', ')).join('. ')}; };
+D.pairs = (n,o) => { o=o||{}; const m=o.max||10; const cols=Math.ceil(m/2); const g=Math.min(34,290/cols); const cn=Math.ceil(n/2); const x0=160-(cn-1)*g/2; const it=[]; const cy=88;
+  for(let c=0;c<Math.floor(n/2);c++) it.push({k:'b'+c,x:x0+c*g,y:cy,s:`<rect x="${r1(-g*.44)}" y="${r1(-g*1.05)}" width="${r1(g*.88)}" height="${r1(g*2.1)}" rx="${r1(g*.44)}" fill="${PAL.lime}" opacity=".35"/>`,a:'fade'});
+  for(let k=0;k<n;k++){ const c=Math.floor(k/2), row=k%2; const lonely=(n%2===1&&k===n-1); const rr=g*.36;
+    it.push({k:'p'+k,x:x0+c*g,y:cy+(row?1:-1)*g*.55,s:lonely?`<g class="wig">${S.bead(0,0,rr,PAL.red)}</g>`+S.text(0,-rr-4,'!',16,PAL.red):S.bead(0,0,rr,row?PAL.sky:PAL.purple)}); }
+  const odd=n%2===1; it.push(lbl(`${n} → ${odd?'ODD: one left alone':'EVEN: all in pairs'}`,178,19,odd?shade(PAL.red,-.2):shade(PAL.lime,-.45)));
+  return {items:it,aria:`${n} dots in pairs. ${odd?'One is left alone, so '+n+' is odd':'All have partners, so '+n+' is even'}`}; };
+J.triN = n => n*(n+1)/2;
+D.tri = (n,o) => { o=o||{}; const m=o.max||5; const g=Math.min(30,148/m); const it=[]; const top=o.top||22;
+  for(let r=0;r<n;r++) for(let c=0;c<=r;c++) it.push({k:`t${r}-${c}`,x:(o.cx||160)+(c-r/2)*g,y:top+r*g*.9,s:S.bead(0,0,g*.4,RAIN[r%8])});
+  const T=J.triN(n); const sum=n===1?'1':(n<=6?Array.from({length:n},(_,i)=>i+1).join(' + '):'1 + 2 + … + '+n)+' = '+T;
+  if(!o.nolbl) it.push(lbl(sum,192,19)); return {items:it,aria:`Triangle of ${T} dots in ${n} rows`}; };
+D.sq = (n,o) => { o=o||{}; const m=o.max||5; const g=Math.min(30,158/m); const it=[]; const cx=o.cx||160, cy=o.cy||90;
+  for(let a=0;a<n;a++) for(let b=0;b<n;b++){ const L=Math.max(a,b); it.push({k:`q${a}-${b}`,x:cx+(b-(n-1)/2)*g,y:cy+(a-(n-1)/2)*g,s:S.tile(0,0,g*.84,RAIN[(L+4)%8])}); }
+  if(o.layer&&n>1) it.push({k:'add'+n,x:0,y:0,s:S.text(292,28,'+'+(2*n-1),22,shade(PAL.orange,-.2)),a:'pop'});
+  if(!o.nolbl) it.push(lbl(`${n} × ${n} = ${n*n}`,194,20)); return {items:it,aria:`Square of ${n} rows and ${n} columns, ${n*n} tiles`}; };
+D.both36 = () => { const it=[]; const t=D.tri(8,{max:14,cx:84,top:30,nolbl:true}).items.map(x=>({...x,k:'B'+x.k})); const s=D.sq(6,{max:13,cx:236,cy:78,nolbl:true}).items.map(x=>({...x,k:'B'+x.k}));
+  it.push(...t,...s, {k:'bl1',x:0,y:0,s:S.text(84,150,'1 + 2 + … + 8',15)}, {k:'bl2',x:0,y:0,s:S.text(236,150,'6 × 6',15)}, lbl('36 is BOTH!',186,24,PAL.pink));
+  return {items:it,aria:'36 dots as a triangle with 8 rows and as a 6 by 6 square'}; };
+D.cube = (n,o) => { o=o||{}; const m=o.max||3; const a=Math.min(30,150/(2*m)); const k=o.k==null?n*n*n:o.k; const it=[]; const cx=160, by=96;
+  const ex=[.866*a,.5*a], ey=[-.866*a,.5*a], ez=[0,-a]; const P=(...v)=>v.reduce((p,q)=>[p[0]+q[0],p[1]+q[1]],[0,0]); const pts=arr=>arr.map(p=>r1(p[0])+','+r1(p[1])).join(' ');
+  const order=[]; for(let z=0;z<n;z++) for(let s=0;s<=2*(n-1);s++) for(let x=0;x<n;x++){ const y=s-x; if(y>=0&&y<n) order.push([x,y,z]); }
+  order.slice(0,k).forEach(([x,y,z])=>{ const c=[PAL.sky,PAL.pink,PAL.lime,PAL.orange,PAL.purple][z%5]; const st=`stroke="${shade(c,-.5)}" stroke-width="1.2" stroke-linejoin="round"`;
+    const top=pts([ez,P(ez,ex),P(ez,ex,ey),P(ez,ey)]), rt=pts([ex,P(ex,ey),P(ex,ey,ez),P(ex,ez)]), lf=pts([ey,P(ey,ex),P(ey,ex,ez),P(ey,ez)]);
+    it.push({k:`k${n}-${x}-${y}-${z}`,x:cx+(x-y)*.866*a,y:by+(x+y)*.5*a-z*a,s:`<polygon points="${top}" fill="${shade(c,.35)}" ${st}/><polygon points="${lf}" fill="${c}" ${st}/><polygon points="${rt}" fill="${shade(c,-.18)}" ${st}/>`,a:'drop'}); });
+  const t = k<n*n*n ? `${k} small cubes so far` : `${n} × ${n} × ${n} = ${n*n*n}`;
+  it.push(lbl(t,194,19)); return {items:it,aria:`${k} small cubes${k===n*n*n?' making a '+n+' by '+n+' by '+n+' cube':''}`}; };
+D.cubeL = (n,o) => D.cube(o.size,{max:o.size,k:o.size*o.size*n});
+D.dbl = (n,o) => { o=o||{}; const m=o.max||6; const g=Math.min(22,160/Math.pow(2,Math.ceil(m/2))); const cols=Math.pow(2,Math.ceil(n/2)), rows=Math.pow(2,Math.floor(n/2)); const it=[];
+  const gen=(r,c)=>{for(let e=0;e<=n;e++){if(r<Math.pow(2,Math.floor(e/2))&&c<Math.pow(2,Math.ceil(e/2)))return e;}return n;};
+  for(let r=0;r<rows;r++) for(let c=0;c<cols;c++) it.push({k:`d${r}-${c}`,x:160+(c-(cols-1)/2)*g,y:86+(r-(rows-1)/2)*g,s:`<g>${S.bead(0,0,g*.38,RAIN[gen(r,c)%8])}${g>14?`<path d="M0 ${r1(-g*.38)} q${r1(g*.2)} ${r1(-g*.25)} ${r1(g*.36)} ${r1(-g*.12)}" stroke="${shade(PAL.lime,-.3)}" stroke-width="2" fill="${PAL.lime}"/>`:''}</g>`});
+  const v=Math.pow(2,n); it.push(lbl(n===0?'Start: 1':`2 × ${v/2} = ${v}`,194,20)); return {items:it,aria:`${v} beans`}; };
+D.tree = (n,o) => { o=o||{}; const m=o.max||3; const gap=140/Math.max(1,m); const it=[]; const Y=L=>170-L*gap; const X=(L,i)=>10+(i+.5)*300/Math.pow(3,L);
+  for(let L=1;L<=n;L++) for(let i=0;i<Math.pow(3,L);i++){ const p=Math.floor(i/3); it.push({k:`e${L}-${i}`,x:0,y:0,s:`<line x1="${r1(X(L-1,p))}" y1="${r1(Y(L-1))}" x2="${r1(X(L,i))}" y2="${r1(Y(L))}" stroke="${shade(PAL.lime,-.35)}" stroke-width="${Math.max(1,4-L)}" stroke-linecap="round"/>`,a:'fade'}); }
+  for(let L=0;L<=n;L++) for(let i=0;i<Math.pow(3,L);i++) it.push({k:`v${L}-${i}`,x:X(L,i),y:Y(L),s:S.bead(0,0,Math.max(2.2,11-L*2.6),[PAL.orange,PAL.pink,PAL.purple,PAL.sky,PAL.red][L%5])});
+  const v=Math.pow(3,n); it.push(lbl(n===0?'Start: 1':(n===1?'1 × 3':n<=4?Array(n).fill(3).join(' × '):'3 × 3 × …')+' = '+v,196,18)); return {items:it,aria:`A tree whose tips number ${v}`}; };
+J.comps = n => n<=0?[[]]:n===1?[[1]]:[...J.comps(n-1).map(c=>[1,...c]),...J.comps(n-2).map(c=>[2,...c])];
+D.rhythm = (n,o) => { o=o||{}; const cs=J.comps(n); const R=cs.length; const rh=Math.min(26,164/R); const u=Math.min(34,230/n); const top=90-R*rh/2; const it=[]; const x0=160-n*u/2;
+  cs.forEach((cmp,i)=>{ const y=top+(i+.5)*rh; if(o.split) it.push({k:`g${n}-${i}`,x:0,y:0,s:`<rect x="${r1(x0-30)}" y="${r1(y-rh/2+1)}" width="${r1(n*u+60)}" height="${r1(rh-2)}" rx="6" fill="${cmp[0]===1?PAL.lime:PAL.sky}" opacity=".25"/>`,a:'fade'}); let x=x0;
+    cmp.forEach((b,j)=>{ const w=b*u-3; const c=b===1?PAL.pink:PAL.orange; it.push({k:`r${n}-${i}-${j}`,x:0,y:0,s:`<rect x="${r1(x+1.5)}" y="${r1(y-rh/2+2)}" width="${r1(w)}" height="${r1(rh-4)}" rx="${r1(Math.min(8,rh/3))}" fill="${c}" stroke="${shade(c,-.3)}" stroke-width="1.5"/>`+(rh>=16?`<text x="${r1(x+1.5+w/2)}" y="${r1(y+rh*.2)}" font-size="${r1(rh*.55)}" ${FONT} text-anchor="middle" fill="#fff">${b===1?'S':'L'}</text>`:'')}); x+=b*u; }); });
+  const t=o.split?`S-start ${J.comps(n-1).length} + L-start ${J.comps(n-2).length} = ${R}`:`${n} beat${n>1?'s':''} → ${R} way${R>1?'s':''}`;
+  it.push(lbl(t,194,19)); return {items:it,aria:`${R} rhythms of ${n} beats using short (1 beat) and long (2 beats)`}; };
+J.vira = n => {const a=[1,2];while(a.length<n)a.push(a[a.length-1]+a[a.length-2]);return a.slice(0,n);};
+D.fib = n => { const t=J.vira(n); const per=5; const R=Math.ceil(n/per); const it=[];
+  t.forEach((v,j)=>{ const r=Math.floor(j/per); const cnt=Math.min(per,n-r*per); const x=160+((j%per)-(cnt-1)/2)*58; const y=(R===1?88:54+r*74); const src=n>=3&&(j===n-2||j===n-3); const c=j===n-1&&n>=3?PAL.sun:PAL.purple;
+    it.push({k:'f'+j,x,y,s:(src?`<rect x="-27" y="-27" width="54" height="54" rx="16" fill="none" stroke="${PAL.pink}" stroke-width="4" stroke-dasharray="6 4"/>`:'')+S.chip(0,0,v,c,44,c===PAL.sun?PAL.ink:'#fff')}); });
+  it.push(lbl(n>=3?`${t[n-3]} + ${t[n-2]} = ${t[n-1]}`:'Start: 1, 2',192,22)); return {items:it,aria:'Virahānka numbers: '+t.join(', ')}; };
+/* intro scene panels */
+D.nature = n => { const it=[];
+  const panel=(x,y,w,ht,bg,id,inner,title,tc)=>`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${ht}" rx="16"/></clipPath><g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${w}" height="${ht}" fill="${bg}"/>${inner}</g><rect x="${x}" y="${y}" width="${w}" height="${ht}" rx="16" fill="none" stroke="#fff" stroke-width="4"/>`+`<text x="${x+w/2}" y="${y+18}" font-size="13" ${FONT} text-anchor="middle" fill="${tc||PAL.ink}">${title}</text>`;
+  if(n<=4){
+    let rays=''; for(let i=0;i<8;i++){const a=i*Math.PI/4;rays+=`<line x1="${r1(82+Math.cos(a)*19)}" y1="${r1(56+Math.sin(a)*19)}" x2="${r1(82+Math.cos(a)*25)}" y2="${r1(56+Math.sin(a)*25)}" stroke="${PAL.orange}" stroke-width="3" stroke-linecap="round"/>`;}
+    it.push({k:'sun',x:0,y:0,s:panel(8,8,148,88,'#BDEBFF','jcP1',`<g class="rise">${rays}<circle cx="82" cy="56" r="14" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="3"/></g><rect x="8" y="78" width="148" height="20" fill="${PAL.lime}"/>`,'Day after day')});
+    if(n>=2){ let moons='', stars=''; [0,6,10,15,22].forEach((off,i)=>{const cx=182+i*28;moons+=`<clipPath id="jcM${i}"><circle cx="${cx}" cy="60" r="10"/></clipPath><circle cx="${cx}" cy="60" r="10" fill="#FFF3B0" stroke="#FFF3B0" stroke-width="1"/><circle cx="${cx+off}" cy="60" r="10.5" fill="#2E2A6E" clip-path="url(#jcM${i})"/>`;});
+      [[176,34],[230,88],[300,36],[256,30],[196,86]].forEach((p,i)=>stars+=`<circle class="tw" style="animation-delay:${i*.3}s" cx="${p[0]}" cy="${p[1]}" r="1.8" fill="#fff"/>`);
+      it.push({k:'moon',x:0,y:0,s:panel(164,8,148,88,'#2E2A6E','jcP2',stars+moons,'Moon shapes repeat','#fff')}); }
+    if(n>=3){ let t=''; for(let r=0;r<2;r++)for(let c=0;c<6;c++)t+=`<rect x="${18+c*22}" y="${132+r*24}" width="19" height="19" rx="5" fill="${(r+c)%2?PAL.sun:PAL.pink}"/>`; it.push({k:'tile',x:0,y:0,s:panel(8,104,148,88,'#FFF0F7','jcP3',t,'Tiles repeat')}); }
+    if(n>=4){ let p=''; for(let i=0;i<8;i++)p+=`<ellipse cx="238" cy="145" rx="6.5" ry="10" fill="${i%2?PAL.pink:PAL.purple}" transform="rotate(${i*45} 238 158)"/>`; it.push({k:'flow',x:0,y:0,s:panel(164,104,148,88,'#EFFFE6','jcP4',`<g class="spin">${p}</g><circle cx="238" cy="158" r="8" fill="${PAL.orange}"/>`,'Petals in a ring')}); }
+  } else if(n===5){
+    const B=[['Spot','the pattern',PAL.sun,`<circle cx="0" cy="-14" r="11" fill="#fff" stroke="${PAL.ink}" stroke-width="4"/><line x1="8" y1="-6" x2="17" y2="3" stroke="${PAL.ink}" stroke-width="5" stroke-linecap="round"/>`],['Ask','why?',PAL.pink,`<text x="0" y="-2" font-size="38" ${FONT} text-anchor="middle" fill="#fff">?</text>`],['Use','the reason',PAL.sky,`<path d="M0 -34 Q12 -20 9 2 L-9 2 Q-12 -20 0 -34Z" fill="#fff"/><circle cx="0" cy="-16" r="4" fill="${PAL.sky}"/><path d="M-9 0 L-16 8 L-8 6Z M9 0 L16 8 L8 6Z" fill="#fff"/>`]];
+    it.push({k:'ttl',x:0,y:0,s:S.text(160,30,'Maths = a pattern hunt',22)});
+    B.forEach((b,i)=>{const x=58+i*102; it.push({k:'bd'+i,x,y:104,s:`<rect x="-44" y="-50" width="88" height="100" rx="22" fill="${b[2]}" stroke="${shade(b[2],-.3)}" stroke-width="3"/>${b[3]}<text x="0" y="26" font-size="19" ${FONT} text-anchor="middle" fill="${PAL.ink}">${b[0]}</text><text x="0" y="42" font-size="12" ${FONT} text-anchor="middle" fill="${PAL.ink}">${b[1]}</text>`,d:i*.35});
+      if(i<2) it.push({k:'ar'+i,x:x+51,y:104,s:S.text(0,7,'➜',20,PAL.purple),d:i*.35+.2}); });
+  } else return D.chips(0,{rows:[{arr:[1,3,5,7,9],c:PAL.orange,hop:'+2',name:'Numbers make patterns too'}]});
+  return {items:it,aria:'Patterns in the sky, in tiles and in flowers'}; };
+/* ---------- PART 2 RENDERERS: relations among sequences, shapes ---------- */
+const fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+const plus = a => a.join(' + ');
+const upTo = n => Array.from({length:n},(_,i)=>i+1);
+const odds = n => Array.from({length:n},(_,i)=>2*i+1);
+J.hexN = k => 3*k*(k+1)+1;
+/* odd numbers wrap a square in L-shapes */
+D.oddL = (n,o) => { const m=o.max||5; const g=Math.min(30,156/m); const it=[];
+  for(let a=0;a<n;a++) for(let b=0;b<n;b++){ const L=Math.max(a,b); it.push({k:`L${a}-${b}`,x:160+(b-(n-1)/2)*g,y:90+(a-(n-1)/2)*g,s:S.tile(0,0,g*.86,RAIN[L%8])}); }
+  if(n>1) it.push({k:'ladd'+n,x:0,y:0,s:S.text(292,30,'+'+(2*n-1),22,shade(RAIN[(n-1)%8],-.3)),a:'pop'});
+  const t = n===1?'1 = 1 × 1':(n<=5?plus(odds(n))+' = '+n*n:`1 + 3 + … + ${2*n-1} = ${n*n}`);
+  it.push(fl(t,194,20)); return {items:it,aria:`The first ${n} odd numbers wrap into a ${n} by ${n} square of ${n*n} tiles`}; };
+/* count up and down: a tilted square */
+D.updown = (n,o) => { const m=o.max||5; const q=.7071; const g=Math.min(28,m>1?148/((2*m-2)*q):28); const it=[]; const flat=!!o.flat;
+  for(let a=0;a<n;a++) for(let b=0;b<n;b++){ const d=a+b; const x=flat?160+(b-(n-1)/2)*g:160+(b-a)*g*q; const y=flat?88+(a-(n-1)/2)*g:88+(d-(n-1))*g*q;
+    it.push({k:`u${a}-${b}`,x,y,s:S.bead(0,0,g*.34,RAIN[d%8])}); }
+  if(!flat&&n>1&&n<=6) for(let d=0;d<2*n-1;d++){ const w=Math.min(d,2*n-2-d); it.push({k:`rc${n}-${d}`,x:160+w*g*q+g*.5+10,y:88+(d-(n-1))*g*q+5,s:S.text(0,0,w+1,13,shade(RAIN[d%8],-.35)),a:'fade'}); }
+  const ud=[...upTo(n),...upTo(n-1).reverse()];
+  const t = flat?`${n} × ${n} = ${n*n}`:(n===1?'1 = 1 × 1':(n<=5?plus(ud)+' = '+n*n:`1 + 2 + … + ${n} + … + 2 + 1 = ${n*n}`));
+  it.push(fl(t,194,20)); return {items:it,aria:`Dots in rows of ${ud.join(', ')}${flat?', tilted into a '+n+' by '+n+' square':''}`}; };
+/* adding counting numbers: stairs that slide into a triangle */
+D.stairsum = (n,o) => { const m=o.max||6; const s=Math.min(24,128/m); const cw=s+4; const it=[]; const tri=!!o.tri;
+  for(let i=1;i<=n;i++){ const c=RAIN[(i-1)%8]; for(let j=0;j<i;j++){
+      if(tri) it.push({k:`b${i}-${j}`,x:160+(j-(i-1)/2)*s,y:24+(i-1)*s*.92,s:S.bead(0,0,s*.42,c)});
+      else it.push({k:`b${i}-${j}`,x:160+(i-1-(n-1)/2)*cw,y:172-j*s-s/2,s:S.tile(0,0,s-2,c),a:'drop'}); }
+    if(!tri) it.push({k:'sn'+i,x:160+(i-1-(n-1)/2)*cw,y:172-i*s-8,s:S.text(0,0,i,Math.max(12,Math.min(18,s*.75)))}); }
+  const T=J.triN(n); const t=n===1?'Start: 1':(n<=6?plus(upTo(n)):'1 + 2 + … + '+n)+(n===1?'':' = '+T);
+  it.push(fl(t,194,20)); return {items:it,aria:`Counting numbers 1 to ${n} added up make ${T}${tri?', shown as a triangle':', shown as stairs'}`}; };
+/* two neighbouring triangular numbers join into a square */
+D.twotri = (n,o) => { const s=n+1; const m=o.max||5; const g=Math.min(26,136/m); const it=[]; const jn=!!o.joined; const sep=jn?0:Math.max(26,g*1.6);
+  for(let a=0;a<s;a++) for(let b=0;b<s;b++){ const lo=b<=a; it.push({k:`w${a}-${b}`,x:160+(b-(s-1)/2)*g+(lo?-sep:sep),y:86+(a-(s-1)/2)*g+(jn?0:(lo?6:-6)),s:S.bead(0,0,g*.38,lo?PAL.purple:PAL.orange)}); }
+  const A=J.triN(n), B=J.triN(s);
+  if(!jn){ it.push({k:'tl'+s,x:0,y:0,s:S.text(160-sep-s*g*.3,86+s*g/2+20,B,18,shade(PAL.purple,-.2)),a:'fade'}); it.push({k:'tr'+n,x:0,y:0,s:S.text(160+sep+s*g*.3,86-s*g/2-6,A,18,shade(PAL.orange,-.2)),a:'fade'}); }
+  const t = jn?`${A} + ${B} = ${s*s} = ${s} × ${s}`:`${A} + ${B} = ?`;
+  it.push(fl(t,194,20)); return {items:it,aria:`Triangles of ${A} and ${B} dots${jn?' joined into a '+s+' by '+s+' square':' side by side'}`}; };
+/* powers of 2 added up, then one more */
+D.p2sum = (n,o) => { const ex=!!o.extra; const U=2**n; const u=280/U; const x0=20, y=62, H=50; const it=[];
+  it.push({k:'out',x:x0,y,s:`<rect x="0" y="0" width="280" height="${H}" rx="10" fill="none" stroke="${PAL.ink}" stroke-opacity=".35" stroke-width="2.5" stroke-dasharray="7 5"/>`,a:'fade'});
+  const piece=(w,c,v)=>`<rect x="1.5" y="3" width="${r1(Math.max(2,w-3))}" height="${H-6}" rx="${r1(Math.min(9,w/3))}" fill="${c}" stroke="${shade(c,-.3)}" stroke-width="2"/>`+(w>=20?`<text x="${r1(w/2)}" y="${H/2+7}" font-size="${w>=34?19:14}" ${FONT} text-anchor="middle" fill="#fff">${v}</text>`:'');
+  if(ex) it.push({k:'x1',x:x0,y,s:piece(u,PAL.red,1)}); else if(u>=14) it.push({k:'qm',x:x0+u/2,y:y+H/2+8,s:S.text(0,0,'?',22,PAL.red)});
+  let off=1; for(let i=0;i<n;i++){ const v=2**i; it.push({k:'p'+i,x:x0+off*u,y,s:piece(v*u,[PAL.sky,PAL.lime,PAL.orange,PAL.purple,PAL.teal,PAL.pink,PAL.sun][i%7],v)}); off+=v; }
+  if(ex&&n<=4) it.push({k:'ch'+n,x:0,y:0,s:S.text(160,148,Array.from({length:n},(_,i)=>`${2**i} + ${2**i} = ${2**(i+1)}`).join('  ·  '),n>3?12:14,shade(PAL.red,-.25)),a:'fade'});
+  const pw=Array.from({length:n},(_,i)=>2**i);
+  const t = ex?`${U-1} + 1 = ${U}`:(n===1?'Start: 1':(n<=5?plus(pw)+' = '+(U-1):`1 + 2 + … + ${2**(n-1)} = ${U-1}`));
+  it.push(fl(t,194,20)); return {items:it,aria:ex?`Pieces 1 to ${2**(n-1)} plus one extra fill a bar of ${U}`:`Pieces ${pw.join(', ')} add up to ${U-1}, one short of ${U}`}; };
+/* hexagonal numbers: one dot and six triangular petals */
+const D6=[0,1,2,3,4,5].map(d=>[Math.cos(d*Math.PI/3),Math.sin(d*Math.PI/3)]);
+D.hex = (k,o) => { const m=o.max||4; const g=Math.min(24,76/m); const it=[]; const cx=160, cy=88; const WC=[PAL.pink,PAL.orange,PAL.lime,PAL.sky,PAL.purple,PAL.teal];
+  it.push({k:'h0',x:cx,y:cy,s:S.bead(0,0,g*.42,PAL.sun)});
+  for(let R=1;R<=k;R++) for(let d=0;d<6;d++) for(let j=0;j<R;j++){ const p=[R*D6[d][0]+j*D6[(d+2)%6][0],R*D6[d][1]+j*D6[(d+2)%6][1]]; it.push({k:`h${R}-${d}-${j}`,x:cx+p[0]*g,y:cy+p[1]*g,s:S.bead(0,0,g*.4,o.plain?RAIN[R%8]:WC[d])}); }
+  const T=J.triN(k); const t=k===0?'Start: 1':`6 × ${T} + 1 = ${6*T+1}`;
+  it.push(fl(t,194,20)); return {items:it,aria:`A hexagon of ${6*T+1} dots: one in the middle and six petals of ${T}`}; };
+/* cube built shell by shell; each new shell is a hexagonal number */
+D.shell = (n,o) => { const m=o.max||4; const a=Math.min(30,150/(2*m)); const it=[]; const cx=160, by=96;
+  const ex=[.866*a,.5*a], ey=[-.866*a,.5*a], ez=[0,-a]; const P=(...v)=>v.reduce((p,q)=>[p[0]+q[0],p[1]+q[1]],[0,0]); const pts=arr=>arr.map(p=>r1(p[0])+','+r1(p[1])).join(' ');
+  const top=pts([ez,P(ez,ex),P(ez,ex,ey),P(ez,ey)]), rt=pts([ex,P(ex,ey),P(ex,ey,ez),P(ex,ez)]), lf=pts([ey,P(ey,ex),P(ey,ex,ez),P(ey,ez)]);
+  const SC=[PAL.sun,PAL.pink,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let z=0;z<n;z++) for(let s=0;s<=2*(n-1);s++) for(let x=0;x<n;x++){ const y=s-x; if(y<0||y>=n) continue; const sh=Math.max(x,y,z); const c=SC[sh%6]; const st=`stroke="${shade(c,-.5)}" stroke-width="1.2" stroke-linejoin="round"`;
+    it.push({k:`c${x}-${y}-${z}`,x:cx+(x-y)*.866*a,y:by+(x+y)*.5*a-z*a,s:`<polygon points="${top}" fill="${shade(c,.35)}" ${st}/><polygon points="${lf}" fill="${c}" ${st}/><polygon points="${rt}" fill="${shade(c,-.18)}" ${st}/>`,a:'drop'}); }
+  const hx=Array.from({length:n},(_,i)=>J.hexN(i));
+  const t = n===1?'Start: 1 cube':`${plus(hx)} = ${n**3} = ${n} × ${n} × ${n}`;
+  it.push(fl(t,194,20)); return {items:it,aria:`A ${n} by ${n} by ${n} cube of ${n**3} small cubes, built from shells of ${hx.join(', ')}`}; };
+/* regular polygons */
+const PNAME=J.PNAME={3:'Triangle',4:'Square',5:'Pentagon',6:'Hexagon',7:'Heptagon',8:'Octagon',9:'Nonagon',10:'Decagon',11:'Hendecagon',12:'Dodecagon'};
+D.poly = (n,o) => { const R=o.R||70, cx=160, cy=92; const k=o.k==null?n:o.k; const a0=-Math.PI/2+(n%2?0:Math.PI/n); const V=[];
+  for(let i=0;i<n;i++){ const a=a0+i*2*Math.PI/n; V.push([cx+R*Math.cos(a),cy+R*Math.sin(a)]); }
+  const it=[];
+  if(k>=n) it.push({k:'pf'+n,x:0,y:0,s:`<polygon points="${V.map(p=>r1(p[0])+','+r1(p[1])).join(' ')}" fill="${PAL.sun}" opacity=".4"/>`,a:'fade'});
+  for(let i=0;i<k;i++){ const p=V[i], q=V[(i+1)%n]; const dx=q[0]-p[0], dy=q[1]-p[1]; const L=Math.hypot(dx,dy); const nx=-dy/L*7, ny=dx/L*7;
+    it.push({k:'e'+i,x:p[0],y:p[1],s:`<line x1="0" y1="0" x2="${r1(dx)}" y2="${r1(dy)}" stroke="${PAL.purple}" stroke-width="6" stroke-linecap="round"/><line x1="${r1(dx/2-nx)}" y1="${r1(dy/2-ny)}" x2="${r1(dx/2+nx)}" y2="${r1(dy/2+ny)}" stroke="${PAL.pink}" stroke-width="3.5" stroke-linecap="round"/>`,a:'fade'}); }
+  V.forEach((p,i)=>{ if(i>k) return; it.push({k:'v'+i,x:p[0],y:p[1],s:S.bead(0,0,9.5,RAIN[i%8])+(o.nums?`<text y="4.5" font-size="12" ${FONT} text-anchor="middle" fill="#fff">${i+1}</text>`:'')}); });
+  const t = k<n?`${k} side${k>1?'s':''} so far…`:`${PNAME[n]||n+'-gon'}: ${n} sides, ${n} corners`;
+  it.push(fl(t,194,20)); return {items:it,aria:`A regular ${(PNAME[n]||n+'-gon').toLowerCase()} with ${n} equal sides and ${n} corners`,targets:V.map(p=>({x:p[0],y:p[1],r:17}))}; };
+/* complete graphs: every dot joined to every other dot */
+D.kgraph = (n,o) => { const R=72, cx=160, cy=90; const V=[]; for(let i=0;i<n;i++){ const a=-Math.PI/2+i*2*Math.PI/n; V.push([cx+R*Math.cos(a),cy+R*Math.sin(a)]); }
+  const it=[]; const L=n*(n-1)/2; const k=o.k==null?L:o.k; let c=0;
+  for(let j=1;j<n;j++) for(let i=0;i<j;i++){ if(c>=k) break; c++; const hl=o.hl&&j===n-1; const p=V[i], q=V[j];
+    it.push({k:`l${i}-${j}`,x:0,y:0,s:`<line x1="${r1(p[0])}" y1="${r1(p[1])}" x2="${r1(q[0])}" y2="${r1(q[1])}" stroke="${hl?PAL.pink:PAL.sky}" stroke-width="${hl?4.5:3}" stroke-linecap="round" opacity="${hl?1:.85}"/>`,a:'fade'}); }
+  V.forEach((p,i)=>it.push({k:'g'+i,x:p[0],y:p[1],s:S.bead(0,0,9,o.hl&&i===n-1?PAL.pink:PAL.purple)}));
+  const t = o.hl&&n>2?`${J.triN(n-2)} + ${n-1} = ${L} lines`:`${n} dots → ${L} line${L>1?'s':''}`;
+  it.push(fl(t,194,20)); return {items:it,aria:`${n} dots, each joined to every other dot: ${L} lines`}; };
+/* stacked squares */
+D.ssq = (n,o) => { const m=o.max||5; const g=Math.min(30,150/m); const it=[];
+  for(let a=0;a<n;a++) for(let b=0;b<n;b++) it.push({k:`s${a}-${b}`,x:160+(b-(n-1)/2)*g,y:168-(a+.5)*g,s:`<rect x="${r1(-g/2+1)}" y="${r1(-g/2+1)}" width="${r1(g-2)}" height="${r1(g-2)}" rx="3" fill="${RAIN[(Math.max(a,b)+2)%8]}" stroke="${PAL.ink}" stroke-width="2"/>`,a:'drop'});
+  it.push(fl(`${n} × ${n} = ${n*n} little squares`,194,20)); return {items:it,aria:`Stacked squares: ${n} rows of ${n}, ${n*n} little squares`}; };
+/* stacked triangles: rows of 1, 3, 5, 7 … little triangles */
+D.stri = (n,o) => { const m=o.max||5; const s=Math.min(36,160/m); const hh=s*.866; const top=92-n*hh/2; const it=[]; const tg=[];
+  const up=`<polygon points="0,${r1(-2*hh/3)} ${r1(s/2)},${r1(hh/3)} ${r1(-s/2)},${r1(hh/3)}"`, dn=`<polygon points="${r1(-s/2)},${r1(-hh/3)} ${r1(s/2)},${r1(-hh/3)} 0,${r1(2*hh/3)}"`;
+  for(let r=0;r<n;r++){ const c=RAIN[r%8]; const y=top+r*hh;
+    for(let j=0;j<=r;j++){ const x=160+(j-r/2)*s; it.push({k:`tu${r}-${j}`,x,y:y+2*hh/3,s:`${up} fill="${c}" stroke="${shade(c,-.4)}" stroke-width="2" stroke-linejoin="round"/>`}); tg.push({x,y:y+2*hh/3,r:s*.3}); }
+    for(let j=0;j<r;j++){ const x=160+(j-r/2)*s+s/2; it.push({k:`td${r}-${j}`,x,y:y+hh/3,s:`${dn} fill="${shade(c,.5)}" stroke="${shade(c,-.4)}" stroke-width="2" stroke-linejoin="round"/>`}); tg.push({x,y:y+hh/3,r:s*.26}); }
+    if(o.rows) it.push({k:`sr${r}`,x:160+(r/2)*s+s/2+14,y:y+hh*.7,s:S.text(0,0,2*r+1,14,shade(c,-.4)),a:'fade'}); }
+  const t = n===1?'Start: 1 little triangle':(n<=5?plus(odds(n))+' = '+n*n:`1 + 3 + … + ${2*n-1} = ${n*n}`);
+  it.push(fl(t,194,20)); return {items:it,aria:`Stacked triangles with ${n} rows: ${odds(n).join(', ')} little triangles, ${n*n} in all`,targets:tg}; };
+/* Koch snowflake */
+const KP={};
+function kochPath(n){ if(KP[n]) return KP[n]; const L=140, R=L/Math.sqrt(3); let P=[[0,-R],[L/2,R/2],[-L/2,R/2]]; const c=Math.cos(-Math.PI/3), sn=Math.sin(-Math.PI/3);
+  for(let s=0;s<n;s++){ const Q=[]; for(let i=0;i<P.length;i++){ const p=P[i], q=P[(i+1)%P.length]; const dx=(q[0]-p[0])/3, dy=(q[1]-p[1])/3; const A=[p[0]+dx,p[1]+dy], B=[p[0]+2*dx,p[1]+2*dy];
+      Q.push(p,A,[A[0]+dx*c-dy*sn,A[1]+dx*sn+dy*c],B); } P=Q; }
+  J.kochN=J.kochN||{}; J.kochN[n]=P.length; return KP[n]='M'+P.map(p=>r1(p[0])+' '+r1(p[1])).join('L')+'Z'; }
+J.kochPath=kochPath;
+D.koch = (n,o) => { const it=[];
+  it.push({k:'kf'+n,x:160,y:90,s:`<path d="${kochPath(n)}" fill="#D9F2FF" stroke="${shade(PAL.sky,-.3)}" stroke-width="${n>=3?1.5:2.6}" stroke-linejoin="round"/>`,a:'fade'});
+  if(o.ghost&&n>0) it.push({k:'kg'+(n-1),x:160,y:90,s:`<path d="${kochPath(n-1)}" fill="none" stroke="${PAL.pink}" stroke-width="2" stroke-dasharray="4 4" opacity=".75"/>`,a:'fade'});
+  const t = n===0?'Step 0: 3 lines':`${3*4**(n-1)} × 4 = ${3*4**n} lines`;
+  it.push(fl(t,194,20)); return {items:it,aria:`Koch snowflake, step ${n}, made of ${3*4**n} short lines`}; };
+D.kochRule = s => { const it=[]; const x0=40, x1=280, y=140, w=(x1-x0)/3;
+  const ln=(k,ax,ay,bx,by,c,dash)=>({k,x:0,y:0,s:`<line x1="${r1(ax)}" y1="${r1(ay)}" x2="${r1(bx)}" y2="${r1(by)}" stroke="${c}" stroke-width="7" stroke-linecap="round" ${dash?'stroke-dasharray="6 9" opacity=".45"':''}/>`,a:'fade'});
+  const num=(k,x,yy,v,c)=>({k,x,y:yy,s:`<circle r="11" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="5" font-size="13" ${FONT} text-anchor="middle" fill="#fff">${v}</text>`});
+  if(s===0) it.push(ln('r0',x0,y,x1,y,PAL.sky));
+  else { it.push(ln('ra',x0,y,x0+w,y,PAL.pink), ln('rc',x0+2*w,y,x1,y,PAL.orange));
+    if(s===1){ it.push(ln('rb',x0+w,y,x0+2*w,y,PAL.lime)); [1,2].forEach(i=>it.push({k:'tk'+i,x:0,y:0,s:`<line x1="${x0+i*w}" y1="${y-14}" x2="${x0+i*w}" y2="${y+14}" stroke="${PAL.ink}" stroke-width="3"/>`}));
+      it.push(num('n1',x0+w/2,y+30,1,PAL.pink),num('n2',x0+1.5*w,y+30,2,shade(PAL.lime,-.2)),num('n3',x0+2.5*w,y+30,3,PAL.orange)); }
+    else { const px=x0+1.5*w, py=y-w*.866; it.push(ln('rb',x0+w,y,x0+2*w,y,PAL.lime,true),ln('rp',x0+w,y,px,py,PAL.purple),ln('rq',px,py,x0+2*w,y,PAL.teal));
+      it.push(num('n1',x0+w/2,y+30,1,PAL.pink),num('n2',x0+1.25*w-16,y-w*.43,2,PAL.purple),num('n3',x0+1.75*w+16,y-w*.43,3,PAL.teal),num('n4',x0+2.5*w,y+30,4,PAL.orange)); } }
+  it.push(fl(['Take one line','Cut it into 3 equal parts','1 line becomes 4 lines'][s],30,20,PAL.ink));
+  return {items:it,aria:['One straight line','The line cut into three equal parts','The middle part lifted into a point, so one line becomes four'][s]}; };
+/* ---------- CHAPTER 2 KIT: points, lines, rays, angles, protractor, clock ---------- */
+const rad = d => d*Math.PI/180;
+const pol = (r,d) => [r*Math.cos(rad(d)), -r*Math.sin(rad(d))];   /* degrees counter-clockwise from →, screen y down */
+const PT = p => r1(p[0])+' '+r1(p[1]);
+const G = J.G = {pol};
+J.angName = d => d<=0?'zero':d<90?'acute':d===90?'right':d<180?'obtuse':d===180?'straight':d<360?'reflex':'full turn';
+J.clockAng = h => { const a=(h%12)*30; return Math.min(a,360-a); };
+G.wedge = (r,a,b) => { const d=b-a; if(d<=.05) return ''; if(d>=359.95) return `M${-r} 0A${r} ${r} 0 1 0 ${r} 0A${r} ${r} 0 1 0 ${-r} 0Z`; return `M0 0L${PT(pol(r,a))}A${r} ${r} 0 ${d>180?1:0} 0 ${PT(pol(r,b))}Z`; };
+G.arc = (r,a,b) => { const d=b-a; if(d<=.05) return ''; if(d>=359.95) return `M${-r} 0A${r} ${r} 0 1 0 ${r} 0A${r} ${r} 0 1 0 ${-r} 0`; return `M${PT(pol(r,a))}A${r} ${r} 0 ${d>180?1:0} 0 ${PT(pol(r,b))}`; };
+G.head = (x,y,deg,c,s) => { s=s||10; const b1=pol(s,deg+150), b2=pol(s,deg-150); return `<polygon points="${r1(x)},${r1(y)} ${r1(x+b1[0])},${r1(y+b1[1])} ${r1(x+b2[0])},${r1(y+b2[1])}" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`; };
+G.ln = (a,b,c,w,ex) => `<line x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}" stroke="${c}" stroke-width="${w||5}" stroke-linecap="round" ${ex||''}/>`;
+/* an angle drawn around its vertex at 0,0; first arm at a1, second arm at a1+d */
+G.angSvg = (d,o) => { o=o||{}; const a1=o.a1||0, L=o.len||90, c1=o.c1||PAL.sky, c2=o.c2||PAL.pink, fc=o.fill||PAL.sun, wr=o.wr||Math.min(40,L*.45), a2=a1+d, hs=o.hs||10; let s='';
+  const right=Math.abs(d-90)<.5&&o.mark!==false;
+  if(o.outside&&d<359.5) s+=`<path d="${G.wedge(wr*.78,a2,a1+360)}" fill="${o.outside}" opacity=".45"/>`;
+  if(o.fillOn!==false) s+=`<path d="${G.wedge(wr,a1,a2)}" fill="${fc}" opacity="${o.op||.6}"/>`;
+  if(o.fillOn!==false&&d>.5&&!right) s+=`<path d="${G.arc(wr,a1,a2)}" fill="none" stroke="${shade(fc,-.35)}" stroke-width="2.5"/>`;
+  if(right){ const q=Math.min(15,wr*.6), p1=pol(q,a1), p3=pol(q,a2); s+=`<path d="M${PT(p1)}L${PT([p1[0]+p3[0],p1[1]+p3[1]])}L${PT(p3)}" fill="none" stroke="${PAL.ink}" stroke-width="2.5" stroke-linejoin="round"/>`; }
+  if(o.arms===false){}
+  else if(o.style==='door'){ const e1=pol(L,a1), e2=pol(L,a2); s+=G.ln([0,0],e1,'#B9B2CC',4,'stroke-dasharray="6 6"');
+    s+=G.ln([0,0],e2,'#A0612B',11,'')+G.ln([0,0],e2,'#C98A4B',6,''); const kb=pol(L*.85,a2); s+=`<circle cx="${r1(kb[0])}" cy="${r1(kb[1])}" r="4" fill="${PAL.sun}" stroke="${PAL.ink}" stroke-width="1.5"/>`; }
+  else { const e1=pol(L,a1), e2=pol(L,a2); s+=G.ln([0,0],e1,c1,o.w||5)+(o.rays!==false?G.head(e1[0],e1[1],a1,c1,hs):''); s+=G.ln([0,0],e2,c2,o.w||5)+(o.rays!==false?G.head(e2[0],e2[1],a2,c2,hs):''); }
+  s+=o.vpulse&&!J.calm?`<g class="pulse">${S.bead(0,0,7,PAL.ink)}</g>`:S.bead(0,0,o.vr||5.5,PAL.ink);
+  if(o.deg){ const m=pol(wr+(o.degOff||17),a1+d/2); s+=S.text(m[0],m[1]+5,Math.round(d)+'°',o.degSize||16,PAL.ink); }
+  if(o.names){ const [A,B,C]=o.names, pa=pol(L*.78,a1), pc=pol(L*.78,a2);
+    if(A){ const t=pol(16,a1-90); s+=S.bead(pa[0],pa[1],4.5,c1)+S.text(pa[0]+t[0],pa[1]+t[1]+5,A,16); }
+    if(C){ const t=pol(16,a2+90); s+=S.bead(pc[0],pc[1],4.5,c2)+S.text(pc[0]+t[0],pc[1]+t[1]+5,C,16); }
+    if(B){ const t=pol(17,a1+d/2+180); s+=S.text(t[0],t[1]+5,B,16); } }
+  if(o.tags){ const t1=pol(L*.55,a1), n1=pol(13,a1-90), t2=pol(L*.55,a2), n2=pol(13,a2+90); s+=S.text(t1[0]+n1[0],t1[1]+n1[1]+5,o.tags[0],13,shade(c1,-.35))+S.text(t2[0]+n2[0],t2[1]+n2[1]+5,o.tags[1],13,shade(c2,-.35)); }
+  if(o.vtag){ const t=pol(20,a1+d/2+180); s+=S.text(t[0],t[1]+5,o.vtag,13,PAL.ink); }
+  return s; };
+const sig = (o,skip) => JSON.stringify(o,(k,v)=>skip.includes(k)?undefined:v);
+/* items for the stage: tw = tweened value (the stage animates it frame by frame) */
+G.ang = o => ({k:'a'+o.id,x:o.v[0],y:o.v[1],s:'A'+sig(o,['d','from','delay']),tw:{v:o.d,from:o.from,f:d=>G.angSvg(d,o),ms:o.ms||900},a:o.a||'fade',d:o.delay});
+G.pt = o => ({k:'p'+o.id,x:o.x,y:o.y,s:(o.pulse&&!J.calm?`<g class="pulse">${S.bead(0,0,o.r||6.5,o.c||PAL.ink)}</g>`:S.bead(0,0,o.r||6.5,o.c||PAL.ink))+(o.label?S.text(o.lx||0,(o.ly==null?-15:o.ly)+5,o.label,o.size||17,o.lc||PAL.ink):''),a:o.a||'pop',d:o.delay});
+G.txt = o => ({k:'t'+o.id,x:o.x,y:o.y,s:S.text(0,0,o.t,o.size||17,o.c||PAL.ink,o.anchor),a:o.a||'pop',d:o.delay});
+G.raw = o => ({k:'r'+o.id,x:o.x||0,y:o.y||0,r:o.rot,s:o.s,a:o.a||'pop',d:o.delay});
+G.seg = o => { const a=o.a, b=o.b, c=o.c||PAL.orange; const L=Math.hypot(b[0]-a[0],b[1]-a[1])||1, u=[(b[0]-a[0])/L,(b[1]-a[1])/L];
+  let s=`<path d="M${PT(a)}L${PT(b)}" pathLength="1" class="${o.grow&&!J.calm?'draw':''}" stroke="${c}" stroke-width="${o.w||6}" stroke-linecap="round" fill="none" ${o.dash?'stroke-dasharray="6 7"':''}/>`;
+  if(o.dots!==false) s+=S.bead(a[0],a[1],o.r||6,o.dc||PAL.ink)+S.bead(b[0],b[1],o.r||6,o.dc||PAL.ink);
+  if(o.names){ const n=o.names; if(n[0]) s+=S.text(a[0]-u[0]*17,a[1]-u[1]*17+6,n[0],17); if(n[1]) s+=S.text(b[0]+u[0]*17,b[1]+u[1]*17+6,n[1],17); }
+  return {k:'s'+o.id,x:0,y:0,s,a:o.a||'still',d:o.delay}; };
+G.line = o => { const a=o.a, b=o.b, c=o.c||PAL.pink; const L=Math.hypot(b[0]-a[0],b[1]-a[1])||1, u=[(b[0]-a[0])/L,(b[1]-a[1])/L];
+  const f=ex=>{ const A=[a[0]-u[0]*ex,a[1]-u[1]*ex], B=[b[0]+u[0]*ex,b[1]+u[1]*ex], dg=Math.atan2(-u[1],u[0])*180/Math.PI;
+    let s=G.ln(A,B,c,o.w||5)+G.head(A[0],A[1],dg+180,c,11)+G.head(B[0],B[1],dg,c,11)+S.bead(a[0],a[1],6,PAL.ink)+S.bead(b[0],b[1],6,PAL.ink);
+    if(o.names){ const n=pol(17,dg-90); s+=S.text(a[0]+n[0],a[1]+n[1]+6,o.names[0],17)+S.text(b[0]+n[0],b[1]+n[1]+6,o.names[1],17); } return s; };
+  return {k:'l'+o.id,x:0,y:0,s:'L'+sig(o,['ext','from']),tw:{v:o.ext,from:o.from,f,ms:o.ms||1000},a:'fade',d:o.delay}; };
+G.ray = o => { const c=o.c||PAL.pink;
+  const f=L=>{ const e=pol(L,o.deg); let s=G.ln([0,0],e,c,o.w||5)+(L>10?G.head(e[0],e[1],o.deg,c,o.hs||11):'')+(o.dot!==false?S.bead(0,0,6,PAL.ink):'');
+    if(o.start){ const t=pol(17,o.deg+(o.sa||200)); s+=S.text(t[0],t[1]+6,o.start,17); }
+    if(o.via&&L>=o.via[1]){ const p=pol(o.via[1],o.deg), t=pol(16,o.deg+90); s+=S.bead(p[0],p[1],5,PAL.ink)+S.text(p[0]+t[0],p[1]+t[1]+6,o.via[0],17); }
+    return s; };
+  return {k:'y'+o.id,x:o.a[0],y:o.a[1],s:'Y'+sig(o,['len','from','delay']),tw:{v:o.len,from:o.grow?0:o.from,f,ms:o.ms||900},a:'fade',d:o.delay}; };
+/* protractor drawn around its centre; inner scale counts from the right-hand 0, outer scale from the left-hand 0 */
+G.protSvg = o => { o=o||{}; const R=o.R||100, E=R+6; let s=`<path d="M${-E} 0A${E} ${E} 0 0 1 ${E} 0Z" fill="#DDF4FF" fill-opacity=".86" stroke="${shade(PAL.sky,-.35)}" stroke-width="2"/>`;
+  for(let t=0;t<=180;t+=5){ const L=t%30===0?14:(t%10===0?9:5); s+=G.ln(pol(E,t),pol(E-L,t),shade(PAL.sky,-.5),t%10===0?1.6:1,''); }
+  for(let t=0;t<=180;t+=30){ const tt=t===0?5:t===180?175:t, p=pol(R-17,tt), q=pol(R-33,tt);
+    s+=`<text x="${r1(p[0])}" y="${r1(p[1]+3.5)}" font-size="10" ${FONT} text-anchor="middle" fill="${PAL.ink}">${180-t}</text><text x="${r1(q[0])}" y="${r1(q[1]+3.5)}" font-size="10" ${FONT} text-anchor="middle" fill="${shade(PAL.pink,-.25)}">${t}</text>`; }
+  s+=`<line x1="${-E}" y1="0" x2="${E}" y2="0" stroke="${PAL.ink}" stroke-width="1.6"/><circle r="4" fill="#fff" stroke="${PAL.ink}" stroke-width="2"/><line x1="0" y1="-8" x2="0" y2="0" stroke="${PAL.ink}" stroke-width="1.5"/>`;
+  if(o.hl!=null){ const p=pol(E-3,o.hl); s+=`<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="7" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="2.5" ${J.calm?'':'class="pulse"'}/>`; }
+  return s; };
+G.prot = o => ({k:'pr'+(o.id||''),x:o.x,y:o.y,r:o.rot||0,s:G.protSvg(o),a:o.a||'fade',d:o.delay});
+/* clock: a = turn of the hour hand from 12, clockwise; minute hand stays on 12 */
+G.clockSvg = (a,o) => { const R=o.R||70; let s=`<circle r="${R+6}" fill="${PAL.sun}" stroke="${shade(PAL.orange,-.2)}" stroke-width="3"/><circle r="${R}" fill="#fff"/>`;
+  for(let i=0;i<12;i++){ const p=pol(R-7,90-i*30); s+=i%3===0?S.text(p[0],p[1]+5,i===0?12:i,14,PAL.ink):`<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="2.6" fill="${PAL.ink}"/>`; }
+  const ah=90-a, sm=((a%360)+360)%360; const small=sm<=180; const w0=small?90-sm:90, w1=small?90:90+(360-sm);
+  if(o.wedge!==false&&sm>.5&&sm<359.5) s+=`<path d="${G.wedge(R*.42,w0,w1)}" fill="${o.fill||PAL.lime}" opacity=".7"/>`;
+  s+=G.ln([0,0],pol(R*.78,90),PAL.purple,4.5)+G.ln([0,0],pol(R*.55,ah),PAL.pink,7)+S.bead(0,0,5,PAL.ink);
+  if(o.deg){ const v=Math.round(Math.min(sm,360-sm)); const m=pol(R*.42+14,(w0+w1)/2); if(v>0) s+=S.text(m[0],m[1]+5,v+'°',14,PAL.ink); }
+  return s; };
+G.clock = o => ({k:'c'+o.id,x:o.x,y:o.y,s:'C'+sig(o,['h','from']),tw:{v:o.h*30,from:o.from!=null?o.from*30:undefined,f:a=>G.clockSvg(a,o),ms:o.ms||1000},a:o.a||'fade',d:o.delay});
+/* small picture of an angle for chips, cards and the arcade */
+G.icon = (d,rot,o) => { o=o||{}; return `<svg viewBox="-32 -32 64 64" role="img" aria-label="${o.label||'angle'}">${G.angSvg(d,{a1:rot||0,len:o.len||26,wr:o.wr||Math.min(11,(o.len||26)*.5),w:3.5,hs:7,vr:3.5,c1:o.c1||PAL.sky,c2:o.c2||PAL.pink,fill:o.fill||PAL.sun})}</svg>`; };
+D.geo = (n,o) => { const it=[].concat(...(o.items||[]).map(x=>Array.isArray(x)?x:[x])); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||19,o.lc)); return {items:it,aria:o.aria||o.lbl||'Lines and angles picture',targets:o.targets}; };
+D.turn = (n,o) => { const pr=!!o.prot; const it=[G.ang({id:'turn',v:pr?[160,176]:[160,100],d:n,len:pr?120:70,deg:true,ms:220,wr:pr?30:32})]; if(pr) it.unshift(G.prot({id:'t',x:160,y:176}));
+  it.push(fl(`${n}° · ${J.angName(n)}`,pr?24:194,19)); return {items:it,aria:`An angle of ${n} degrees: ${J.angName(n)}`}; };
+D.clockH = (n,o) => { const a=J.clockAng(n); return {items:[G.clock({id:'h',x:160,y:94,R:70,h:n,deg:true,ms:500}),fl(`${n} o’clock → ${a}° · ${J.angName(a)}`,194,19)],aria:`At ${n} o’clock the clock hands make ${a} degrees`}; };
+
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+W.tapGrow = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'👆',c,names); const st=stageIn(w.body); let n=cfg.start;
+  const big=h('div',{class:'big'}); const add=h('button',{class:'btn',onclick:()=>{ if(n>=cfg.max)return; n++; draw(); if(n>=cfg.max) w.win(cfg.end); else if(cfg.say) w.say(cfg.say(n),n%2?'wow':'happy',n%2?'kabir':'riya'); }},cfg.btn);
+  const re=h('button',{class:'btn ghost',onclick:()=>{n=cfg.start;draw();w.say(cfg.hello||ui.again,'happy');}},'↺ '+ui.reset);
+  w.body.append(big,h('div',{class:'row'},add,re));
+  function draw(){ show(st,cfg.kind,n,cfg.o); big.textContent=cfg.read(n); bump(big); add.disabled=n>=cfg.max; }
+  draw(); w.tap=()=>add.click(); return w; };
+
+W.slider = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🎚️',c,names); const st=stageIn(w.body); const seen=new Set();
+  const big=h('div',{class:'big'}); const rg=h('input',{type:'range',min:cfg.min,max:cfg.max,value:cfg.start,step:1,'aria-label':cfg.title});
+  w.body.append(big,rg);
+  function draw(){ const n=+rg.value; seen.add(n); show(st,cfg.kind,n,cfg.o); big.textContent=cfg.read(n); bump(big); if(cfg.say) w.say(cfg.say(n),n%2?'wow':'happy',n%2?'kabir':'riya');
+    if(!w.done&&seen.size>=(cfg.need||4)) w.win(cfg.end); }
+  rg.addEventListener('input',draw); draw(); seen.clear(); seen.add(+rg.value); w.set=v=>{rg.value=v;draw();}; return w; };
+
+W.race = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🏁',c,names); const lanes=cfg.lanes;
+  const big=h('div',{class:'big'}); const rg=h('input',{type:'range',min:cfg.min,max:cfg.max,value:cfg.start,step:1,'aria-label':cfg.title}); const rc=h('div',{class:'race'}); const bars=[];
+  lanes.forEach(l=>{ const b=h('div',{class:'bar',style:`background:${l.c}`}); bars.push(b); rc.append(h('div',{class:'lane'},h('span',{},l.name),h('div',{class:'barw'},b))); });
+  w.body.append(big,rc,rg); let top=0;
+  function draw(){ const n=+rg.value; const v=lanes.map(l=>l.f(n)); const mx=Math.max(...v); big.textContent=cfg.read(n);
+    v.forEach((x,i)=>{ bars[i].style.width=Math.max(8,x/mx*100)+'%'; bars[i].textContent=x; }); w.say(cfg.say(n,v),v[2]>v[1]?'wow':(v[2]===v[1]?'happy':'think'),v[2]>v[1]?'kabir':'riya'); top=Math.max(top,n); if(top>=cfg.need&&!w.done) w.win(); }
+  rg.addEventListener('input',draw); draw(); w.set=v=>{rg.value=v;draw();}; return w; };
+
+W.predict = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔮',c,names); const rounds=cfg.rounds; let r=0;
+  const seq=h('div',{class:'seqrow'}), opts=h('div',{class:'opts'}), pic=h('div',{class:'stg',style:'display:none;margin-top:8px'}); const st=Stage(pic); const nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+  w.body.append(seq,opts,pic,h('div',{class:'row'},nx));
+  function load(){ const R=rounds[r]; seq.innerHTML=''; opts.innerHTML=''; pic.style.display='none'; nx.style.display='none';
+    R.seq.forEach(v=>seq.append(h('span',{class:'ch'+(v==='?'?' q':'')},v)));
+    R.opts.forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},o))); w.say(R.ask||cfg.hello||ui.predict,'think','kabir'); }
+  function pick(o,b){ const R=rounds[r]; if(opts.dataset.lock) return;
+    if(o===R.ans){ opts.dataset.lock=1; b.classList.add('ok'); [...opts.children].forEach(x=>x!==b&&x.classList.add('dim')); const q=seq.querySelector('.q'); q.textContent=R.ans; q.className='ch got';
+      if(R.pic){ pic.style.display='block'; st.set([]); show(st,R.pic.kind,R.pic.n,R.pic.o); }
+      w.say(R.why,'cheer','riya'); confetti(b); if(r<rounds.length-1){ nx.style.display=''; } else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(R.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ delete opts.dataset.lock; r++; load(); }; load(); w.pick=v=>{ const b=[...opts.children].find(x=>x.textContent==String(v)); b&&b.click(); }; w.next=()=>nx.click(); return w; };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.dragBuild = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'✋',c,names); const n=cfg.n; const Lsh=cfg.shape==='L'; const sqr=cfg.shape==='sq'||Lsh;
+  const pos=[]; if(sqr){ for(let a=0;a<n;a++)for(let b=0;b<n;b++)pos.push([50+(b-(n-1)/2)*15,8+a*38,Lsh&&Math.max(a,b)<n-1]); } else { for(let r=0;r<n;r++)for(let k=0;k<=r;k++)pos.push([50+(k-r/2)*15,8+r*36]); }
+  const area=h('div',{class:'bld',style:`height:${(sqr?n*38:n*36)+12}px`}); const tray=h('div',{class:'tray'}); const big=h('div',{class:'big'});
+  const slots=pos.map(p=>{ const s=h('div',{class:'slot'+(sqr?' sq':''),style:`left:${p[0]}%;top:${p[1]}px`}); s._pre=!!p[2]; area.append(s); return s; });
+  const need=slots.filter(s=>!s._pre).length;
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(area,big,tray,h('div',{class:'row'},re)); let placed=0;
+  function place(pc,slot){ slot.append(pc); slot.classList.add('full'); placed++; big.textContent=`${placed} / ${need}`; bump(big);
+    if(placed===need){ big.textContent=cfg.done; w.win(cfg.end); } else if(placed%3===0) w.say(ui.keepGoing,'happy','kabir'); }
+  function drop(pc,x,y){ let best=null,bd=1e9; slots.forEach(s=>{ if(s.classList.contains('full'))return; const r=s.getBoundingClientRect(); const d=Math.hypot(r.left+r.width/2-x,r.top+r.height/2-y); if(d<bd){bd=d;best=s;} }); if(best&&bd<46){ place(pc,best); return true; } return false; }
+  function reset(){ tray.innerHTML=''; slots.forEach(s=>{s.innerHTML='';s.classList.remove('full','hot'); if(s._pre){ s.append(h('span',{class:'pc sq pre','aria-hidden':'true'})); s.classList.add('full'); } }); placed=0; big.textContent=`0 / ${need}`;
+    for(let i=0;i<need;i++){ const pc=h('button',{class:'pc'+(sqr?' sq':''),'aria-label':ui.piece+' '+(i+1)});
+      dragify(pc,{can:()=>pc.parentNode===tray, tap:()=>{ if(pc.parentNode!==tray)return; const s=slots.find(s=>!s.classList.contains('full')); s&&place(pc,s); }, drop:(x,y)=>drop(pc,x,y),
+        hover:(x,y)=>slots.forEach(s=>s.classList.toggle('hot',!s.classList.contains('full')&&near(s,x,y,10)))}); tray.append(pc); }
+    w.say(cfg.hello,'happy'); }
+  reset(); w.tapAll=()=>[...tray.children].forEach(p=>p.click()); w.slots=slots; w.tray=tray; return w; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.oddOne = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🕵️',c,names); let r=0; const row=h('div',{class:'opts'}); const nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+  w.body.append(h('div',{class:'qtext'},cfg.ask),row,h('div',{class:'row'},nx));
+  function load(){ row.innerHTML=''; nx.style.display='none'; row.dataset.lock=''; shuffle(cfg.rounds[r].items).forEach(v=>row.append(h('button',{class:'oo',onclick:e=>pick(v,e.currentTarget)},v))); w.say(cfg.hello,'think','kabir'); }
+  function pick(v,b){ if(row.dataset.lock)return; const R=cfg.rounds[r]; if(v===R.odd){ row.dataset.lock=1; b.classList.add('ok'); w.say(R.why,'cheer'); confetti(b); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(R.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=v=>{ const b=[...row.children].find(x=>x.textContent==String(v)); b&&b.click(); }; w.next=()=>nx.click(); return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+const TOKC={p:PAL.pink,b:PAL.sky,y:PAL.sun,g:PAL.lime,v:PAL.purple,o:PAL.orange};
+function token(t){ const c=TOKC[t[1]]||PAL.pink, k=shade(c,-.3); const sh={c:`<circle cx="20" cy="20" r="15" fill="${c}" stroke="${k}" stroke-width="3"/>`,s:`<rect x="6" y="6" width="28" height="28" rx="7" fill="${c}" stroke="${k}" stroke-width="3"/>`,t:`<path d="M20 4 L36 34 L4 34Z" fill="${c}" stroke="${k}" stroke-width="3" stroke-linejoin="round"/>`,x:`<path d="M20 3 L25 15 L38 15 L27 23 L31 36 L20 28 L9 36 L13 23 L2 15 L15 15Z" fill="${c}" stroke="${k}" stroke-width="2.5" stroke-linejoin="round"/>`}[t[0]];
+  return `<svg viewBox="0 0 40 40" role="img" aria-label="${t}">${sh}</svg>`; }
+W.patternNext = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🧩',c,names); let r=0; const seq=h('div',{class:'seqrow'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+  w.body.append(seq,row,h('div',{class:'row'},nx));
+  function load(){ const R=cfg.rounds[r]; seq.innerHTML=''; row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    R.seq.forEach(t=>seq.append(t==='?'?h('span',{class:'ch q'},'?'):h('span',{class:'tok',html:token(t)})));
+    R.opts.forEach(t=>row.append(h('button',{class:'tbtn','data-t':t,onclick:e=>pick(t,e.currentTarget)},h('span',{class:'tok',html:token(t)})))); w.say(R.ask||cfg.hello,'think','kabir'); }
+  function pick(t,b){ if(row.dataset.lock)return; const R=cfg.rounds[r]; if(t===R.a){ row.dataset.lock=1; b.classList.add('ok'); const q=seq.querySelector('.q'); q.replaceWith(h('span',{class:'tok ch got',style:'background:none;box-shadow:none',html:token(t)})); w.say(R.why,'cheer'); confetti(b); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=t=>{ const b=row.querySelector(`[data-t="${t}"]`); b&&b.click(); }; w.next=()=>nx.click(); return w; };
+
+let AC=null; function beep(f,d,t0){ try{ AC=AC||new (window.AudioContext||window.webkitAudioContext)(); const o=AC.createOscillator(), g=AC.createGain(); o.frequency.value=f; o.type='triangle'; o.connect(g); g.connect(AC.destination); const t=AC.currentTime+t0; g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.25,t+.02); g.gain.exponentialRampToValueAtTime(.0001,t+d); o.start(t); o.stop(t+d+.05); }catch(_){} }
+W.rhythm = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🥁',c,names); const N=cfg.beats; const total=J.comps(N).length; let cur=[]; const found=new Set();
+  const track=h('div',{class:'track',style:`background:repeating-linear-gradient(90deg,#F1ECFF 0 calc(${100/N}% - 3px),#fff calc(${100/N}% - 3px) ${100/N}%)`}), big=h('div',{class:'big'}), list=h('div',{class:'found'});
+  const bS=h('button',{class:'btn',style:`background:${PAL.pink}`,onclick:()=>add(1)},cfg.short), bL=h('button',{class:'btn',style:`background:${PAL.orange}`,onclick:()=>add(2)},cfg.long);
+  const bU=h('button',{class:'btn ghost',onclick:()=>{cur.pop();draw();}},'⌫ '+ui.undo), bP=h('button',{class:'btn ghost',onclick:play},'🔊 '+ui.hear);
+  w.body.append(track,h('div',{class:'row'},bS,bL),h('div',{class:'row'},bU,bP),big,list);
+  const sum=()=>cur.reduce((a,b)=>a+b,0);
+  function draw(){ track.innerHTML=''; cur.forEach(b=>track.append(h('div',{class:'blk '+(b===1?'s':'l'),style:`flex:${b} ${b} 0`},b===1?'S':'L'))); const left=N-sum(); if(left>0) track.append(h('div',{style:`flex:${left} ${left} 0`}));
+    big.textContent=`${ui.found} ${found.size} / ${total}`; bL.disabled=left<2; bS.disabled=left<1; }
+  function add(b){ if(sum()+b>N) return; cur.push(b); draw(); beep(b===1?660:440,b===1?.2:.4,0);
+    if(sum()===N){ const key=cur.join(''); if(found.has(key)) w.say(cfg.dup,'think','kabir'); else { found.add(key); list.append(h('div',{class:'fr'},...cur.map(x=>h('div',{class:'blk '+(x===1?'s':'l'),style:`flex:${x} ${x} 0`},x===1?'S':'L')))); draw();
+      if(found.size===total) w.win(cfg.end); else w.say(cfg.newOne(found.size,total),'cheer'); }
+      const done=cur; setTimeout(()=>{ if(cur===done){ cur=[]; draw(); } },J.calm?0:900); } }
+  function play(){ let t=0; const blks=[...track.querySelectorAll('.blk')]; cur.forEach((b,i)=>{ beep(b===1?660:440,b===1?.2:.4,t); const el=blks[i]; setTimeout(()=>el&&el.classList.add('lit'),t*1000); setTimeout(()=>el&&el.classList.remove('lit'),t*1000+(b===1?250:500)); t+=b===1?.3:.6; }); }
+  draw(); w.add=add; w.found=found; return w; };
+
+/* slider plus a toggle button that changes the picture (join, tilt, add one…) */
+W.sliderToggle = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔀',c,names); const st=stageIn(w.body); const seen=new Set(); let t=!!cfg.tstart, flips=0;
+  const big=h('div',{class:'big'}); const rg=h('input',{type:'range',min:cfg.min,max:cfg.max,value:cfg.start,step:1,'aria-label':cfg.title});
+  const tb=h('button',{class:'btn y tgl','aria-pressed':'false',onclick:()=>{ t=!t; flips++; draw(); }});
+  w.body.append(big,rg,h('div',{class:'row'},tb));
+  function draw(init){ const n=+rg.value; seen.add(n); show(st,cfg.kind,n,Object.assign({},cfg.o,{[cfg.tkey]:t})); big.textContent=cfg.read(n,t); bump(big); tb.textContent=t?cfg.off:cfg.on; tb.setAttribute('aria-pressed',String(t));
+    if(!init&&cfg.say) w.say(cfg.say(n,t),t?'wow':'happy',t?'kabir':'riya');
+    if(!w.done&&flips>=1&&seen.size>=(cfg.need||3)) w.win(cfg.end); }
+  rg.addEventListener('input',()=>draw()); draw(true); seen.clear(); seen.add(+rg.value);
+  w.set=v=>{rg.value=v;draw();}; w.flip=()=>tb.click(); w.state=()=>t; return w; };
+
+/* counting challenge: tap every part of the picture once */
+W.tapCount = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔍',c,names); let r=0, cnt=0, ov=null, tg=[];
+  const q=h('div',{class:'qtext'}); const d=h('div',{class:'stg'}); w.body.append(q,d); const st=Stage(d);
+  const big=h('div',{class:'big'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(big,h('div',{class:'row'},re,nx));
+  function load(){ const R=cfg.rounds[r]; cnt=0; nx.style.display='none'; q.textContent=R.ask; if(ov) ov.remove(); const out=show(st,R.kind,R.n,R.o);
+    ov=document.createElementNS(NS,'g'); st.svg.append(ov);
+    tg=out.targets.map((t,i)=>{ const g=document.createElementNS(NS,'g'); g.setAttribute('class','tct'); g.setAttribute('role','button'); g.setAttribute('tabindex','0'); g.setAttribute('aria-label',(cfg.unit||ui.piece)+' '+(i+1));
+      g.innerHTML=`<circle cx="${r1(t.x)}" cy="${r1(t.y)}" r="${r1(t.r||15)}" fill="#fff" fill-opacity="0" stroke="${PAL.purple}" stroke-opacity="0"/>`;
+      const hit=()=>mark(g,t); g.addEventListener('click',hit); g.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); hit(); } }); ov.append(g); return g; });
+    big.textContent=`${ui.counted}: 0`; w.say(R.hello||cfg.hello,'think','kabir'); }
+  function mark(g,t){ if(g._m) return; g._m=1; cnt++; const b=document.createElementNS(NS,'g'); b.setAttribute('class','in'+(J.calm?'':' pop')); b.setAttribute('pointer-events','none');
+    b.innerHTML=`<circle cx="${r1(t.x)}" cy="${r1(t.y)}" r="9" fill="${PAL.sun}" stroke="${PAL.ink}" stroke-width="2"/><text x="${r1(t.x)}" y="${r1(t.y+4)}" font-size="11" ${FONT} text-anchor="middle" fill="${PAL.ink}">${cnt}</text>`; g.append(b);
+    big.textContent=`${ui.counted}: ${cnt}`; bump(big); const R=cfg.rounds[r];
+    if(cnt===tg.length){ big.textContent=R.done||`${ui.counted}: ${cnt}`; w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(); }
+    else if(cnt%4===0) w.say(ui.keepGoing,'happy','riya'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.tapAll=()=>tg.forEach(g=>g.dispatchEvent(new MouseEvent('click',{bubbles:true}))); w.targets=()=>tg; w.next=()=>nx.click(); return w; };
+
+/* join the dots: draw every line of a complete graph (tap two dots or drag) */
+W.joinDots = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'✏️',c,names); let r=0, n=0, edges=new Set(), sel=null, drag=false, P=[];
+  const d=h('div',{class:'stg jd'}); w.body.append(d);
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox','0 0 320 200'); svg.setAttribute('class','stage'); svg.setAttribute('role','group'); svg.setAttribute('aria-label',cfg.title); d.append(svg);
+  const mk=t=>document.createElementNS(NS,t); const gL=mk('g'), rub=mk('line'), gP=mk('g');
+  [['stroke',PAL.pink],['stroke-width','4'],['stroke-dasharray','6 6'],['stroke-linecap','round']].forEach(a=>rub.setAttribute(a[0],a[1])); rub.style.display='none'; svg.append(gL,rub,gP);
+  const big=h('div',{class:'big'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(big,h('div',{class:'row'},re,nx));
+  const need=()=>n*(n-1)/2;
+  function load(){ n=cfg.rounds[r].n; edges=new Set(); sel=null; gL.innerHTML=''; gP.innerHTML=''; nx.style.display='none'; P=[];
+    for(let i=0;i<n;i++){ const a=-Math.PI/2+i*2*Math.PI/n; const x=160+78*Math.cos(a), y=100+78*Math.sin(a); const g=mk('g'); g.setAttribute('class','jp'); g.setAttribute('role','button'); g.setAttribute('tabindex','0'); const nm=cfg.letters?cfg.letters[i]:i+1; g.setAttribute('aria-label',ui.dot+' '+nm);
+      g.innerHTML=`<circle cx="${r1(x)}" cy="${r1(y)}" r="22" fill="#fff" fill-opacity="0"/><circle class="jpc" cx="${r1(x)}" cy="${r1(y)}" r="12" fill="${RAIN[i%8]}" stroke="${shade(RAIN[i%8],-.35)}" stroke-width="2.5"/><text x="${r1(x)}" y="${r1(y+4.5)}" font-size="12" ${FONT} text-anchor="middle" fill="#fff" pointer-events="none">${nm}</text>`;
+      g.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); tapP(i); } }); gP.append(g); P.push({x,y,g}); }
+    upd(); w.say(cfg.rounds[r].hello||cfg.hello,'think','kabir'); }
+  function upd(){ big.textContent=`${ui.lines}: ${edges.size}`; P.forEach((p,i)=>p.g.classList.toggle('sel',i===sel)); }
+  const loc=e=>{ const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+  const nearest=p=>{ if(!p) return -1; let b=-1, bd=30; P.forEach((q,i)=>{ const dd=Math.hypot(q.x-p.x,q.y-p.y); if(dd<bd){ bd=dd; b=i; } }); return b; };
+  function tapP(i){ if(sel===null||sel===i){ sel=sel===i?null:i; upd(); if(sel!==null) w.say(ui.pickDot,'think','kabir'); return; } join(sel,i); sel=null; upd(); }
+  function join(i,j){ if(i===j) return; const a=Math.min(i,j), b=Math.max(i,j), key=a+'-'+b; if(edges.has(key)){ w.say(cfg.dup,'oops','kabir'); return; } edges.add(key);
+    const ln=mk('line'); [['x1',r1(P[a].x)],['y1',r1(P[a].y)],['x2',r1(P[b].x)],['y2',r1(P[b].y)],['stroke',RAIN[edges.size%8]],['stroke-width','4.5'],['stroke-linecap','round']].forEach(t=>ln.setAttribute(t[0],t[1])); ln.setAttribute('class','in'+(J.calm?'':' fade')); gL.append(ln); upd();
+    if(edges.size===need()){ w.say(cfg.rounds[r].why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+    else w.say(cfg.progress(edges.size,need()),'happy',edges.size%2?'kabir':'riya'); }
+  svg.addEventListener('pointerdown',e=>{ if(e.button>0) return; const i=nearest(loc(e)); if(i<0){ sel=null; upd(); return; } e.preventDefault();
+    if(sel!==null&&sel!==i){ join(sel,i); sel=null; upd(); return; } sel=i; drag=true; upd(); try{ svg.setPointerCapture(e.pointerId); }catch(_){}
+    rub.setAttribute('x1',r1(P[i].x)); rub.setAttribute('y1',r1(P[i].y)); rub.setAttribute('x2',r1(P[i].x)); rub.setAttribute('y2',r1(P[i].y)); });
+  svg.addEventListener('pointermove',e=>{ if(!drag) return; const p=loc(e); if(!p) return; rub.style.display=''; rub.setAttribute('x2',r1(p.x)); rub.setAttribute('y2',r1(p.y)); });
+  svg.addEventListener('pointerup',e=>{ if(!drag) return; drag=false; rub.style.display='none'; const j=nearest(loc(e)); if(j>=0&&sel!==null&&j!==sel){ join(sel,j); sel=null; upd(); } });
+  svg.addEventListener('pointercancel',()=>{ drag=false; rub.style.display='none'; });
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.join=join; w.joinAll=()=>{ for(let j=1;j<n;j++) for(let i=0;i<j;i++) join(i,j); }; w.count=()=>edges.size; w.next=()=>nx.click(); w.pts=()=>P; return w; };
+
+/* ---------- CHAPTER 2 WIDGETS ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* drag (or nudge) a rotating arm to make an angle; rounds: {ask, ok(d), hint(d), why, show, start, ghost} */
+W.angleMaker = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔄',c,names); const pr=!!cfg.prot; const V=pr?[160,178]:[160,104], L=pr?122:74, MAX=pr?180:360, STEP=cfg.step||5;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const {svg}=svgBox(w.body,[320,200],cfg.title); svg.setAttribute('role','slider'); svg.setAttribute('tabindex','0'); svg.setAttribute('aria-valuemin','0'); svg.setAttribute('aria-valuemax',String(MAX));
+  const g=mkS('g'); g.setAttribute('transform',`translate(${V[0]} ${V[1]})`); svg.append(g);
+  const big=h('div',{class:'big'}); const nx=nextBtn(ui);
+  const bm=h('button',{class:'btn ghost',onclick:()=>setCur(cur-STEP,true)},`− ${STEP}°`), bp=h('button',{class:'btn ghost',onclick:()=>setCur(cur+STEP,true)},`+ ${STEP}°`), ck=h('button',{class:'btn',onclick:()=>check()},'✓ '+(ui.check||'Check'));
+  w.body.append(big,h('div',{class:'row'},bm,bp,ck),h('div',{class:'row'},nx));
+  let r=0, cur=0, prev=0, R=null, lock=false, dragging=false;
+  function draw(){ let s=''; if(pr) s+=G.protSvg({});
+    if(R.ghost!=null) s+=G.angSvg(R.ghost,{len:L*.8,c1:'#C9C1DD',c2:'#C9C1DD',fill:'#E4DFF0',rays:false,wr:L*.5,mark:false});
+    s+=G.angSvg(cur,{len:L,deg:!!R.show,wr:pr?28:32,fill:R.fill||PAL.sun,outside:R.outside});
+    const tp=pol(L,cur); s+=`<g class="amh"><circle cx="${r1(tp[0])}" cy="${r1(tp[1])}" r="24" fill="#fff" fill-opacity="0"/><circle cx="${r1(tp[0])}" cy="${r1(tp[1])}" r="11" fill="${PAL.pink}" stroke="#fff" stroke-width="3"/></g>`;
+    g.innerHTML=s; const v=Math.round(cur); big.textContent=R.show?`${v}°`:(cfg.readout?cfg.readout(v):''); svg.setAttribute('aria-valuenow',String(v)); svg.setAttribute('aria-valuetext',R.show?v+' degrees':(cfg.readout?cfg.readout(v):v+' degrees')); }
+  function setCur(v,snap){ if(lock) return; const cl=Math.max(0,Math.min(MAX,v)); cur=snap?Math.round(cl):cl; if(cl!==v||snap) prev=((cur%360)+360)%360; draw(); }
+  const rawA = p => (Math.atan2(-(p.y-V[1]),p.x-V[0])*180/Math.PI+360)%360;
+  function moveTo(raw){ let df=raw-prev; df=((df%360)+540)%360-180; prev=raw; setCur(cur+df); }
+  svg.addEventListener('pointerdown',e=>{ if(lock||e.button>0) return; const p=svgLoc(svg,e); if(!p) return; e.preventDefault(); dragging=true; prev=((cur%360)+360)%360; moveTo(rawA(p)); try{ svg.setPointerCapture(e.pointerId); }catch(_){} });
+  svg.addEventListener('pointermove',e=>{ if(!dragging) return; const p=svgLoc(svg,e); if(p) moveTo(rawA(p)); });
+  const up=()=>{ if(!dragging) return; dragging=false; setCur(cur,true); }; svg.addEventListener('pointerup',up); svg.addEventListener('pointercancel',up);
+  svg.addEventListener('keydown',e=>{ const k=e.key; const st=e.shiftKey?10:1; if(k==='ArrowUp'||k==='ArrowRight'){ e.preventDefault(); setCur(cur+st,true); } else if(k==='ArrowDown'||k==='ArrowLeft'){ e.preventDefault(); setCur(cur-st,true); } else if(k==='Enter'){ e.preventDefault(); check(); } });
+  function load(){ R=cfg.rounds[r]; lock=false; cur=R.start||0; prev=cur%360; nx.style.display='none'; ck.disabled=false; q.textContent=R.ask; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function check(){ if(lock) return; const v=Math.round(cur); if(R.ok(v)){ lock=true; ck.disabled=true; w.say(typeof R.why==='function'?R.why(v):R.why,'cheer'); confetti(svg); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+    else { shakeIt(big); w.say(R.hint?R.hint(v):ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=v=>{ setCur(v,true); }; w.check=check; w.next=()=>nx.click(); w.val=()=>Math.round(cur); w.round=()=>r; w.drag=moveTo; return w; };
+
+/* measure with a protractor you drag (or tap) onto the vertex; rounds: {deg, left, opts, ask} */
+W.protractor = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'📏',c,names); const V=[160,184], L=136;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const {svg}=svgBox(w.body,[320,206],cfg.title);
+  const gA=mkS('g'); gA.setAttribute('transform',`translate(${V[0]} ${V[1]})`); const gP=mkS('g'); gP.setAttribute('class','prt'); gP.setAttribute('role','button'); gP.setAttribute('tabindex','0'); gP.setAttribute('aria-label',cfg.dragLabel||'Protractor: drag it onto the vertex, or press Enter'); svg.append(gA,gP);
+  const opts=h('div',{class:'opts'}); const nx=nextBtn(ui); w.body.append(opts,h('div',{class:'row'},nx));
+  let r=0, R=null, placed=false, pos={x:0,y:0,rot:0}, drag=null, lock=false;
+  function setP(x,y,rot,anim){ gP.style.transition=anim&&!J.calm?'transform .65s cubic-bezier(.35,1.35,.5,1)':'none'; gP.style.transform=`translate(${r1(x)}px, ${r1(y)}px) rotate(${r1(rot)}deg)`; pos={x,y,rot}; }
+  const arm2 = () => R.left?180-R.deg:R.deg;
+  function load(){ R=cfg.rounds[r]; placed=false; lock=false; opts.innerHTML=''; nx.style.display='none'; q.textContent=R.ask||cfg.ask;
+    gA.innerHTML=G.angSvg(R.deg,{a1:R.left?180-R.deg:0,len:L,wr:24,fill:R.fill||PAL.lime,op:.5}); gP.innerHTML=G.protSvg({}); setP(R.px||104,R.py||92,R.prot==null?-24:R.prot,false); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function snap(){ if(placed) return; placed=true; setP(V[0],V[1],0,true); setTimeout(()=>{ gP.innerHTML=G.protSvg({hl:arm2()}); },J.calm?0:650);
+    w.say(cfg.placed||'It clicks into place! Now read the scale.','wow','riya');
+    shuffle(R.opts).forEach(v=>opts.append(h('button',{class:'opt',onclick:e=>pick(v,e.currentTarget)},v+'°')));  }
+  function pick(v,b){ if(lock) return; if(v===R.deg){ lock=true; b.classList.add('ok'); [...opts.children].forEach(x=>x!==b&&x.classList.add('dim')); gA.innerHTML=G.angSvg(R.deg,{a1:R.left?180-R.deg:0,len:L,wr:24,fill:R.fill||PAL.lime,op:.5,deg:true,degOff:-38,degSize:15});
+      w.say(R.why,'cheer'); confetti(b); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(v===180-R.deg?(cfg.wrongScale||'That number is on the other row. Start from the 0 that sits on an arm!'):(R.hint||ui.tryAgain),'oops','kabir'); } }
+  gP.addEventListener('pointerdown',e=>{ if(placed||e.button>0) return; const p=svgLoc(svg,e); e.preventDefault(); drag={sx:e.clientX,sy:e.clientY,moved:false,ox:p?p.x-pos.x:0,oy:p?p.y-pos.y:0}; try{ gP.setPointerCapture(e.pointerId); }catch(_){} });
+  gP.addEventListener('pointermove',e=>{ if(!drag) return; if(Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)>5) drag.moved=true; if(!drag.moved) return; const p=svgLoc(svg,e); if(!p) return; setP(p.x-drag.ox,p.y-drag.oy,pos.rot*.9,false); });
+  gP.addEventListener('pointerup',()=>{ if(!drag) return; const d=drag; drag=null; if(!d.moved||Math.hypot(pos.x-V[0],pos.y-V[1])<40) snap(); else w.say(cfg.closer||'Closer! Put the little centre hole on the vertex.','think','kabir'); });
+  gP.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); snap(); } });
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.place=snap; w.pick=v=>{ const b=[...opts.children].find(x=>x.textContent===v+'°'); b&&b.click(); }; w.next=()=>nx.click(); w.dragTo=(x,y)=>{ setP(x,y,0,false); }; return w; };
+
+/* compare two angles by sliding one onto the other; rounds: {A:{d,len}, B:{d,len}, ans:0|1|2, why} */
+W.compare = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚖️',c,names); const VA=[34,170], VB=[178,170];
+  const q=h('div',{class:'qtext'},cfg.ask); w.body.append(q); const {svg}=svgBox(w.body,[320,200],cfg.title);
+  const gB=mkS('g'), gA=mkS('g'); gA.setAttribute('class','prt'); gA.setAttribute('role','button'); gA.setAttribute('tabindex','0'); gA.setAttribute('aria-label',cfg.slideLabel||'Pink angle: drag it onto the blue one, or press Enter'); svg.append(gB,gA);
+  const opts=h('div',{class:'opts'}); const nx=nextBtn(ui); w.body.append(opts,h('div',{class:'row'},nx));
+  let r=0, R=null, on=false, lock=false, pos=[0,0], drag=null;
+  function setA(p,anim){ gA.style.transition=anim&&!J.calm?'transform .7s cubic-bezier(.35,1.25,.5,1)':'none'; gA.style.transform=`translate(${r1(p[0])}px, ${r1(p[1])}px)`; pos=p; }
+  function load(){ R=cfg.rounds[r]; on=false; lock=false; nx.style.display='none'; opts.innerHTML='';
+    gB.setAttribute('transform',`translate(${VB[0]} ${VB[1]})`); gB.innerHTML=G.angSvg(R.B.d,{len:R.B.len,c1:PAL.sky,c2:shade(PAL.sky,-.25),fill:PAL.sky,op:.55,wr:26});
+    gA.innerHTML=G.angSvg(R.A.d,{len:R.A.len,c1:PAL.pink,c2:shade(PAL.pink,-.25),fill:PAL.pink,op:.5,wr:22}); setA(VA,false);
+    cfg.labels.forEach((t,i)=>opts.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},t))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function stack(){ if(on) return; on=true; setA(VB,true); w.say(R.see||cfg.see,'wow','riya'); }
+  function pick(i,b){ if(lock) return; if(i===R.ans){ lock=true; b.classList.add('ok'); [...opts.children].forEach(x=>x!==b&&x.classList.add('dim')); stack(); w.say(R.why,'cheer'); confetti(b); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(on?(R.hint||ui.tryAgain):(cfg.tip||'Slide pink on top of blue to check!'),'oops','kabir'); } }
+  gA.addEventListener('pointerdown',e=>{ if(on||e.button>0) return; const p=svgLoc(svg,e); e.preventDefault(); drag={sx:e.clientX,sy:e.clientY,moved:false,ox:p?p.x-pos[0]:0,oy:p?p.y-pos[1]:0}; try{ gA.setPointerCapture(e.pointerId); }catch(_){} });
+  gA.addEventListener('pointermove',e=>{ if(!drag) return; if(Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)>5) drag.moved=true; if(!drag.moved) return; const p=svgLoc(svg,e); if(p) setA([p.x-drag.ox,p.y-drag.oy],false); });
+  gA.addEventListener('pointerup',()=>{ if(!drag) return; const d=drag; drag=null; if(!d.moved||Math.hypot(pos[0]-VB[0],pos[1]-VB[1])<40) stack(); else { setA(VA,true); w.say(cfg.closer||'Put the pink vertex right on the blue vertex.','think','kabir'); } });
+  gA.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); stack(); } });
+  nx.onclick=()=>{ r++; load(); }; load(); w.stack=stack; w.pick=i=>opts.children[i].click(); w.next=()=>nx.click(); w.isOn=()=>on; return w; };
+
+/* spot the right ones in a picture; targets given, or found at the corners of shapes using a rule */
+function cornerAngle(P,i){ const n=P.length, v=P[i], a=P[(i-1+n)%n], b=P[(i+1)%n]; const u=[a[0]-v[0],a[1]-v[1]], t=[b[0]-v[0],b[1]-v[1]]; const cs=(u[0]*t[0]+u[1]*t[1])/(Math.hypot(...u)*Math.hypot(...t)); return Math.acos(Math.max(-1,Math.min(1,cs)))*180/Math.PI; }
+J.cornerAngle = cornerAngle;
+J.spotTargets = R => { if(R.targets) return R.targets; const out=[]; (R.shapes||[]).forEach(sh=>{ const P=sh.pts; P.forEach((p,i)=>{ if(!sh.closed&&(i===0||i===P.length-1)) return; const deg=cornerAngle(P,i); out.push({x:p[0],y:p[1],r:sh.tr||13,ok:R.rule(deg),deg}); }); }); return out; };
+W.spot = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🎯',c,names); let r=0, found=0, need=0, tg=[], ov=null;
+  const q=h('div',{class:'qtext'}); const d=h('div',{class:'stg'}); w.body.append(q,d); const st=Stage(d); const big=h('div',{class:'big'}); const nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(big,h('div',{class:'row'},re,nx));
+  function load(){ const R=cfg.rounds[r]; found=0; nx.style.display='none'; q.textContent=R.ask; if(ov) ov.remove();
+    const items=[].concat(R.items||[]); (R.shapes||[]).forEach((sh,i)=>items.push({k:'shp'+r+'-'+i,x:0,y:0,s:`<${sh.closed?'polygon':'polyline'} points="${sh.pts.map(p=>r1(p[0])+','+r1(p[1])).join(' ')}" fill="${sh.f||'none'}" stroke="${sh.c||PAL.ink}" stroke-width="${sh.w||4}" stroke-linejoin="round" stroke-linecap="round"/>`,a:'fade'}));
+    st.set(items,R.aria||R.ask); const T=J.spotTargets(R); need=T.filter(t=>t.ok).length;
+    ov=mkS('g'); st.svg.append(ov); tg=T.map((t,i)=>{ const g=mkS('g'); g.setAttribute('class','tct'); g.setAttribute('role','button'); g.setAttribute('tabindex','0'); g.setAttribute('aria-label',(t.label||cfg.unit||'Spot')+' '+(i+1));
+      g.innerHTML=`<circle cx="${r1(t.x)}" cy="${r1(t.y)}" r="${r1(t.r||14)}" fill="#fff" fill-opacity="0" stroke="${PAL.purple}" stroke-opacity="0"/>`; const hit=()=>tap(g,t); g.addEventListener('click',hit); g.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); hit(); } }); g._t=t; ov.append(g); return g; });
+    big.textContent=`${ui.found} 0 / ${need}`; w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(g,t){ const R=cfg.rounds[r]; if(g._m) return;
+    if(t.ok){ g._m=1; found++; const b=mkS('g'); b.setAttribute('class','in'+(J.calm?'':' pop')); b.setAttribute('pointer-events','none'); b.innerHTML=`<circle cx="${r1(t.x)}" cy="${r1(t.y)}" r="11" fill="${PAL.lime}" stroke="#fff" stroke-width="2.5"/><path d="M${r1(t.x-5)} ${r1(t.y)} l4 4 l7 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`; g.append(b);
+      big.textContent=`${ui.found} ${found} / ${need}`; bump(big); if(found===need){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(t.yes||R.yes||ui.keepGoing,'happy','riya'); }
+    else { const b=mkS('g'); b.setAttribute('pointer-events','none'); b.innerHTML=`<circle cx="${r1(t.x)}" cy="${r1(t.y)}" r="11" fill="${PAL.red}" stroke="#fff" stroke-width="2.5"/><path d="M${r1(t.x-4.5)} ${r1(t.y-4.5)} l9 9 M${r1(t.x+4.5)} ${r1(t.y-4.5)} l-9 9" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`; g.append(b); setTimeout(()=>b.remove(),J.calm?400:800);
+      w.say(typeof R.hint==='function'?R.hint(t):(t.no||R.hint||ui.tryAgain),'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.tapAll=()=>tg.filter(g=>g._t.ok).forEach(g=>g.dispatchEvent(new MouseEvent('click',{bubbles:true}))); w.tapWrong=()=>{ const g=tg.find(g=>!g._t.ok); g&&g.dispatchEvent(new MouseEvent('click',{bubbles:true})); return !!g; }; w.found=()=>found; w.next=()=>nx.click(); w.targets=()=>tg; return w; };
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+/* tap the board to drop named points A, B, C … */
+W.placePts = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'📍',c,names); const {svg}=svgBox(w.body,[320,200],cfg.title); svg.setAttribute('role','group'); const g=mkS('g'); svg.append(g);
+  const big=h('div',{class:'big'}); const add=h('button',{class:'btn',onclick:()=>{ for(let t=0;t<40;t++){ if(put(30+Math.random()*260,30+Math.random()*150,true)) return; } }},cfg.btn||'+ Add a point'), re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(big,h('div',{class:'row'},add,re)); const P=[]; const AB='ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function put(x,y,quiet){ if(P.length>=cfg.n) return true; if(P.some(p=>Math.hypot(p[0]-x,p[1]-y)<30)){ if(!quiet) w.say(cfg.close||'Too close to another point. Try a clear spot.','oops','kabir'); return false; }
+    P.push([x,y]); const nm=AB[P.length-1]; const e=mkS('g'); e.setAttribute('class','in'+(J.calm?'':' pop')); e.innerHTML=S.bead(x,y,6.5,RAIN[(P.length-1)%8])+S.text(x,y-14,nm,17); g.append(e);
+    big.textContent=`${P.length} / ${cfg.n}`; bump(big); if(P.length>=cfg.n){ add.disabled=true; w.win(cfg.end); } else w.say(cfg.say?cfg.say(nm,P.length):`Point ${nm}!`,'happy',P.length%2?'kabir':'riya'); return true; }
+  function reset(){ P.length=0; g.innerHTML=''; add.disabled=false; big.textContent=`0 / ${cfg.n}`; w.say(cfg.hello,'happy'); }
+  svg.addEventListener('pointerdown',e=>{ if(e.button>0) return; const p=svgLoc(svg,e); if(!p) return; e.preventDefault(); put(Math.max(16,Math.min(304,p.x)),Math.max(26,Math.min(186,p.y))); });
+  reset(); w.put=put; w.add=()=>add.click(); w.count=()=>P.length; return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+   CONTENT · Class 6 Maths · Ganita Prakash · Chapter 2 · Lines and Angles
+   (All wording is original. Only this object changes per chapter.)
+   ===================================================================== */
+const P = J.PAL, G = J.G, S = (J.S);
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const near = (t,tol) => d => Math.abs(d-t)<=tol;
+const add = (v,r,deg) => { const p=G.pol(r,deg); return [v[0]+p[0], v[1]+p[1]]; };
+const T = (id,x,y,t,size,c,o) => G.txt(Object.assign({id,x,y,t,size,c},o||{}));
+const ANG = o => G.ang(o);
+const icon = (d,rot,o) => G.icon(d,rot,o);
+const TYPE = d => { const n=J.angName(d); return n[0].toUpperCase()+n.slice(1); };
+/* little line pictures */
+const lineIc = (kind,rot) => { const a=G.pol(23,rot+180), b=G.pol(23,rot); let s='';
+  if(kind==='seg') s=G.ln(a,b,P.orange,4)+S.bead(a[0],a[1],4.5,P.ink)+S.bead(b[0],b[1],4.5,P.ink);
+  if(kind==='ray') s=G.ln(a,b,P.pink,4)+G.head(b[0],b[1],rot,P.pink,8)+S.bead(a[0],a[1],4.5,P.ink);
+  if(kind==='line'){ s=G.ln(a,b,P.sky,4)+G.head(b[0],b[1],rot,P.sky,8)+G.head(a[0],a[1],rot+180,P.sky,8); const m1=G.pol(8,rot+180), m2=G.pol(8,rot); s+=S.bead(m1[0],m1[1],3.5,P.ink)+S.bead(m2[0],m2[1],3.5,P.ink); }
+  return `<svg viewBox="-32 -32 64 64" role="img" aria-label="${kind==='seg'?'line segment':kind}">${s}</svg>`; };
+/* drawings */
+const PENCIL = `<g transform="rotate(-35)"><polygon points="0,0 24,-8 24,8" fill="#F4D3A1" stroke="#B98A4E" stroke-width="1.5"/><polygon points="0,0 8,-2.7 8,2.7" fill="${P.ink}"/><rect x="24" y="-8" width="86" height="16" fill="${P.sun}" stroke="#D9A800" stroke-width="1.5"/><rect x="24" y="-3" width="86" height="6" fill="#FFE37A"/><rect x="110" y="-8" width="8" height="16" fill="#C9C1DD"/><rect x="118" y="-8" width="14" height="16" rx="4" fill="${P.pink}"/></g>`;
+const MAG = `<circle r="34" fill="#fff" fill-opacity=".45" stroke="${P.ink}" stroke-width="5"/><circle r="28" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>${G.ln(G.pol(36,-45),G.pol(66,-45),P.ink,9)}${G.ln(G.pol(40,-45),G.pol(64,-45),P.orange,5)}`;
+const SKY = (()=>{ let s=`<rect x="6" y="6" width="308" height="170" rx="22" fill="#2E2A6E"/>`; const st=[[40,40],[90,70],[150,30],[210,60],[270,36],[60,120],[120,140],[180,110],[250,130],[290,90],[30,150],[230,160],[140,80]];
+  st.forEach((p,i)=>s+=`<circle class="tw" style="animation-delay:${(i%5)*.3}s" cx="${p[0]}" cy="${p[1]}" r="${i%3?2:3.2}" fill="#fff"/>`); s+=`<circle cx="268" cy="150" r="14" fill="#FFF3B0"/><circle cx="276" cy="145" r="13" fill="#2E2A6E"/>`; return s; })();
+const TORCH = `<rect x="-58" y="-11" width="46" height="22" rx="7" fill="${P.sky}" stroke="${J.shade(P.sky,-.35)}" stroke-width="2"/><rect x="-44" y="-15" width="10" height="5" rx="2" fill="${P.red}"/><polygon points="-12,-11 0,-17 0,17 -12,11" fill="${P.orange}" stroke="${J.shade(P.orange,-.3)}" stroke-width="2" stroke-linejoin="round"/>`;
+const BEAM = `<polygon points="0,-15 250,-60 250,60 0,15" fill="${P.sun}" opacity=".28"/>`;
+const SUN = `<circle r="24" fill="${P.sun}" stroke="${P.orange}" stroke-width="3"/><circle cx="-8" cy="-4" r="2.6" fill="${P.ink}"/><circle cx="8" cy="-4" r="2.6" fill="${P.ink}"/><path d="M-8 6 Q0 13 8 6" fill="none" stroke="${P.ink}" stroke-width="2.5" stroke-linecap="round"/>`;
+const RULER = (()=>{ let s=`<rect x="60" y="0" width="200" height="30" rx="6" fill="#FFF3B0" stroke="#D9A800" stroke-width="2"/>`; for(let i=0;i<=9;i++){ const x=70+i*20; s+=G.ln([x,0],[x,i%5===0?14:9],P.ink,1.6)+`<text x="${x}" y="25" font-size="9" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${P.ink}">${i}</text>`; } return s+`<text x="250" y="25" font-size="8" font-family="Fredoka,sans-serif" text-anchor="end" fill="${P.ink}" opacity=".6"> </text>`; })();
+const corner = (x,y,dx,dy) => `<path d="M${x+dx*13} ${y}L${x+dx*13} ${y+dy*13}L${x} ${y+dy*13}" fill="none" stroke="${P.ink}" stroke-width="2.4"/>`;
+const BOOK = `<rect x="-60" y="-70" width="120" height="140" rx="4" fill="${P.sky}" stroke="${J.shade(P.sky,-.4)}" stroke-width="3"/><rect x="-60" y="-70" width="16" height="140" fill="${J.shade(P.sky,-.25)}"/><rect x="-28" y="-44" width="72" height="26" rx="5" fill="#fff"/><text x="8" y="-26" font-size="13" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${P.ink}">MATHS</text>`+corner(-60,-70,1,1)+corner(60,-70,-1,1)+corner(60,70,-1,-1)+corner(-60,70,1,-1);
+const PAPER = `<path d="M100 160 L100 40 Q120 30 136 46 Q150 28 170 52 Q190 40 204 70 Q226 74 230 98 Q256 108 260 128 L260 160 Z" fill="#fff" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>`+G.ln([100,160],[100,40],P.purple,5)+G.ln([100,160],[260,160],P.purple,5)+`<path d="M100 145 L115 145 L115 160" fill="none" stroke="${P.ink}" stroke-width="2.6"/><text x="86" y="104" font-size="13" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${P.purple}" transform="rotate(-90 86 104)">fold</text><text x="182" y="178" font-size="13" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${P.purple}">fold</text>`;
+const WALLS = G.ln([8,150],[74,150],'#8E86A8',12)+G.ln([214,150],[312,150],'#8E86A8',12)+`<circle cx="80" cy="150" r="5" fill="${P.ink}"/>`;
+const letterPts = {
+  L:(x,y)=>[[[x-16,y-28],[x-16,y+28],[x+20,y+28]]],
+  V:(x,y)=>[[[x-20,y-28],[x,y+28],[x+20,y-28]]],
+  T:(x,y)=>[[[x-22,y-28],[x+22,y-28]],[[x,y-28],[x,y+28]]],
+  N:(x,y)=>[[[x-18,y+28],[x-18,y-28],[x+18,y+28],[x+18,y-28]]],
+  E:(x,y)=>[[[x+18,y-28],[x-16,y-28],[x-16,y+28],[x+18,y+28]],[[x-16,y],[x+12,y]]],
+  A:(x,y)=>[[[x-22,y+28],[x,y-28],[x+22,y+28]],[[x-11,y+2],[x+11,y+2]]]
+};
+const letterSvg = (ch,x,y,c) => letterPts[ch](x,y).map(pl=>`<polyline points="${pl.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+const PIZZA = (()=>{ const a=G.pol(78,70), b=G.pol(78,110); return `<path d="M0 0 L${a[0].toFixed(1)} ${a[1].toFixed(1)} A78 78 0 0 0 ${b[0].toFixed(1)} ${b[1].toFixed(1)}Z" fill="#FFC85A" stroke="#C98A2B" stroke-width="3" stroke-linejoin="round"/><path d="M${(a[0]*.92).toFixed(1)} ${(a[1]*.92).toFixed(1)} A72 72 0 0 0 ${(b[0]*.92).toFixed(1)} ${(b[1]*.92).toFixed(1)}" fill="none" stroke="#C98A2B" stroke-width="7"/><circle cx="-4" cy="-44" r="6" fill="${P.red}"/><circle cx="7" cy="-28" r="5" fill="${P.red}"/><circle cx="-8" cy="-62" r="4" fill="${P.lime}"/>`; })();
+const LAPTOP = (()=>{ const s=G.pol(70,115); return `<line x1="0" y1="0" x2="80" y2="0" stroke="#8E86A8" stroke-width="9" stroke-linecap="round"/><line x1="0" y1="0" x2="${s[0].toFixed(1)}" y2="${s[1].toFixed(1)}" stroke="${P.purple}" stroke-width="9" stroke-linecap="round"/><path d="${G.wedge(22,0,115)}" fill="${P.sun}" opacity=".6"/>`; })();
+const HOUSE = `<rect x="90" y="86" width="140" height="99" fill="#FFE0EF" stroke="${P.ink}" stroke-width="3"/><line x1="10" y1="185" x2="310" y2="185" stroke="${P.lime}" stroke-width="6" stroke-linecap="round"/><polygon points="60,86 160,30 260,86" fill="${P.orange}" opacity=".35"/>`;
+const tri3 = {P:[160,34],Q:[62,166],R:[258,166]};
+const triItems = () => [G.seg({id:'pq',a:tri3.P,b:tri3.Q,c:'#C9C1DD',dots:false,w:4}),G.seg({id:'qr',a:tri3.Q,b:tri3.R,c:'#C9C1DD',dots:false,w:4}),G.seg({id:'rp',a:tri3.R,b:tri3.P,c:'#C9C1DD',dots:false,w:4}),
+  G.pt({id:'P',x:tri3.P[0],y:tri3.P[1],label:'P'}),G.pt({id:'Q',x:tri3.Q[0],y:tri3.Q[1],label:'Q',lx:-14,ly:8}),G.pt({id:'R',x:tri3.R[0],y:tri3.R[1],label:'R',lx:14,ly:8})];
+const vTarget = (ok,name,no) => ['P','Q','R'].map(k=>({x:tri3[k][0],y:tri3[k][1],r:20,ok:k===ok,label:'Point',no:k===ok?'':`That is ${k}. The vertex is the middle letter, ${ok}.`}));
+const O5 = [80,172];
+const fanRays = (lab) => [G.ray({id:'oa',a:O5,deg:0,len:200,c:P.sky,start:'O',sa:200}),G.ray({id:'ob',a:O5,deg:40,len:175,c:P.purple}),G.ray({id:'oc',a:O5,deg:95,len:150,c:P.pink}),
+  T('A',272,190,'A',17),T('B',218,58,'B',17),T('C',52,26,'C',17)];
+const turnWords = d => d<4?'Not turned yet':Math.abs(d-90)<=6?'About a quarter turn':Math.abs(d-180)<=6?'About half a turn':Math.abs(d-270)<=6?'About three quarters of a turn':d>=354?'A full turn!':d<90?'Less than a quarter turn':d<180?'Between a quarter and a half turn':d<270?'Between a half and three quarters':'More than three quarters';
+const icAng = (d,rot,o) => Object.assign({svg:icon(d,rot,o),d,label:`an angle`},o||{});
+
+window.CONTENT = {
+  meta:{
+    short:'Lines and Angles',
+    kicker:'Class 6 · Maths · Chapter 2',
+    title:'Lines and Angles',
+    tag:'Dots, rays, turns and corners, all on the move.',
+    hello:'Grab your protractor. Angles are everywhere!',
+    go:'Start the show ➜',
+    foot:'Ganita Prakash · Chapter 2 · Lines and Angles · points, segments, lines, rays, angles, types of angles, measuring and drawing'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+      predict:'What comes next? Tap it!',keepGoing:'Nice! Keep going!',piece:'Piece',yes:'Yes! Right bin.',pickBin:'Now tap a bin.',tapAnswer:'Tap your answer!',
+      undo:'Undo',hear:'Hear it',found:'Found',stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+      jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer',
+      counted:'Counted',lines:'Segments',dot:'Point',pickDot:'Now tap another point to join them.',check:'Check'},
+  ideas:[
+  /* ---------- 1. Points ---------- */
+  { id:'points', icon:'📍', short:'Points', title:'A point marks a spot', color:P.sky, sub:'No size at all, just a place, named with a capital letter',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.raw({id:'pen',x:160,y:104,s:PENCIL,a:'drop'}),G.pt({id:'A',x:160,y:104,r:3.5,delay:.6})]},cap:'A sharp pencil tip makes a tiny dot',who:'riya',mood:'happy',say:'Tap! That dot marks one exact spot.'},
+      {kind:'geo',o:{items:[G.raw({id:'pen',x:236,y:70,s:PENCIL}),G.pt({id:'A',x:160,y:104,label:'A',pulse:true})]},cap:'Name the point with a capital letter',who:'kabir',mood:'wow',say:'Meet point A!'},
+      {kind:'geo',o:{items:[G.pt({id:'A',x:160,y:104,label:'A'}),G.pt({id:'B',x:70,y:56,label:'B',c:P.pink,delay:.2}),G.pt({id:'C',x:256,y:150,label:'C',c:P.purple,delay:.45}),G.pt({id:'P',x:92,y:158,label:'P',c:P.orange,delay:.7})]},cap:'Many spots, many named points',who:'riya',mood:'happy',say:'A, B, C and P. Easy to talk about!'},
+      {kind:'geo',o:{items:[G.raw({id:'mag',x:160,y:104,s:MAG,a:'pop'}),G.pt({id:'A',x:160,y:104,r:2.5}),T('nz',160,176,'no length, no width',16,J.shade(P.sky,-.4))]},cap:'Zoom in: a point still has no size',who:'kabir',mood:'think',say:'Zoom all you like. Still just a spot!'},
+      {kind:'geo',o:{items:[G.raw({id:'sky',s:SKY,a:'fade'})]},cap:'Far-away stars look like points',who:'riya',mood:'wow',say:'Tiny spots of light in the sky.'},
+      {kind:'geo',o:{items:[G.seg({id:'t1',a:[160,40],b:[70,160],c:'#C9C1DD',dots:false,w:4}),G.seg({id:'t2',a:[70,160],b:[250,160],c:'#C9C1DD',dots:false,w:4}),G.seg({id:'t3',a:[250,160],b:[160,40],c:'#C9C1DD',dots:false,w:4}),
+        G.pt({id:'X',x:160,y:40,label:'X',c:P.pink,delay:.2}),G.pt({id:'Y',x:70,y:160,label:'Y',lx:-15,ly:6,c:P.sky,delay:.4}),G.pt({id:'Z',x:250,y:160,label:'Z',lx:15,ly:6,c:P.lime,delay:.6})]},cap:'Corners of shapes are points too',who:'kabir',mood:'cheer',say:'Three corners: X, Y and Z.'}
+    ]},
+    widgets:[
+      {type:'placePts',n:5,title:'Point painter',how:'Tap the board to put a point. Each gets its own letter.',hello:'Tap anywhere on the board!',btn:'+ Add a point',
+       say:(nm,k)=>k===1?`Point ${nm}! One exact spot.`:`Point ${nm} joins in.`,end:'Five points: A, B, C, D and E!'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'Which is the best picture of a point?',opts:['Tip of a needle','A cricket ball','A big paint blob'],a:0,why:'A needle tip is tiny and sharp, like a point.',hint:'Think of the tiniest, sharpest thing.'},
+        {q:'How do we name a point?',opts:['With a capital letter','With its colour','We cannot name it'],a:0,why:'Points get capital letters: A, B, P, Q…'},
+        {q:'How long is a point?',opts:['1 cm','It has no length','As long as a pencil'],a:1,why:'A point has no length and no width. It only marks a place.'}
+       ]}
+    ]},
+  /* ---------- 2. Line segment ---------- */
+  { id:'segment', icon:'📏', short:'Line segment', title:'The line segment', color:P.orange, sub:'The shortest path between two points',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.pt({id:'A',x:70,y:110,label:'A'}),G.pt({id:'B',x:250,y:110,label:'B',delay:.3})]},cap:'Two points: A and B',who:'kabir',mood:'think',say:'How can we join them?'},
+      {kind:'geo',o:{items:[G.raw({id:'wig',s:`<path d="M70 110 C100 20 140 196 170 104 S226 34 250 110" pathLength="1" class="${J.calm?'':'draw'}" stroke="${P.purple}" stroke-width="5" fill="none" stroke-linecap="round"/>`,a:'still'}),G.pt({id:'A',x:70,y:110,label:'A'}),G.pt({id:'B',x:250,y:110,label:'B'})]},cap:'Many paths can join A and B',who:'riya',mood:'happy',say:'This one wiggles a lot!'},
+      {kind:'geo',o:{items:[G.raw({id:'wig2',s:`<path d="M70 110 C100 20 140 196 170 104 S226 34 250 110" stroke="${P.purple}" stroke-width="4" fill="none" opacity=".25"/>`,a:'still'}),G.seg({id:'AB',a:[70,110],b:[250,110],grow:true,dots:false}),G.pt({id:'A',x:70,y:110,label:'A'}),G.pt({id:'B',x:250,y:110,label:'B'})]},cap:'The straight path is the shortest',who:'kabir',mood:'wow',say:'Pull a string tight: it goes straight!'},
+      {kind:'geo',o:{items:[G.seg({id:'AB',a:[70,110],b:[250,110],dots:false}),G.pt({id:'A',x:70,y:110,label:'A',pulse:true}),G.pt({id:'B',x:250,y:110,label:'B',pulse:true}),T('nm',160,62,'Line segment AB',20,J.shade(P.orange,-.3))]},cap:'This is line segment AB',who:'riya',mood:'cheer',say:'A and B are its two end points.'},
+      {kind:'geo',o:{items:[G.seg({id:'AB',a:[70,110],b:[250,110],dots:false}),G.pt({id:'A',x:70,y:110,label:'A'}),G.pt({id:'B',x:250,y:110,label:'B'}),G.raw({id:'rul',x:0,y:122,s:RULER,a:'drop'}),T('nm',160,62,'AB = BA = 9 cm',20,J.shade(P.orange,-.3))]},cap:'It has a length you can measure',who:'kabir',mood:'happy',say:'Segment AB is the same as segment BA.'},
+      {kind:'geo',o:{items:[G.seg({id:'pq',a:[160,34],b:[70,160],grow:true,dots:false}),G.seg({id:'qr',a:[70,160],b:[250,160],grow:true,dots:false,c:P.pink,delay:.5}),G.seg({id:'rp',a:[250,160],b:[160,34],grow:true,dots:false,c:P.purple,delay:1}),
+        G.pt({id:'P',x:160,y:34,label:'P'}),G.pt({id:'Q',x:70,y:160,label:'Q',lx:-14,ly:8}),G.pt({id:'R',x:250,y:160,label:'R',lx:14,ly:8})]},cap:'A triangle has 3 line segments',who:'riya',mood:'cheer',say:'PQ, QR and RP!'}
+    ]},
+    widgets:[
+      {type:'joinDots',letters:['A','B','C','D','E'],title:'Segment builder',how:'Tap a point, then another point to draw a segment. Or drag from point to point.',hello:'Join every pair of points.',dup:'That segment is already there. Try a new pair!',
+       progress:(k,t)=>`${k} segment${k>1?'s':''}. Any pair still not joined?`,end:'3 points: 3 segments. 4: 6. 5: 10!',
+       rounds:[
+        {n:3,hello:'3 points. Join every pair!',why:'3 points make 3 line segments.'},
+        {n:4,hello:'Now 4 points. How many segments?',why:'4 points make 6 segments: AB, AC, AD, BC, BD, CD.'},
+        {n:5,hello:'5 points! Keep going.',why:'5 points make 10 segments!'}
+       ]},
+      {type:'tapCount',title:'Segment spotter',how:'Tap each line segment of the shape once.',hello:'Tap the middle of each straight side.',unit:'Segment',
+       rounds:[
+        {kind:'geo',n:0,o:{items:[[[100,170],[220,170]],[[220,170],[220,96]],[[220,96],[160,40]],[[160,40],[100,96]],[[100,96],[100,170]]].map((s,i)=>G.seg({id:'h'+i,a:s[0],b:s[1],c:P.orange,r:5})),targets:[{x:160,y:170},{x:220,y:133},{x:190,y:68},{x:130,y:68},{x:100,y:133}]},ask:'How many line segments make this house?',why:'5 line segments!',done:'5 segments'},
+        {kind:'geo',n:0,o:{items:[[[70,60],[250,60]],[[250,60],[250,160]],[[250,160],[70,160]],[[70,160],[70,60]],[[70,60],[160,115]],[[160,115],[250,60]]].map((s,i)=>G.seg({id:'e'+i,a:s[0],b:s[1],c:i<4?P.orange:P.pink,r:5})),targets:[{x:160,y:60},{x:250,y:110},{x:160,y:160},{x:70,y:110},{x:115,y:88},{x:205,y:88}]},ask:'Now the envelope. Tap every segment!',why:'6 segments: 4 sides and 2 on the flap.',done:'6 segments'}
+       ]},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'How many end points does a line segment have?',opts:['1','2','0'],a:1,why:'Two end points, one at each end.'},
+        {q:'Segment AB and segment BA are…',opts:['the same segment','two different segments'],a:0,why:'Same two end points, so the same segment.'}
+       ]}
+    ]},
+  /* ---------- 3. Lines and rays ---------- */
+  { id:'lines', icon:'↔️', short:'Lines & rays', title:'Lines and rays', color:P.pink, sub:'A line never ends. A ray starts, then never ends.',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.seg({id:'pq',a:[110,100],b:[210,100],c:P.orange,dots:false}),G.pt({id:'P',x:110,y:100,label:'P',ly:22}),G.pt({id:'Q',x:210,y:100,label:'Q',ly:22})]},cap:'Here is line segment PQ',who:'riya',mood:'happy',say:'It stops at P and at Q.'},
+      {kind:'geo',o:{items:[G.line({id:'PQ',a:[110,100],b:[210,100],ext:90,from:0}),G.pt({id:'P',x:110,y:100,label:'P',ly:22}),G.pt({id:'Q',x:210,y:100,label:'Q',ly:22})]},cap:'Stretch it both ways, forever',who:'kabir',mood:'wow',say:'The arrows mean: it never stops!'},
+      {kind:'geo',o:{items:[G.line({id:'PQ',a:[110,100],b:[210,100],ext:90}),G.pt({id:'P',x:110,y:100,label:'P',ly:22}),G.pt({id:'Q',x:210,y:100,label:'Q',ly:22}),T('ln',160,56,'Line PQ',22,J.shade(P.pink,-.3)),T('ne',160,160,'no end points, no fixed length',15)]},cap:'This is line PQ. No end points!',who:'riya',mood:'think',say:'So no ruler can measure it.'},
+      {kind:'geo',o:{items:[G.raw({id:'beam',x:56,y:110,s:BEAM,a:'fade'}),G.raw({id:'torch',x:56,y:110,s:TORCH,a:'drop'}),G.ray({id:'OA',a:[60,110],deg:0,len:248,grow:true,start:'O',sa:240,via:['A',150]})]},cap:'A torch beam starts, then goes on',who:'kabir',mood:'wow',say:'One start point, but no end!'},
+      {kind:'geo',o:{items:[G.raw({id:'beam',x:56,y:110,s:BEAM,a:'fade'}),G.raw({id:'torch',x:56,y:110,s:TORCH}),G.ray({id:'OA',a:[60,110],deg:0,len:248,start:'O',sa:240,via:['A',150]}),T('rn',200,56,'Ray OA',22,J.shade(P.pink,-.3))]},cap:'Ray OA: write the start point first',who:'riya',mood:'happy',say:'Ray AO would start at A instead!'},
+      {kind:'geo',o:{items:[G.raw({id:'sun',x:160,y:100,s:SUN,a:'pop'}),...[0,1,2,3,4,5,6,7].map(k=>G.ray({id:'s'+k,a:add([160,100],28,k*45),deg:k*45,len:k%2?52:64,grow:true,dot:false,c:k%2?P.orange:P.pink,delay:.2+k*.1}))]},cap:'One point can send out many rays',who:'kabir',mood:'cheer',say:'Like the rays of the sun!'}
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Segment, ray or line?',how:'Drag each card into a bin, or tap a card then a bin.',hello:'Look at the ends: dots or arrows?',
+       bins:[{label:'Line segment',c:P.orange},{label:'Ray',c:P.pink},{label:'Line',c:P.sky}],
+       items:[{svg:lineIc('seg',20),b:0,label:'Picture 1'},{svg:lineIc('seg',-60),b:0,label:'Picture 2'},{svg:lineIc('ray',35),b:1,label:'Picture 3'},{svg:lineIc('ray',190),b:1,label:'Picture 4'},{svg:lineIc('line',0),b:2,label:'Picture 5'},{svg:lineIc('line',70),b:2,label:'Picture 6'},
+              {t:'Edge of a ruler',b:0},{t:'Torch beam',b:1},{t:'Side of a book',b:0}],
+       bin:it=>it.b,right:it=>['Two end points: a segment!','One start, no end: a ray!','No ends at all: a line!'][it.b],
+       hint:it=>['It stops at both ends.','It has a start but no finish.','Arrows at both ends: it never stops.'][it.b],end:'All sorted! Ends tell you the name.'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'Which one can you measure with a ruler?',opts:['A line','A ray','A line segment'],a:2,why:'Only a segment has two ends, so it has a length.',hint:'Which one stops at both ends?'},
+        {q:'Ray XY starts at which point?',opts:['X','Y','Both'],a:0,why:'The first letter is the start point: X.'},
+        {q:'How many end points does a line have?',opts:['0','1','2'],a:0,why:'None! A line goes on forever both ways.'}
+       ]}
+    ]},
+  /* ---------- 4. What is an angle ---------- */
+  { id:'angle', icon:'📐', short:'Angle', title:'What is an angle?', color:P.purple, sub:'Two rays from one start point: arms and a vertex',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.ray({id:'r1',a:[120,165],deg:8,len:150,grow:true,c:P.sky,start:'B',sa:205})]},cap:'Draw a ray from point B',who:'kabir',mood:'happy',say:'One ray, all alone.'},
+      {kind:'geo',o:{items:[G.ray({id:'r1',a:[120,165],deg:8,len:150,c:P.sky,start:'B',sa:205}),G.ray({id:'r2',a:[120,165],deg:62,len:140,grow:true,c:P.pink})]},cap:'Draw one more ray from B',who:'riya',mood:'wow',say:'Both rays start at the same point!'},
+      {kind:'geo',o:{items:[ANG({id:'g',v:[120,165],a1:8,d:54,len:150,names:['','B','']})]},cap:'The opening between them is an angle',who:'kabir',mood:'cheer',say:'Two rays, one start: an angle!'},
+      {kind:'geo',o:{items:[ANG({id:'g',v:[120,165],a1:8,d:54,len:150,names:['','B',''],tags:['arm','arm']})]},cap:'The two rays are its arms',who:'riya',mood:'happy',say:'Arm number one, arm number two.'},
+      {kind:'geo',o:{items:[ANG({id:'g',v:[120,165],a1:8,d:54,len:150,tags:['arm','arm'],vtag:'vertex B',vpulse:true})]},cap:'The arms meet at the vertex',who:'kabir',mood:'wow',say:'Vertex B is the corner point.'},
+      {kind:'geo',o:{items:[ANG({id:'g',v:[120,165],a1:8,d:54,len:150,tags:['arm','arm'],vtag:'vertex B'}),ANG({id:'g2',v:[120,165],a1:8,d:115,from:54,len:150,fill:P.pink,op:.35,arms:true,c1:P.sky,c2:P.purple})]},cap:'Turn an arm more: a bigger angle',who:'riya',mood:'think',say:'An angle tells how much it turned.'},
+      {kind:'geo',o:{items:[ANG({id:'g3',v:[70,168],a1:8,d:60,len:130,fill:P.sun}),ANG({id:'g4',v:[226,168],a1:8,d:60,len:50,fill:P.sun,delay:.3}),T('eq',160,30,'same opening, same angle',16)]},cap:'Long arms or short arms: same angle',who:'kabir',mood:'cheer',say:'Arm length never changes the angle.'}
+    ]},
+    widgets:[
+      {type:'spot',title:'Vertex and arms',how:'Tap the part you are asked for.',hello:'Look where the two rays start.',unit:'Spot',
+       rounds:[
+        {ask:'Tap the vertex of this angle',items:[ANG({id:'sp',v:[100,160],a1:10,d:60,len:160})],targets:[{x:100,y:160,r:18,ok:true},{...(([x,y])=>({x,y}))(add([100,160],100,10)),r:18,ok:false,no:'That is on an arm. Find where the arms meet!'},{...(([x,y])=>({x,y}))(add([100,160],100,70)),r:18,ok:false,no:'That is on an arm. Find where the arms meet!'}],why:'Yes! Both arms start from the vertex.'},
+        {ask:'Now tap each of the two arms',items:[ANG({id:'sp',v:[100,160],a1:10,d:60,len:160})],targets:[{x:100,y:160,r:18,ok:false,no:'That is the vertex. Tap along an arm!'},{...(([x,y])=>({x,y}))(add([100,160],100,10)),r:18,ok:true},{...(([x,y])=>({x,y}))(add([100,160],100,70)),r:18,ok:true}],why:'Both arms found! Each arm is a ray.'}
+       ]},
+      {type:'angleMaker',title:'Arm turner',how:'Drag the pink dot to turn the arm. Or use the − and + buttons.',hello:'The grey angle is your guide.',step:5,
+       rounds:[
+        {ask:'Make an angle BIGGER than the grey one',ghost:45,start:20,ok:d=>d>=55&&d<=180,hint:d=>d<55?'Turn the pink arm wider!':'Too far round! Stay above the blue arm.',why:'Bigger turn, bigger angle!'},
+        {ask:'Now make one SMALLER than the grey one',ghost:70,start:120,ok:d=>d>=8&&d<=60,hint:d=>d>60?'Close the arm a bit more.':'Keep a little gap between the arms!',why:'Smaller turn, smaller angle!'}
+       ],end:'You can make angles big and small!'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'An angle is made of…',opts:['two rays with one start point','two separate points','one long line'],a:0,why:'Two rays that start at the same point.'},
+        {q:'Make the arms longer. The angle…',opts:['gets bigger','stays the same','gets smaller'],a:1,why:'It stays the same. Only the turn matters.',hint:'Did the arm turn any more?'}
+       ]}
+    ]},
+  /* ---------- 5. Naming angles ---------- */
+  { id:'naming', icon:'🔤', short:'Naming angles', title:'Naming an angle', color:P.teal, sub:'Three letters, with the vertex in the middle',
+    scene:{steps:[
+      {kind:'geo',o:{items:[ANG({id:'n',v:[110,165],a1:0,d:55,len:170,names:['A','B','C']})]},cap:'Point A, vertex B, point C',who:'kabir',mood:'happy',say:'A and C sit on the arms.'},
+      {kind:'geo',o:{items:[ANG({id:'n',v:[110,165],a1:0,d:55,len:170,names:['A','B','C']}),T('t1',252,100,'∠ABC',32,P.purple)]},cap:'Name it ∠ABC. Say angle A-B-C',who:'riya',mood:'wow',say:'The ∠ sign means angle.'},
+      {kind:'geo',o:{items:[ANG({id:'n',v:[110,165],a1:0,d:55,len:170,names:['A','B','C']}),T('t1',252,100,'∠CBA',32,P.purple),T('t2',252,132,'same angle!',16)]},cap:'∠CBA names the same angle',who:'kabir',mood:'happy',say:'B stays in the middle both times.'},
+      {kind:'geo',o:{items:[ANG({id:'n',v:[110,165],a1:0,d:55,len:170,names:['A','B','C'],vpulse:true}),T('t1',252,100,'∠BAC ✗',30,P.red),T('t2',252,132,'the vertex is B',16)]},cap:'B not in the middle? Wrong name!',who:'riya',mood:'think',say:'The vertex letter goes in the middle.'},
+      {kind:'geo',o:{items:[...fanRays(),ANG({id:'aob',v:O5,a1:0,d:40,len:150,arms:false,fill:P.sun,wr:60}),T('l1',178,150,'∠AOB',18,J.shade(P.orange,-.3))]},cap:'Three rays from O make many angles',who:'kabir',mood:'wow',say:'The yellow one is ∠AOB.'},
+      {kind:'geo',o:{items:[...fanRays(),ANG({id:'aob',v:O5,a1:0,d:40,len:150,arms:false,fill:P.sun,wr:60}),ANG({id:'boc',v:O5,a1:40,d:55,len:150,arms:false,fill:P.lime,wr:50,delay:.1}),T('l1',178,150,'∠AOB',18,J.shade(P.orange,-.3)),T('l2',128,82,'∠BOC',18,J.shade(P.lime,-.45))]},cap:'∠BOC is the green one',who:'riya',mood:'happy',say:'Its arms are OB and OC.'},
+      {kind:'geo',o:{items:[...fanRays(),ANG({id:'aoc',v:O5,a1:0,d:95,len:150,arms:false,fill:P.pink,op:.35,wr:96}),T('l3',190,96,'∠AOC',20,J.shade(P.pink,-.3))]},cap:'∠AOC covers both of them',who:'kabir',mood:'think',say:'So just “∠O” is not clear here!'}
+    ]},
+    widgets:[
+      {type:'quiz',title:'Name that angle',how:'Look at the picture, then tap the right name.',host:'kabir',
+       qs:[
+        {q:'What is the name of this angle?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'q',v:[110,165],a1:10,d:60,len:160,names:['X','Y','Z']})]}},opts:['∠XYZ','∠YXZ','∠XZY'],a:0,why:'Y is the vertex, so Y goes in the middle.',hint:'Which point is the vertex?'},
+        {q:'And this one?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'q',v:[236,160],a1:100,d:70,len:150,names:['P','Q','R'],fill:P.lime})]}},opts:['∠QPR','∠PQR','∠PRQ'],a:1,why:'Q is the vertex: ∠PQR, or ∠RQP.',hint:'The vertex is where the arms meet.'},
+        {q:'Which angle is coloured green?',pic:{kind:'geo',n:0,o:{items:[...fanRays(),ANG({id:'q',v:O5,a1:40,d:55,len:150,arms:false,fill:P.lime,wr:60})]}},opts:['∠AOB','∠BOC','∠AOC'],a:1,why:'Its arms are OB and OC: ∠BOC.'}
+       ]},
+      {type:'spot',title:'Find the vertex',how:'Read the name, then tap its vertex.',hello:'The middle letter is the vertex!',unit:'Point',
+       rounds:[
+        {ask:'Tap the vertex of ∠PQR',items:triItems(),targets:vTarget('Q'),why:'Q! It is the middle letter of ∠PQR.'},
+        {ask:'Tap the vertex of ∠QRP',items:triItems(),targets:vTarget('R'),why:'R! The middle letter again.'},
+        {ask:'Tap the vertex of ∠RPQ',items:triItems(),targets:vTarget('P'),why:'P! You have got the trick.'}
+       ],end:'Middle letter = vertex. Always!'}
+    ]},
+  /* ---------- 6. Comparing angles ---------- */
+  { id:'compare', icon:'⚖️', short:'Comparing', title:'Comparing angles', color:P.red, sub:'Put one on top of the other to see which is bigger',
+    scene:{steps:[
+      {kind:'geo',o:{items:[ANG({id:'pa',v:[36,165],a1:0,d:30,len:115,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22}),ANG({id:'pb',v:[190,165],a1:0,d:55,len:70,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26})]},cap:'Which angle is bigger? Guess first!',who:'kabir',mood:'think',say:'Pink, surely! Look at its long arms.'},
+      {kind:'geo',o:{items:[ANG({id:'pa',v:[36,165],a1:0,d:30,len:115,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22}),ANG({id:'pb',v:[190,165],a1:0,d:55,len:70,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26}),T('q1',70,70,'?',34,P.pink),T('q2',220,70,'?',34,P.sky)]},cap:'Long arms can trick your eyes',who:'riya',mood:'think',say:'Let us test it properly.'},
+      {kind:'geo',o:{items:[ANG({id:'pb',v:[190,165],a1:0,d:55,len:70,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26}),ANG({id:'pa',v:[190,165],a1:0,d:30,len:115,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22})]},cap:'Vertex on vertex, arm on arm',who:'kabir',mood:'wow',say:'Like tracing paper on top!'},
+      {kind:'geo',o:{items:[ANG({id:'pb',v:[190,165],a1:0,d:55,len:70,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26}),ANG({id:'pa',v:[190,165],a1:0,d:30,len:115,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22}),T('bp',120,70,'blue opens wider',16,J.shade(P.sky,-.35))]},cap:'Blue opens wider, so blue is bigger',who:'riya',mood:'cheer',say:'Pink fits inside blue.'},
+      {kind:'geo',o:{items:[ANG({id:'pc',v:[40,165],a1:0,d:45,len:60,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22}),ANG({id:'pd',v:[180,165],a1:0,d:45,len:120,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26})]},cap:'Same turn, different arm lengths',who:'kabir',mood:'think',say:'Are these two equal?'},
+      {kind:'geo',o:{items:[ANG({id:'pd',v:[180,165],a1:0,d:45,len:120,fill:P.sky,c1:P.sky,c2:J.shade(P.sky,-.25),wr:26}),ANG({id:'pc',v:[180,165],a1:0,d:45,len:60,fill:P.pink,c1:P.pink,c2:J.shade(P.pink,-.25),wr:22}),T('eq',150,40,'a perfect match: equal!',16)]},cap:'They match exactly: equal angles!',who:'riya',mood:'cheer',say:'Only the turn counts!'}
+    ]},
+    widgets:[
+      {type:'compare',title:'Slide and compare',how:'Guess, then drag the pink angle onto the blue one (or tap it).',ask:'Which angle is bigger?',labels:['Pink','Blue','Same'],hello:'Guess first, then slide to check.',see:'On top! Now compare the openings.',
+       rounds:[
+        {A:{d:35,len:120},B:{d:60,len:64},ans:1,why:'Blue! Pink fits inside it.',hint:'Which one sticks out further?'},
+        {A:{d:75,len:60},B:{d:50,len:115},ans:0,why:'Pink! Short arms, but a wider turn.',hint:'Ignore the arm lengths. Look at the opening.'},
+        {A:{d:45,len:115},B:{d:45,len:60},ans:2,why:'Same! The arms line up exactly.',hint:'Do the arms lie on top of each other?'}
+       ],end:'Superstar! Arm length cannot fool you.'},
+      {type:'order',title:'Small to big',how:'Tap the angles from the smallest to the biggest.',hello:'Watch the turn, not the arms!',hint:'Look at the opening only. Is there a smaller one left?',
+       rounds:[{ask:'Tap from the SMALLEST angle to the BIGGEST',items:[{svg:icon(20,10,{len:28}),label:'Angle card'},{svg:icon(50,-20,{len:14,wr:7}),label:'Angle card'},{svg:icon(80,30,{len:26}),label:'Angle card'},{svg:icon(140,0,{len:13,wr:7}),label:'Angle card'}],why:'Small to big: the turn decides, not the arms!'}],end:'Sorted by the turn!'}
+    ]},
+  /* ---------- 7. Rotating arms ---------- */
+  { id:'turns', icon:'🔄', short:'Turning arms', title:'Angles are turns', color:P.lime, sub:'Doors, fans and clock hands all turn',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.raw({id:'walls',s:WALLS,a:'fade'}),ANG({id:'door',v:[80,150],a1:0,d:0,len:128,style:'door',fill:P.lime}),T('top',160,186,'seen from above',13)]},cap:'A closed door, seen from above',who:'kabir',mood:'happy',say:'The door lies in the doorway.'},
+      {kind:'geo',o:{items:[G.raw({id:'walls',s:WALLS,a:'fade'}),ANG({id:'door',v:[80,150],a1:0,d:35,len:128,style:'door',fill:P.lime}),T('top',160,186,'seen from above',13)]},cap:'Push it: the door turns on its hinge',who:'riya',mood:'wow',say:'It swings round one point!'},
+      {kind:'geo',o:{items:[G.raw({id:'walls',s:WALLS,a:'fade'}),ANG({id:'door',v:[80,150],a1:0,d:90,len:128,style:'door',fill:P.lime}),T('top',160,186,'seen from above',13)]},cap:'Push more: more turn, bigger angle',who:'kabir',mood:'cheer',say:'Wide open now!'},
+      {kind:'geo',o:{items:[ANG({id:'arm',v:[160,104],a1:0,d:90,from:0,len:74,fill:P.lime}),T('fr',262,36,'¼ turn',22,J.shade(P.lime,-.45))]},cap:'Turn an arm a quarter of the way',who:'riya',mood:'happy',say:'A quarter turn.'},
+      {kind:'geo',o:{items:[ANG({id:'arm',v:[160,104],a1:0,d:180,len:74,fill:P.lime}),T('fr',262,36,'½ turn',22,J.shade(P.lime,-.45))]},cap:'Half a turn: arms in a straight line',who:'kabir',mood:'wow',say:'They point opposite ways!'},
+      {kind:'geo',o:{items:[ANG({id:'arm',v:[160,104],a1:0,d:270,len:74,fill:P.lime}),T('fr',262,36,'¾ turn',22,J.shade(P.lime,-.45))]},cap:'Three quarters of the way round',who:'riya',mood:'think',say:'Nearly back home…'},
+      {kind:'geo',o:{items:[ANG({id:'arm',v:[160,104],a1:0,d:360,len:74,fill:P.lime}),T('fr',262,36,'1 full turn',20,J.shade(P.lime,-.45))]},cap:'A full turn: back where it started',who:'kabir',mood:'cheer',say:'Round and round, like a fan!'}
+    ]},
+    widgets:[
+      {type:'angleMaker',title:'Turn master',how:'Drag the pink dot all the way round. The yellow shows your turn.',hello:'Start from the blue arm.',step:15,readout:turnWords,
+       rounds:[
+        {ask:'Make a QUARTER turn',ok:near(90,6),hint:d=>d<90?'Keep turning.':'A little less.',why:'A quarter turn: the corner of a square!'},
+        {ask:'Now make a HALF turn',ok:near(180,6),hint:d=>d<180?'Keep turning till the arms make a straight line.':'A little less.',why:'Half a turn: a straight line!'},
+        {ask:'Now go all the way: a FULL turn',ok:d=>d>=354,hint:()=>'Keep going round until pink lands on blue again.',why:'A full turn: back to the start!'}
+       ],end:'Quarter, half, full. You can turn!'},
+      {type:'quiz',title:'How much did it turn?',how:'The yellow shows how far the pink arm turned from the blue one.',host:'kabir',
+       qs:[
+        {q:'How much of a turn is this?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'t',v:[160,104],a1:0,d:90,from:0,len:74,fill:P.lime})]}},opts:['Quarter turn','Half turn','Full turn'],a:0,why:'A quarter of the way round.'},
+        {q:'And this one?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'t',v:[160,104],a1:0,d:180,len:74,fill:P.lime})]}},opts:['Quarter turn','Half turn','Full turn'],a:1,why:'Half a turn: the arms make a straight line.'},
+        {q:'And this one?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'t',v:[160,104],a1:0,d:270,len:74,fill:P.lime})]}},opts:['Half turn','Three-quarter turn','Full turn'],a:1,why:'Three quarters of the way round.'}
+       ]}
+    ]},
+  /* ---------- 8. Right and straight angles ---------- */
+  { id:'rightstraight', icon:'🔲', short:'Right & straight', title:'Straight and right angles', color:P.orange, sub:'Half a turn, and half of that',
+    scene:{steps:[
+      {kind:'geo',o:{items:[ANG({id:'st',v:[160,150],a1:0,d:180,from:0,len:120,fill:P.sun})]},cap:'Half a turn makes a straight angle',who:'kabir',mood:'happy',say:'The arms make one straight line.'},
+      {kind:'geo',o:{items:[ANG({id:'st',v:[160,150],a1:0,d:180,len:120,fill:P.sun}),ANG({id:'fold',v:[160,150],a1:0,d:90,from:180,len:120,fill:P.lime,c2:P.purple})]},cap:'Fold the straight angle exactly in half',who:'riya',mood:'think',say:'Both halves the same size.'},
+      {kind:'geo',o:{items:[ANG({id:'h1',v:[160,150],a1:0,d:90,len:120,fill:P.lime,c2:P.purple}),ANG({id:'h2',v:[160,150],a1:90,d:90,len:120,fill:P.sky,c1:P.purple,c2:P.pink,delay:.2})]},cap:'Each half is a right angle',who:'kabir',mood:'wow',say:'See the little square mark?'},
+      {kind:'geo',o:{items:[ANG({id:'h1',v:[160,150],a1:0,d:90,len:120,fill:P.lime,c2:P.purple}),ANG({id:'h2',v:[160,150],a1:90,d:90,len:120,fill:P.sky,c1:P.purple,c2:P.pink}),T('sum',160,190,'right + right = straight',17)]},cap:'Two right angles make a straight angle',who:'riya',mood:'cheer',say:'Two quarter turns make a half turn!'},
+      {kind:'geo',o:{items:[G.raw({id:'book',x:160,y:100,s:BOOK,a:'drop'})]},cap:'Book corners are right angles',who:'kabir',mood:'happy',say:'All four corners have the square mark.'},
+      {kind:'geo',o:{items:[G.raw({id:'paper',s:PAPER,a:'pop'})]},cap:'Fold paper twice: a right-angle tester!',who:'riya',mood:'cheer',say:'Use it to test any corner.'}
+    ]},
+    widgets:[
+      {type:'spot',title:'Right-angle hunt',how:'Tap every corner that is a right angle.',hello:'Square corners only!',unit:'Corner',
+       rounds:[
+        {ask:'Find 6 right angles in the window and the door',items:[G.raw({id:'house',s:HOUSE,a:'fade'})],shapes:[{pts:[[100,104],[142,104],[142,140],[100,140]],closed:true,f:'#BDEBFF',c:P.ink},{pts:[[178,185],[178,118],[218,118],[218,185]],closed:false,f:'#C98A4B',c:P.ink},{pts:[[60,86],[160,30],[260,86]],closed:true,f:'none',c:P.ink}],rule:d=>Math.abs(d-90)<1,hint:'That roof corner is not square. Try the window and door!',why:'All 6 found! Windows and doors love right angles.'},
+        {ask:'Now tap every right angle in these shapes',shapes:[{pts:[[30,60],[30,160],[130,160]],closed:true,f:'#FFF3B0',c:P.ink},{pts:[[170,25],[290,25],[270,85],[150,85]],closed:true,f:'#FFE0EF',c:P.ink},{pts:[[180,115],[290,115],[290,175],[180,175]],closed:true,f:'#DFF7D6',c:P.ink}],rule:d=>Math.abs(d-90)<1,hint:'That corner is not square. Check it with your paper tester!',why:'5 right angles: 1 in the triangle, 4 in the rectangle.'}
+       ],end:'Right-angle detective!'},
+      {type:'angleMaker',title:'Make it exact',how:'Turn the pink arm. Tap Check when you think it is right.',hello:'Watch for the square mark.',step:5,readout:d=>d===90?'The square mark is showing!':d===180?'The arms make one straight line!':'',
+       rounds:[
+        {ask:'Make a RIGHT angle',ok:near(90,2),hint:d=>d<90?'Turn a bit more. Look for the square mark.':'Too wide. Come back a little.',why:'A right angle: a quarter turn!'},
+        {ask:'Now make a STRAIGHT angle',start:90,ok:near(180,2),hint:d=>d<180?'Keep turning until both arms make one line.':'A little less.',why:'A straight angle: half a turn!'}
+       ],end:'Right and straight, both exact!'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'A straight angle is how many right angles?',opts:['1','2','4'],a:1,why:'Two right angles make a straight angle.'},
+        {q:'Which of these has a right angle?',opts:['Corner of a notebook','Tip of a pizza slice','A wide-open fan'],a:0,why:'Notebook corners are square: right angles.'}
+       ]}
+    ]},
+  /* ---------- 9. Acute, obtuse, reflex ---------- */
+  { id:'types', icon:'🎭', short:'Angle types', title:'Acute, obtuse and reflex', color:P.pink, sub:'Compare with a right angle and a straight angle',
+    scene:{steps:[
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:35,from:0,len:76,fill:P.lime})],lbl:'Acute'},cap:'Less than a right angle: acute',who:'kabir',mood:'happy',say:'Acute means small and sharp!'},
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:90,len:76,fill:P.sky})],lbl:'Right'},cap:'A quarter turn exactly: right angle',who:'riya',mood:'happy',say:'The square mark is back!'},
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:130,len:76,fill:P.orange})],lbl:'Obtuse'},cap:'Between right and straight: obtuse',who:'kabir',mood:'wow',say:'Obtuse is wide open.'},
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:180,len:76,fill:P.sun})],lbl:'Straight'},cap:'Half a turn exactly: straight angle',who:'riya',mood:'happy',say:'Flat as a ruler.'},
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:245,len:76,fill:P.purple})],lbl:'Reflex'},cap:'More than straight: a reflex angle',who:'kabir',mood:'wow',say:'It bends right round the back!'},
+      {kind:'geo',o:{items:[ANG({id:'T',v:[160,106],a1:0,d:60,len:76,fill:P.lime,outside:P.purple})],lbl:'inside acute · outside reflex'},cap:'Every angle hides a reflex outside',who:'riya',mood:'think',say:'Inside small, outside big!'},
+      {kind:'geo',o:{items:[...[[35,'Acute',P.lime],[90,'Right',P.sky],[130,'Obtuse',P.orange],[180,'Straight',P.sun],[245,'Reflex',P.purple]].map((a,i)=>G.raw({id:'f'+i,x:36+i*62,y:100,s:G.angSvg(a[0],{len:26,wr:12,w:3.5,hs:7,vr:3.5,fill:a[2]})+S.text(0,48,a[1],14),d:i*.2})),T('ar',160,186,'small → big',17)]},cap:'The angle family, small to big',who:'kabir',mood:'cheer',say:'Acute, right, obtuse, straight, reflex!'}
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Angle sorter',how:'Drag each angle into its bin, or tap an angle then a bin.',hello:'Compare each one with a square corner.',
+       bins:[{label:'Acute',c:P.lime},{label:'Right',c:P.sky},{label:'Obtuse',c:P.orange}],
+       items:[icAng(25,0),icAng(60,100),icAng(40,200),icAng(75,-40),icAng(90,0),icAng(90,45),icAng(90,150),icAng(120,0),icAng(150,20),icAng(105,210)],
+       bin:it=>({acute:0,right:1,obtuse:2})[J.angName(it.d)],right:it=>`Yes! ${TYPE(it.d)}.`,
+       hint:it=>({acute:'It is smaller than a square corner.',right:'Look for the square mark!',obtuse:'It is wider than a square corner.'})[J.angName(it.d)],end:'Sorted! You know your angle types.'},
+      {type:'angleMaker',title:'Type maker',how:'Drag the pink dot to make the angle asked for.',hello:'Right angle and straight angle are your markers.',step:5,
+       rounds:[
+        {ask:'Make an ACUTE angle',start:0,ok:d=>d>0&&d<90,hint:d=>d===0?'Open it up a little!':'Too wide. Acute is less than a right angle.',why:'Acute: less than a right angle!'},
+        {ask:'Make an OBTUSE angle',start:30,ok:d=>d>90&&d<180,hint:d=>d<=90?'Wider than a right angle, please!':'Too far. Stop before a straight line.',why:'Obtuse: between right and straight!'},
+        {ask:'Make a REFLEX angle',start:120,ok:d=>d>180&&d<360,hint:d=>d<=180?'Go past the straight line!':'Not a full turn. Come back a bit.',why:'Reflex: more than a straight angle!'}
+       ],end:'Acute, obtuse, reflex: all made!'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'The inside is acute. What is the purple outside part?',pic:{kind:'geo',n:0,o:{items:[ANG({id:'q',v:[160,104],a1:20,d:50,len:74,fill:P.lime,outside:P.purple})]}},opts:['Acute','Obtuse','Reflex'],a:2,why:'The outside is more than a straight angle: reflex.'},
+        {q:'An angle is a little wider than a right angle. It is…',opts:['acute','obtuse','reflex'],a:1,why:'Between right and straight: obtuse.'},
+        {q:'Cut a straight angle into two equal parts. Each part is…',opts:['acute','right','obtuse'],a:1,why:'Half of a straight angle is a right angle.'}
+       ]}
+    ]},
+  /* ---------- 10. Degrees and the protractor ---------- */
+  { id:'degrees', icon:'🧭', short:'Degrees', title:'Measuring in degrees', color:P.purple, sub:'A full turn is 360°. The protractor reads them.',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.raw({id:'ring',x:160,y:96,s:`<circle r="72" pathLength="1" class="${J.calm?'':'draw'}" fill="#F4F0FF" stroke="${P.purple}" stroke-width="4"/>`+Array.from({length:72},(_,i)=>G.ln(G.pol(72,i*5),G.pol(i%6?64:58,i*5),P.purple,i%6?1.4:2.4,'')).join(''),a:'still'})],lbl:'360 tiny equal parts'},cap:'Split one full turn into 360 parts',who:'kabir',mood:'wow',say:'That is a lot of tiny turns!'},
+      {kind:'geo',o:{items:[G.raw({id:'ring',x:160,y:96,s:`<circle r="72" fill="#F4F0FF" stroke="${P.purple}" stroke-width="4"/>`+Array.from({length:72},(_,i)=>G.ln(G.pol(72,i*5),G.pol(i%6?64:58,i*5),P.purple,i%6?1.4:2.4,'')).join(''),a:'still'}),T('one',160,104,'1 part = 1°',24,P.ink)],lbl:'say it: one degree'},cap:'Each tiny part is one degree, 1°',who:'riya',mood:'happy',say:'The little circle ° means degrees.'},
+      {kind:'geo',o:{items:[ANG({id:'dg',v:[160,100],a1:0,d:360,from:0,len:74,fill:P.purple,deg:true,ms:1400})]},cap:'A full turn measures 360°',who:'kabir',mood:'cheer',say:'All the way round: 360°.'},
+      {kind:'geo',o:{items:[ANG({id:'dg',v:[160,100],a1:0,d:180,len:74,fill:P.sun,deg:true})]},cap:'A straight angle is 180°',who:'riya',mood:'happy',say:'Half of 360!'},
+      {kind:'geo',o:{items:[ANG({id:'dg',v:[160,100],a1:0,d:90,len:74,fill:P.lime,deg:true})]},cap:'A right angle is 90°',who:'kabir',mood:'cheer',say:'Half of 180!'},
+      {kind:'geo',o:{items:[ANG({id:'m',v:[160,178],a1:0,d:50,len:130,fill:P.lime,wr:24}),G.prot({x:86,y:96,rot:-25})]},cap:'Meet the protractor: degrees in a half circle',who:'riya',mood:'think',say:'Why two rows of numbers?'},
+      {kind:'geo',o:{items:[ANG({id:'m',v:[160,178],a1:0,d:50,len:130,fill:P.lime,wr:24}),G.prot({x:160,y:178,rot:0})]},cap:'Centre on the vertex, base line on an arm',who:'kabir',mood:'happy',say:'It sits right on the corner.'},
+      {kind:'geo',o:{items:[ANG({id:'m',v:[160,178],a1:0,d:50,len:130,fill:P.lime,wr:24}),G.prot({x:160,y:178,rot:0,hl:50}),T('rd',270,40,'50°',26,P.purple)]},cap:'Count from the 0 on that arm: 50°',who:'riya',mood:'wow',say:'The pink row starts at 0 here. Not 130!'}
+    ]},
+    widgets:[
+      {type:'protractor',title:'Protractor lab',how:'Drag the protractor onto the angle (or tap it). Then read it.',ask:'How big is the green angle?',hello:'Put the centre hole on the vertex.',
+       rounds:[
+        {deg:60,opts:[60,120,50],why:'60°! The 0 on the arm is on the pink row.'},
+        {deg:40,left:true,opts:[40,140,50],why:'40°! This time the arm is on the left, so use the black row.'},
+        {deg:130,opts:[130,50,120],why:'130°! Wider than a right angle, so it must be more than 90.'}
+       ],end:'You can read a protractor!'},
+      {type:'slider',kind:'turn',min:0,max:360,start:30,o:{},title:'Degree dial',how:'Slide to turn the arm. Watch the degrees and the type.',hello:'Try 45°, 90°, 180° and 270°.',need:8,
+       read:n=>`${n}°`,say:n=>n===90?'90°: right angle!':n===180?'180°: straight!':n===360?'360°: full turn!':`${n}° is ${J.angName(n)==='acute'||J.angName(n)==='obtuse'?'an':'a'} ${J.angName(n)} angle.`,end:'You have seen the whole family in degrees!'},
+      {type:'quiz',title:'Quick check',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'How many degrees in a full turn?',opts:['180°','360°','100°'],a:1,why:'A full turn is 360°.'},
+        {q:'A right angle measures…',opts:['90°','180°','45°'],a:0,why:'A quarter of 360° is 90°.'},
+        {q:'Half of a right angle is…',opts:['45°','90°','30°'],a:0,why:'90° ÷ 2 = 45°.'}
+       ]}
+    ]},
+  /* ---------- 11. Drawing angles ---------- */
+  { id:'drawing', icon:'✍️', short:'Drawing angles', title:'Drawing an angle', color:P.teal, sub:'Ray, protractor, dot, join',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,grow:true,c:P.sky,start:'B',sa:200,via:['C',150]})]},cap:'Draw ray BC. B will be the vertex',who:'kabir',mood:'happy',say:'Step one: a ray.'},
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.prot({x:236,y:84,rot:18})]},cap:'Pick up your protractor',who:'riya',mood:'happy',say:'We want ∠DBC = 60°.'},
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.prot({x:115,y:176,rot:0})]},cap:'Centre on B, base line along BC',who:'kabir',mood:'wow',say:'Click! It fits.'},
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.prot({x:115,y:176,rot:0,hl:60}),G.pt({id:'D',x:add([115,176],124,60)[0],y:add([115,176],124,60)[1],label:'D',lx:15,ly:-4,c:P.pink,delay:.5})]},cap:'From the 0 on BC, count to 60. Dot!',who:'riya',mood:'think',say:'The pink row starts at 0 on BC.'},
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.prot({x:292,y:34,rot:20}),G.pt({id:'D',x:add([115,176],124,60)[0],y:add([115,176],124,60)[1],label:'D',lx:15,ly:-4,c:P.pink})]},cap:'Lift the protractor away',who:'kabir',mood:'happy',say:'The dot stays behind.'},
+      {kind:'geo',o:{items:[G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.ray({id:'BD',a:[115,176],deg:60,len:160,grow:true,c:P.pink,dot:false}),G.pt({id:'D',x:add([115,176],124,60)[0],y:add([115,176],124,60)[1],label:'D',lx:15,ly:-4,c:P.pink})]},cap:'Join B to D with a ruler',who:'riya',mood:'wow',say:'Ray BD!'},
+      {kind:'geo',o:{items:[ANG({id:'fin',v:[115,176],a1:0,d:60,len:100,arms:false,fill:P.sun,deg:true,wr:34}),G.ray({id:'BC',a:[115,176],deg:0,len:180,c:P.sky,start:'B',sa:200,via:['C',150]}),G.ray({id:'BD',a:[115,176],deg:60,len:160,c:P.pink,dot:false}),G.pt({id:'D',x:add([115,176],124,60)[0],y:add([115,176],124,60)[1],label:'D',lx:15,ly:-4,c:P.pink}),T('nm',252,112,'∠DBC = 60°',22,P.ink)]},cap:'∠DBC = 60°. Done!',who:'kabir',mood:'cheer',say:'Exact, like a pro!'}
+    ]},
+    widgets:[
+      {type:'order',title:'Steps in order',how:'Tap the steps to draw 70° in the right order.',hello:'What do you do first?',hint:'Hmm, is that really the next step?',
+       rounds:[{ask:'Put the steps for drawing ∠PQR = 70° in order',items:[{t:'Draw a ray QR.'},{t:'Put the protractor’s centre on Q.'},{t:'Line up the base line with QR.'},{t:'Count from the 0 on QR to 70 and make a dot P.'},{t:'Remove the protractor and join Q to P.'}],why:'Perfect order! ∠PQR = 70°.'}],end:'You know the drawing steps!'},
+      {type:'angleMaker',prot:true,title:'Draw with a protractor',how:'Drag the pink arm until it points at the right number. Then tap Check.',hello:'The bottom arm sits on the pink row’s 0.',step:5,
+       rounds:[
+        {ask:'Draw an angle of 60°',ok:near(60,2),hint:d=>`That is ${d}°. ${d>60?'Too far':'Not far enough'}: count on the pink row from 0.`,why:'60° exactly!'},
+        {ask:'Now draw 120°',ok:near(120,2),hint:d=>`That is ${d}°. ${d>120?'Too far':'Not far enough'}: wider than a right angle.`,why:'120°, an obtuse angle!'},
+        {ask:'Now draw 45°',ok:near(45,2),hint:d=>`That is ${d}°. Halfway between 30 and 60, look for the small tick.`,why:'45°: half a right angle!'}
+       ],end:'60°, 120° and 45°, drawn like a pro!'}
+    ]},
+  /* ---------- 12. Angles around us ---------- */
+  { id:'around', icon:'🕒', short:'Angles around us', title:'Angles around us', color:P.lime, sub:'Clocks, letters, shapes and snacks',
+    scene:{steps:[
+      {kind:'geo',o:{items:[G.clock({id:'k',x:160,y:96,R:76,h:3,from:0,deg:true})]},cap:'At 3 o’clock the hands make 90°',who:'kabir',mood:'wow',say:'A right angle on the wall!'},
+      {kind:'geo',o:{items:[G.clock({id:'k',x:160,y:96,R:76,h:6,deg:true})]},cap:'At 6 o’clock: straight angle, 180°',who:'riya',mood:'happy',say:'The hands point opposite ways.'},
+      {kind:'geo',o:{items:[G.clock({id:'k',x:160,y:96,R:76,h:13,deg:true})]},cap:'At 1 o’clock the hands make 30°',who:'kabir',mood:'think',say:'360° ÷ 12 = 30° for each hour gap.'},
+      {kind:'geo',o:{items:[G.clock({id:'k',x:160,y:96,R:76,h:16,deg:true})]},cap:'At 4 o’clock: 4 × 30° = 120°',who:'riya',mood:'happy',say:'That one is obtuse!'},
+      {kind:'geo',o:{items:[G.raw({id:'L',s:letterSvg('L',70,100,P.pink)+corner(54,128,1,-1),d:0}),G.raw({id:'V',s:letterSvg('V',160,100,P.sky),d:.2}),G.raw({id:'T',s:letterSvg('T',250,100,P.orange)+corner(250,72,1,1)+corner(250,72,-1,1),d:.4}),T('l1',70,160,'right',15),T('l2',160,160,'acute',15),T('l3',250,160,'2 right',15)]},cap:'Letters hide angles too',who:'kabir',mood:'happy',say:'L has a right angle. V is acute!'},
+      {kind:'geo',o:{items:[G.raw({id:'sq',s:`<rect x="40" y="50" width="100" height="100" fill="#DFF7D6" stroke="${P.ink}" stroke-width="4"/>`+corner(40,50,1,1)+corner(140,50,-1,1)+corner(140,150,-1,-1)+corner(40,150,1,-1)}),G.raw({id:'tr',s:`<polygon points="180,150 290,150 230,52" fill="#FFF3B0" stroke="${P.ink}" stroke-width="4" stroke-linejoin="round"/>`,d:.3}),T('s1',90,178,'4 right angles',15),T('s2',235,178,'3 angles',15)]},cap:'A square has 4 right angles',who:'riya',mood:'cheer',say:'And a triangle has 3 angles.'},
+      {kind:'geo',o:{items:[G.raw({id:'pz',x:80,y:150,s:PIZZA}),G.raw({id:'lp',x:196,y:150,s:LAPTOP,d:.3}),T('p1',80,184,'acute',16),T('p2',230,184,'obtuse',16)]},cap:'Pizza slice: acute. Open laptop: obtuse',who:'kabir',mood:'cheer',say:'Angles are everywhere!'}
+    ]},
+    widgets:[
+      {type:'slider',kind:'clockH',min:1,max:12,start:3,o:{},title:'Clock angles',how:'Slide to change the hour. The minute hand stays on 12.',hello:'Each hour gap is 30°.',need:5,
+       read:n=>`${n} o’clock`,say:n=>`${J.clockAng(n)}°: ${J.angName(J.clockAng(n))==='zero'?'the hands are together':J.angName(J.clockAng(n))}!`,end:'Clock angles go up in 30° steps!'},
+      {type:'spot',title:'Letter hunt',how:'Tap every letter that has a right angle.',hello:'Look for square corners in each letter.',unit:'Letter',
+       rounds:[{ask:'Which letters have a right angle?',items:[['L',60,58],['V',160,58],['T',260,58],['N',60,146],['E',160,146],['A',260,146]].map((l,i)=>G.raw({id:'lt'+i,s:letterSvg(l[0],l[1],l[2],J.RAIN[i]),d:i*.1})),
+         targets:[['L',60,58,1],['V',160,58,0],['T',260,58,1],['N',60,146,0],['E',160,146,1],['A',260,146,0]].map(l=>({x:l[1],y:l[2],r:32,ok:!!l[3],label:'Letter '+l[0],yes:`${l[0]} has right angles!`,no:`${l[0]} has only slanted corners.`})),why:'L, T and E! Their lines meet square on.'}],end:'Letter detective!'},
+      {type:'quiz',title:'Angles in shapes',how:'Tap the answer.',host:'kabir',
+       qs:[
+        {q:'How many right angles does a rectangle have?',opts:['2','4','0'],a:1,why:'All 4 corners of a rectangle are right angles.'},
+        {q:'How many angles does a triangle have?',opts:['3','4','2'],a:0,why:'3 corners, so 3 angles.'},
+        {q:'At 2 o’clock the hands make…',opts:['60°','30°','120°'],a:0,why:'2 hour gaps: 2 × 30° = 60°.'}
+       ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Angle Arcade', intro:'60 seconds. Types, turns, clocks and names, all mixed up. How many can you get?', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best',
+    askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Right angles',f:i=>90*(i+1),maxStart:0}],
+    gens:[
+      ()=>{ const k=pick1(['Acute','Right','Obtuse','Straight','Reflex']); const d=k==='Acute'?rnd(3,15)*5:k==='Right'?90:k==='Obtuse'?rnd(21,33)*5:k==='Straight'?180:rnd(41,67)*5; const rot=rnd(0,11)*30;
+        return {ask:'What kind of angle is this?',pic:icon(d,rot),ans:TYPE(d),wrong:['Acute','Right','Obtuse','Straight','Reflex'].filter(x=>x!==TYPE(d))}; },
+      ()=>{ const d=pick1([rnd(2,17)*5,rnd(19,35)*5,rnd(37,71)*5]); return {ask:'What kind of angle is it?',terms:[d+'°'],ans:TYPE(d),wrong:['Acute','Obtuse','Reflex','Right','Straight'].filter(x=>x!==TYPE(d))}; },
+      ()=>{ const hh=rnd(1,11); const a=J.clockAng(hh); return {ask:'Angle between the clock hands?',terms:[`${hh} o’clock`],ans:a+'°',wrong:[(a+30)+'°',(a===30?60:a-30)+'°',(a===180?150:180-a===a?120:180-a)+'°'].filter(x=>x!==a+'°')}; },
+      ()=>{ const t=pick1([['¼ turn','90°'],['½ turn','180°'],['¾ turn','270°'],['full turn','360°']]); return {ask:'How many degrees?',terms:[t[0]],ans:t[1],wrong:['90°','180°','270°','360°','45°'].filter(x=>x!==t[1])}; },
+      ()=>{ const L=J.shuffle('ABCDEFGKLMNPQRSTXYZ'.split('')).slice(0,3); return {ask:'Which point is the vertex?',terms:['∠'+L.join('')],ans:L[1],wrong:[L[0],L[2]]}; },
+      ()=>{ const n=rnd(3,5); return {ask:'Segments joining every pair of points?',terms:[`${n} points`],ans:n*(n-1)/2,wrong:[n*(n-1),n+1,n*(n-1)/2+2]}; },
+      ()=>{ const a=rnd(2,8)*10, b=a+rnd(2,6)*10; const sw=Math.random()<.5; return {ask:'Which angle is bigger?',terms:sw?[b+'°','or',a+'°']:[a+'°','or',b+'°'],ans:b+'°',wrong:[a+'°','Same']}; },
+      ()=>{ const t=pick1([['segment',2],['ray',1],['line',0]]); return {ask:`How many end points does a ${t[0]} have?`,terms:[],ans:String(t[1]),wrong:['0','1','2'].filter(x=>x!==String(t[1]))}; }
+    ],
+    badges:[
+      {min:150,name:'Angle Ace',c:P.sun,msg:'Gold! You see angles everywhere.'},
+      {min:80,name:'Angle Hunter',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+      {min:0,name:'Angle Rookie',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+      'A point marks an exact spot. It has no size. Name it with a capital letter: A, B, P…',
+      'Line segment AB: the straight path from A to B. Two end points, a length you can measure.',
+      'Line AB goes on forever both ways (no end points). Ray OA starts at O and goes on forever one way.',
+      'An angle is two rays from one start point. The rays are its arms; the start point is its vertex.',
+      'Name an angle with three letters, vertex in the middle: ∠ABC = ∠CBA.',
+      'The size of an angle is the amount of turn. Long or short arms do not change it.',
+      'Full turn = 360°, straight angle = 180°, right angle = 90°.',
+      'Acute: less than 90°. Obtuse: between 90° and 180°. Reflex: between 180° and 360°.',
+      'Protractor: centre on the vertex, base line on one arm, count from the 0 that sits on that arm.',
+      'Clock: each hour gap is 30°. At 3 o’clock the hands make 90°.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+      {marks:'1 mark',q:'How many end points do (a) a line segment, (b) a ray and (c) a line have?',a:'(a) <b>2</b> end points, (b) <b>1</b> (its start point), (c) <b>0</b>, because a line goes on forever both ways.'},
+      {marks:'1 mark',q:'Classify each angle: 45°, 90°, 160°, 210°.',a:'45° is <b>acute</b>, 90° is a <b>right</b> angle, 160° is <b>obtuse</b>, 210° is <b>reflex</b>.'},
+      {marks:'2 marks',q:'Three rays OP, OQ and OR start from the point O, with OQ between OP and OR. Name all the angles you can see.',a:'<b>∠POQ</b>, <b>∠QOR</b> and <b>∠POR</b>. (∠QOP, ∠ROQ and ∠ROP name the same angles.) The vertex O is always the middle letter.'},
+      {marks:'2 marks',q:'Find the angle between the hands of a clock at (a) 3 o’clock and (b) 5 o’clock. Name the type of each.',a:'Each hour gap is 360° ÷ 12 = 30°.<br>(a) 3 × 30° = <b>90°</b>, a right angle.<br>(b) 5 × 30° = <b>150°</b>, an obtuse angle.'},
+      {marks:'3 marks',q:'Write the steps to draw ∠XYZ = 75° using a ruler and a protractor.',a:'1. Draw a ray YZ.<br>2. Place the centre of the protractor on Y and its base line along YZ.<br>3. On the scale whose 0 lies on YZ, count to <b>75</b> and mark a dot X.<br>4. Remove the protractor and join Y to X with a ruler.<br>∠XYZ is the required <b>75°</b> angle.'}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>

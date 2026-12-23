@@ -13,6 +13,21 @@ Chapter page: https://notesflix101.com/learn/vi-maths/patterns-in-mathematics.ht
 Number patterns, dot pictures, squares, cubes and doubling
 
 - Pattern Playground · Part 1 (free): https://notesflix101.com/notes/vim1-1.html — Animated lesson: counting, odd and even, triangular, square and cube numbers, powers of 2 and 3 and Virahanka numbers, with drag-and-build games and a Pattern Arcade.
+- Shape Patterns · Part 2 (free): https://notesflix101.com/notes/vim1-2.html — Animated lesson: odd numbers adding up to squares, triangles joining into squares, polygons, joining dots with lines, stacked shapes and the Koch snowflake.
+
+### Lines and Angles
+
+Chapter page: https://notesflix101.com/learn/vi-maths/lines-and-angles.html
+Points, rays, angles, turns and measuring with a protractor
+
+- Angle Adventure (free): https://notesflix101.com/notes/vim2-1.html — Animated lesson: points, lines and rays, naming and comparing angles, right, straight, acute, obtuse and reflex angles, measuring and drawing with a protractor, angles around us.
+
+### Number Play
+
+Chapter page: https://notesflix101.com/learn/vi-maths/number-play.html
+Supercells, palindromes, Kaprekar's 6174, Collatz and the 21 game
+
+- Number Fun Fair (free): https://notesflix101.com/notes/vim3-1.html — Animated lesson: taller neighbours, supercells, digit sums, palindromes and reverse-and-add, the 6174 machine, clock and calendar numbers, mental maths, Collatz and the 21 game.
 
 ## Class 9 English (Kaveri)
 
