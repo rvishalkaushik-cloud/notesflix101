@@ -3,7 +3,7 @@
 <head><script async src="https://www.googletagmanager.com/gtag/js?id=G-GGM18EJQC8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GGM18EJQC8");</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sample Paper Practice · Class 10, 11 and 12 | Notesflix 101</title>
+<title>Sample Paper Practice · Class 6 to 12 | Notesflix 101</title>
 <meta name="description" content="CBSE Class 10 and Class 12 sample paper practice (Class 12 Accountancy, Business Studies, Economics, Entrepreneurship; Class 10 Maths, Science, Social Science): full papers in the 2026-27 board pattern with marking scheme, self-scoring and a chapter-wise result.">
 <meta name="theme-color" content="#0b0b0f">
 <link rel="canonical" href="https://notesflix101.com/samples.html">
@@ -186,7 +186,8 @@ table.mt th{background:var(--panel2)}
     { slug:"xii-legal", cls:"XII", subject:"Legal Studies", code:"074" },
     { slug:"x-eng", cls:"X", subject:"English Language and Literature", code:"184" },
     { slug:"x-hin", cls:"X", subject:"Hindi Course A", code:"002" },
-    { slug:"xi-bst", cls:"XI", subject:"Business Studies", code:"054" }
+    { slug:"xi-bst", cls:"XI", subject:"Business Studies", code:"054" },
+    { slug:"vi-maths", cls:"VI", subject:"Mathematics", code:"" }
   ];
   var BUILT = {};
   fetch("samples/index.json", { cache:"no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
@@ -195,7 +196,7 @@ table.mt th{background:var(--panel2)}
   }).catch(function(){});
   function nq(){ var sc = D.sections; return sc[sc.length - 1].to; }
   function hrs(){ var h = D.mins / 60; return h === Math.round(h) ? String(h) : h.toFixed(1); }
-  var CLS = { IX:"Class 9", X:"Class 10", XI:"Class 11", XII:"Class 12" };
+  var CLS = { VI:"Class 6", VII:"Class 7", VIII:"Class 8", IX:"Class 9", X:"Class 10", XI:"Class 11", XII:"Class 12" };
   var STORE = "notesflix101.samples", KEY = "nf101.pass";
   var AUTH = window.NF_AUTH || {}, PROMO = window.NF_PROMO || null;
   var app = document.getElementById("app"), backBtn = document.getElementById("backBtn"), scoreBar = document.getElementById("score"), clockEl = document.getElementById("clock");
@@ -274,15 +275,15 @@ table.mt th{background:var(--panel2)}
 
   function hub(){
     backBtn.textContent = "← Home"; backBtn.href = "index.html";
-    document.title = "Sample Paper Practice · Class 10, 11 and 12 | Notesflix 101";
-    var h = '<div class="kick">Class 10, 11 and 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
+    document.title = "Sample Paper Practice · Class 6 to 12 | Notesflix 101";
+    var h = '<div class="kick">Class 6 to 12 · CBSE 2026-27 pattern</div><h1>Sample Paper Practice</h1>'
       + '<p class="lead">Full sample papers written in the exact CBSE board pattern: same sections, marks and internal choices. Papers tagged Tougher than board go above exam level on purpose. Attempt a paper, check each answer against its marking scheme and see where you lose marks. Paper 1 of every subject is free.</p>';
-    [["XII", "Class 12"], ["XI", "Class 11"], ["X", "Class 10"]].forEach(function(c){
+    [["XII", "Class 12"], ["XI", "Class 11"], ["X", "Class 10"], ["VIII", "Class 8"], ["VII", "Class 7"], ["VI", "Class 6"]].forEach(function(c){
       h += '<h2 class="clsh" id="c' + c[0].toLowerCase() + '">' + c[1] + '</h2><div class="subs">';
       SERIES.filter(function(s){ return s.cls === c[0]; }).forEach(function(s){
         var b = BUILT[s.slug];
-        if(b) h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · ' + (b.papers === 1 ? '1 free sample paper · more coming' : b.papers + ' sample papers · Paper 1 free') + '</span></a>';
-        else h += '<div class="sub soon"><b>' + esc(s.subject) + '</b><span>Subject code ' + s.code + ' · coming soon</span></div>';
+        if(b) h += '<a class="sub" href="samples.html?s=' + s.slug + '"><b>' + esc(s.subject) + '</b><span>' + (s.code ? 'Subject code ' + s.code : 'NCERT syllabus') + ' · ' + (b.papers === 1 ? '1 free sample paper · more coming' : b.papers + ' sample papers · Paper 1 free') + '</span></a>';
+        else h += '<div class="sub soon"><b>' + esc(s.subject) + '</b><span>' + (s.code ? 'Subject code ' + s.code : 'NCERT syllabus') + ' · coming soon</span></div>';
       });
       h += '</div>';
     });
@@ -294,7 +295,7 @@ table.mt th{background:var(--panel2)}
     window.scrollTo(0, 0);
     backBtn.textContent = "← Back to notes"; backBtn.href = "index.html";
     var st = load()[slug] || {};
-    var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + ' (' + esc(D.code) + ')</div><h1>Sample Paper Practice</h1>'
+    var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + (D.code ? ' (' + esc(D.code) + ')' : '') + '</div><h1>Sample Paper Practice</h1>'
       + '<p class="lead">Original sample papers made by Notesflix 101 in the CBSE 2026-27 pattern, with the same unit weightage, question types and internal choices as the board paper. Papers tagged Tougher than board go above exam level on purpose. Every question comes with a marking scheme, so you can mark yourself the way an examiner would.</p>'
       + '<div class="chips"><span class="chip"><b>' + nq() + '</b> questions</span><span class="chip"><b>' + D.marks + '</b> marks</span><span class="chip"><b>' + hrs() + '</b> hours</span><span class="chip">CBSE 2026-27 pattern</span></div>'
       + '<div class="papers">';
@@ -378,7 +379,7 @@ table.mt th{background:var(--panel2)}
     window.scrollTo(0, 0);
     backBtn.textContent = "← All papers"; backBtn.href = "samples.html?s=" + slug;
     var P = p.paper, rr = rec(p.id), r = rr.r;
-    var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + ' (' + esc(D.code) + ')</div><h1>' + esc(p.title) + '</h1>'
+    var h = '<div class="kick">' + esc(CLS[D.cls]) + ' · ' + esc(D.subject) + (D.code ? ' (' + esc(D.code) + ')' : '') + '</div><h1>' + esc(p.title) + '</h1>'
       + '<p class="lead">Time allowed: ' + hrs() + ' hours · Maximum marks: ' + D.marks + '</p>'
       + '<div class="bar noprint"><button class="btn lime small" id="clockB" type="button">' + (r.t0 && !r.result ? '⏱ Clock running' : '⏱ Start ' + hrs() + '-hour clock') + '</button>'
       + '<button class="btn ghost small" id="allMs" type="button">Show all marking schemes</button>'
