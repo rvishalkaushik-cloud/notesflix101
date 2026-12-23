@@ -2,8 +2,6 @@
 
 > Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik; C&S Classes, Gurugram, India). Each chapter is split into short parts with simple explanations, flash cards, quizzes and board-style exam questions with model answers. Many parts are free to read (in Class 9, Part 1 of every chapter); the rest open with the Notesflix Pass (₹37 for a month, ₹179 for six months or ₹299 for a year, paid by UPI, card or net banking), one subscription for every subject. The site also has free chapter-wise CBSE previous year board questions, practice marathons of multiple-choice questions and an answer-writing lab.
 
-Current offer: Free week: from 5 Dec 2026 to 12 Dec 2026 (IST), every note on Notesflix 101, Pass notes included, opens free after a Google sign-in. After that, locked parts open with the Notesflix Pass again.
-
 Key facts:
 - Board: CBSE (India). Classes: 9, 10, 11, 12.
 - Class 9 notes follow the new NCERT books for 2026-27 (Exploration, Understanding Society: India and Beyond, Kaveri, Ganga).
@@ -15,6 +13,7 @@ Key facts:
 
 ## Subjects
 
+- [undefined Mathematics notes](https://notesflix101.com/learn/vi-maths.html): 1 chapters, 1 parts, 1 free
 - [Class 9 English (Kaveri) notes](https://notesflix101.com/learn/ix-english.html): 8 chapters, 16 parts, 16 free, 433 practice questions
 - [Class 9 Hindi (Ganga) notes](https://notesflix101.com/learn/ix-hindi.html): 12 chapters, 24 parts, 12 free, 559 practice questions
 - [Class 9 Science notes](https://notesflix101.com/learn/ix-science.html): 13 chapters, 25 parts, 13 free, 756 practice questions
@@ -24,6 +23,7 @@ Key facts:
 - [Class 10 Mathematics notes](https://notesflix101.com/learn/x-maths.html): 8 chapters, 16 parts, 8 free
 - [Class 10 Science notes](https://notesflix101.com/learn/x-science.html): 13 chapters, 23 parts, 1 free, 642 practice questions
 - [Class 10 Social Science (SST) notes](https://notesflix101.com/learn/x-sst.html): 21 chapters, 36 parts, 0 free, 829 practice questions
+- [Class 11 Accountancy notes](https://notesflix101.com/learn/xi-acc.html): 1 chapters, 1 parts, 1 free
 - [Class 11 Business Studies notes](https://notesflix101.com/learn/xi-bst.html): 10 chapters, 43 parts, 0 free, 362 practice questions
 - [Class 11 Economics notes](https://notesflix101.com/learn/xi-eco.html): 7 chapters, 20 parts, 0 free, 492 practice questions
 - [Class 11 Legal Studies notes](https://notesflix101.com/learn/xi-legal-studies.html): 5 chapters, 9 parts, 9 free

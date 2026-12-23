@@ -1,6 +1,18 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-06. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass. Free week: from 5 Dec 2026 to 12 Dec 2026 (IST), every note on Notesflix 101, Pass notes included, opens free after a Google sign-in. After that, locked parts open with the Notesflix Pass again.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-23. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
+
+## undefined Mathematics
+
+Page: https://notesflix101.com/learn/vi-maths.html
+Syllabus: the CBSE syllabus and NCERT textbook for undefined
+
+### Patterns in Mathematics
+
+Chapter page: https://notesflix101.com/learn/vi-maths/patterns-in-mathematics.html
+Number patterns, dot pictures, squares, cubes and doubling
+
+- Pattern Playground · Part 1 (free): https://notesflix101.com/notes/vim1-1.html — Animated lesson: counting, odd and even, triangular, square and cube numbers, powers of 2 and 3 and Virahanka numbers, with drag-and-build games and a Pattern Arcade.
 
 ## Class 9 English (Kaveri)
 
@@ -1238,6 +1250,18 @@ Goods on the move
 
 - Goods on the Move — Part 1 (Pass) — Transport modes, the Golden Quadrilateral, communication, and trade through ports.
 
+## Class 11 Accountancy
+
+Page: https://notesflix101.com/learn/xi-acc.html
+Syllabus: the CBSE syllabus and NCERT textbook for Class 11
+
+### Financial Statements
+
+Chapter page: https://notesflix101.com/learn/xi-acc/financial-statements.html
+Trading and P&L Account, Balance Sheet with adjustments, and Statement of Affairs, practised the board way.
+
+- Financial Statements Assignment (free): https://notesflix101.com/arena/print/acc11-fs-assignment.html — Hard practice test (30 marks): Statement of Affairs, bad debts and provisions, Trading and P&L Account with adjustments, and full final accounts. Free to view, print and download as PDF, with a teacher's key.
+
 ## Class 11 Business Studies
 
 Page: https://notesflix101.com/learn/xi-bst.html
@@ -1623,7 +1647,7 @@ Practice marathon: https://notesflix101.com/marathon.html?s=xii-acc (130 questio
 ### Partnership Fundamentals
 
 Chapter page: https://notesflix101.com/learn/xii-acc/partnership-fundamentals.html
-Printable packs: Pass Pack · Must-Do Concepts; 100% Club · Toppers Pack (https://notesflix101.com/arena/?ch=acc-partnership)
+Printable packs: Pass Pack · Must-Do Concepts; 100% Club · Toppers Pack; Fundamentals of Partnership Assignment (https://notesflix101.com/arena/?ch=acc-partnership)
 What a partnership is, how profits are shared, and how the appropriation account works.
 
 - Partnership Fundamentals — Part 1 (free): https://notesflix101.com/notes/partnership-fundamentals-p1.html — Definition, features, the partnership deed, and interest on capital, drawings and loans.
