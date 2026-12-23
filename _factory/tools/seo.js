@@ -31,7 +31,7 @@ const MAR = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'ma
 const TODAY = new Date().toISOString().slice(0, 10);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const md = s => String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
-const CLASSNAME = { IX: 'Class 9', X: 'Class 10', XI: 'Class 11', XII: 'Class 12' };
+const CLASSNAME = { VI: 'Class 6', VII: 'Class 7', VIII: 'Class 8', IX: 'Class 9', X: 'Class 10', XI: 'Class 11', XII: 'Class 12' };
 const SHORT = { 'Social Science (SST)': 'sst', 'Business Studies': 'bst', 'Accountancy': 'acc', 'Economics': 'eco', 'Entrepreneurship': 'ent', 'Science': 'science', 'English (Kaveri)': 'english', 'Hindi (Ganga)': 'hindi', 'Mathematics': 'maths' };
 // PYQ files use a few shorter slugs
 const PYQ_SLUG = { 'x-science': 'x-sci', 'xii-chemistry': 'xii-chem', 'xii-legal-studies': 'xii-legal' };
@@ -40,7 +40,7 @@ const FREEQ = slug => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 
 const slugify = s => String(s).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 const slugOf = (cls, sub) => cls.toLowerCase() + '-' + (SHORT[sub] || sub.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 // textbook names only where they are confirmed (new NCERT books for Class 9, 2026-27)
-const BOOK = { 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
+const BOOK = { 'VI|Mathematics': 'the new NCERT textbook Ganita Prakash (Class 6)', 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
   'IX|English (Kaveri)': 'the new NCERT English textbook Kaveri (2026-27)', 'IX|Hindi (Ganga)': 'the new NCERT Hindi textbook Ganga (2026-27)',
   'X|Hindi': 'the CBSE 2026-27 syllabus for Hindi Course A (NCERT Kshitij and Kritika) and Hindi Course B (NCERT Sparsh and Sanchayan)',
   'XI|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 11, with current Indian law', 'XII|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 12, with current Indian law' };
@@ -55,7 +55,7 @@ for (const c of CH) {
   const eps = (c.episodes || []).filter(e => e.url && fs.existsSync(path.join(ROOT, e.url))).map(e => { const open = !isLocked(e.url); return { ...e, open, free: open || e.tier === 'free' }; });
   if (eps.length) groups.get(key).chapters.push({ ...c, episodes: eps });
 }
-const ORDER = ['IX', 'X', 'XI', 'XII'];
+const ORDER = ['VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const subjects = [...groups.values()].filter(g => g.chapters.length)
   .sort((a, b) => ORDER.indexOf(a.cls) - ORDER.indexOf(b.cls) || a.subject.localeCompare(b.subject));
 subjects.forEach(g => {
