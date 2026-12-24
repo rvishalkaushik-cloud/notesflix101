@@ -1,6 +1,6 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-23. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-24. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
 
 ## Class 6 Mathematics
 
@@ -28,6 +28,20 @@ Chapter page: https://notesflix101.com/learn/vi-maths/number-play.html
 Supercells, palindromes, Kaprekar's 6174, Collatz and the 21 game
 
 - Number Fun Fair (free): https://notesflix101.com/notes/vim3-1.html — Animated lesson: taller neighbours, supercells, digit sums, palindromes and reverse-and-add, the 6174 machine, clock and calendar numbers, mental maths, Collatz and the 21 game.
+
+### Data Handling and Presentation
+
+Chapter page: https://notesflix101.com/learn/vi-maths/data-handling-and-presentation.html
+Tally marks, frequency tables, pictographs and bar graphs
+
+- Data Detectives (free): https://notesflix101.com/notes/vim4-1.html — Animated lesson: collecting and organising data, tally marks, frequency tables, reading and drawing pictographs and bar graphs, choosing a scale and honest infographics.
+
+### Prime Time
+
+Chapter page: https://notesflix101.com/learn/vi-maths/prime-time.html
+Common factors and multiples, primes, the sieve, factor trees and divisibility tests
+
+- Prime Time Party (free): https://notesflix101.com/notes/vim5-1.html — Animated lesson: the Idli-Vada game, common multiples and factors, prime and composite numbers, the Sieve of Eratosthenes, co-primes, factor trees and tests for 2, 4, 5, 8 and 10.
 
 ## Class 9 English (Kaveri)
 
