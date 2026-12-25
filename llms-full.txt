@@ -64,6 +64,20 @@ Compass circles, curve art, squares, rectangles and diagonals
 
 - Compass Quest (free): https://notesflix101.com/notes/vim8-1.html — Animated lesson: the compass and circles, centre, radius and diameter, curve art, properties of rectangles and squares, constructing them with ruler and compass, diagonals, points equally far from two points, and the house design.
 
+### Symmetry
+
+Chapter page: https://notesflix101.com/learn/vi-maths/symmetry.html
+Lines of symmetry, mirror halves, turning shapes and rangoli
+
+- Mirror Magic (free): https://notesflix101.com/notes/vim9-1.html — Animated lesson: lines of symmetry by folding, shapes with many lines, reflection, ink blots and cut-outs, completing figures, rotational symmetry with angle and order, and symmetry in rangoli, kolam and tiles.
+
+### The Other Side of Zero
+
+Chapter page: https://notesflix101.com/learn/vi-maths/the-other-side-of-zero.html
+Negative numbers, the lift and zero pairs
+
+- Below Zero Lift (free): https://notesflix101.com/notes/vim10-1.html — Animated lesson: floors below ground in a lift, positive and negative numbers, adding and subtracting integers, comparing, the number line, zero pairs with tokens, credit and debit, temperature and sea level, and the history of negative numbers.
+
 ## Class 9 English (Kaveri)
 
 Page: https://notesflix101.com/learn/ix-english.html
