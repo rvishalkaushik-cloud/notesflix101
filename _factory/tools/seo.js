@@ -40,7 +40,7 @@ const FREEQ = slug => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 
 const slugify = s => String(s).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 const slugOf = (cls, sub) => cls.toLowerCase() + '-' + (SHORT[sub] || sub.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 // textbook names only where they are confirmed (new NCERT books for Class 9, 2026-27)
-const BOOK = { 'VI|Mathematics': 'the new NCERT textbook Ganita Prakash (Class 6)', 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
+const BOOK = { 'VI|Mathematics': 'the new NCERT textbook Ganita Prakash (Class 6)', 'VI|Science': 'the new NCERT textbook Curiosity (Class 6)', 'IX|Science': 'the new NCERT textbook Exploration (2026-27)', 'IX|Social Science (SST)': 'the new NCERT textbook Understanding Society: India and Beyond (2026-27)',
   'IX|English (Kaveri)': 'the new NCERT English textbook Kaveri (2026-27)', 'IX|Hindi (Ganga)': 'the new NCERT Hindi textbook Ganga (2026-27)',
   'X|Hindi': 'the CBSE 2026-27 syllabus for Hindi Course A (NCERT Kshitij and Kritika) and Hindi Course B (NCERT Sparsh and Sanchayan)',
   'XI|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 11, with current Indian law', 'XII|Legal Studies': 'the CBSE Legal Studies syllabus (2026-27) and the CBSE textbook Legal Studies for Class 12, with current Indian law' };
