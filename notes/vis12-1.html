@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/vis12-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Beyond Earth · Class 6 Science · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 6 Science, NCERT Curiosity Chapter 12 Beyond Earth, with Riya and Kabir. It covers the sky by day and by night, stars that make their own light, constellations and the 88 regions of the sky, Orion the hunter and Sirius, Indian star names (Ardra, Krittika, Rohini), the Big Dipper (Saptarishi) and finding the Pole Star (Dhruva tara) with the pointer stars, night sky watching, light pollution and the Hanle Dark Sky Reserve, the Sun as our nearest star (size, distance, the astronomical unit, sun safety), the solar system, revolution and the eight planets in order with their sizes and Indian names, rocky and giant planets, Venus, Pluto as a dwarf planet, the Moon and its craters, Chandrayaan-1, 2 and 3 with Vikram and Pragyan, asteroids, comets and Halley’s Comet, the Milky Way, galaxies and exoplanets, through a day-to-night sky slider, join-the-stars games for Orion and the Big Dipper, a turning-sky clock, a lights-out city, a how-big-how-far Sun lab, a ride through the solar system with planets to scale, an orbit race, a Moon lab, a Chandrayaan-3 landing game, a comet ride, a zoom-out to the universe, matching and sorting games, quizzes, a Science Arcade, a Remember card and exam questions.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+/* drag and drop */
+.bld{position:relative;margin:4px auto 0;max-width:360px}
+.slot{position:absolute;width:32px;height:32px;margin-left:-16px;border:3px dashed #B9A8F0;border:3px dashed color-mix(in srgb,var(--c) 70%,#fff);border-radius:50%;background:#fff}
+.slot.sq{border-radius:9px}
+.slot.hot{background:color-mix(in srgb,var(--c) 30%,#fff);transform:scale(1.15)}
+.slot.full{border-color:transparent;background:transparent}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.pc{width:32px;height:32px;border-radius:50%;border:0;padding:0;background:var(--c);box-shadow:inset -4px -4px 0 rgba(0,0,0,.15),0 3px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative}
+.pc.sq{border-radius:9px}
+.slot .pc{position:absolute;left:-3px;top:-3px;animation:pop .35s cubic-bezier(.3,1.7,.5,1);cursor:default}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* rhythm */
+.track{display:flex;height:54px;border-radius:16px;background:repeating-linear-gradient(90deg,#F1ECFF 0 calc(25% - 3px),#fff calc(25% - 3px) 25%);border:3px solid var(--c);overflow:hidden;padding:4px;gap:4px}
+.blk{border-radius:12px;display:grid;place-items:center;font:700 18px Fredoka,sans-serif;color:#fff;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+.blk.s{background:var(--pink)}.blk.l{background:var(--orange)}
+.blk.lit{filter:brightness(1.3);transform:scale(1.06)}
+.found{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.found .fr{display:flex;gap:3px;height:22px;width:60%;margin:0 auto}
+.found .fr .blk{font-size:12px;border-radius:7px}
+/* odd one out / quiz / pattern */
+.tok{width:46px;height:46px;display:inline-block}
+.tok svg{width:100%;height:100%;display:block}
+.tbtn{border:0;background:#fff;border-radius:16px;padding:4px;box-shadow:0 4px 0 rgba(42,26,74,.2);cursor:pointer;border:3px solid #EEE8FF}
+.tbtn.ok{border-color:var(--lime);transform:scale(1.1)}
+.tbtn.no{animation:shake .4s;border-color:#bbb}
+.oo{min-width:64px;height:64px;border-radius:20px;border:0;font:700 24px Fredoka,sans-serif;color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.25);padding:0 8px}
+.oo:nth-child(4n+1){background:var(--sky)}.oo:nth-child(4n+2){background:var(--pink)}.oo:nth-child(4n+3){background:var(--orange)}.oo:nth-child(4n){background:var(--purple)}
+.oo.ok{background:var(--lime)!important;animation:pulseb .6s 2}
+.oo.no{animation:shake .4s;opacity:.5}
+/* race */
+.race{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.lane{display:grid;grid-template-columns:86px 1fr;gap:6px;align-items:center;font-weight:700;font-size:14px}
+.barw{background:#F1ECFF;border-radius:999px;height:30px;overflow:hidden}
+.bar{height:100%;border-radius:999px;min-width:38px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font:700 15px Fredoka,sans-serif;transition:width .6s cubic-bezier(.35,1.3,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+/* part 2 additions */
+
+.jd svg{touch-action:none;-webkit-user-select:none;user-select:none}
+.draw{stroke-dasharray:1 1;animation:draw .9s ease-out both;animation-delay:var(--d,0s)}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.chip.pic{background:#fff;border:3px solid var(--purple);padding:2px;min-width:58px;height:58px}
+.chip.pic svg{width:48px;height:48px;display:block;pointer-events:none}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.pic{min-width:44px;height:44px;padding:1px}.bin .chip.pic svg{width:36px;height:36px}
+.bin .chip.tx{font-size:12px;height:auto;min-height:30px;padding:3px 6px}
+.apic svg{width:96px;height:96px;display:block;margin:4px auto;background:#fff;border-radius:20px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 16px/1.2 'Baloo 2',sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.pic{width:auto;flex-direction:column;padding:4px 6px;gap:2px}.ordi svg{width:62px;height:62px;display:block}
+.ordb.bump{animation:bump .4s}
+.jd svg[role=slider]{cursor:pointer}
+/* chapter 3 additions: machines, grids, games */
+.sc{border:3px solid var(--purple);background:#fff;border-radius:14px;min-height:50px;font:700 clamp(15px,4.4vw,20px) Fredoka,sans-serif;color:var(--ink);cursor:pointer;padding:0 2px;touch-action:manipulation;transition:transform .2s,background .3s;min-width:0}
+
+.sc.sel{outline:4px solid var(--pink);transform:scale(1.07)}
+.made{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px;min-height:20px}
+.made span{background:var(--lime);color:var(--ink);border-radius:12px;padding:3px 8px;font:700 15px Fredoka,sans-serif;animation:pop .45s cubic-bezier(.3,1.7,.5,1)}
+.who{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+/* chapter 4 additions: data handling (tallies, tables, pictographs, bar graphs) */
+.keys{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.apic svg.w{width:min(260px,100%);height:auto;border-radius:16px}
+/* chapter 6 additions: perimeter and area (ant walks, resizable rectangle, paint grid, estimating) */
+.big div{line-height:1.25}
+/* chapter 7 additions: fractions (rotis, chikki, strips, fraction wall, number line) */
+.wg .opts .opt{font-size:19px}
+/* chapter 8 additions: constructions (compass, arcs, step builds, labs) */
+.ordl .ordb .no{flex:0 0 28px}
+/* science kit (Curiosity ch 1): lab bench, magnifier, experiment replay, observe-predict-explain, story tags, jigsaw */
+.grow11{animation:grow11 1.1s cubic-bezier(.3,1.4,.5,1) both;transform-box:fill-box;transform-origin:50% 100%;animation-delay:var(--d,0s)}
+@keyframes grow11{0%{transform:scale(0)}100%{transform:none}}
+.pulse11{animation:pulse11 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse11{50%{transform:scale(1.18)}}
+.stg.hot{outline:4px dashed var(--c);outline-offset:-4px}
+/* science kit 3 (Curiosity ch 3): foods, thali builder, food tests, match-up, picture map */
+.zoom13{animation:zoom13 .9s cubic-bezier(.3,1.5,.5,1) both;animation-delay:var(--d,0s)}
+@keyframes zoom13{0%{transform:scale(.1) translateY(-60px);opacity:0}100%{transform:none;opacity:1}}
+.mu13h{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;font:700 14px Fredoka,sans-serif;text-align:center;opacity:.75}
+.mu13{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
+.mu13c{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mu13b{display:flex;align-items:center;gap:6px;width:100%;min-height:48px;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:4px 7px;font:700 15px/1.15 'Baloo 2',sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation;min-width:0;overflow-wrap:anywhere}
+.mu13b.sel{outline:4px solid var(--sun);transform:scale(1.04)}
+.mu13b.ok{background:color-mix(in srgb,var(--mc) 22%,#fff);border-color:var(--mc);cursor:default;box-shadow:none;animation:pop .45s cubic-bezier(.3,1.7,.5,1)}
+.mu13n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--mc);color:#fff;display:grid;place-items:center;font:700 13px Fredoka,sans-serif}
+.mu13i{flex:0 0 30px}.mu13i svg{width:30px;height:30px;display:block}
+/* science kit 8 (Curiosity ch 8): particles, rising vapour, drips, rain and snow, whirling fans */
+.drip8{animation:drip8 1.4s ease-in infinite;animation-delay:var(--d,0s)}
+@keyframes drip8{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(18px);opacity:0}}
+.flow8{stroke-dasharray:6 6;animation:flow8 1s linear infinite}
+@keyframes flow8{to{stroke-dashoffset:-12}}
+/* science kit 9 (Curiosity ch 9): methods of separation. Pictures are drawn at their resting place; motion starts from an offset, so still steps show the end */
+.opts.l9 .opt{font-size:16px}
+
+/* science kit 10 (Curiosity ch 10): living creatures. Every animation rests on the still picture, so reduced motion shows the meaning */
+.w10 svg{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.w10 svg [data-l]:focus{outline:none}
+.w10 svg [data-l]:focus-visible{opacity:.35!important;fill:var(--sun)}
+.tg10{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:4px 0}
+.tg10 .btn{font-size:15px;padding:7px 11px}
+.tg10 .btn.on{background:var(--lime);color:#173A0C}
+.tg10 .btn.off{background:#E6E1F2;color:var(--ink)}
+.tg10 .btn.dn{box-shadow:inset 0 0 0 3px #2EA84A}
+.lab10{font:700 13px Fredoka,sans-serif;color:#6B5A8E;text-align:center;margin-top:6px}
+/* space kit 12 (Curiosity ch 12): beyond Earth. Orbits and drifts rest on the still picture */
+.orb12{animation:spin var(--t,20s) linear infinite reverse;transform-box:fill-box;transform-origin:center}
+.drift12{animation:drift12 5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+@keyframes drift12{0%{transform:translate(-8px,4px)}100%{transform:translate(0,0)}}
+.lift12{animation:lift12 2.6s cubic-bezier(.3,.8,.4,1) both;animation-delay:var(--d,0s)}
+@keyframes lift12{0%{transform:translateY(70px)}100%{transform:none}}
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+<!--nf-seo--><meta name="description" content="Class 6 Science · Beyond Earth: Animated lesson: the day and night sky, constellations, finding the Pole Star, light pollution, the Sun, the solar system and its planets, the Moon, Chandrayaan, asteroids and comets, and the Milky Way."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Beyond Earth — Sky Explorers","description":"Class 6 Science · Beyond Earth: Animated lesson: the day and night sky, constellations, finding the Pole Star, light pollution, the Sun, the solar system and its planets, the Moon, Chandrayaan, asteroids and comets, and the Milky Way.","url":"https://notesflix101.com/notes/vis12-1.html","inLanguage":"en-IN","educationalLevel":"Class 6 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Beyond Earth","isPartOf":{"@type":"Course","name":"Class 6 Science notes","url":"https://notesflix101.com/learn/vi-science.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+
+/* ---------- PICTURE RENDERERS: (n, options) -> {items, aria} ----------
+   Each item {k:key, x, y, s:svg, a:anim}. Items with a new key pop in,
+   items with a known key slide to their new place, missing keys fade out. */
+const D = J.D = {};
+/* ---------- PART 2 RENDERERS: relations among sequences, shapes ---------- */
+const fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- CHAPTER 2 WIDGETS ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+const MS9 = v => v*(J.speed==null?1:J.speed);
+/* run fn(eased 0→1) over ms; calm: jump to the end at once */
+function anim9(ms,fn,done){ if(J.calm||!window.requestAnimationFrame||MS9(ms)<5){ fn(1); done&&done(); return ()=>{}; }
+  const t0=performance.now(); let raf=0, stop=false; const D9=MS9(ms);
+  const fr=now=>{ if(stop) return; const p=Math.min(1,Math.max(0,(now-t0)/D9)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; fn(e); if(p<1) raf=requestAnimationFrame(fr); else done&&done(); };
+  raf=requestAnimationFrame(fr); return ()=>{ stop=true; cancelAnimationFrame(raf); }; }
+
+/* ---------- SCIENCE KIT (Curiosity ch 1): pictures, lab bench, magnifier, experiment replay, observe-predict-explain, story tags, jigsaw ---------- */
+const SC = J.SC = {};
+const K11 = PAL.ink;
+const sw11 = (c,w) => `stroke="${c||K11}" stroke-width="${w||2.5}" stroke-linejoin="round" stroke-linecap="round"`;
+SC.g = (svg,s,rot,cls) => `<g${cls?` class="${cls}"`:''} transform="${rot?`rotate(${rot}) `:''}scale(${s==null?1:s})">${svg}</g>`;
+/* Riya or Kabir standing in the picture, feet at 0,0 */
+SC.kid = (who,mood,w) => { w=w||56; const hh=w*1.14; return kid(who,mood).replace('<svg ',`<svg x="${r1(-w/2)}" y="${r1(-hh)}" width="${w}" height="${r1(hh)}" `); };
+/* sky, sun, moon, stars, weather */
+SC.sun = (r) => { r=r||16; let s=''; for(let i=0;i<10;i++) s+=`<line x1="0" y1="${-r-4}" x2="0" y2="${-r-11}" stroke="${PAL.orange}" stroke-width="3.5" stroke-linecap="round" transform="rotate(${i*36})"/>`; return `<g class="spin">${s}</g><circle r="${r}" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="3"/>`; };
+SC.cloud = (grey) => `<path d="M-26 8 Q-35 8 -34 -1 Q-33 -10 -22 -10 Q-20 -22 -6 -20 Q2 -30 14 -22 Q28 -24 28 -10 Q38 -8 36 2 Q34 8 26 8Z" fill="${grey?'#DCE4F0':'#fff'}" stroke="${grey?'#8FA0BC':'#9FB4D6'}" stroke-width="2.5"/>`;
+SC.potPlant = (droop) => `<path d="M-14 0 L14 0 L10 20 L-10 20Z" fill="#E07B4A" ${sw11()}/><rect x="-16" y="-4" width="32" height="6" rx="2" fill="#C9653A" ${sw11()}/>`+(droop?`<path d="M0 -4 Q-2 -20 4 -28 Q12 -30 16 -18" stroke="#6E9A3A" stroke-width="3" fill="none"/><ellipse cx="17" cy="-12" rx="4" ry="8" fill="#9DBB5A" stroke="#5E7A2A" stroke-width="1.5" transform="rotate(-20 17 -12)"/><ellipse cx="-6" cy="-12" rx="7" ry="3.5" fill="#9DBB5A" stroke="#5E7A2A" stroke-width="1.5" transform="rotate(50 -6 -12)"/>`:`<g class="grow11"><path d="M0 -4 Q-2 -22 0 -36" stroke="#3E8E2A" stroke-width="3" fill="none"/><ellipse cx="-9" cy="-20" rx="9" ry="4.5" fill="${PAL.lime}" stroke="#3E8E2A" stroke-width="1.5" transform="rotate(-30 -9 -20)"/><ellipse cx="9" cy="-28" rx="9" ry="4.5" fill="${PAL.lime}" stroke="#3E8E2A" stroke-width="1.5" transform="rotate(30 9 -28)"/><ellipse cx="-2" cy="-38" rx="4" ry="7" fill="${PAL.lime}" stroke="#3E8E2A" stroke-width="1.5"/></g>`);
+SC.tree = (s) => `<g transform="scale(${s||1})"><rect x="-4" y="-4" width="8" height="22" fill="#8B5A2B"/><circle cy="-16" r="16" fill="#4FB52F" stroke="#2E7A16" stroke-width="2"/><circle cx="-10" cy="-8" r="10" fill="#5CC23A"/><circle cx="10" cy="-8" r="10" fill="#5CC23A"/></g>`;
+/* a stage item from any picture: id, place, picture, how it appears, when, size */
+SC.it = (id,x,y,svg,a,d,s) => ({k:'s11'+id,x,y,s:s!=null&&s!==1?SC.g(svg,s):svg,a:a||'pop',d});
+D.sci = (n,o) => { const it=(o.items||[]).flat(Infinity).filter(Boolean); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||17,o.lc)); return {items:it,aria:o.aria||o.lbl||'Science picture',targets:o.targets}; };
+const iconSvg11 = (svg,vb) => `<svg viewBox="${vb||'-26 -26 52 52'}" aria-hidden="true">${svg}</svg>`;
+
+/* match up: tap a card on the left, then its partner on the right. cfg {rounds:[{ask, aHead, bHead, pairs:[{a,b,as,bs,why,hint}], why}]} */
+W.matchUp = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔗',c,names); let r=0, R, sa=null, sb=null, made=0;
+  const q=h('div',{class:'qtext'}), heads=h('div',{class:'mu13h'}), colA=h('div',{class:'mu13c'}), colB=h('div',{class:'mu13c'}), grid=h('div',{class:'mu13'},colA,colB), big=h('div',{class:'big'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,heads,grid,big,h('div',{class:'row'},re,nx));
+  const card=(side,i,t,svg)=>{ const b=h('button',{class:'mu13b','aria-label':t},svg?h('span',{class:'mu13i','aria-hidden':'true',html:iconSvg11(svg)}):null,h('span',{},t)); b._i=i; b._s=side; b.onclick=()=>tap(side,i); return b; };
+  const el=(side,i)=>[...(side==='a'?colA:colB).children].find(x=>x._i===i);
+  const mark=()=>[...colA.children,...colB.children].forEach(b=>b.classList.toggle('sel',(b._s==='a'&&b._i===sa)||(b._s==='b'&&b._i===sb)));
+  function load(){ R=cfg.rounds[r]; sa=sb=null; made=0; nx.style.display='none'; q.textContent=R.ask; heads.innerHTML=''; heads.append(h('span',{},R.aHead||''),h('span',{},R.bHead||''));
+    colA.innerHTML=''; colB.innerHTML=''; const oa=shuffle(R.pairs.map((p,i)=>i)); oa.forEach(i=>colA.append(card('a',i,R.pairs[i].a,R.pairs[i].as)));
+    let ob=shuffle(R.pairs.map((p,i)=>i)); if(ob.length>2&&ob.filter((v,k)=>v===oa[k]).length>1) ob=ob.slice(1).concat(ob[0]); ob.forEach(i=>colB.append(card('b',i,R.pairs[i].b,R.pairs[i].bs)));
+    big.textContent=`0 / ${R.pairs.length}`; w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(side,i){ const b=el(side,i); if(!b||b.classList.contains('ok')) return false;
+    if(side==='a') sa=sa===i?null:i; else sb=sb===i?null:i; mark();
+    if(sa==null||sb==null){ w.say(side==='a'?(cfg.pickB||'Now tap its partner on the right.'):(cfg.pickA||'Now tap its partner on the left.'),'think','kabir'); return false; }
+    const A=el('a',sa), B=el('b',sb), P=R.pairs[sa];
+    if(sa===sb){ const col=RAIN[made%8]; made++; [A,B].forEach(x=>{ x.classList.remove('sel'); x.classList.add('ok'); x.style.setProperty('--mc',col); x.prepend(h('span',{class:'mu13n','aria-hidden':'true'},String(made))); x.setAttribute('aria-label',x.getAttribute('aria-label')+', matched'); });
+      sa=sb=null; big.textContent=`${made} / ${R.pairs.length}`; bump(big);
+      if(made===R.pairs.length){ w.say(R.why||P.why,'cheer','riya'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(P.why||ui.keepGoing,'cheer',made%2?'riya':'kabir'); return true; }
+    shakeIt(A); shakeIt(B); sa=sb=null; mark(); w.say(P.hint||cfg.hint||ui.tryAgain,'oops','kabir'); return false; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.tap=tap; w.made=()=>made; w.R=()=>R; w.next=()=>nx.click(); return w; };
+
+/* ---------- SCIENCE KIT 4 (Curiosity ch 4): magnets, poles, iron filings, hanging and floating magnets, compass, attraction and repulsion, making a magnet, maze, storage ---------- */
+const st14 = (c,w) => `stroke="${c}" stroke-width="${w||2}" stroke-linejoin="round" stroke-linecap="round"`;
+
+const cl9 = c => J.calm?'':c;
+
+/* shared bits for the chapter 9 widgets */
+function top9(w,title){ const sc=h('div',{class:'stepno'}), q=h('div',{class:'qtext','aria-live':'polite'}); w.body.append(sc,q); const {d,svg}=svgBox(w.body,[320,200],title); return {sc,q,d,svg}; }
+/* a multiple-choice question inside a widget; returns pick(i) */
+function mcq9(w,q,row,Q,ui,onOk){ let over=false; q.textContent='💬 '+Q.q; row.innerHTML=''; row.classList.add('l9');
+  const pick=(i,b)=>{ if(over) return false; b=b||row.children[i]; if(!b) return false; if(i!==Q.a){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); return false; }
+    over=true; b.classList.add('ok'); [...row.children].forEach(x=>x!==b&&x.classList.add('dim')); confetti(b); q.textContent='✅ '+Q.why; w.say(Q.why,'cheer','riya'); onOk&&onOk(); return true; };
+  Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); return pick; }
+const DONE9 = (x,y) => `<g class="${cl9('zoom13')}" transform="translate(${x} ${y})"><circle r="14" fill="#2EA84A" stroke="#fff" stroke-width="3"/><path d="M-7 0 l5 5 l9 -10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>`;
+const LBL9 = (x,y,t,c) => { const hw=t.length*3.3+8; x=r1(Math.max(hw+4,Math.min(316-hw,x))); return `<g transform="translate(${x} ${y})"><rect x="${-r1(t.length*3.3+8)}" y="-10" width="${r1(t.length*6.6+16)}" height="20" rx="10" fill="${c||PAL.purple}" stroke="#fff" stroke-width="2"/>${`<text y="4.5" font-size="11.5" ${FONT} text-anchor="middle" fill="#fff">${t}</text>`}</g>`; };
+
+
+/* shared bits for the chapter 10 widgets */
+const TICK10 = (ok,x,y) => `<g transform="translate(${x} ${y})"><circle r="8" fill="${ok?'#2EA84A':PAL.red}" stroke="#fff" stroke-width="2"/>${ok?'<path d="M-4 0 l3 3 l5 -6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>':'<path d="M-3.5 -3.5 L3.5 3.5 M3.5 -3.5 L-3.5 3.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'}</g>`;
+const tgRow10 = (opts,on) => { const row=h('div',{class:'tg10'}); opts.forEach((o,i)=>row.append(h('button',{class:'btn off','aria-pressed':'false',onclick:()=>on(i)},o))); return row; };
+const tgSet10 = (row,k) => [...row.children].forEach((b,i)=>{ b.classList.toggle('on',i===k); b.classList.toggle('off',i!==k); b.setAttribute('aria-pressed',String(i===k)); });
+
+/* ---------- SCIENCE KIT 11 (Curiosity ch 11): nature's treasures. Air, wind, water, sunlight, forests, soil, rocks, fuels. Every picture rests still; motion only decorates ---------- */
+const cl11 = c => J.calm?'':c;
+
+/* shared bits for the chapter 11 widgets */
+const mix11 = (a,b,t) => '#'+[0,1,2].map(i=>{ const x=parseInt(a.substr(1+2*i,2),16), y=parseInt(b.substr(1+2*i,2),16); return Math.round(x+(y-x)*t).toString(16).padStart(2,'0'); }).join('');
+const tabs11 = (w,list,on) => { const row=tgRow10(list,on); w.body.append(row); return row; };
+const hot11 = (id,x,y,rr,label) => `<circle data-l="${id}" cx="${x}" cy="${y}" r="${rr||18}" fill="#fff" opacity="0" style="cursor:pointer" tabindex="0" role="button" aria-label="${label}"/>`;
+const ring11 = (x,y,rr,c) => `<g transform="translate(${x} ${y})"><g class="${cl11('pulse11')}"><circle r="${rr||16}" fill="none" stroke="${c||PAL.pink}" stroke-width="3" stroke-dasharray="5 4"/></g></g>`;
+function hotOn11(svg,fn){ svg.addEventListener('click',e=>{ const t=e.target.closest&&e.target.closest('[data-l]'); if(t) fn(t.getAttribute('data-l')); });
+  svg.addEventListener('keydown',e=>{ if(e.key!=='Enter'&&e.key!==' ') return; const t=e.target.closest&&e.target.closest('[data-l]'); if(t){ e.preventDefault(); fn(t.getAttribute('data-l')); } }); }
+
+/* ---------- SPACE KIT 12 (Curiosity ch 12): beyond Earth. Stars, constellations, Sun, planets, Moon, missions, comets, galaxy. Every picture rests still; motion only decorates ---------- */
+const cl12 = c => J.calm?'':c;
+const rnd12 = i => { const x=Math.sin(i*127.1+311.7)*43758.5453; return x-Math.floor(x); };
+/* the eight planets: colour, edge, Indian name, diameter compared with Earth, distance from the Sun in au, days for one trip round the Sun */
+const PL12 = SC.PL12 = {
+  mercury:{c:'#B5ADA6',k:'#6E6660',n:'Mercury',hi:'Budha',d:.38,au:.39,yr:88},
+  venus:{c:'#F2CF8A',k:'#B38A3A',n:'Venus',hi:'Shukra',d:.95,au:.72,yr:225},
+  earth:{c:'#3FA9F5',k:'#1E6FB0',n:'Earth',hi:'Prithvi',d:1,au:1,yr:365},
+  mars:{c:'#E0623A',k:'#9A3418',n:'Mars',hi:'Mangala',d:.53,au:1.52,yr:687},
+  jupiter:{c:'#E8B98A',k:'#9C6E3C',n:'Jupiter',hi:'Brihaspati',d:10.97,au:5.2,yr:4333},
+  saturn:{c:'#EFD49A',k:'#A88A3A',n:'Saturn',hi:'Shani',d:9.14,au:9.5,yr:10759},
+  uranus:{c:'#9EE6EA',k:'#3FA6B0',n:'Uranus',hi:'',d:3.98,au:19.2,yr:30687},
+  neptune:{c:'#4F7BEA',k:'#24459E',n:'Neptune',hi:'',d:3.86,au:30.1,yr:60190} };
+const ORDER12 = SC.ORDER12 = ['mercury','venus','earth','mars','jupiter','saturn','uranus','neptune'];
+/* a band across a ball of radius r, between heights y1 and y2 */
+const band12 = (r,y1,y2,c,op) => { const a1=r1(Math.sqrt(Math.max(0,r*r-y1*y1))), a2=r1(Math.sqrt(Math.max(0,r*r-y2*y2))); y1=r1(y1); y2=r1(y2); r=r1(r);
+  return `<path d="M${-a1} ${y1} L${a1} ${y1} A${r} ${r} 0 0 1 ${a2} ${y2} L${-a2} ${y2} A${r} ${r} 0 0 1 ${-a1} ${y1}Z" fill="${c}"${op?` opacity="${op}"`:''}/>`; };
+const ball12 = (r,c,k) => `<circle r="${r1(r)}" fill="${c}" stroke="${k}" stroke-width="${r1(Math.max(.6,Math.min(2.4,r*.08)))}"/>`;
+const shine12 = r => r<3?'':`<path d="M0 ${r1(-r)} A${r1(r)} ${r1(r)} 0 0 1 0 ${r1(r)} A${r1(r*.55)} ${r1(r)} 0 0 0 0 ${r1(-r)}Z" fill="#000" opacity=".13"/><ellipse cx="${r1(-r*.38)}" cy="${r1(-r*.4)}" rx="${r1(r*.26)}" ry="${r1(r*.16)}" fill="#fff" opacity=".45"/>`;
+/* a planet of radius r, centred on 0,0 */
+SC.planet12 = (k,r) => { const P=PL12[k]; r=r||18; let s='', f='';
+  const sat=k==='saturn', R=r1(r*2.15), ry=r1(r*.6), rw=r1(Math.max(1,r*.3));
+  if(sat) s+=`<g transform="rotate(-14)"><ellipse rx="${R}" ry="${ry}" fill="none" stroke="#C9B07A" stroke-width="${rw}"/><ellipse rx="${R}" ry="${ry}" fill="none" stroke="#F4E6BE" stroke-width="${r1(rw*.35)}"/></g>`;
+  if(k==='uranus'&&r>4) s+=`<ellipse rx="${r1(r*.32)}" ry="${r1(r*1.55)}" fill="none" stroke="#CFF3F5" stroke-width="${r1(Math.max(.6,r*.06))}"/>`;
+  s+=ball12(r,P.c,P.k);
+  if(r>=3){
+    if(k==='mercury') f=[[-.3,-.2,.22],[.35,.25,.16],[-.1,.45,.12],[.3,-.4,.1]].map(p=>`<circle cx="${r1(p[0]*r)}" cy="${r1(p[1]*r)}" r="${r1(p[2]*r)}" fill="#8C847E" opacity=".55"/>`).join('');
+    else if(k==='venus') f=band12(r,-.45*r,-.25*r,'#FBE6B8',.8)+band12(r,.1*r,.3*r,'#E0B86A',.6);
+    else if(k==='earth') f=`<path d="M${r1(-.6*r)} ${r1(-.4*r)} Q${r1(-.2*r)} ${r1(-.75*r)} ${r1(.1*r)} ${r1(-.45*r)} Q${r1(-.05*r)} ${r1(-.1*r)} ${r1(-.35*r)} ${r1(.05*r)} Q${r1(-.7*r)} ${r1(-.05*r)} ${r1(-.6*r)} ${r1(-.4*r)}Z M${r1(.2*r)} ${r1(.05*r)} Q${r1(.6*r)} ${r1(-.15*r)} ${r1(.65*r)} ${r1(.3*r)} Q${r1(.45*r)} ${r1(.7*r)} ${r1(.15*r)} ${r1(.55*r)}Z" fill="#6CD34B" stroke="#3E8E2A" stroke-width="${r1(Math.max(.4,r*.04))}"/><path d="M${r1(-.45*r)} ${r1(-.82*r)} Q0 ${r1(-1.05*r)} ${r1(.45*r)} ${r1(-.82*r)}" fill="#fff" opacity=".8"/>`;
+    else if(k==='mars') f=`<path d="M${r1(-.6*r)} ${r1(.1*r)} Q${r1(-.2*r)} ${r1(-.15*r)} ${r1(.2*r)} ${r1(.15*r)} Q${r1(-.1*r)} ${r1(.45*r)} ${r1(-.6*r)} ${r1(.1*r)}Z" fill="#B4472A" opacity=".7"/><path d="M${r1(-.4*r)} ${r1(-.9*r)} Q0 ${r1(-1.05*r)} ${r1(.4*r)} ${r1(-.9*r)}" fill="#fff" opacity=".85"/>`;
+    else if(k==='jupiter') f=band12(r,-.6*r,-.38*r,'#C98B5A')+band12(r,-.12*r,.1*r,'#D9A06A')+band12(r,.32*r,.52*r,'#C98B5A')+`<ellipse cx="${r1(.3*r)}" cy="${r1(.42*r)}" rx="${r1(.18*r)}" ry="${r1(.1*r)}" fill="#C2452A"/>`;
+    else if(sat) f=band12(r,-.35*r,-.15*r,'#E0BC72')+band12(r,.18*r,.36*r,'#E0BC72');
+    else if(k==='neptune') f=band12(r,-.12*r,.1*r,'#6E95F2')+`<ellipse cx="${r1(-.25*r)}" cy="${r1(.35*r)}" rx="${r1(.16*r)}" ry="${r1(.09*r)}" fill="#1E3580"/>`;
+    else if(k==='uranus') f=band12(r,-.1*r,.08*r,'#BDF0F2',.7); }
+  s+=f+shine12(r);
+  if(sat) s+=`<g transform="rotate(-14)"><path d="M${-R} 0 A${R} ${ry} 0 0 0 ${R} 0" fill="none" stroke="#C9B07A" stroke-width="${rw}"/><path d="M${-R} 0 A${R} ${ry} 0 0 0 ${R} 0" fill="none" stroke="#F4E6BE" stroke-width="${r1(rw*.35)}"/></g>`;
+  return s; };
+/* a dwarf planet: Pluto */
+SC.pluto12 = r => { r=r||10; return ball12(r,'#D9C2A6','#8C6E50')+`<path d="M${r1(-.1*r)} ${r1(.1*r)} Q${r1(.4*r)} ${r1(-.3*r)} ${r1(.6*r)} ${r1(.2*r)} Q${r1(.3*r)} ${r1(.65*r)} ${r1(-.1*r)} ${r1(.1*r)}Z" fill="#F4E9DA"/>`+shine12(r); };
+/* the Sun as seen from space: glowing ball (look only at pictures, never at the real Sun) */
+SC.sunG12 = r => { r=r||30; return `<circle r="${r1(r*1.35)}" fill="${PAL.sun}" opacity=".22"/><circle r="${r1(r*1.15)}" fill="${PAL.orange}" opacity=".25"/><circle r="${r1(r)}" fill="#FFC93C" stroke="${PAL.orange}" stroke-width="${r1(Math.max(1.5,r*.05))}"/>`+
+  [[-.35,-.2,.18],[.3,.25,.14],[.1,-.45,.1],[-.2,.4,.12]].map(p=>`<circle cx="${r1(p[0]*r)}" cy="${r1(p[1]*r)}" r="${r1(p[2]*r)}" fill="#FF9F1C" opacity=".5"/>`).join('')+`<ellipse cx="${r1(-r*.35)}" cy="${r1(-r*.4)}" rx="${r1(r*.25)}" ry="${r1(r*.14)}" fill="#fff" opacity=".5"/>`; };
+/* a star: glow and a four-point sparkle of size r */
+SC.star12 = (r,c) => { r=r||3; c=c||'#FFF6C9'; const a=r1(r*2.2), b=r1(r*.35); return `<circle r="${r1(r*2.3)}" fill="${c}" opacity=".2"/><path d="M0 ${-a} Q${b} ${-b} ${a} 0 Q${b} ${b} 0 ${a} Q${-b} ${b} ${-a} 0 Q${-b} ${-b} 0 ${-a}Z" fill="${c}"/><circle r="${r1(r*.7)}" fill="#fff"/>`; };
+/* a field of n tiny stars inside a box, the same every time for the same seed */
+SC.field12 = (n,seed,x0,y0,w,h,op) => { let s=''; for(let i=0;i<n;i++){ const x=r1(x0+rnd12(seed+i)*w), y=r1(y0+rnd12(seed+i+500)*h), r=r1(.6+rnd12(seed+i+900)*1.1);
+  s+=`<circle${i%3?'':` class="${cl12('tw')}" style="animation-delay:${r1(rnd12(i)*1.5)}s"`} cx="${x}" cy="${y}" r="${r}" fill="#fff"${op!=null?` opacity="${op}"`:''}/>`; } return s; };
+/* star maps. Each star: [x, y, size, name, colour] in a 320 x 200 sky */
+const ORI12 = SC.ORI12 = [[96,48,3.4,'Betelgeuse','#FF9A6B'],[160,56,2.4,'Bellatrix'],[142,98,2.2,'Mintaka'],[129,105,2.4,'Alnilam'],[116,112,2.3,'Alnitak'],[104,158,2.3,'Saiph'],[170,150,3.2,'Rigel','#BFE3FF'],[40,150,4.2,'Sirius','#D8F0FF'],[236,36,2.8,'Aldebaran','#FFB27A']];
+const ORIL12 = [[0,1],[1,2],[2,6],[6,5],[5,4],[4,0],[4,3],[3,2]];
+const DIP12 = SC.DIP12 = [[118,154,2.3,'Alkaid'],[143,150,2.3,'Mizar'],[166,157,2.4,'Alioth'],[190,160,2,'Megrez'],[222,152,2.6,'Dubhe'],[230,175,2.4,'Merak'],[196,184,2.3,'Phecda'],[182,37,2.2,'Pole Star','#FFF2A8'],[165,46,1.3],[150,58,1.4],[140,76,1.5],[118,86,1.4],[112,68,1.6],[133,62,2]];
+const DIPL12 = [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,3]], LDL12 = SC.LDL12 = [[7,8],[8,9],[9,10],[10,11],[11,12],[12,13],[13,10]];
+/* draw a star map with its lines: kind 'orion' | 'dipper'; o.lines false hides lines, o.little shows the Little Dipper, o.names shows names, o.rot turns it about the Pole Star */
+SC.cons12 = (kind,o) => { o=o||{}; const st=kind==='orion'?ORI12:DIP12, L=kind==='orion'?ORIL12:DIPL12.concat(o.little?LDL12:[]); let s='';
+  if(o.lines!==false) s+=L.map(([a,b])=>`<path d="M${st[a][0]} ${st[a][1]} L${st[b][0]} ${st[b][1]}" stroke="${o.lc||'#9FD8FF'}" stroke-width="1.6" opacity=".85"${o.draw?' pathLength="1" class="'+cl12('draw')+'"':''}/>`).join('');
+  st.forEach((p,i)=>{ if(kind==='dipper'&&i>7&&!o.little) return; s+=`<g transform="translate(${p[0]} ${p[1]})">${SC.star12(p[2]*(o.big||1),p[4])}</g>`; if(o.names&&p[3]&&o.names.includes(p[3])) s+=S.text(p[0],p[1]-10,p[3],10,'#2A1A4A'); });
+  return s; };
+/* the Moon: grey ball with craters */
+SC.moon12 = r => { r=r||20; return ball12(r,'#DCD8E6','#8E89A0')+[[-.35,-.25,.2],[.3,.15,.24],[-.1,.45,.13],[.35,-.45,.11],[-.55,.2,.1],[.05,-.05,.09]].map(p=>`<circle cx="${r1(p[0]*r)}" cy="${r1(p[1]*r)}" r="${r1(p[2]*r)}" fill="#B9B4C8" stroke="#9C97AE" stroke-width="${r1(Math.max(.4,r*.03))}"/>`).join('')+shine12(r); };
+/* Vikram lander, feet at 0,0 */
+SC.vikram12 = () => `<path d="M-18 -10 L-26 0 M18 -10 L26 0 M-10 -10 L-14 0 M10 -10 L14 0" stroke="#8C9BB0" stroke-width="2.4" stroke-linecap="round"/><path d="M-30 0 L-22 0 M22 0 L30 0" stroke="#6B7A90" stroke-width="2.4" stroke-linecap="round"/><rect x="-20" y="-30" width="40" height="22" rx="3" fill="#E8B23A" ${st14('#9C6A00',1.8)}/><path d="M-18 -26 L-6 -14 M-2 -28 L10 -12 M12 -28 L18 -20" stroke="#FFE08A" stroke-width="1.4"/><rect x="-16" y="-40" width="32" height="10" rx="2" fill="#2F3F7A" ${st14('#1A2450',1.4)}/><path d="M-12 -40 L-12 -30 M-4 -40 L-4 -30 M4 -40 L4 -30 M12 -40 L12 -30" stroke="#6F8BE0" stroke-width="1"/><path d="M6 -40 L10 -48" stroke="#6B7A90" stroke-width="1.6"/><circle cx="10" cy="-49" r="2.4" fill="#E1E6EE" ${st14('#6B7A90',1)}/>`;
+/* Pragyan rover, wheels on 0 */
+SC.pragyan12 = () => `<path d="M-12 -14 L-4 -24 L14 -24 L18 -14Z" fill="#2F3F7A" ${st14('#1A2450',1.2)}/><rect x="-14" y="-14" width="28" height="9" rx="2" fill="#E8B23A" ${st14('#9C6A00',1.4)}/><path d="M-10 -14 L-10 -22 M-10 -22 L-6 -22" stroke="#6B7A90" stroke-width="1.6"/>`+[-11,0,11].map(x=>`<circle cx="${x}" cy="-3" r="3.4" fill="#5A5A6E" ${st14('#2A2A3A',1)}/>`).join('');
+/* a rocket standing on its tail at 0,0; fire = flames */
+SC.rocket12 = fire => (fire?`<g class="${cl12('pulse11')}"><path d="M-8 0 Q0 26 8 0Z" fill="${PAL.orange}"/><path d="M-4 0 Q0 15 4 0Z" fill="${PAL.sun}"/></g>`:'')+`<path d="M-8 0 L-8 -52 Q0 -70 8 -52 L8 0Z" fill="#F4F6FA" ${st14('#6B7A90',1.8)}/><path d="M-8 -14 L8 -14" stroke="${PAL.orange}" stroke-width="3"/><circle cy="-40" r="3.4" fill="${PAL.sky}" ${st14('#1E6FB0',1.2)}/>`+[-1,1].map(d=>`<path d="M${d*8} -30 L${d*16} -30 L${d*16} 0 L${d*8} 0Z" fill="#E1E6EE" ${st14('#6B7A90',1.6)}/><path d="M${d*8} -30 Q${d*12} -40 ${d*16} -30" fill="${PAL.red}" ${st14('#8B1E1E',1.2)}/>`).join('');
+/* a comet: nucleus at 0,0, tail of length L pointing at angle ang (degrees) */
+SC.comet12 = (L,ang) => { L=L==null?60:L; const w=r1(Math.max(3,L*.08)); return `<g transform="rotate(${r1(ang||0)})">`+(L>2?`<path d="M0 ${-w} Q${r1(L*.45)} ${r1(-w*1.7)} ${r1(L)} ${r1(-w*2.4)} Q${r1(L*1.1)} 0 ${r1(L)} ${r1(w*2.4)} Q${r1(L*.45)} ${r1(w*1.7)} 0 ${w}Z" fill="#9FD8FF" opacity=".35"/><path d="M0 ${r1(-w*.6)} Q${r1(L*.5)} ${r1(-w*.9)} ${r1(L*.85)} ${r1(-w*1.1)} Q${r1(L*.92)} 0 ${r1(L*.85)} ${r1(w*1.1)} Q${r1(L*.5)} ${r1(w*.9)} 0 ${r1(w*.6)}Z" fill="#fff" opacity=".6"/>`:'')+`</g><circle r="9" fill="#E9F7FF" opacity=".45"/><circle r="6" fill="#fff" opacity=".5"/><g transform="scale(1.3)"><path d="M-3.4 -1 L-1 -3.6 L2.6 -3 L3.6 0.6 L1 3.4 L-2.6 2.8Z" fill="#8C9BB0" ${st14('#4A5568',1)}/></g>`; };
+/* an asteroid: a lumpy rock */
+SC.rock12 = (s,seed) => { s=s||10; seed=seed||1; const n=9; let d=''; for(let i=0;i<n;i++){ const a=i/n*Math.PI*2, rr=s*(.72+rnd12(seed*7+i)*.38); d+=(i?'L':'M')+r1(Math.cos(a)*rr)+' '+r1(Math.sin(a)*rr*.82); }
+  return `<path d="${d}Z" fill="#A08A78" ${st14('#5E4A3A',Math.max(1,s*.08))}/>`+(s>5?`<circle cx="${r1(-s*.25)}" cy="${r1(-s*.15)}" r="${r1(s*.2)}" fill="#86705E"/><circle cx="${r1(s*.3)}" cy="${r1(s*.2)}" r="${r1(s*.14)}" fill="#86705E"/>`:''); };
+/* our galaxy seen from far away: a flat spiral */
+SC.galaxy12 = r => { r=r||40; let s=`<ellipse rx="${r1(r*1.05)}" ry="${r1(r*.5)}" fill="#6B4FC4" opacity=".35"/><g transform="scale(1 .5)">`;
+  for(const ph of [0,Math.PI]){ let d=''; for(let t=0;t<=3.2;t+=.2){ const a=ph+t, rr=r*.16+r*.27*t; d+=(t?'L':'M')+r1(Math.cos(a)*rr)+' '+r1(Math.sin(a)*rr); } s+=`<path d="${d}" fill="none" stroke="#D9C8FF" stroke-width="${r1(r*.13)}" opacity=".7" stroke-linecap="round"/>`; }
+  s+=`</g><ellipse rx="${r1(r*.24)}" ry="${r1(r*.15)}" fill="#FFF1C2"/>`; for(let i=0;i<14;i++){ const a=rnd12(i+40)*Math.PI*2, rr=rnd12(i+80)*r*.95; s+=`<circle cx="${r1(Math.cos(a)*rr)}" cy="${r1(Math.sin(a)*rr*.48)}" r=".9" fill="#fff"/>`; } return s; };
+/* a telescope on a tripod, feet at 0,0 */
+SC.scope12 = () => `<path d="M0 -26 L-14 0 M0 -26 L14 0 M0 -26 L0 0" stroke="#5A5A6E" stroke-width="2.4" stroke-linecap="round"/><g transform="translate(0 -28) rotate(-32)"><rect x="-22" y="-6" width="40" height="12" rx="3" fill="${PAL.purple}" ${st14(K11,1.8)}/><rect x="18" y="-8" width="8" height="16" rx="2" fill="#E9E2FF" ${st14(K11,1.6)}/><rect x="-28" y="-3" width="7" height="6" rx="1.5" fill="#2F2F38"/></g>`;
+/* a row of city buildings; on = windows and street lamps glowing */
+SC.city12 = on => { let s=''; [[-60,46,28],[-30,70,24],[-4,52,22],[20,84,26],[48,40,22]].forEach(([x,h,w],i)=>{ s+=`<rect x="${x}" y="${-h}" width="${w}" height="${h}" fill="${['#3A3360','#2F2A50','#453C70','#352E5C','#3E3668'][i]}"/>`;
+    for(let y=-h+8;y<-6;y+=11) for(let xx=x+5;xx<x+w-5;xx+=8) s+=`<rect x="${xx}" y="${y}" width="4" height="5" fill="${on&&rnd12(xx*3+y)>.3?'#FFE27A':'#5A5280'}"/>`; });
+  [-70,0,70].forEach(x=>{ s+=`<path d="M${x} 0 L${x} -34 L${x+8} -34" stroke="#6B7A90" stroke-width="2" fill="none"/>`+(on?`<circle cx="${x+8}" cy="-31" r="9" fill="#FFE27A" opacity=".35"/><circle cx="${x+8}" cy="-32" r="2.6" fill="#FFF7C2"/>`:`<circle cx="${x+8}" cy="-32" r="2.2" fill="#8C84A6"/>`); }); return s; };
+/* the mountains of Ladakh at night, base at 0 */
+SC.peaks12 = (c) => `<path d="M-170 0 L-120 -44 L-96 -26 L-60 -70 L-30 -40 L0 -58 L36 -22 L70 -62 L104 -34 L130 -50 L170 0Z" fill="${c||'#3B3470'}"/><path d="M-60 -70 L-70 -58 L-62 -60 L-54 -55Z M70 -62 L62 -52 L72 -54 L78 -50Z" fill="#E9E2FF" opacity=".8"/>`;
+/* a magnetic compass */
+SC.compass12 = () => `<circle r="14" fill="#fff" ${st14(K11,2)}/><path d="M0 -10 L4 0 L0 10 L-4 0Z" fill="#E1E6EE"/><path d="M0 -10 L4 0 L-4 0Z" fill="${PAL.red}"/>`+S.text(0,-15,'N',9,PAL.red);
+/* never look straight at the Sun: an eye with a red slash */
+SC.noLook12 = () => `<circle r="16" fill="#fff" stroke="${PAL.red}" stroke-width="3.4"/><path d="M-10 0 Q0 -9 10 0 Q0 9 -10 0Z" fill="#fff" ${st14(K11,1.6)}/><circle r="3.4" fill="${K11}"/><path d="M-11 -11 L11 11" stroke="${PAL.red}" stroke-width="3.4" stroke-linecap="round"/>`;
+
+/* shared bits for the chapter 12 widgets */
+const NIGHT12 = '#141036';
+/* predict first: a row of answer buttons; then() runs after any pick */
+function guess12(w,gq,gr,G,then){ let done=false; gq.textContent='🔮 '+G.q;
+  const pick=i=>{ if(done||i<0||i>=G.opts.length) return false; done=true; [...gr.children].forEach((b,k)=>{ b.classList.toggle('on',k===i); b.classList.toggle('off',k!==i); b.disabled=true; });
+    const ok=i===G.a; gq.textContent=(ok?'✅ ':'🤔 ')+(ok?G.right:G.wrong); w.say(ok?'Good guess! Now check it.':'Let us check and see!',ok?'cheer':'think','riya'); then(); return true; };
+  G.opts.forEach((o,i)=>gr.append(h('button',{class:'btn off',onclick:()=>pick(i)},o))); return pick; }
+const slider12 = (label,on) => { const sl=h('input',{type:'range',min:'0',max:'100',value:'0','aria-label':label}); sl.addEventListener('input',()=>on(+sl.value/100)); return sl; };
+const clamp12 = (v,a,b) => Math.max(a,Math.min(b,v));
+const lerp12 = (a,b,t) => a+(b-a)*t;
+
+/* =====================================================================
+   WIDGET: sky dimmer. Guess first, then slide: the Sun sets and stars appear (mode 'day'), or city lights go off and stars appear (mode 'city').
+   cfg {mode, guess:{q,opts,a,right,wrong}, lab, ask, q:{q,opts,a,why,hint}, hello, end}
+   ===================================================================== */
+W.sky12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🌌',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const gq=h('div',{class:'qtext'}), gr=h('div',{class:'tg10'}), lab=h('div',{class:'lab10'},cfg.lab+' →'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  const sl=slider12(cfg.lab,x=>set(x)); sl.disabled=true; w.body.append(gq,gr,lab,sl,big,row);
+  const day=cfg.mode!=='city'; let v=0, ph='guess', answer=null;
+  const seen=()=>day?Math.round(40*clamp12((v-.5)/.38,0,1)):6+Math.round(54*v);
+  function draw(){ let s='';
+    if(day){ const op=clamp12((v-.5)/.38,0,1); s+=`<rect width="320" height="200" fill="${mix11('#8FD3FF',NIGHT12,v)}"/>`+SC.field12(40,3,0,0,320,150,r1(op*100)/100);
+      if(op<.6) [[40,30],[120,50],[200,24],[280,60],[90,90],[230,96]].forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="2 3" opacity="${r1((1-op)*.8*100)/100}"/>`);
+      const sy=r1(36+v*170), sx=r1(250-v*40); if(sy<190) s+=`<g transform="translate(${sx} ${sy})">${SC.sun(16)}</g>`;
+      s+=`<g transform="translate(160 200)">${SC.peaks12(mix11('#7C6FB0','#2B2556',v))}</g>`;
+      if(v<.35) s+=LBL9(110,20,'stars are still up there!',PAL.purple); }
+    else { s+=`<rect width="320" height="200" fill="${mix11('#5B4A78',NIGHT12,v)}"/>`+SC.field12(seen(),21,0,0,320,140);
+      if(v>.8) s+=`<path d="M-10 150 Q120 40 330 10" stroke="#E9E2FF" stroke-width="26" fill="none" opacity="${r1((v-.8)*2*100)/100}" stroke-linecap="round"/>`;
+      s+=`<rect y="120" width="320" height="80" fill="#FFB35C" opacity="${r1((1-v)*.45*100)/100}"/><g transform="translate(160 200)">${SC.city12(v<.5)}</g><g transform="translate(270 200)">${SC.city12(v<.8)}</g><g transform="translate(50 200)">${SC.city12(v<.3)}</g>`; }
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',day?`The Sun is ${v<.76?'in the sky':'below the hills'}. You can see ${seen()} stars.`:`City lights are ${v<.5?'on':'mostly off'}. You can see ${seen()} stars.`); }
+  function set(x){ if(ph==='guess') return false; v=clamp12(x,0,1); sl.value=String(Math.round(v*100)); big.textContent=`⭐ Stars you can see: ${seen()}`; draw();
+    if(ph==='slide'&&v>=.95){ ph='ask'; confetti(svg.parentNode); w.say(day?'Night! Now the stars shine.':'Lights off, stars on!','wow','kabir'); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); return true; }
+    return ph==='slide'; }
+  const guess=guess12(w,gq,gr,cfg.guess,()=>{ ph='slide'; sl.disabled=false; q.textContent='👉 '+cfg.ask; });
+  sc.textContent=cfg.sub||(day?'Day to night':'City lights'); q.textContent='🔮 Guess first.'; big.textContent=`⭐ Stars you can see: ${seen()}`; draw(); w.say(cfg.hello,'think','kabir');
+  w.guess=guess; w.set=set; w.ph=()=>ph; w.seen=seen; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: join the stars. Tap stars in order to draw a constellation, then find special stars.
+   cfg {fig:'orion'|'dipper', path:[star numbers, -1 = lift the pen], finds:[{i, ask, say, guide:[a,b]}], ask, q, hello, end}
+   ===================================================================== */
+W.join12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'✨',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const big=h('div',{class:'big'}), row=h('div',{class:'opts'}); w.body.append(big,row);
+  const orion=cfg.fig==='orion', ST=orion?SC.ORI12:SC.DIP12, P=cfg.path, F=cfg.finds||[]; const lines=[], found=new Set();
+  let k=0, f=0, ph='join', miss=0, answer=null, fresh=-1;
+  const tappable=i=>orion||i<=7;
+  const want=()=>{ if(ph==='join'){ let j=k; while(P[j]===-1) j++; return P[j]; } if(ph==='find') return F[f].i; return null; };
+  function draw(){ let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(46,orion?11:31,0,0,320,200,.6);
+    if(ph==='find'&&F[f].guide){ const [a,b]=F[f].guide, A=ST[a], B=ST[b], T=ST[F[f].i]; s+=`<path d="M${A[0]} ${A[1]} L${T[0]} ${T[1]}" stroke="${PAL.sun}" stroke-width="2" stroke-dasharray="5 5" class="${cl12('flow8')}"/>`; }
+    if(ph==='ask'||ph==='won'){ F.forEach(x=>{ if(x.guide){ const A=ST[x.guide[0]], T=ST[x.i]; s+=`<path d="M${A[0]} ${A[1]} L${T[0]} ${T[1]}" stroke="${PAL.sun}" stroke-width="1.6" stroke-dasharray="4 5" opacity=".8"/>`; } });
+      if(!orion) s+=SC.LDL12.map(([a,b])=>`<path d="M${ST[a][0]} ${ST[a][1]} L${ST[b][0]} ${ST[b][1]}" stroke="#FFB3D9" stroke-width="1.8" opacity=".9"/>`).join(''); }
+    lines.forEach(([a,b],n)=>{ s+=`<path d="M${ST[a][0]} ${ST[a][1]} L${ST[b][0]} ${ST[b][1]}" stroke="#9FD8FF" stroke-width="2.2" stroke-linecap="round"${n===fresh?` pathLength="1" class="${cl12('draw')}"`:''}/>`; });
+    ST.forEach((p,i)=>{ if(!orion&&i>7&&ph!=='ask'&&ph!=='won') return; s+=`<g transform="translate(${p[0]} ${p[1]})">${SC.star12(p[2],p[4])}</g>`; });
+    const nx=want(); if(nx!=null&&miss>=2) s+=ring11(ST[nx][0],ST[nx][1],12,PAL.pink);
+    [...found].forEach(i=>{ s+=S.text(ST[i][0],ST[i][1]-12,ST[i][3],10,PAL.ink); });
+    if(ph==='ask'||ph==='won') s+=orion?S.text(150,186,'Orion, the hunter',13,PAL.purple):S.text(80,186,'Big Dipper (Saptarishi)',11,PAL.purple)+S.text(110,108,'Little Dipper',11,PAL.pink);
+    if(ph==='join'&&k===0) s+=S.text(160,16,cfg.start||'Start at the pink ring',11,PAL.pink)+ring11(ST[want()][0],ST[want()][1],12,PAL.pink);
+    ST.forEach((p,i)=>{ if(tappable(i)) s+=hot11(String(i),p[0],p[1],16,'Star '+(p[3]||i+1)); });
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',`A night sky. ${lines.length} lines drawn.`+(found.size?' Found: '+[...found].map(i=>ST[i][3]).join(', ')+'.':'')); }
+  function wrong(){ miss++; w.say(miss>=2?'Look for the pink ring!':(cfg.hint||'Not that star. Look again!'),'oops','kabir'); draw(); return false; }
+  function tap(i){ i=+i; if(!tappable(i)) return false;
+    if(ph==='join'){ let brk=false; while(P[k]===-1){ k++; brk=true; } if(i!==P[k]) return wrong(); if(k>0&&!brk&&P[k-1]!==-1){ lines.push([P[k-1],i]); fresh=lines.length-1; } k++; miss=0;
+      big.textContent=`✨ ${lines.length} / ${P.filter((x,j)=>j>0&&x!==-1&&P[j-1]!==-1).length} lines`; bump(big);
+      if(k>=P.length){ if(F.length){ ph='find'; f=0; q.textContent='👉 '+F[0].ask; w.say(cfg.joined||'You drew it! Now find a special star.','cheer','riya'); } else ask(); } else w.say(ui.keepGoing,'happy',k%2?'riya':'kabir'); draw(); return true; }
+    if(ph==='find'){ if(i!==F[f].i) return wrong(); found.add(i); miss=0; w.say(F[f].say,'wow',f%2?'kabir':'riya'); f++; if(f<F.length) q.textContent='👉 '+F[f].ask; else ask(); draw(); return true; }
+    return false; }
+  function ask(){ ph='ask'; confetti(svg.parentNode); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); }
+  sc.textContent=cfg.sub||'Join the stars'; q.textContent='👉 '+cfg.ask; big.textContent='✨ Tap the stars in order'; hotOn11(svg,tap); draw(); w.say(cfg.hello,'think','kabir');
+  w.tap=tap; w.want=want; w.ph=()=>ph; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: the turning sky. Guess which star stays put, then slide the clock from 9 pm to 3 am and watch the Dippers turn round the Pole Star.
+   cfg {guess, q, hello, end}
+   ===================================================================== */
+W.turn12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🕘',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const gq=h('div',{class:'qtext'}), gr=h('div',{class:'tg10'}), lab=h('div',{class:'lab10'},'Time →'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  const sl=slider12('Time of night',x=>set(x)); sl.disabled=true; w.body.append(gq,gr,lab,sl,big,row);
+  let hr=0, ph='guess', answer=null; const PX=160, PY=74, SCL=.62, D=SC.DIP12[4];
+  const clock=()=>{ const t=9+Math.round(hr); return t<12?`${t} pm`:t===12?'12 midnight':`${t-12} am`; };
+  function draw(){ let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(40,51,0,0,320,170,.55);
+    const ang=-15*hr, dx=(D[0]-182)*SCL, dy=(D[1]-37)*SCL, R=Math.hypot(dx,dy), a0=Math.atan2(dy,dx);
+    if(hr>.05){ const a1=a0+ang*Math.PI/180; s+=`<path d="M${r1(PX+R*Math.cos(a0))} ${r1(PY+R*Math.sin(a0))} A${r1(R)} ${r1(R)} 0 0 0 ${r1(PX+R*Math.cos(a1))} ${r1(PY+R*Math.sin(a1))}" stroke="${PAL.sun}" stroke-width="2" fill="none" stroke-dasharray="4 4" opacity=".8"/>`; }
+    s+=`<g transform="translate(${PX} ${PY}) rotate(${r1(ang)}) scale(${SCL}) translate(-182 -37)">${SC.cons12('dipper',{little:1})}</g>`;
+    s+=ring11(PX,PY,11,PAL.sun)+S.text(PX+30,PY-8,'Pole Star',10,PAL.ink);
+    s+=`<path d="M0 178 Q80 168 160 176 T320 172 L320 200 L0 200Z" fill="#1E3A2A"/><g transform="translate(${PX} 188)">${SC.compass12()}</g>`+S.text(40,192,clock(),12,PAL.ink,'start');
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',`Looking north at ${clock()}. The Dippers have turned ${Math.round(15*hr)} degrees round the Pole Star, which has not moved.`); }
+  function set(x){ if(ph==='guess') return false; hr=clamp12(x,0,1)*6; sl.value=String(Math.round(hr/6*100)); big.textContent=`🕘 ${clock()}`; draw();
+    if(ph==='slide'&&hr>=5.7){ ph='ask'; confetti(svg.parentNode); w.say('Everything turned, but the Pole Star stayed!','wow','kabir'); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); return true; }
+    return ph==='slide'; }
+  const guess=guess12(w,gq,gr,cfg.guess,()=>{ ph='slide'; sl.disabled=false; q.textContent='👉 Slide the clock from 9 pm to 3 am.'; });
+  sc.textContent=cfg.sub||'Looking north'; q.textContent='🔮 Guess first.'; big.textContent=`🕘 ${clock()}`; draw(); w.say(cfg.hello,'think','kabir');
+  w.guess=guess; w.set=set; w.ph=()=>ph; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: how big, how far. Line up Earths across the Sun; then move the Sun far away until it looks like a star.
+   cfg {modes:[{k:'size'|'far', tab, ask, lab, q}], hello, end}
+   ===================================================================== */
+W.sun12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🌞',c,names); w.box.classList.add('w10');
+  const M=cfg.modes; const tb=tabs11(w,M.map(m=>m.tab),i=>mode(i)); const {sc,q,svg}=top9(w,cfg.title);
+  const lab=h('div',{class:'lab10'}), big=h('div',{class:'big'}), row=h('div',{class:'opts'}); const sl=slider12('amount',x=>set(x)); w.body.append(lab,sl,big,row);
+  let cur=0, v=0, st=M.map(()=>'slide'), answer=null;
+  const n=()=>Math.round(v*109);
+  function draw(){ const m=M[cur].k; let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`;
+    if(m==='size'){ s+=SC.field12(20,61,0,0,320,200,.5)+`<g transform="translate(160 100)">${SC.sunG12(80)}</g>`; for(let i=0;i<n();i++) s+=`<circle cx="${r1(80.7+i*1.468)}" cy="100" r=".72" fill="#3FA9F5" stroke="#0E3A70" stroke-width=".3"/>`;
+      s+=`<g transform="translate(34 34)"><circle r="20" fill="#fff" opacity=".15"/>${SC.planet12('earth',12)}</g>`+S.text(34,66,'1 Earth (zoomed in)',9,PAL.ink)+LBL9(160,186,`${n()} Earths across the Sun`,PAL.orange); }
+    else { const R=r1(80/(1+v*v*45)); s+=SC.field12(60,71,0,0,320,200,r1(clamp12(v*1.4,.15,1)*100)/100)+`<g transform="translate(160 96)">${R>4?SC.sunG12(R):SC.star12(2.6,'#FFE27A')}</g>`+LBL9(160,186,v<.5?'The Sun up close':'So far away it looks like a star!',PAL.purple); }
+    s+=`<g transform="translate(296 30) scale(.8)">${SC.noLook12()}</g>`;
+    if(st[cur]==='done') s+=DONE9(296,74);
+    svg.innerHTML=s; svg.setAttribute('aria-label',m==='size'?`${n()} Earths lined up across the Sun.`:`The Sun moved ${Math.round(v*100)} percent of the way to the stars.`); }
+  function set(x){ v=clamp12(x,0,1); sl.value=String(Math.round(v*100)); big.textContent=M[cur].k==='size'?`🌍 × ${n()}`:`🔭 ${Math.round(v*100)}% of the way`; draw();
+    if(st[cur]==='slide'&&v>=.95){ st[cur]='ask'; confetti(svg.parentNode); w.say(M[cur].k==='size'?'About a hundred Earths!':'Now it is just a dot!','wow','riya'); answer=mcq9(w,q,row,M[cur].q,ui,()=>{ st[cur]='done'; tb.children[cur].classList.add('dn'); draw(); if(st.every(x=>x==='done')) w.win(cfg.end); else w.say('Try the other tab!','happy','kabir'); }); return true; }
+    return st[cur]==='slide'; }
+  function mode(i){ if(i<0||i>=M.length) return false; cur=i; tgSet10(tb,i); row.innerHTML=''; answer=null; lab.textContent=M[i].lab+' →'; sc.textContent=M[i].tab;
+    if(st[i]==='done'){ q.textContent='✅ '+M[i].q.why; set(1); return true; } st[i]='slide'; q.textContent='👉 '+M[i].ask; set(0); w.say(M[i].hello||cfg.hello,'think','kabir'); return true; }
+  mode(0); w.mode=mode; w.set=set; w.st=()=>st.slice(); w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: a ride through the solar system. Slide along; planet sizes are to scale (distances are squeezed). Tap each planet.
+   cfg {facts:{mercury:'…',…}, q, ask, hello, end}
+   ===================================================================== */
+const TX12 = {mercury:62,venus:110,earth:160,mars:208,jupiter:440,saturn:640,uranus:800,neptune:890};
+W.tour12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🚀',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const lab=h('div',{class:'lab10'},'Fly away from the Sun →'), big=h('div',{class:'big'}), row=h('div',{class:'opts'}); const sl=slider12('Fly through the solar system',x=>pan(x));
+  w.body.append(lab,sl,big,row); const seen=new Set(); let p=0, ph='tour', answer=null, sel=null; const ER=4.6, MAX=620;
+  function draw(){ const ox=-p*MAX; let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(50,81,0,0,320,200,.5)+`<g transform="translate(${r1(ox)} 0)">`;
+    s+=`<circle cx="-470" cy="100" r="${r1(109*ER)}" fill="#FFC93C" stroke="${PAL.orange}" stroke-width="4"/><circle cx="-470" cy="100" r="${r1(109*ER+10)}" fill="none" stroke="${PAL.sun}" stroke-width="10" opacity=".3"/>`+S.text(40,22,'Sun',13,PAL.orange);
+    for(let i=0;i<16;i++) s+=`<g transform="translate(${r1(260+rnd12(i+7)*110)} ${r1(60+rnd12(i+70)*80)})">${SC.rock12(1.5+rnd12(i)*2.4,i+1)}</g>`;
+    s+=S.text(315,40,'asteroid belt',10,'#C9B39A');
+    ORDER12.forEach(k=>{ const r=PL12[k].d*ER, x=TX12[k]; s+=`<g transform="translate(${x} 100)">${SC.planet12(k,r)}</g>`+S.text(x,r1(100-Math.max(r*(k==='saturn'?.9:1),6)-8),PL12[k].n,11,sel===k?PAL.pink:PAL.ink);
+      if(seen.has(k)) s+=TICK10(true,x,r1(100+Math.max(r,6)+12)); else s+=ring11(x,100,Math.max(10,r+4),PAL.sun);
+      s+=hot11(k,x,100,Math.max(16,r),'Planet '+PL12[k].n); });
+    s+=`</g>`+S.text(160,192,'sizes to scale · distances squeezed',10,'#B9B2CC');
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',`Flying through the solar system. Visited ${seen.size} of 8 planets.`); }
+  function pan(x){ p=clamp12(x,0,1); sl.value=String(Math.round(p*100)); draw(); return true; }
+  function tap(k){ if(!PL12[k]) return false; sel=k; const P=PL12[k]; const nw=!seen.has(k); seen.add(k);
+    big.textContent=`${P.n}${P.hi?' · '+P.hi:''}`; bump(big); w.say(cfg.facts[k],'wow',ORDER12.indexOf(k)%2?'kabir':'riya'); draw();
+    if(ph==='tour'&&seen.size===8){ ph='ask'; confetti(svg.parentNode); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); } return nw; }
+  sc.textContent=cfg.sub||'Solar system ride'; q.textContent='👉 '+cfg.ask; big.textContent='🪐 0 / 8 planets visited'; hotOn11(svg,tap); draw(); w.say(cfg.hello,'think','kabir');
+  w.pan=pan; w.tap=tap; w.ids=ORDER12.slice(); w.seen=()=>seen.size; w.ph=()=>ph; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: orbit race. Guess who finishes a trip first, then slide through one Earth year and watch the planets go round.
+   cfg {guess, q, hello, end}
+   ===================================================================== */
+const OR12 = [22,32,42,52,66,77,87,96], ODOT12 = [2.2,3,3.2,2.6,6,5.4,4,4];
+W.orbit12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔄',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const gq=h('div',{class:'qtext'}), gr=h('div',{class:'tg10'}), lab=h('div',{class:'lab10'},'Days pass →'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  const sl=slider12('Days passed',x=>set(x)); sl.disabled=true; w.body.append(gq,gr,lab,sl,big,row);
+  let d=0, ph='guess', answer=null;
+  const trips=k=>Math.floor(d/PL12[k].yr+1e-9);
+  function draw(){ let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(30,91,0,0,320,200,.4)+`<g transform="translate(160 100)">${SC.sunG12(10)}`;
+    ORDER12.forEach((k,i)=>{ const R=OR12[i], a0=-i*.9, t=d/PL12[k].yr, a=a0-t*Math.PI*2; s+=`<circle r="${R}" fill="none" stroke="#5A5290" stroke-width="1"/>`;
+      if(t>0.003){ if(t>=1) s+=`<circle r="${R}" fill="none" stroke="${PL12[k].c}" stroke-width="2" opacity=".7"/>`; else s+=`<path d="M${r1(R*Math.cos(a0))} ${r1(R*Math.sin(a0))} A${R} ${R} 0 ${t>.5?1:0} 0 ${r1(R*Math.cos(a))} ${r1(R*Math.sin(a))}" stroke="${PL12[k].c}" stroke-width="2" fill="none" opacity=".75"/>`; }
+      s+=`<g transform="translate(${r1(R*Math.cos(a))} ${r1(R*Math.sin(a))})">${SC.planet12(k,ODOT12[i])}</g>`; });
+    s+=`</g>`+S.text(8,16,`Day ${Math.round(d)}`,13,PAL.ink,'start')+S.text(8,190,`Mercury: ${trips('mercury')} trips · Earth: ${trips('earth')}`,10,PAL.ink,'start')+S.text(312,190,'not to scale',9,'#B9B2CC','end');
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',`Day ${Math.round(d)}. Mercury has gone round the Sun ${trips('mercury')} times, Earth ${trips('earth')} times.`); }
+  function set(x){ if(ph==='guess') return false; d=clamp12(x,0,1)*365; sl.value=String(Math.round(d/3.65)); big.textContent=`📅 ${Math.round(d)} days`; draw();
+    if(ph==='slide'&&d>=364){ ph='ask'; confetti(svg.parentNode); w.say('One whole Earth year done!','cheer','kabir'); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); return true; }
+    return ph==='slide'; }
+  const guess=guess12(w,gq,gr,cfg.guess,()=>{ ph='slide'; sl.disabled=false; q.textContent='👉 Slide through one Earth year.'; });
+  sc.textContent=cfg.sub||'Round the Sun'; q.textContent='🔮 Guess first.'; big.textContent='📅 0 days'; draw(); w.say(cfg.hello,'think','kabir');
+  w.guess=guess; w.set=set; w.ph=()=>ph; w.trips=trips; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: Moon lab. Tab 1: slide the days and send the Moon once round the Earth. Tab 2: throw space rocks; Moon craters stay, Earth's wear away.
+   cfg {modes:[{k:'orbit'|'craters', tab, ask, q}], hello, end}
+   ===================================================================== */
+const CR12 = [[-30,-22,12],[22,-30,9],[30,16,14],[-18,26,10],[-2,-2,8]];
+W.moon12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🌕',c,names); w.box.classList.add('w10');
+  const M=cfg.modes; const tb=tabs11(w,M.map(m=>m.tab),i=>mode(i)); const {sc,q,svg}=top9(w,cfg.title);
+  const lab=h('div',{class:'lab10'},'Days pass →'), sl=slider12('Days passed',x=>set(x)), go=h('button',{class:'btn y',onclick:()=>drop()},'☄️ Throw a space rock'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  const gw=h('div',{class:'row'},go); w.body.append(lab,sl,gw,big,row);
+  let cur=0, d=0, st=M.map(()=>'play'), answer=null, n=0, e=1, busy=false;
+  function draw(){ const m=M[cur].k; let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(30,101,0,0,320,200,.45);
+    if(m==='orbit'){ s+=[40,80,120,160].map(y=>`<path d="M4 ${y} L30 ${y}" stroke="${PAL.sun}" stroke-width="2" stroke-dasharray="4 3"/><path d="M30 ${y-4} L36 ${y} L30 ${y+4}Z" fill="${PAL.sun}"/>`).join('')+S.text(20,20,'sunlight',10,PAL.orange);
+      const a=-d/27.3*Math.PI*2, mx=r1(170+72*Math.cos(a)), my=r1(100+72*Math.sin(a));
+      s+=`<circle cx="170" cy="100" r="72" fill="none" stroke="#5A5290" stroke-dasharray="3 4"/>`;
+      if(d>.2) s+=d>=27.2?`<circle cx="170" cy="100" r="72" fill="none" stroke="#DCD8E6" stroke-width="2.4"/>`:`<path d="M242 100 A72 72 0 ${d>13.65?1:0} 0 ${mx} ${my}" stroke="#DCD8E6" stroke-width="2.4" fill="none"/>`;
+      s+=`<g transform="translate(170 100)">${SC.planet12('earth',20)}</g><g transform="translate(${mx} ${my})"><circle r="8" fill="#4A4660"/><path d="M0 -8 A8 8 0 0 0 0 8Z" fill="#E9E6F2"/></g>`+S.text(8,190,`Day ${Math.round(d)}`,13,PAL.ink,'start')+S.text(312,190,'not to scale',9,'#B9B2CC','end'); }
+    else { s+=`<g transform="translate(92 100)">${ball12(66,'#DCD8E6','#8E89A0')}`; CR12.slice(0,n).forEach((p,i)=>{ const g=(i===n-1&&busy)?clamp12((e-.5)*2,0,1):1; s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${r1(p[2]*g)}" fill="#B9B4C8" stroke="#8E89A0" stroke-width="1.4"/><circle cx="${p[0]+2}" cy="${p[1]+2}" r="${r1(p[2]*.6*g)}" fill="#A8A2BA"/>`; }); s+=`</g>`+S.text(92,190,'Moon: no air, no water',11,PAL.ink);
+      s+=`<rect x="196" y="96" width="116" height="74" rx="10" fill="#7FC25A"/><rect x="196" y="140" width="116" height="30" rx="8" fill="#B98A5A"/><g transform="translate(254 58) scale(.8)">${SC.cloud(1)}</g>`;
+      if(busy&&e>=.5){ const f=1-(e-.5)*2; s+=`<ellipse cx="254" cy="146" rx="${r1(16*(.3+.7*f))}" ry="6" fill="#6B4A2B" opacity="${r1(f*100)/100}"/>`+[0,1,2,3].map(i=>`<path d="M${234+i*12} 76 l-3 10" stroke="#2A86C2" stroke-width="2" class="${cl12('drip8')}" style="--d:${i*.3}s"/>`).join(''); }
+      s+=S.text(254,190,'Earth: rain and wind',11,PAL.ink);
+      if(busy&&e<.5) s+=`<g transform="translate(${r1(lerp12(10,92+CR12[n-1][0],e*2))} ${r1(lerp12(10,100+CR12[n-1][1],e*2))})">${SC.rock12(5,n)}</g><g transform="translate(${r1(lerp12(320,254,e*2))} ${r1(lerp12(10,146,e*2))})">${SC.rock12(5,n+9)}</g>`; }
+    if(st[cur]==='done') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',m==='orbit'?`Day ${Math.round(d)}. The Moon has gone ${Math.round(d/27.3*100)} percent of the way round the Earth.`:`The Moon has ${n} craters. The Earth's craters have worn away.`); }
+  function set(x){ if(M[cur].k!=='orbit') return false; d=clamp12(x,0,1)*27.3; sl.value=String(Math.round(d/.273)); big.textContent=`🌙 Day ${Math.round(d)}`; draw();
+    if(st[cur]==='play'&&d>=27){ st[cur]='ask'; confetti(svg.parentNode); w.say('Back where it started!','wow','kabir'); ask(); return true; } return st[cur]==='play'; }
+  function drop(){ if(M[cur].k!=='craters'||busy||n>=CR12.length||st[cur]!=='play') return false; busy=true; n++; e=0; go.disabled=true;
+    anim9(1300,x=>{ e=x; draw(); },()=>{ e=1; busy=false; go.disabled=n>=CR12.length; draw(); big.textContent=`🌑 ${n} / ${CR12.length} Moon craters · 🌍 0 left on Earth`; bump(big);
+      if(n>=CR12.length){ st[cur]='ask'; ask(); } else w.say(n===1?'The Moon keeps its crater. Earth’s got washed away!':ui.keepGoing,'wow',n%2?'riya':'kabir'); }); return true; }
+  function ask(){ const k=cur; answer=mcq9(w,q,row,M[k].q,ui,()=>{ st[k]='done'; tb.children[k].classList.add('dn'); draw(); if(st.every(x=>x==='done')) w.win(cfg.end); else w.say('Try the other tab!','happy','kabir'); }); }
+  function mode(i){ if(i<0||i>=M.length||busy) return false; cur=i; tgSet10(tb,i); row.innerHTML=''; answer=null; const m=M[i]; sc.textContent=m.tab; const orb=m.k==='orbit';
+    lab.style.display=orb?'':'none'; sl.style.display=orb?'':'none'; gw.style.display=orb?'none':'';
+    if(st[i]==='done'){ q.textContent='✅ '+m.q.why; if(orb) set(1); else draw(); return true; }
+    q.textContent='👉 '+m.ask; if(orb){ set(0); } else { go.disabled=n>=CR12.length; big.textContent=`🌑 ${n} / ${CR12.length} Moon craters`; draw(); } w.say(m.hello||cfg.hello,'think','kabir'); return true; }
+  mode(0); w.mode=mode; w.set=set; w.drop=drop; w.busy=()=>busy; w.st=()=>st.slice(); w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: land Chandrayaan-3. Fire the engines to slow down, pick a safe flat spot, touch down, then roll out the rover.
+   cfg {spots:[{id,x,t,why,ok}], q, hello, end}
+   ===================================================================== */
+W.lander12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🛰️',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const fire=h('button',{class:'btn y',onclick:()=>burn()},'🔥 Fire the engines'), rov=h('button',{class:'btn y',style:'display:none',onclick:()=>roll()},'🚙 Roll out Pragyan'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  w.body.append(h('div',{class:'row'},fire,rov),big,row); const SP=cfg.spots, GY=168;
+  let ph='brake', e=0, busy=false, spot=null, answer=null, lx=160, ly=56, rx=0;
+  function ground(){ let s=`<path d="M0 ${GY} L40 ${GY-4} L70 ${GY} L100 ${GY-2} L150 ${GY} L180 ${GY-16} L215 ${GY} L320 ${GY} L320 200 L0 200Z" fill="#B9B4C8" stroke="#8E89A0" stroke-width="1.6"/>`;
+    s+=`<ellipse cx="60" cy="${GY+4}" rx="22" ry="7" fill="#9C97AE"/><ellipse cx="60" cy="${GY+3}" rx="16" ry="4" fill="#8E89A0"/>`;
+    [[118,GY-4,7],[132,GY-6,9],[146,GY-3,6]].forEach((b,i)=>s+=`<g transform="translate(${b[0]} ${b[1]})">${SC.rock12(b[2],i+3)}</g>`);
+    return s; }
+  function draw(){ let s=`<rect width="320" height="200" fill="#07061A"/>`+SC.field12(36,111,0,0,320,140,.6)+`<g transform="translate(286 34)">${SC.planet12('earth',12)}</g>`+ground();
+    if(ph==='pick') SP.forEach(p=>{ s+=ring11(p.x,GY-6,16,p.bad?PAL.pink:PAL.sun)+hot11(p.id,p.x,GY-8,22,'Land at: '+p.t); });
+    if(spot&&(ph==='rover'||ph==='ask'||ph==='won')&&rx<0) s+=`<path d="M${spot.x+16} ${GY+1} L${r1(spot.x+16+rx)} ${GY+1}" stroke="#8E89A0" stroke-width="3" stroke-dasharray="2 2"/>`;
+    const flame=busy&&ph!=='rover'; s+=`<g transform="translate(${r1(lx)} ${r1(ly)})">${flame?`<g class="${cl12('pulse11')}"><path d="M-6 0 Q0 ${r1(14+10*(1-e))} 6 0Z" fill="${PAL.orange}"/><path d="M-3 0 Q0 8 3 0Z" fill="${PAL.sun}"/></g>`:''}${SC.vikram12()}</g>`;
+    if(ph==='land'&&busy&&e>.8) s+=[[-24,-4],[24,-4],[-14,-8],[14,-8]].map(p=>`<circle cx="${r1(lx+p[0]*(e-.6)*2)}" cy="${GY+p[1]}" r="${r1(6*(1.4-e))}" fill="#DCD8E6" opacity=".7"/>`).join('');
+    if(spot&&(rx<0||ph==='rover'&&busy)) s+=`<g transform="translate(${r1(spot.x+20+rx)} ${GY})">${SC.pragyan12()}</g>`;
+    s+=S.text(160,192,'near the Moon’s south pole',10,'#4A4660');
+    if(ph==='won') s+=DONE9(296,74);
+    svg.innerHTML=s; svg.setAttribute('aria-label',{brake:'The Vikram lander is high above the Moon, moving fast.',pick:'The lander hovers. Pick a safe flat spot.',land:'The lander is touching down.',rover:'Vikram has landed. Pragyan can roll out.',ask:'Vikram has landed and Pragyan is exploring.',won:'Mission done.'}[ph]); }
+  function burn(){ if(ph!=='brake'||busy) return false; busy=true; fire.disabled=true; anim9(1600,x=>{ e=x; ly=lerp12(56,100,1-Math.pow(1-x,2)); draw(); },()=>{ busy=false; e=1; ly=100; ph='pick'; fire.style.display='none'; q.textContent='👉 '+(cfg.pickAsk||'Tap a safe, flat place to land.'); w.say('Slowed down! Now choose where to land.','think','kabir'); draw(); }); return true; }
+  function pick(id){ if(ph!=='pick'||busy) return false; const p=SP.find(x=>x.id===id); if(!p) return false;
+    if(p.bad){ w.say(p.why,'oops','kabir'); shakeIt(svg.parentNode); return false; }
+    spot=p; ph='land'; busy=true; const x0=lx; anim9(1500,x=>{ e=x; lx=lerp12(x0,p.x,Math.min(1,x*1.6)); ly=lerp12(100,GY,x); draw(); },()=>{ busy=false; lx=p.x; ly=GY; ph='rover'; rov.style.display=''; big.textContent='🎉 Touchdown!'; bump(big); w.say(p.why,'cheer','riya'); confetti(svg.parentNode); draw(); }); return true; }
+  function roll(){ if(ph!=='rover'||busy) return false; busy=true; rov.disabled=true; anim9(1600,x=>{ rx=-60*x; draw(); },()=>{ busy=false; rx=-60; ph='ask'; rov.style.display='none'; w.say('Pragyan is exploring the Moon!','wow','kabir'); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); draw(); }); return true; }
+  sc.textContent=cfg.sub||'Mission control'; q.textContent='👉 '+(cfg.ask||'The lander is too fast. Fire the engines!'); big.textContent='🛰️ Vikram lander, carrying Pragyan'; hotOn11(svg,pick); draw(); w.say(cfg.hello,'think','kabir');
+  w.burn=burn; w.pick=pick; w.roll=roll; w.busy=()=>busy; w.ph=()=>ph; w.spots=SP; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: comet ride. Guess what happens to the tail, then slide the comet from far away to close to the Sun.
+   cfg {guess, q, ask, hello, end}
+   ===================================================================== */
+W.comet12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'☄️',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const gq=h('div',{class:'qtext'}), gr=h('div',{class:'tg10'}), lab=h('div',{class:'lab10'},'Closer to the Sun →'), big=h('div',{class:'big'}), row=h('div',{class:'opts'});
+  const sl=slider12('Comet position',x=>set(x)); sl.disabled=true; w.body.append(gq,gr,lab,sl,big,row);
+  let v=0, ph='guess', answer=null; const SX=46, SY=100;
+  const pos=()=>{ const t=.12+v*(Math.PI*.82-.12); return [170+140*Math.cos(t),100-62*Math.sin(t)]; };
+  const tail=()=>{ const [x,y]=pos(); const dd=Math.hypot(x-SX,y-SY); return clamp12(2600/dd-10,0,95); };
+  function draw(){ const [x,y]=pos(), L=tail(), ang=Math.atan2(y-SY,x-SX)*180/Math.PI; let s=`<rect width="320" height="200" fill="${NIGHT12}"/>`+SC.field12(40,121,0,0,320,200,.5);
+    s+=`<ellipse cx="170" cy="100" rx="140" ry="62" fill="none" stroke="#5A5290" stroke-dasharray="3 5"/><g transform="translate(${SX} ${SY})">${SC.sunG12(14)}</g>`;
+    s+=`<g transform="translate(${r1(x)} ${r1(y)})">${SC.comet12(L,ang)}</g>`+S.text(8,190,L<6?'far away: dim, no tail':'the tail points away from the Sun',10,PAL.ink,'start');
+    if(ph==='won') s+=DONE9(296,24);
+    svg.innerHTML=s; svg.setAttribute('aria-label',`The comet is ${v<.5?'far from':'close to'} the Sun. Its tail is ${L<6?'tiny':L<40?'growing':'long and bright'}.`); }
+  function set(x){ if(ph==='guess') return false; v=clamp12(x,0,1); sl.value=String(Math.round(v*100)); big.textContent=`☄️ Tail: ${tail()<6?'none':tail()<40?'growing':'long and glowing!'}`; draw();
+    if(ph==='slide'&&v>=.95){ ph='ask'; confetti(svg.parentNode); w.say('What a tail!','wow','kabir'); answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); return true; }
+    return ph==='slide'; }
+  const guess=guess12(w,gq,gr,cfg.guess,()=>{ ph='slide'; sl.disabled=false; q.textContent='👉 '+(cfg.ask||'Slide the comet towards the Sun.'); });
+  sc.textContent=cfg.sub||'A comet’s trip'; q.textContent='🔮 Guess first.'; big.textContent='☄️ Tail: none'; draw(); w.say(cfg.hello,'think','kabir');
+  w.guess=guess; w.set=set; w.ph=()=>ph; w.tail=tail; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* =====================================================================
+   WIDGET: zoom out. Guess, then zoom out step by step: you, Earth, solar system, Milky Way, universe.
+   cfg {stages:[{k,t,say}], guess, q, hello, end}
+   ===================================================================== */
+function zoomPic12(k){ let s=`<rect width="320" height="200" fill="${k==='kids'?'#1F1A4E':NIGHT12}"/>`;
+  if(k==='kids') s+=SC.field12(30,131,0,0,320,130)+`<path d="M0 160 Q160 150 320 160 L320 200 L0 200Z" fill="#2F6B3A"/><g transform="translate(130 172)">${SC.kid('riya','wow',44)}</g><g transform="translate(190 172)">${SC.kid('kabir','wow',44)}</g>`;
+  else if(k==='earth') s+=SC.field12(40,141,0,0,320,200)+`<g transform="translate(150 100)">${SC.planet12('earth',46)}</g><g transform="translate(250 60)">${SC.moon12(12)}</g>`;
+  else if(k==='solar') s+=SC.field12(40,151,0,0,320,200)+`<g transform="translate(160 100)">${SC.sunG12(10)}${OR12.map((R,i)=>`<circle r="${R}" fill="none" stroke="#5A5290"/><g transform="translate(${r1(R*Math.cos(-i*.9))} ${r1(R*Math.sin(-i*.9))})">${SC.planet12(ORDER12[i],ODOT12[i])}</g>`).join('')}</g>`;
+  else if(k==='milky') s+=SC.field12(50,161,0,0,320,200,.6)+`<g transform="translate(160 100)">${SC.galaxy12(110)}</g><g transform="translate(212 112)"><circle r="6" fill="none" stroke="${PAL.sun}" stroke-width="2.4"/><path d="M5 5 L18 18" stroke="${PAL.sun}" stroke-width="2.4"/></g>`+S.text(232,140,'we are here',10,PAL.orange);
+  else s+=SC.field12(60,171,0,0,320,200,.6)+[[60,50,22,-20],[160,100,34,10],[260,40,16,30],[250,150,24,-40],[80,150,18,25],[200,30,10,0],[30,100,9,50],[300,100,11,-10]].map((g,i)=>`<g transform="translate(${g[0]} ${g[1]}) rotate(${g[3]})">${SC.galaxy12(g[2])}</g>`).join('');
+  return s; }
+W.zoom12 = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔭',c,names); w.box.classList.add('w10');
+  const {sc,q,svg}=top9(w,cfg.title); const gq=h('div',{class:'qtext'}), gr=h('div',{class:'tg10'}), big=h('div',{class:'big'}), go=h('button',{class:'btn y',onclick:()=>step()},'🔭 Zoom out'), row=h('div',{class:'opts'});
+  w.body.append(gq,gr,big,h('div',{class:'row'},go),row); go.disabled=true; const SG=cfg.stages; let k=0, e=1, ph='guess', busy=false, answer=null;
+  function draw(){ const z=r1((1.8-.8*e)*100)/100; let s=`<g transform="translate(160 100) scale(${z}) translate(-160 -100)" opacity="${r1(Math.min(1,.3+e)*100)/100}">${zoomPic12(SG[k].k)}</g>`+LBL9(160,186,`${k+1}. ${SG[k].t}`,PAL.purple);
+    if(ph==='won') s+=DONE9(296,24); svg.innerHTML=s; svg.setAttribute('aria-label',`Step ${k+1} of ${SG.length}: ${SG[k].t}.`); }
+  function step(){ if(ph!=='run'||busy||k>=SG.length-1) return false; busy=true; k++; e=0; big.textContent=SG[k].t; bump(big); w.say(SG[k].say,'wow',k%2?'kabir':'riya');
+    anim9(900,x=>{ e=x; draw(); },()=>{ e=1; busy=false; draw(); if(k===SG.length-1){ ph='ask'; go.disabled=true; answer=mcq9(w,q,row,cfg.q,ui,()=>{ ph='won'; draw(); w.win(cfg.end); }); } }); return true; }
+  const guess=guess12(w,gq,gr,cfg.guess,()=>{ ph='run'; go.disabled=false; q.textContent='👉 Keep zooming out!'; });
+  sc.textContent=cfg.sub||'Our address in space'; q.textContent='🔮 Guess first.'; big.textContent=SG[0].t; draw(); w.say(cfg.hello,'think','kabir');
+  w.guess=guess; w.step=step; w.busy=()=>busy; w.ph=()=>ph; w.k=()=>k; w.answer=i=>answer?answer(i):false; w.svg=svg; return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+   CONTENT · Class 6 Science · Curiosity · Chapter 12 · Beyond Earth
+   (All wording is original. Only this object changes per chapter.)
+   ===================================================================== */
+const P = J.PAL, SC = J.SC, S = J.S, SH = J.shade;
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const SAY = (st,cap,who,mood,say,t) => Object.assign(st,{cap,who,mood,say},t?{t}:{});
+const SCN = (items,lbl,o) => ({kind:'sci',n:0,o:Object.assign({items,lbl},o||{})});
+const IT = SC.it;
+const r1 = v => Math.round(v*10)/10;
+const CL = c => J.calm?'':c;
+const KID = (who,mood,x,y,w,a) => IT('kid'+who,x,Math.min(y,190),SC.kid(who,mood,w||50),a||'fade');
+const TAG = (id,x,y,t,c,d) => IT('tg'+id,x,y,`<rect x="${-r1(t.length*3.4+8)}" y="-11" width="${r1(t.length*6.8+16)}" height="22" rx="11" fill="${c||P.purple}" stroke="#fff" stroke-width="2"/><text y="5" font-size="12" font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700" text-anchor="middle" fill="#fff">${t}</text>`,'pop',d);
+const NO = (id,x,y,d) => IT('no'+id,x,y,`<circle r="13" fill="${P.red}" stroke="#fff" stroke-width="2.5"/><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>`,'pop',d);
+const YES = (id,x,y,d) => IT('ys'+id,x,y,`<circle r="13" fill="#2EA84A" stroke="#fff" stroke-width="2.5"/><path d="M-6 0 l4 5 l8 -9" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,'pop',d);
+const ARR = (id,x1,y1,x2,y2,c,d,dash) => { const a=Math.atan2(y2-y1,x2-x1), L=Math.hypot(x2-x1,y2-y1); return IT('ar'+id,x1,y1,`<g transform="rotate(${r1(a*180/Math.PI)})"><path d="M0 0 L${r1(L-8)} 0" stroke="${c||P.purple}" stroke-width="3" stroke-linecap="round"${dash?' stroke-dasharray="6 5"':''}/><path d="M${r1(L-10)} -6 L${r1(L)} 0 L${r1(L-10)} 6Z" fill="${c||P.purple}"/></g>`,'fade',d); };
+const sz = (svg,s) => s&&s!==1?`<g transform="scale(${s})">${svg}</g>`:svg;
+const PIC = (id,x,y,svg,s,a,d) => IT('pc'+id,x,y,sz(svg,s),a||'pop',d);
+const MOV = (id,x,y,svg,cls,s,d) => IT('mv'+id,x,y,`<g class="${CL(cls)}">${sz(svg,s)}</g>`,'fade',d);
+const SUN = (id,x,y,r,d) => IT('sun'+id,x,y,SC.sun(r||14),'pop',d);
+/* chapter 12 pieces */
+const PL = (id,k,x,y,r,a,d) => IT('pl'+id,x,y,SC.planet12(k,r),a||'pop',d);
+const STR = (id,x,y,r,c,d) => IT('st'+id,x,y,SC.star12(r,c),'pop',d);
+const CONS = (id,kind,o,d) => IT('cn'+id,0,0,SC.cons12(kind,o),'fade',d);
+const ICON = svg => `<svg viewBox="-26 -26 52 52" aria-hidden="true">${svg}</svg>`;
+const PI = k => ICON(SC.planet12(k,k==='saturn'?11:17));
+const BGS = kind => { let s='';
+  if(kind==='day') s=`<rect width="320" height="200" fill="#9FDcff"/><g transform="translate(160 200)">${SC.peaks12('#8C7FC4')}</g><rect y="182" width="320" height="18" fill="#C9A877"/>`;
+  else if(kind==='dusk') s=`<rect width="320" height="200" fill="#5B4A9A"/><rect y="90" width="320" height="110" fill="#FF8A5C" opacity=".55"/><rect y="140" width="320" height="60" fill="#FFC36B" opacity=".5"/><g transform="translate(160 200)">${SC.peaks12('#3B3470')}</g><rect y="182" width="320" height="18" fill="#6B5A4A"/>`;
+  else if(kind==='ladakh') s=`<rect width="320" height="200" fill="#141036"/>${SC.field12(80,7,0,0,320,150)}<g transform="translate(160 200)">${SC.peaks12('#2B2556')}</g><rect y="184" width="320" height="16" fill="#3A3048"/>`;
+  else if(kind==='night') s=`<rect width="320" height="200" fill="#141036"/>${SC.field12(50,17,0,0,320,200,.6)}`;
+  else if(kind==='space') s=`<rect width="320" height="200" fill="#07061A"/>${SC.field12(60,27,0,0,320,200,.8)}`;
+  else if(kind==='city') s=`<rect width="320" height="200" fill="#4A3A6A"/>${SC.field12(5,37,0,0,320,110)}<rect y="110" width="320" height="90" fill="#FFB35C" opacity=".4"/><g transform="translate(160 200)">${SC.city12(1)}</g><g transform="translate(60 200)">${SC.city12(1)}</g><g transform="translate(262 200)">${SC.city12(1)}</g>`;
+  else if(kind==='village') s=`<rect width="320" height="200" fill="#141036"/>${SC.field12(90,47,0,0,320,160)}<path d="M0 170 Q160 158 320 170 L320 200 L0 200Z" fill="#2F4A2A"/>`+[[70,170],[250,172]].map(p=>`<g transform="translate(${p[0]} ${p[1]})"><rect x="-16" y="-16" width="32" height="16" fill="#8B6A4A"/><path d="M-20 -16 L0 -30 L20 -16Z" fill="#6B4A2B"/><rect x="-4" y="-10" width="8" height="10" fill="#FFD27A" opacity=".8"/></g>`).join('');
+  else if(kind==='moon') s=`<rect width="320" height="200" fill="#07061A"/>${SC.field12(40,57,0,0,320,140,.7)}<path d="M0 168 L60 164 L120 170 L200 162 L320 168 L320 200 L0 200Z" fill="#B9B4C8" stroke="#8E89A0" stroke-width="1.6"/><ellipse cx="80" cy="180" rx="22" ry="6" fill="#9C97AE"/><ellipse cx="250" cy="186" rx="14" ry="4" fill="#9C97AE"/>`;
+  return {k:'bgs'+kind,x:0,y:0,s,a:'fade'}; };
+const ORBITS = (id,x,y,scale,d) => { const R=[22,32,42,52,66,77,87,96], pr=[2.2,3,3.2,2.6,6,5.4,4,4], T=[4,6,9,13,22,30,40,50]; let s=SC.sunG12(10);
+  SC.ORDER12.forEach((k,i)=>{ s+=`<circle r="${R[i]}" fill="none" stroke="#5A5290"/><g transform="rotate(${-i*52})"><g class="${CL('orb12')}" style="--t:${T[i]}s"><circle r="${R[i]+pr[i]}" fill="none"/><g transform="translate(${R[i]} 0)">${SC.planet12(k,pr[i])}</g></g></g>`; });
+  return IT('ob'+id,x,y,sz(s,scale),'fade',d); };
+const THERMO = (id,x,y,f,c,lab,d) => IT('th'+id,x,y,`<rect x="-6" y="-50" width="12" height="56" rx="6" fill="#fff" stroke="${P.ink}" stroke-width="2"/><rect x="-3" y="${r1(4-50*f)}" width="6" height="${r1(50*f)}" rx="3" fill="${c}"/><circle cy="8" r="9" fill="${c}" stroke="${P.ink}" stroke-width="2"/>`+S.text(0,30,lab,11),'pop',d);
+const CAMEL = () => `<path d="M-22 0 L-20 -16 M-12 0 L-12 -16 M10 0 L10 -16 M18 0 L20 -16" stroke="#9C6E30" stroke-width="3.4" stroke-linecap="round"/><path d="M-26 -14 Q-28 -30 -14 -30 Q-8 -42 0 -30 Q8 -40 16 -28 Q24 -26 24 -14Z" fill="#D9A86C" stroke="#9C6E30" stroke-width="2"/><path d="M22 -20 Q32 -24 32 -40 L40 -42 L40 -36 L36 -36 Q36 -18 24 -14" fill="#D9A86C" stroke="#9C6E30" stroke-width="2"/><circle cx="37" cy="-39" r="1.2" fill="${P.ink}"/>`;
+const LADLE = () => `<path d="M-60 -12 L10 -4" stroke="#C98B5A" stroke-width="5" stroke-linecap="round"/><path d="M10 -14 Q14 14 40 12 Q62 8 60 -16 Z" fill="#D5DDE8" stroke="#6B7A90" stroke-width="2.4"/>`;
+const COT = () => `<rect x="-36" y="-14" width="72" height="28" rx="3" fill="#E8C27A" stroke="#8B5A2B" stroke-width="3"/>`+[-24,-12,0,12,24].map(x=>`<path d="M${x} -14 L${x} 14" stroke="#B98A4A" stroke-width="1.4"/>`).join('')+[-36,36].map(x=>`<path d="M${x} 14 L${x} 26" stroke="#8B5A2B" stroke-width="4" stroke-linecap="round"/>`).join('');
+const BOATK = () => `<path d="M-40 0 L40 0 L30 14 L-30 14Z" fill="#C98B5A" stroke="${P.ink}" stroke-width="1.8"/><path d="M-4 0 L-4 -40" stroke="${P.ink}" stroke-width="2.4"/><path d="M-2 -38 Q22 -22 20 -4 L-2 -4Z" fill="#fff" stroke="${P.ink}" stroke-width="1.6"/><path d="M-60 18 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" stroke="#5DBBF5" stroke-width="3" fill="none"/>`;
+const PHONE = () => `<rect x="-12" y="-22" width="24" height="44" rx="5" fill="#2F2F38" stroke="${P.ink}" stroke-width="1.6"/><rect x="-9" y="-17" width="18" height="30" rx="2" fill="#141036"/>`+[[-4,-10],[3,-4],[-2,4],[5,8]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.2" fill="#fff"/>`).join('')+`<path d="M-4 -10 L3 -4 L-2 4 L5 8" stroke="#9FD8FF" stroke-width=".8" fill="none"/>`;
+const BOOK = () => `<rect x="-16" y="-20" width="32" height="40" rx="3" fill="#FFFDF4" stroke="${P.ink}" stroke-width="2"/><rect x="-16" y="-20" width="32" height="9" rx="3" fill="${P.teal}" stroke="${P.ink}" stroke-width="2"/>`+[-4,3,10].map(y=>`<path d="M-10 ${y} L10 ${y}" stroke="#C9BEE6" stroke-width="1.6"/>`).join('');
+const CLOCK = () => `<circle r="18" fill="#fff" stroke="${P.ink}" stroke-width="2.4"/><path d="M0 -18 A18 18 0 0 1 0 18 L0 0Z" fill="${P.sky}" opacity=".5"/><path d="M0 0 L0 -12 M0 0 L8 4" stroke="${P.ink}" stroke-width="2.4" stroke-linecap="round"/>`;
+const DOME = () => `<rect x="-22" y="-16" width="44" height="16" fill="#E1E6EE" stroke="${P.ink}" stroke-width="1.8"/><path d="M-22 -16 A22 22 0 0 1 22 -16Z" fill="#F4F6FA" stroke="${P.ink}" stroke-width="1.8"/><path d="M-4 -37 L-4 -16 M4 -37 L4 -16" stroke="#8C9BB0" stroke-width="2"/>`;
+const ROW = (id,x,y,er,d) => { let s='', cx=0; const ks=SC.ORDER12; ks.forEach(k=>{ const r=SC.PL12[k].d*er; cx+=Math.max(r,2)+(k==='saturn'?r*1.2:4); s+=`<g transform="translate(${r1(cx)} 0)">${SC.planet12(k,r)}</g>`; cx+=Math.max(r,2)+(k==='saturn'?r*1.2:4); }); return IT('rw'+id,x,y,s,'fade',d); };
+const FISH = () => { const p=[[60,60],[90,40],[120,60],[90,80],[60,60],[40,46],[40,74],[60,60]]; return p.map((q,i)=>i?`<path d="M${p[i-1][0]} ${p[i-1][1]} L${q[0]} ${q[1]}" stroke="#FFD9F0" stroke-width="2" pathLength="1" class="${CL('draw')}" style="--d:${(i*.25).toFixed(2)}s"/>`:'').join('')+p.slice(0,7).map(q=>`<g transform="translate(${q[0]} ${q[1]})">${SC.star12(2.2)}</g>`).join(''); };
+
+/* =====================================================================
+   THE CHAPTER
+   ===================================================================== */
+window.CONTENT = {
+  meta:{
+    short:'Beyond Earth',
+    kicker:'Class 6 · Science · Chapter 12',
+    title:'Beyond Earth',
+    tag:'Join the stars, find the Pole Star, fly past the planets, land on the Moon and ride a comet!',
+    hello:'Pack your space goggles. We are going beyond Earth!',
+    go:'Blast off ➜',
+    foot:'Curiosity · Chapter 12 · Beyond Earth · the night sky, stars and constellations, Orion and Sirius, the Big Dipper (Saptarishi) and the Pole Star (Dhruva tara), night sky watching and light pollution, the Hanle Dark Sky Reserve, the Sun as our nearest star, the solar system and its eight planets, the Moon, India’s Chandrayaan missions, asteroids, comets, the Milky Way and the universe'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Think again!',
+      predict:'What happens? Tap it!',keepGoing:'Nice! Keep going!',piece:'Piece',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+      undo:'Undo',hear:'Hear it',found:'Found',stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+      jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer',check:'Check',counted:'Spotted'},
+  ideas:[
+  /* ---------- 1. The sky by day and by night ---------- */
+  { id:'sky', icon:'🌌', short:'Night sky', title:'Look up: day sky, night sky', color:'#6C4CF0', sub:'Where do the stars go in the daytime? Let us watch the sky change.',
+    scene:{steps:[
+      SAY(SCN([BGS('day'),SUN('s',250,40,16),IT('cl',90,46,SC.cloud(),'fade'),KID('riya','think',120,186,44),KID('kabir','happy',190,186,44)],''),'Daytime: the bright Sun fills the sky','riya','think','Where are all the stars?',4400),
+      SAY(SCN([BGS('dusk'),SUN('s',286,174,16),STR('a',70,40,2.4,'#FFF6C9',.6),KID('riya','happy',120,186,44),KID('kabir','wow',190,186,44)],''),'The Sun sets and the sky darkens','kabir','wow','Look, the first star!',4400),
+      SAY(SCN([BGS('ladakh'),STR('a',70,40,2.4),TAG('t',160,30,'Nubra, Ladakh',P.purple,.4),KID('riya','wow',120,186,44),KID('kabir','wow',190,186,44)],''),'In Nubra, Ladakh, the night sky sparkles','riya','wow','Thousands of stars!',4600),
+      SAY(SCN([BGS('night'),STR('big',160,90,9,'#FFF6C9'),ARR('a',182,90,236,90,P.sun,.3),ARR('b',138,90,84,90,P.sun,.4),ARR('c',160,68,160,30,P.sun,.5),TAG('t',160,170,'stars make their own light',P.orange,.7)],''),'Stars shine with their very own light','kabir','happy','Like tiny faraway suns!',4600),
+      SAY(SCN([BGS('day'),SUN('s',250,40,16),IT('ghost',0,0,[[50,40],[120,60],[190,30],[100,110],[220,100]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>`).join(''),'fade',.3),TAG('t',140,140,'still there, hidden by sunlight',P.purple,.6)],''),'By day, sunlight hides the stars','riya','think','They never really go away.',4800),
+      SAY(SCN([BGS('ladakh'),STR('a',240,40,3.4,'#FFF2A8'),ARR('g',200,120,236,52,P.sun,.4,1),MOV('cm',110,176,CAMEL(),'drift12',1),PIC('cm2',60,178,CAMEL(),.8,'fade',.2),TAG('t',150,92,'a guide in the sky',P.orange,.6)],''),'Long ago, stars guided travelling caravans','kabir','cheer','A sky map, like a GPS!',4800)
+    ]},
+    widgets:[
+      {type:'sky12',mode:'day',title:'From day to night',how:'Guess, then slide the Sun down behind the hills.',icon:'🌄',lab:'Sun goes down',hello:'Where do stars hide in the daytime?',
+       guess:{q:'When the Sun sets, the stars will…',opts:['appear one by one','stay hidden','fall down'],a:0,right:'Yes! They were there all day.',wrong:'Slide and see what really happens!'},
+       ask:'Slide the Sun all the way down.',q:{q:'Why can we not see stars in the daytime?',opts:['The bright Sun hides them','They go to sleep','They move away from Earth'],a:0,why:'Stars are in the sky all day. Sunlight is so bright that it hides their faint light.',hint:'Were the dotted stars there all along?'},end:'Sky watcher!'},
+      {type:'quiz',title:'Sky check',how:'Tap the right answer.',icon:'⚡',hello:'Think like a sky watcher!',
+       qs:[{q:'Which of these gives out its own light?',opts:['A star','The Moon','A mirror'],a:0,why:'Stars make their own light. The Moon only shines with sunlight falling on it.',hint:'Which one glows by itself?'},
+           {q:'Why is the sky of Nubra in Ladakh so full of stars?',opts:['Few clouds and very little pollution','It is close to the stars','It has many street lights'],a:0,why:'Clear, clean, dark skies with few lights let us see many stars.',hint:'Think of clouds, smoke and lights.'},
+           {q:'Before compasses, travellers found their way using…',opts:['the stars','the clouds','the rain'],a:0,why:'Star patterns stay the same, so people used them as a guide at sea and on land.',hint:'What shines in the same pattern every night?'}]}
+    ]},
+  /* ---------- 2. Constellations and Orion ---------- */
+  { id:'orion', icon:'✨', short:'Constellations', title:'Star patterns: Orion the hunter', color:'#FF4FA3', sub:'Join the dots in the sky! Groups of stars make pictures called constellations.',
+    scene:{steps:[
+      SAY(SCN([BGS('night'),IT('fish',0,0,FISH(),'fade'),KID('riya','happy',250,186,50)],''),'Join stars with lines to make pictures','riya','happy','I see a fish!',4600),
+      SAY(SCN([BGS('night'),CONS('o','orion',{lines:false})],''),'These stars look scattered at first…','kabir','think','Can you spot a shape?',4000),
+      SAY(SCN([BGS('night'),CONS('o','orion',{draw:1}),TAG('t',230,180,'a constellation',P.pink,.8)],''),'A star pattern is called a constellation','kabir','wow','A hunter appears!',4600),
+      SAY(SCN([BGS('night'),IT('grid',0,0,[64,128,192,256].map(x=>`<path d="M${x} 0 L${x} 200" stroke="#9FD8FF" stroke-width="1" stroke-dasharray="4 4" opacity=".6"/>`).join('')+[66,133].map(y=>`<path d="M0 ${y} L320 ${y}" stroke="#9FD8FF" stroke-width="1" stroke-dasharray="4 4" opacity=".6"/>`).join(''),'fade'),CONS('o','orion',{}),TAG('t',160,184,'the whole sky: 88 constellations',P.purple,.4)],''),'Scientists divided the whole sky into 88','riya','think','Like states on a map!',4800),
+      SAY(SCN([BGS('night'),CONS('o','orion',{}),IT('belt',129,105,`<ellipse rx="26" ry="11" fill="none" stroke="${P.sun}" stroke-width="2.4" transform="rotate(-28)"/>`,'pop',.2),TAG('t',210,120,'belt: 3 stars in a row',P.orange,.5),TAG('h',96,22,'Orion, the hunter',P.pink,.8)],''),'Orion the hunter wears a starry belt','kabir','cheer','Three stars in a line!',4600),
+      SAY(SCN([BGS('night'),CONS('o','orion',{}),ARR('s',142,98,46,147,P.sun,.2,1),TAG('t',112,186,'Sirius: the brightest star',P.sky,.6),TAG('d',48,118,'Canis Major',P.purple,.9)],''),'Follow the belt to bright Sirius','riya','wow','Orion’s dog has the brightest star!',5000),
+      SAY(SCN([BGS('night'),CONS('o','orion',{names:['Betelgeuse','Aldebaran']}),IT('ple',296,70,[[0,0],[6,4],[-5,5],[3,-5],[9,-2],[-2,9]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.6" fill="#DFF2FF"/>`).join(''),'pop',.2),TAG('a',96,74,'Ardra',P.orange,.3),TAG('b',236,14,'Rohini',P.pink,.5),TAG('c',284,94,'Krittika',P.teal,.7)],''),'Indian names: Ardra, Krittika and Rohini','kabir','happy','Our own star names!',5000)
+    ]},
+    widgets:[
+      {type:'join12',fig:'orion',title:'Draw Orion',how:'Tap the stars in order to join them, then find Sirius.',icon:'🏹',hello:'Start at the pink ring and keep tapping!',
+       path:[0,1,2,6,5,4,0,-1,4,3,2],start:'Start at red Betelgeuse',ask:'Tap the stars one by one to draw the hunter.',hint:'Go to the next star along the shape.',joined:'The hunter is ready! Now use his belt.',
+       finds:[{i:7,guide:[2,4],ask:'Follow the belt down to the left: tap the brightest star.',say:'Sirius! The brightest star in the night sky.'}],
+       q:{q:'Which star did the belt lead you to?',opts:['Sirius','The Pole Star','The Sun'],a:0,why:'The three belt stars point towards Sirius, in Canis Major, Orion’s dog.',hint:'It is the brightest star of the night sky.'},end:'Star artist!'},
+      {type:'matchUp',title:'Star names',how:'Tap a name on the left, then its partner on the right.',icon:'🔤',hello:'Match the star names!',
+       rounds:[{ask:'Match each Indian name to the star or star group.',aHead:'Indian name',bHead:'Star or group',
+         pairs:[{a:'Ardra',b:'Betelgeuse, in Orion'},{a:'Krittika',b:'The Pleiades, in Taurus'},{a:'Rohini',b:'Aldebaran, in Taurus'}]},
+         {ask:'Match each constellation to what it is pictured as.',aHead:'Constellation',bHead:'Pictured as',
+         pairs:[{a:'Orion',b:'a hunter'},{a:'Canis Major',b:'the hunter’s dog'},{a:'Taurus',b:'a bull'}]}],end:'Name keeper!'}
+    ]},
+  /* ---------- 3. Saptarishi and the Pole Star ---------- */
+  { id:'pole', icon:'🧭', short:'Pole Star', title:'Saptarishi and the Pole Star', color:'#FF8A1F', sub:'Seven bright stars help us find the one star that always shows north.',
+    scene:{steps:[
+      SAY(SCN([BGS('night'),CONS('d','dipper',{draw:1}),TAG('t',170,120,'Saptarishi · Big Dipper',P.orange,.8)],''),'Seven bright stars: the Big Dipper','riya','wow','In India, Saptarishi!',4600),
+      SAY(SCN([BGS('night'),CONS('d','dipper',{}),PIC('ld',170,140,LADLE(),1,'fade',.3),TAG('t',100,100,'a long-handled ladle',P.orange,.5)],''),'It looks like a long-handled ladle','kabir','happy','Part of Ursa Major!',4400),
+      SAY(SCN([BGS('night'),PIC('cot',100,130,COT(),1),IT('th',190,120,[0,1,2].map(i=>`<g transform="translate(${i*22} ${-i*6})">${SC.star12(2.4)}</g>`).join(''),'pop',.3),TAG('a',100,90,'grandmother’s cot',P.pink,.4),TAG('b',220,90,'three thieves',P.purple,.6),PIC('bt',240,170,BOATK(),.8,'pop',.9),TAG('c',240,140,'a Konkan boat',P.teal,1.1)],''),'Some see a cot, some see a boat','riya','cheer','Stories in the stars!',5000),
+      SAY(SCN([BGS('night'),CONS('d','dipper',{}),IT('pt',0,0,`<circle cx="230" cy="175" r="9" fill="none" stroke="${P.sun}" stroke-width="2.4"/><circle cx="222" cy="152" r="9" fill="none" stroke="${P.sun}" stroke-width="2.4"/>`,'pop'),ARR('p',230,175,184,42,P.sun,.4,1),STR('ps',182,37,2.6,'#FFF2A8',.9),TAG('t',260,100,'about 5 gaps',P.orange,.7)],''),'Two pointer stars lead to the Pole Star','kabir','think','Go five gaps along!',5000),
+      SAY(SCN([BGS('night'),CONS('d','dipper',{little:1}),TAG('t',100,40,'Pole Star · Dhruva tara',P.orange,.3),TAG('l',90,110,'Little Dipper',P.pink,.6)],''),'The Pole Star ends the Little Dipper','riya','wow','It is not very bright!',4800),
+      SAY(SCN([BGS('night'),IT('ghost',160,74,[60,30].map(a=>`<g transform="rotate(${-a}) scale(.6) translate(-182 -37)" opacity=".35">${SC.cons12('dipper',{little:1})}</g>`).join(''),'fade'),IT('dd',160,74,`<g transform="scale(.6) translate(-182 -37)">${SC.cons12('dipper',{little:1})}</g>`,'fade',.2),PIC('cp',160,184,SC.compass12(),1,'pop',.5),TAG('t',250,30,'stays in the north',P.orange,.7)],''),'The sky turns, the Pole Star stays','kabir','cheer','It always shows north!',5000),
+      SAY(SCN([BGS('space'),PL('e','earth',140,110,56),IT('ln',140,110,`<path d="M-80 0 L80 0" stroke="#fff" stroke-width="1.6" stroke-dasharray="5 4"/>`,'fade',.2),ARR('up',140,48,140,10,P.sun,.4),TAG('n',230,40,'north: Pole Star seen',P.lime,.6),TAG('s',240,170,'far south: not seen',P.red,.9)],''),'Far south of Earth, it cannot be seen','riya','think','It helps the north half only.',5000)
+    ]},
+    widgets:[
+      {type:'join12',fig:'dipper',title:'Find the Pole Star',how:'Draw the Big Dipper, tap the two pointers, then find the Pole Star.',icon:'⭐',hello:'Start at the end of the handle!',
+       path:[0,1,2,3,4,5,6,3],start:'Start at the end of the handle',ask:'Tap the stars to draw the Big Dipper.',hint:'Follow the handle, then go round the cup.',joined:'A ladle in the sky! Now find the pointers.',
+       finds:[{i:5,ask:'Tap the star at the bottom of the cup’s open end.',say:'That is the first pointer star.'},{i:4,ask:'Now tap the star just above it: the second pointer.',say:'Two pointers! They point the way.'},{i:7,guide:[5,4],ask:'Go about five gaps along the arrow: tap the Pole Star.',say:'The Pole Star, Dhruva tara! It shows north.'}],
+       q:{q:'What is the Pole Star useful for?',opts:['Finding the north direction','Telling the time of day','Seeing the Moon'],a:0,why:'The Pole Star hardly moves and always lies in the north, so travellers use it to find north.',hint:'Think of the compass at the bottom.'},end:'Pole Star finder!'},
+      {type:'turn12',title:'The turning sky',how:'Guess, then slide the clock through the night.',icon:'🕘',hello:'Watch the sky from 9 pm to 3 am!',
+       guess:{q:'As the night goes on, which star will stay in the same place?',opts:['The Pole Star','Every star','The brightest star'],a:0,right:'Yes! Watch it stay put.',wrong:'Slide the clock and watch closely!'},
+       q:{q:'The Dippers seem to go round in the night sky. Which star do they circle?',opts:['The Pole Star','Sirius','The Moon'],a:0,why:'All the stars seem to turn round the Pole Star, which stays almost still in the north.',hint:'Which star never moved?'},end:'Night owl!'},
+      {type:'quiz',title:'Quick check',how:'Tap the right answer.',icon:'⚡',hello:'Point the way!',
+       qs:[{q:'What is the Big Dipper called in India?',opts:['Saptarishi','Dhruva tara','Krittika'],a:0,why:'The seven stars of the Big Dipper are called Saptarishi.',hint:'Sapta means seven.'},
+           {q:'The Pole Star is part of the…',opts:['Little Dipper','Big Dipper','Orion'],a:0,why:'It sits at the end of the Little Dipper’s handle, in Ursa Minor.',hint:'The smaller ladle.'},
+           {q:'Which is the better night to look for the faint Pole Star?',opts:['A moonless, cloudless night','A full-Moon night','A cloudy night'],a:0,why:'The Pole Star is not very bright, so a dark, clear sky helps most.',hint:'Fewer lights, fewer clouds.'}]}
+    ]},
+  /* ---------- 4. Sky watching and dark skies ---------- */
+  { id:'dark', icon:'🔭', short:'Sky watching', title:'Sky watching and dark skies', color:'#1FD1B2', sub:'Too much light at night hides the stars. Here is how to plan a great star night.',
+    scene:{steps:[
+      SAY(SCN([BGS('city'),TAG('t',160,40,'light pollution',P.red,.4),KID('kabir','oops',290,190,40)],''),'City lights wash out the night stars','kabir','oops','Only five stars!',4600),
+      SAY(SCN([BGS('village'),TAG('t',160,30,'dark sky, many stars',P.teal,.4),KID('riya','wow',160,190,40)],''),'Dark villages show many more stars','riya','wow','Wow, so many!',4400),
+      SAY(SCN([BGS('city'),IT('smk',90,90,[0,1,2].map(i=>`<circle cx="${i*16}" cy="${-i*8}" r="${10+i*3}" fill="#8C84A6" opacity=".55"/>`).join(''),'pop',.2),PIC('tr',260,170,SC.tree(1.6),1,'pop',.4),TAG('t',160,30,'smoke · dust · tall buildings · trees',P.purple,.6)],''),'Smoke, dust, buildings and trees block views','kabir','think','Find an open, dark place.',4800),
+      SAY(SCN([BGS('night'),PIC('ph',60,100,PHONE(),1.6),PIC('cp',130,100,SC.compass12(),1.6,'pop',.2),PIC('bk',200,100,BOOK(),1.4,'pop',.4),KID('kabir','happy',270,186,44),TAG('t',160,40,'sky map · compass · notebook · an adult',P.teal,.6)],''),'Pack a sky map, compass and notebook','riya','happy','And go with an adult!',4800),
+      SAY(SCN([BGS('night'),PIC('ck',100,90,CLOCK(),1.8),TAG('t',210,90,'about 30 minutes',P.orange,.4),KID('riya','think',230,186,44)],''),'Wait half an hour for dark-ready eyes','riya','think','Slowly, more stars appear!',4600),
+      SAY(SCN([BGS('ladakh'),PIC('dm',150,150,DOME(),1.4),PIC('sc',220,170,SC.scope12(),1,'pop',.3),TAG('t',160,40,'Hanle Dark Sky Reserve',P.teal,.5),TAG('y',160,70,'Ladakh · since December 2022',P.purple,.8)],''),'Hanle in Ladakh protects its dark sky','kabir','cheer','A big telescope lives there!',5000)
+    ]},
+    widgets:[
+      {type:'sky12',mode:'city',title:'Lights out!',how:'Guess, then slide to switch off the city lights.',icon:'💡',lab:'Switch lights off',hello:'Can we rescue the stars?',
+       guess:{q:'If the city switched off extra lights, we would see…',opts:['many more stars','fewer stars','the same stars'],a:0,right:'Yes! Darkness lets the stars shine.',wrong:'Try it and count the stars!'},
+       ask:'Slide to switch off the lights.',q:{q:'What do we call too much artificial light at night?',opts:['Light pollution','Sunlight','Moonlight'],a:0,why:'Extra light from lamps and buildings at night is light pollution. It hides the stars.',hint:'It spoils the night sky like smoke spoils air.'},end:'Dark sky saver!'},
+      {type:'order',title:'Plan a star night',how:'Tap the steps in a good order.',icon:'📋',hello:'Plan it like a pro!',
+       rounds:[{ask:'Put the steps for watching the night sky in order.',items:[{t:'Choose a dark, open place, away from lights'},{t:'Pick a date and time; hope for a moonless, cloudless night'},{t:'Pack a sky map, a compass and a notebook'},{t:'Go there with an adult'},{t:'Wait about half an hour for your eyes to adjust'},{t:'Find the stars and draw what you see'}],why:'Place, night, kit, adult, wait, watch. Happy sky watching!',hint:'First decide where to go.'}]}
+    ]},
+  /* ---------- 5. The Sun ---------- */
+  { id:'sun', icon:'☀️', short:'The Sun', title:'The Sun: our nearest star', color:'#F5A300', sub:'The Sun is a star too! It looks big and bright only because it is close.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),IT('sg',160,96,SC.sunG12(46),'pop'),STR('a',40,40,2.4,'#FFF6C9',.4),STR('b',280,160,2,'#FFF6C9',.5),TAG('t',160,180,'Sun = a star',P.orange,.6)],''),'The Sun is a star, our nearest one','riya','wow','A star next door!',4400),
+      SAY(SCN([BGS('space'),IT('sg',160,96,SC.sunG12(46),'fade'),TAG('a',160,30,'a huge ball of hot gases',P.red,.3),TAG('b',160,170,'gives out huge energy',P.orange,.6)],''),'A huge, very hot ball of gases','kabir','wow','Super hot!',4600),
+      SAY(SCN([BGS('space'),IT('sg',160,100,SC.sunG12(80),'fade'),IT('row',0,0,Array.from({length:109},(_,i)=>`<circle cx="${r1(80.7+i*1.468)}" cy="100" r=".72" fill="#3FA9F5"/>`).join(''),'fade',.4),TAG('t',160,190,'about 100 Earths across',P.sky,.8)],''),'About 100 Earths fit across the Sun','riya','think','It only looks small!',5000),
+      SAY(SCN([BGS('space'),IT('sg',30,100,SC.sunG12(24),'fade'),PL('e','earth',280,100,9),IT('ln',60,100,`<path d="M0 0 L206 0" stroke="#fff" stroke-width="2" stroke-dasharray="6 5" class="${CL('flow8')}"/>`,'fade',.3),TAG('t',160,80,'about 150 million km',P.orange,.5),TAG('u',160,128,'= 1 astronomical unit (au)',P.purple,.8)],''),'It is about 150 million km away','kabir','happy','That distance is 1 au.',5000),
+      SAY(SCN([BGS('space'),IT('sg',30,100,SC.sunG12(14),'fade'),STR('pc',290,100,3,'#FFB27A',.3),IT('ln2',48,100,`<path d="M0 0 L230 0" stroke="#FFB27A" stroke-width="2" stroke-dasharray="2 6"/>`,'fade',.2),TAG('t',160,70,'Proxima Centauri: next nearest star',P.pink,.5),TAG('u',160,130,'about 2,70,000 au away!',P.purple,.8)],''),'The next nearest star is far, far away','riya','wow','That is why stars are dots!',5200),
+      SAY(SCN([BGS('day'),SUN('s',250,40,16),PIC('pl',44,164,SC.potPlant(),1.4,'pop',.3),IT('cl',150,60,SC.cloud(),'fade',.5),IT('w',170,96,`<path d="M0 0 q14 -5 28 0 t28 0" stroke="#fff" stroke-width="3" fill="none"/>`,'fade',.7),TAG('t',200,150,'light · heat · weather',P.orange,.9)],''),'Its light and heat keep life going','kabir','cheer','Plants make food with it!',5000),
+      SAY(SCN([BGS('day'),SUN('s',276,44,16),PIC('nl',170,96,SC.noLook12(),2.2),KID('riya','oops',70,186,48),TAG('t',130,24,'never look straight at the Sun!',P.red,.4)],''),'Never look straight at the Sun!','riya','oops','It can hurt your eyes.',4800)
+    ]},
+    widgets:[
+      {type:'sun12',title:'How big? How far?',how:'Use both tabs: slide to line up Earths, then slide the Sun away.',icon:'🌞',hello:'Let us measure our star!',
+       modes:[{k:'size',tab:'🟡 How big?',lab:'Line up Earths',ask:'Slide to line up Earths across the middle of the Sun.',
+         q:{q:'About how many Earths would fit across the Sun?',opts:['About 100','About 2','About 10'],a:0,why:'The Sun is about 100 times as wide as the Earth (109 times, to be exact).',hint:'Look at the number under the Sun.'}},
+         {k:'far',tab:'🔭 How far?',lab:'Move the Sun away',ask:'Slide to move the Sun as far away as other stars.',
+         q:{q:'Why does the Sun look so much bigger than the other stars?',opts:['It is much closer to us','It is the biggest star of all','Other stars are tiny lamps'],a:0,why:'Other stars are much farther away, so they look like tiny dots. The Sun is our nearest star.',hint:'What happened when you moved it far away?'}}],end:'Sun scientist!'},
+      {type:'quiz',title:'Sun facts',how:'Tap the right answer.',icon:'⚡',hello:'Hot questions!',
+       qs:[{q:'The Sun is…',opts:['a star','a planet','a moon'],a:0,why:'The Sun is a star, the one nearest to Earth.',hint:'It makes its own light and heat.'},
+           {q:'1 astronomical unit (1 au) is about…',opts:['the distance from Earth to the Sun','the width of Earth','the distance to the Moon'],a:0,why:'1 au is about 150 million km, the distance between the Earth and the Sun.',hint:'Sun and Earth.'},
+           {q:'What is the safe way to watch the Sun?',opts:['Never look at it directly','Stare at it for a minute','Look at it through binoculars'],a:0,why:'Looking straight at the Sun can badly hurt your eyes. Never do it, and never through binoculars or a telescope.',hint:'Safety first!'}]}
+    ]},
+  /* ---------- 6. The solar system ---------- */
+  { id:'family', icon:'🪐', short:'Solar system', title:'The solar system family', color:'#9B5CF6', sub:'The Sun and everything that goes round it: planets, moons, asteroids and comets.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),ORBITS('o',160,100,1),TAG('t',160,190,'moving round the Sun = revolution',P.purple,.6)],''),'Planets travel round and round the Sun','riya','wow','A space merry-go-round!',4800),
+      SAY(SCN([BGS('space'),IT('sun',-20,100,SC.sunG12(40),'fade'),...SC.ORDER12.map((k,i)=>PL('r'+k,k,48+i*36,100,[4,6,6.4,5,14,12,9,9][i],'pop',i*.25)),...SC.ORDER12.map((k,i)=>IT('n'+k,48+i*36,i%2?136:64,S.text(0,0,SC.PL12[k].n,10),'pop',.3+i*.25))],''),'Eight planets, in order from the Sun','kabir','think','Mercury first, Neptune last!',5600),
+      SAY(SCN([BGS('space'),IT('sun',-20,100,SC.sunG12(40),'fade'),...SC.ORDER12.map((k,i)=>PL('r'+k,k,48+i*36,100,[4,6,6.4,5,14,12,9,9][i])),IT('b1',48,128,`<path d="M-6 0 L114 0" stroke="${P.orange}" stroke-width="4" stroke-linecap="round"/>`,'pop',.2),IT('b2',0,128,`<path d="M180 0 L306 0" stroke="${P.sky}" stroke-width="4" stroke-linecap="round"/>`,'pop',.4),TAG('a',100,152,'inner: small, rocky',P.orange,.4),TAG('b',240,152,'outer: giant, gassy',P.sky,.6)],''),'Four small rocky, four giant gassy','riya','happy','The giants have rings too!',5200),
+      SAY(SCN([BGS('space'),IT('sg',40,100,SC.sunG12(20),'fade'),IT('orb',40,100,`<circle r="150" fill="none" stroke="#5A5290" stroke-dasharray="4 4"/>`,'fade'),MOV('e',190,100,SC.planet12('earth',22),'orb12',1),TAG('a',190,150,'spins once in about 24 hours',P.sky,.4),TAG('b',190,40,'goes round the Sun in about a year',P.lime,.7)],''),'Earth spins in a day, circles in a year','kabir','happy','Day and year, sorted!',5200),
+      SAY(SCN([BGS('night'),STR('s',90,80,3.4),IT('tw',90,80,`<circle r="10" fill="#fff" opacity=".3" class="${CL('tw')}"/>`,'fade'),PL('j','jupiter',230,80,7),TAG('a',90,130,'star: twinkles',P.pink,.3),TAG('b',230,130,'planet: steady light',P.sky,.6)],''),'Planets shine steadily; stars twinkle','riya','think','Planets reflect sunlight.',4800),
+      SAY(SCN([BGS('ladakh'),PIC('sc',50,180,SC.scope12(),1.4),KID('kabir','wow',104,188,40),IT('view',240,80,`<circle r="46" fill="#07061A" stroke="${P.ink}" stroke-width="5"/>${SC.planet12('saturn',14)}`,'pop',.5),TAG('t',230,150,'Saturn in a telescope',P.purple,.8)],''),'A telescope shows planets much more clearly','kabir','wow','I can see the rings!',5000)
+    ]},
+    widgets:[
+      {type:'tour12',title:'Fly through the solar system',how:'Slide to fly outwards. Tap every planet to visit it.',icon:'🚀',hello:'All aboard! Visit all eight planets.',ask:'Slide to fly, and tap each planet.',
+       facts:{mercury:'Mercury: smallest planet and closest to the Sun. In India, Budha.',venus:'Venus: brightest planet, about as big as Earth. In India, Shukra.',earth:'Earth: our blue home, the only planet known to have life. Prithvi!',mars:'Mars: the red planet, with reddish soil and two moons. Mangala!',
+         jupiter:'Jupiter: the biggest planet, about 11 Earths wide! Brihaspati or Guru.',saturn:'Saturn: famous for its wide, bright rings. In India, Shani.',uranus:'Uranus: a far, cold giant that spins tipped over on its side.',neptune:'Neptune: the farthest planet. One trip round the Sun takes about 165 years!'},
+       q:{q:'Which is the biggest planet you flew past?',opts:['Jupiter','Earth','Neptune'],a:0,why:'Jupiter is the largest planet: about 11 Earths would fit across it.',hint:'The giant with stripes and a red spot.'},end:'Space pilot!'},
+      {type:'order',title:'Planets in order',how:'Tap the planets from nearest the Sun to farthest.',icon:'🔢',hello:'Start next to the Sun!',
+       rounds:[{ask:'Tap the planets in order, starting nearest the Sun.',items:SC.ORDER12.map(k=>({t:SC.PL12[k].n,svg:PI(k)})),why:'Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Perfect order!',hint:'Which one is closest to the Sun?'}]},
+      {type:'orbit12',title:'Race round the Sun',how:'Guess the winner, then slide through one Earth year.',icon:'🔄',hello:'Ready, steady, orbit!',
+       guess:{q:'Which planet finishes one trip round the Sun first?',opts:['Mercury','Earth','Neptune'],a:0,right:'Yes! The closest planet has the shortest trip.',wrong:'Slide and see who wins!'},
+       q:{q:'How long does Earth take to go once round the Sun?',opts:['About one year','About one day','About one month'],a:0,why:'Earth goes round the Sun once in about a year (365 days). Mercury needs only 88 days.',hint:'Look at the day counter when Earth finished.'},end:'Orbit expert!'}
+    ]},
+  /* ---------- 7. Rocky planets ---------- */
+  { id:'rocky', icon:'🔴', short:'Rocky planets', title:'The four rocky planets', color:'#FF5A5A', sub:'Mercury, Venus, Earth and Mars: small worlds with solid, rocky ground.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),IT('sg',-10,100,SC.sunG12(60),'fade'),PL('me','mercury',130,100,16),TAG('a',130,140,'Mercury · Budha',P.purple,.3),TAG('b',200,60,'smallest · closest to the Sun',P.orange,.6)],''),'Mercury: smallest, and closest to the Sun','riya','think','Zoom, zoom round the Sun!',4800),
+      SAY(SCN([BGS('dusk'),PL('ve','venus',230,60,10),IT('gl',230,60,`<circle r="20" fill="#fff" opacity=".3" class="${CL('pulse11')}"/>`,'fade'),TAG('a',230,94,'Venus · Shukra',P.pink,.3),TAG('b',130,40,'morning and evening “star”',P.orange,.6),KID('kabir','wow',90,186,44)],''),'Venus shines bright at dawn and dusk','kabir','wow','But it is not a star!',5000),
+      SAY(SCN([BGS('space'),PL('me','mercury',80,80,14),PL('ve','venus',230,80,22),IT('air',230,80,`<circle r="30" fill="#FFE27A" opacity=".35"/>`,'fade',.2),THERMO('a',80,150,.7,P.orange,'Mercury',.3),THERMO('b',230,150,.95,P.red,'Venus',.6)],''),'Venus is hotter: its thick air traps heat','riya','wow','Hotter than Mercury!',5200),
+      SAY(SCN([BGS('space'),PL('ea','earth',140,100,46),IT('mn',240,50,SC.moon12(10),'pop',.3),TAG('a',140,170,'Earth · Prithvi · the blue planet',P.sky,.5),TAG('b',250,90,'life!',P.lime,.8)],''),'Earth, the blue planet, is full of life','kabir','cheer','Our only home!',4800),
+      SAY(SCN([BGS('space'),PL('ma','mars',140,100,40),IT('m1',220,60,SC.rock12(5,4),'pop',.3),IT('m2',230,140,SC.rock12(3.4,6),'pop',.5),TAG('a',140,170,'Mars · Mangala · the red planet',P.red,.5),TAG('b',250,100,'2 moons',P.purple,.8)],''),'Mars looks red because of its soil','riya','happy','Red dust everywhere!',4800),
+      SAY(SCN([BGS('dusk'),PL('ve','venus',60,70,6),TAG('a',70,100,'dawn: look east',P.orange,.3),IT('sep',160,0,`<path d="M0 0 L0 182" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/>`,'fade',.2),PL('ve2','venus',260,70,6,'pop',.4),TAG('b',250,100,'dusk: look west',P.purple,.6),KID('riya','happy',160,186,40)],''),'Find Venus east at dawn, west at dusk','kabir','happy','Brightest after Sun and Moon!',5000)
+    ]},
+    widgets:[
+      {type:'matchUp',title:'Planet pairs',how:'Tap a planet, then its partner.',icon:'🔗',hello:'Who is who?',
+       rounds:[{ask:'Match each planet to its fact.',aHead:'Planet',bHead:'Fact',
+         pairs:[{a:'Mercury',as:SC.planet12('mercury',17),b:'smallest, closest to the Sun'},{a:'Venus',as:SC.planet12('venus',17),b:'brightest planet in our sky'},{a:'Earth',as:SC.planet12('earth',17),b:'the blue planet, with life'},{a:'Mars',as:SC.planet12('mars',17),b:'the red planet, with 2 moons'}]},
+         {ask:'Match each planet to its old Indian name.',aHead:'Planet',bHead:'Indian name',
+         pairs:[{a:'Mercury',as:SC.planet12('mercury',17),b:'Budha'},{a:'Venus',as:SC.planet12('venus',17),b:'Shukra'},{a:'Earth',as:SC.planet12('earth',17),b:'Prithvi'},{a:'Mars',as:SC.planet12('mars',17),b:'Mangala'}]}],end:'Planet matcher!'},
+      {type:'quiz',title:'Venus detective',how:'Tap the right answer.',icon:'🕵️',hello:'Look at the picture and think!',
+       qs:[{q:'Venus is closer to the Sun than Earth, but which planet is the hottest of all?',pic:SCN([BGS('space'),PL('ve','venus',160,96,40),IT('air',160,96,`<circle r="52" fill="#FFE27A" opacity=".35"/>`,'fade')],''),opts:['Venus','Mercury','Mars'],a:0,why:'Venus has a thick blanket of air that traps heat, so it is even hotter than Mercury.',hint:'Thick air works like a blanket.'},
+           {q:'You wake up before sunrise to spot Venus. Where do you look?',pic:SCN([BGS('dusk'),PL('ve','venus',60,70,6)],''),opts:['East','West','Straight up'],a:0,why:'Before sunrise, Venus shines in the east. After sunset, look west.',hint:'Where does the Sun rise?'},
+           {q:'Is Venus, the “morning star”, really a star?',opts:['No, it is a planet','Yes, a small star','Yes, our nearest star'],a:0,why:'Venus is a planet. It shines because sunlight falls on it.',hint:'Stars make their own light.'}]}
+    ]},
+  /* ---------- 8. Giant planets ---------- */
+  { id:'giants', icon:'🪐', short:'Giant planets', title:'The four giant planets', color:'#33BBFF', sub:'Jupiter, Saturn, Uranus and Neptune: huge worlds made mostly of gas, with rings.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),PL('ju','jupiter',150,100,70),PL('ea','earth',272,150,6.4,'pop',.6),TAG('a',150,186,'Jupiter · Brihaspati (Guru)',P.orange,.3),TAG('b',272,124,'Earth',P.sky,.8)],''),'Jupiter is the biggest planet of all','kabir','wow','About 11 Earths wide!',5000),
+      SAY(SCN([BGS('space'),PL('sa','saturn',160,100,42),TAG('a',160,180,'Saturn · Shani',P.orange,.3),TAG('b',160,24,'rings of icy bits, dust and rock',P.purple,.6)],''),'Saturn wears wide rings of ice and rock','riya','wow','Like a giant hula hoop!',4800),
+      SAY(SCN([BGS('space'),PL('ur','uranus',90,100,34),PL('ne','neptune',230,100,33,'pop',.3),TAG('a',90,160,'Uranus',P.teal,.4),TAG('b',230,160,'Neptune: farthest',P.sky,.6)],''),'Uranus and Neptune are far and freezing','kabir','oops','Brrr, so cold!',4800),
+      SAY(SCN([BGS('space'),ROW('r',6,100,2.6),TAG('t',160,170,'sizes to scale: the giants are huge!',P.purple,.4)],''),'Compare: giants dwarf the rocky four','riya','think','Earth is a tiny blue dot!',5000),
+      SAY(SCN([BGS('space'),IT('sg',-10,100,SC.sunG12(40),'fade'),IT('grad',0,0,`<rect x="40" y="150" width="270" height="14" rx="7" fill="#FF8A1F"/><rect x="130" y="150" width="180" height="14" rx="7" fill="#FFD23F"/><rect x="210" y="150" width="100" height="14" rx="7" fill="#9FD8FF"/><rect x="270" y="150" width="40" height="14" rx="7" fill="#4F7BEA"/>`,'fade',.3),TAG('a',90,128,'warmer',P.red,.5),TAG('b',270,128,'colder',P.sky,.7)],''),'Farther from the Sun means colder','kabir','think','Less sunlight reaches there.',4800),
+      SAY(SCN([BGS('space'),IT('pl',120,100,SC.pluto12(18),'pop'),IT('mn',230,100,SC.moon12(26),'pop',.3),TAG('a',120,140,'Pluto',P.purple,.4),TAG('b',230,140,'our Moon',P.teal,.5),TAG('t',160,30,'2006: Pluto became a dwarf planet',P.pink,.8)],''),'Pluto is now called a dwarf planet','riya','happy','It is smaller than our Moon!',5200)
+    ]},
+    widgets:[
+      {type:'order',title:'Small to big',how:'Tap the planets from smallest to biggest.',icon:'📏',hello:'Who is the tiniest?',
+       rounds:[{ask:'Tap the planets from the smallest to the biggest.',items:['mercury','mars','venus','earth','neptune','uranus','saturn','jupiter'].map(k=>({t:SC.PL12[k].n,svg:PI(k)})),why:'Mercury, Mars, Venus, Earth, Neptune, Uranus, Saturn, Jupiter. Jupiter is the giant!',hint:'Start with the planet closest to the Sun: it is also the smallest.'}]},
+      {type:'sortBins',title:'Rocky or giant?',how:'Drag each planet to its box, or tap it and then a box.',icon:'🗂️',hello:'Sort the planet family!',
+       bins:[{label:'Inner, rocky 🪨',c:'#FF8A1F'},{label:'Outer, giant 🎈',c:'#33BBFF'}],
+       items:SC.ORDER12.map(k=>({t:SC.PL12[k].n})),
+       bin:v=>['Mercury','Venus','Earth','Mars'].includes(v.t)?0:1,
+       right:v=>['Mercury','Venus','Earth','Mars'].includes(v.t)?`Yes! ${v.t} is small and rocky.`:`Yes! ${v.t} is a giant, mostly gas.`,
+       hint:v=>`Is ${v.t} one of the four nearest the Sun?`,end:'Planet sorter!'},
+      {type:'quiz',title:'Giant check',how:'Tap the right answer.',icon:'⚡',hello:'Big questions!',
+       qs:[{q:'Which planet is famous for its bright rings?',opts:['Saturn','Mars','Mercury'],a:0,why:'All four giants have rings, but Saturn’s are the widest and brightest.',hint:'Shani!'},
+           {q:'Why is Pluto not called a planet any more?',opts:['It was named a dwarf planet in 2006','It fell into the Sun','It turned into a star'],a:0,why:'Pluto is very small, smaller than our Moon. In 2006 it and similar objects were named dwarf planets.',hint:'Think of the word dwarf.'},
+           {q:'The outer planets are mostly made of…',opts:['gas','rock','ice cream'],a:0,why:'Jupiter, Saturn, Uranus and Neptune are giant planets made mostly of gas.',hint:'Giant and gassy.'}]}
+    ]},
+  /* ---------- 9. The Moon ---------- */
+  { id:'moon', icon:'🌙', short:'The Moon', title:'Our Moon', color:'#7A6BD8', sub:'Earth’s only natural satellite: no air, no water, and craters that last.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),PL('e','earth',160,100,28),IT('orb',160,100,`<circle r="70" fill="none" stroke="#5A5290" stroke-dasharray="3 4"/>`,'fade'),MOV('m',160,100,`<circle r="78" fill="none"/><g transform="translate(70 0)">${SC.moon12(8)}</g>`,'orb12',1),TAG('t',160,186,'Moon: Earth’s natural satellite',P.purple,.5)],''),'The Moon travels round the Earth','riya','wow','A satellite goes round a bigger body.',5000),
+      SAY(SCN([BGS('space'),PL('e','earth',50,70,16),IT('m',80,50,SC.moon12(5),'pop',.2),PL('ma','mars',160,70,11,'pop',.3),IT('ph',178,56,SC.rock12(2.6,4),'pop',.4),IT('de',184,84,SC.rock12(2,5),'pop',.5),PL('ju','jupiter',260,80,26,'pop',.5),TAG('a',50,120,'1 moon',P.sky,.6),TAG('b',160,120,'2 moons',P.red,.7),TAG('c',260,140,'many moons',P.orange,.8),TAG('d',160,176,'Mercury and Venus: none',P.purple,1)],''),'Mars has two moons; giants have many','kabir','think','Mercury and Venus have none!',5200),
+      SAY(SCN([BGS('space'),PL('e','earth',160,100,28),IT('orb',160,100,`<circle r="70" fill="none" stroke="#DCD8E6" stroke-width="2.4"/>`,'fade'),IT('m2',230,100,SC.moon12(8),'pop'),TAG('t',160,20,'one trip: about 27 days',P.purple,.4)],''),'One trip round Earth takes about 27 days','riya','happy','Almost a month!',4800),
+      SAY(SCN([BGS('space'),PL('e','earth',70,100,40),IT('m2',270,100,SC.moon12(11),'fade'),IT('ln',112,100,`<path d="M0 0 L144 0" stroke="#fff" stroke-width="2" stroke-dasharray="6 5"/>`,'fade',.3),TAG('a',190,80,'about 3,84,000 km',P.orange,.5),TAG('b',190,150,'about a quarter of Earth’s width',P.purple,.8)],''),'About 3,84,000 km away and quite small','kabir','wow','Our closest space neighbour!',5000),
+      SAY(SCN([BGS('moon'),IT('mn',160,80,SC.moon12(56),'fade'),IT('rk',60,24,SC.rock12(6,3),'pop',.3),IT('rk2',266,40,SC.rock12(4,5),'pop',.5),TAG('t',160,186,'no air, no water: craters stay',P.purple,.5)],''),'No air or water, so craters stay','riya','think','Rocks from space made them.',5000),
+      SAY(SCN([BGS('space'),IT('sg',-10,100,SC.sunG12(50),'fade'),ARR('a',50,70,180,90,P.sun,.2),ARR('b',50,130,180,110,P.sun,.3),IT('mh',210,100,`<circle r="24" fill="#4A4660"/><path d="M0 -24 A24 24 0 0 0 0 24Z" fill="#E9E6F2"/>`,'pop',.4),TAG('t',220,160,'no light of its own',P.purple,.6)],''),'The Moon shines with borrowed sunlight','kabir','happy','Sunlight lights one half.',4800)
+    ]},
+    widgets:[
+      {type:'moon12',title:'Moon lab',how:'Tab 1: slide the days. Tab 2: throw space rocks.',icon:'🌕',hello:'Two Moon experiments!',
+       modes:[{k:'orbit',tab:'🌙 Round the Earth',ask:'Slide the days until the Moon gets back to where it started.',
+         q:{q:'About how many days does the Moon take to go once round the Earth?',opts:['About 27 days','About 1 day','About 365 days'],a:0,why:'The Moon goes round the Earth once in about 27 days.',hint:'Read the day counter.'}},
+         {k:'craters',tab:'☄️ Craters',ask:'Throw five space rocks. Watch the Moon and the Earth.',
+         q:{q:'Why do craters on the Moon last for a very long time?',opts:['There is no air, water or life to wear them away','The Moon is made of glue','The Moon is very hot'],a:0,why:'On Earth, wind, rain and living things wear craters away. The Moon has none of these, so its craters stay.',hint:'What washed away the Earth’s crater?'}}],end:'Moon scientist!'},
+      {type:'quiz',title:'Moon check',how:'Tap the right answer.',icon:'⚡',hello:'Moon questions!',
+       qs:[{q:'The Moon is Earth’s…',opts:['natural satellite','nearest star','sister planet'],a:0,why:'The Moon goes round the Earth, so it is Earth’s natural satellite.',hint:'It goes round a bigger body.'},
+           {q:'Which planets have no moon at all?',opts:['Mercury and Venus','Earth and Mars','Jupiter and Saturn'],a:0,why:'Mercury and Venus have no moons. Earth has one and Mars has two.',hint:'The two closest to the Sun.'},
+           {q:'How does the Moon shine?',opts:['It reflects sunlight','It makes its own light','It burns like a fire'],a:0,why:'The Moon has no light of its own. Sunlight falling on it makes it shine.',hint:'Remember the half-lit Moon.'}]}
+    ]},
+  /* ---------- 10. Chandrayaan ---------- */
+  { id:'chandrayaan', icon:'🚀', short:'Chandrayaan', title:'India’s Moon missions', color:'#FF7A1A', sub:'Chandrayaan means “Moon craft”. India has sent three missions to the Moon.',
+    scene:{steps:[
+      SAY(SCN([BGS('night'),IT('rk',160,180,`<g class="${CL('lift12')}">${SC.rocket12(1)}</g>`,'fade'),TAG('t',160,30,'Chandrayaan-1 · 2008',P.orange,.5)],''),'India’s Moon journeys began in 2008','riya','wow','Three, two, one, lift off!',4600),
+      SAY(SCN([BGS('space'),IT('mn',220,100,SC.moon12(40),'fade'),IT('cr',90,90,`<g class="${CL('drift12')}"><rect x="-10" y="-8" width="20" height="16" rx="2" fill="#E8B23A" stroke="#9C6A00" stroke-width="1.6"/><path d="M-10 0 L-26 0 M10 0 L26 0" stroke="#2F3F7A" stroke-width="5"/></g>`,'pop',.2),TAG('t',120,30,'Chandrayaan-2 · 2019',P.purple,.5)],''),'Chandrayaan-2 travelled to the Moon in 2019','kabir','happy','It went round the Moon.',4800),
+      SAY(SCN([BGS('night'),IT('rk',160,180,`<g class="${CL('lift12')}">${SC.rocket12(1)}</g>`,'fade'),TAG('t',160,30,'Chandrayaan-3 · July 2023',P.orange,.5)],''),'Chandrayaan-3 took off in July 2023','riya','cheer','Off to the Moon again!',4600),
+      SAY(SCN([BGS('moon'),IT('vk',170,166,`<g class="${CL('lift12')}" style="--d:.1s">${SC.vikram12()}</g>`,'fade'),TAG('t',150,30,'23 August 2023 · near the south pole',P.pink,.6),PL('e','earth',290,80,12)],''),'Vikram landed near the Moon’s south pole','kabir','wow','A soft, safe landing!',5200),
+      SAY(SCN([BGS('moon'),IT('vk',170,166,SC.vikram12(),'fade'),MOV('pg',230,168,SC.pragyan12(),'drift12',1.3),IT('tr',196,170,`<path d="M0 0 L26 0" stroke="#8E89A0" stroke-width="3" stroke-dasharray="2 2"/>`,'fade',.4),TAG('t',160,40,'Pragyan the rover explores',P.orange,.5)],''),'Pragyan the rover rolled out to explore','riya','cheer','Wheels on the Moon!',4800),
+      SAY(SCN([BGS('night'),IT('flag',160,110,`<rect x="-46" y="-30" width="92" height="20" fill="#FF9933"/><rect x="-46" y="-10" width="92" height="20" fill="#fff"/><rect x="-46" y="10" width="92" height="20" fill="#138808"/><circle r="7" fill="none" stroke="#000080" stroke-width="1.6"/><path d="M-50 -34 L-50 60" stroke="${P.ink}" stroke-width="3"/>`,'pop'),TAG('a',160,30,'first country to land near the south pole',P.orange,.4),TAG('b',160,180,'23 August: National Space Day',P.purple,.8)],''),'India was first there! 23 August: Space Day','kabir','cheer','A proud day!',5200),
+      SAY(SCN([BGS('space'),IT('mn',80,100,SC.moon12(40),'fade'),ARR('a',130,100,220,100,P.sun,.3,1),PL('e','earth',260,100,30,'pop',.4),IT('bx',170,80,SC.rock12(6,8),'pop',.6),TAG('t',160,170,'Chandrayaan-4: bring Moon rocks home',P.pink,.8)],''),'Next plan: bring Moon soil and rocks home','riya','wow','Real Moon rocks!',5000)
+    ]},
+    widgets:[
+      {type:'lander12',title:'Land Chandrayaan-3',how:'Fire the engines, pick a safe spot, then roll out the rover.',icon:'🛰️',hello:'Mission control, are you ready?',
+       spots:[{id:'crater',x:60,t:'a crater',bad:1,why:'A crater! The lander could tip into the hole.'},{id:'boulders',x:132,t:'boulders',bad:1,why:'Big boulders could knock the lander over.'},{id:'slope',x:186,t:'a steep slope',bad:1,why:'Too steep! The lander could slide.'},{id:'flat',x:262,t:'a flat, open patch',why:'Flat and open: a safe soft landing!'}],
+       q:{q:'Which rover rolled out of the Vikram lander?',opts:['Pragyan','Mangala','Aditya'],a:0,why:'Vikram carried the rover Pragyan, which explored the Moon near its south pole.',hint:'Its name means wisdom.'},end:'Mission hero!'},
+      {type:'order',title:'Mission timeline',how:'Tap the events from first to last.',icon:'📅',hello:'Put the missions in order!',
+       rounds:[{ask:'Put India’s Moon missions in order of time.',items:[{t:'2008: Chandrayaan-1 is launched'},{t:'2019: Chandrayaan-2 is launched'},{t:'July 2023: Chandrayaan-3 takes off'},{t:'23 August 2023: Vikram lands near the south pole'},{t:'Next: Chandrayaan-4 to bring back Moon rocks'}],why:'2008, 2019, 2023 and the landing on 23 August 2023. Chandrayaan-4 comes next!',hint:'Start with the earliest year.'}]}
+    ]},
+  /* ---------- 11. Asteroids and comets ---------- */
+  { id:'comets', icon:'☄️', short:'Asteroids & comets', title:'Asteroids and comets', color:'#1FA0E0', sub:'Small travellers of the solar system: rocky asteroids and icy comets with glowing tails.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),PL('ma','mars',40,100,10),IT('belt',0,0,Array.from({length:26},(_,i)=>`<g transform="translate(${r1(90+rnd(i)*120)} ${r1(30+rnd(i+40)*140)})">${SC.rock12(2+rnd(i+80)*3,i+1)}</g>`).join(''),'fade',.2),PL('ju','jupiter',280,100,30,'pop',.3),TAG('t',160,186,'the asteroid belt',P.purple,.5)],''),'Asteroids: rocky bits between Mars and Jupiter','riya','wow','A belt of space rocks!',5000),
+      SAY(SCN([BGS('space'),IT('a1',70,100,SC.rock12(22,3),'pop'),IT('a2',200,90,SC.rock12(40,9),'pop',.3),TAG('a',70,150,'about 10 m',P.orange,.4),TAG('b',200,160,'up to about 500 km',P.purple,.6)],''),'Lumpy shapes: from bus-sized to 500 km','kabir','think','Not round like planets!',5000),
+      SAY(SCN([BGS('space'),IT('sg',-20,100,SC.sunG12(30),'fade'),IT('cm',270,90,SC.comet12(0,0),'pop'),TAG('t',230,140,'ice, dust, rock and gas',P.sky,.4)],''),'A comet is a ball of ice and dust','riya','think','Very dim when far away.',4800),
+      SAY(SCN([BGS('space'),IT('sg',-20,100,SC.sunG12(30),'fade'),IT('cm',90,100,SC.comet12(150,0),'fade'),TAG('t',200,160,'near the Sun: a glowing tail',P.sky,.4)],''),'Near the Sun, its ice makes a tail','kabir','wow','The tail points away from the Sun!',5200),
+      SAY(SCN([BGS('night'),IT('cm',130,70,SC.comet12(110,-20),'fade'),TAG('a',160,140,'Halley’s Comet: every 76 years',P.orange,.3),TAG('b',160,170,'last seen 1986 · next about 2061',P.purple,.6)],''),'Halley’s Comet comes back every 76 years','riya','happy','I will see it in 2061!',5000),
+      SAY(SCN([BGS('village'),IT('cm',150,60,SC.comet12(100,-15),'fade'),TAG('a',160,110,'Dhumaketu',P.orange,.3),TAG('b',90,140,'Pucchya-Taro',P.pink,.5),TAG('c',230,140,'Zendya-Taro',P.teal,.7)],''),'Indian names: Dhumaketu, Pucchya-Taro, Zendya-Taro','kabir','cheer','A star with a tail!',5000),
+      SAY(SCN([BGS('night'),IT('cm',150,60,SC.comet12(100,-15),'fade'),PIC('sc',90,180,SC.scope12(),1.3,'pop',.2),KID('riya','happy',170,188,42),TAG('t',160,120,'once feared, now studied',P.purple,.5)],''),'People once feared comets; now we study them','riya','happy','No need to be scared!',4800)
+    ]},
+    widgets:[
+      {type:'comet12',title:'Ride a comet',how:'Guess, then slide the comet towards the Sun.',icon:'☄️',hello:'Hold on to the comet!',
+       guess:{q:'As the comet comes close to the Sun, its tail will…',opts:['grow long and bright','disappear','turn into a planet'],a:0,right:'Yes! Watch it grow.',wrong:'Slide it closer and see!'},
+       q:{q:'Why does a comet grow a tail near the Sun?',opts:['The Sun’s heat turns its ice into gas and dust','It catches fire like a match','The Sun pulls a tail out of it'],a:0,why:'Near the Sun, the frozen ice turns into gas, carrying dust with it. That forms the bright tail.',hint:'What happens to ice when it gets hot?'},end:'Comet rider!'},
+      {type:'sortBins',title:'Asteroid or comet?',how:'Drag each clue to its box, or tap it and then a box.',icon:'🗂️',hello:'Rocky or icy?',
+       bins:[{label:'Asteroid 🪨',c:'#A08A78'},{label:'Comet ☄️',c:'#1FA0E0'}],
+       items:[{t:'Most live between Mars and Jupiter'},{t:'Lumpy rock, no tail'},{t:'From about 10 m to 500 km'},{t:'Made of ice, dust, rock and gas'},{t:'Grows a glowing tail near the Sun'},{t:'Halley’s, back every 76 years'}],
+       bin:v=>['Most live between Mars and Jupiter','Lumpy rock, no tail','From about 10 m to 500 km'].includes(v.t)?0:1,
+       right:v=>['Most live between Mars and Jupiter','Lumpy rock, no tail','From about 10 m to 500 km'].includes(v.t)?'Yes! That is an asteroid clue.':'Yes! That is a comet clue.',
+       hint:v=>'Rocky and tail-less, or icy with a tail?',end:'Space detective!'}
+    ]},
+  /* ---------- 12. Milky Way and the universe ---------- */
+  { id:'galaxy', icon:'🌠', short:'Milky Way', title:'The Milky Way and the universe', color:'#E040A0', sub:'Our Sun is one star among billions in our galaxy, and there are countless galaxies.',
+    scene:{steps:[
+      SAY(SCN([BGS('village'),IT('mw',0,0,`<path d="M-20 180 Q120 60 340 0" stroke="#E9E2FF" stroke-width="34" fill="none" opacity=".35" stroke-linecap="round"/><path d="M-20 180 Q120 60 340 0" stroke="#fff" stroke-width="12" fill="none" opacity=".3" stroke-linecap="round"/>`,'fade'),TAG('t',200,140,'Akash Ganga',P.pink,.5)],''),'A faint, milky band crosses dark skies','riya','wow','A river of stars!',4800),
+      SAY(SCN([BGS('space'),IT('gx',160,96,SC.galaxy12(110),'fade'),TAG('t',160,180,'the Milky Way: billions of stars',P.purple,.5)],''),'It is our home galaxy, the Milky Way','kabir','wow','Billions of stars!',4800),
+      SAY(SCN([BGS('space'),IT('gx',160,96,SC.galaxy12(110),'fade'),IT('yh',212,108,`<circle r="7" fill="none" stroke="${P.sun}" stroke-width="2.6" class="${CL('pulse11')}"/>`,'pop',.3),TAG('t',220,150,'our solar system is here',P.orange,.6)],''),'Our solar system is one tiny part','riya','think','We are just a speck!',4800),
+      SAY(SCN([BGS('space'),...[[60,50,22,-20],[160,100,34,10],[260,40,16,30],[250,150,24,-40],[80,150,18,25]].map((g,i)=>IT('g'+i,g[0],g[1],`<g transform="rotate(${g[3]})">${SC.galaxy12(g[2])}</g>`,'pop',i*.2)),TAG('t',160,190,'the universe: countless galaxies',P.pink,.9)],''),'Beyond it lie countless other galaxies','kabir','wow','The universe is huge!',5000),
+      SAY(SCN([BGS('space'),STR('st',90,100,6,'#FFD27A'),IT('ob',90,100,`<ellipse rx="80" ry="26" fill="none" stroke="#5A5290" stroke-dasharray="3 4"/>`,'fade'),PL('x','neptune',170,100,10,'pop',.3),TAG('t',160,160,'exoplanet: a planet of another star',P.purple,.5)],''),'Planets of other stars are called exoplanets','riya','think','Who might live there?',5000),
+      SAY(SCN([BGS('ladakh'),PIC('sc',100,180,SC.scope12(),1.4),KID('kabir','think',170,188,42),KID('riya','happy',230,188,42),TAG('t',160,40,'life elsewhere? not found yet',P.pink,.4)],''),'No life elsewhere has been found yet','kabir','think','Scientists keep searching!',5000)
+    ]},
+    widgets:[
+      {type:'zoom12',title:'Our address in space',how:'Guess, then zoom out step by step.',icon:'🔭',hello:'Where are we in space?',
+       stages:[{k:'kids',t:'You, on Earth',say:'Here we are, looking up!'},{k:'earth',t:'Planet Earth and its Moon',say:'Our blue home and its Moon.'},{k:'solar',t:'The solar system',say:'Earth is the third planet from the Sun.'},{k:'milky',t:'The Milky Way galaxy',say:'Our Sun is one of billions of stars here.'},{k:'universe',t:'The universe of galaxies',say:'And there are countless galaxies!'}],
+       guess:{q:'Which is the biggest?',opts:['The universe','The solar system','The Milky Way'],a:0,right:'Yes! The universe holds everything.',wrong:'Zoom out and see!'},
+       q:{q:'Our solar system is part of which galaxy?',opts:['The Milky Way','The Pole Star','Orion'],a:0,why:'The solar system is a tiny part of the Milky Way galaxy, called Akash Ganga in India.',hint:'Akash Ganga!'},end:'Cosmic explorer!'},
+      {type:'quiz',title:'Galaxy check',how:'Tap the right answer.',icon:'⚡',hello:'Big, big questions!',
+       qs:[{q:'In India, the Milky Way is called…',opts:['Akash Ganga','Saptarishi','Dhruva tara'],a:0,why:'Akash Ganga means the river of the sky.',hint:'A river in the sky.'},
+           {q:'An exoplanet is a planet that…',opts:['goes round a star other than the Sun','is very hot','has no moons'],a:0,why:'Exoplanets go round other stars. Scientists study them to look for signs of life.',hint:'Exo means outside.'},
+           {q:'Have scientists found life anywhere other than Earth?',opts:['Not yet','Yes, on Mars','Yes, on the Moon'],a:0,why:'No evidence of life beyond Earth has been found so far. The search goes on!',hint:'The search is still on.'}]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Science Arcade', intro:'60 seconds in space: planet order, star names, true or false, Moon and mission facts. How many can you get?', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:[
+      ()=>{ const N=SC.ORDER12.map(k=>SC.PL12[k].n); const i=Math.floor(Math.random()*7); return {ask:`Which planet comes right after ${N[i]}, going away from the Sun?`,ans:N[i+1],wrong:shuffleA(N.filter((x,j)=>j!==i+1&&j!==i)).slice(0,2)}; },
+      ()=>{ const L=pick1([['The red planet','Mars'],['The biggest planet','Jupiter'],['The smallest planet','Mercury'],['The planet with the brightest rings','Saturn'],['The blue planet with life','Earth'],['The morning and evening “star”','Venus'],['The farthest planet','Neptune'],['Hotter than Mercury, thanks to thick air','Venus']]);
+        return {ask:L[0]+' is…',ans:L[1],wrong:shuffleA(['Mars','Jupiter','Mercury','Saturn','Earth','Venus','Neptune','Uranus'].filter(x=>x!==L[1])).slice(0,2)}; },
+      ()=>{ const L=pick1([['Saptarishi','Big Dipper',['Orion','Taurus']],['Dhruva tara','Pole Star',['Sirius','Aldebaran']],['Akash Ganga','Milky Way',['Asteroid belt','Orion']],['Budha','Mercury',['Mars','Jupiter']],['Shukra','Venus',['Saturn','Earth']],['Mangala','Mars',['Venus','Neptune']],['Brihaspati','Jupiter',['Saturn','Mercury']],['Shani','Saturn',['Jupiter','Uranus']],['Dhumaketu','Comet',['Asteroid','Planet']],['Ardra','Betelgeuse',['Sirius','Pole Star']]]);
+        return {ask:`“${L[0]}” is the Indian name for…`,ans:L[1],wrong:L[2]}; },
+      ()=>{ const L=pick1([['The Sun is a star','True'],['The Moon makes its own light','False'],['Venus is a star','False'],['The Pole Star always shows north','True'],['Sirius is the brightest star of the night sky','True'],['Pluto is called a dwarf planet','True'],['Planets twinkle like stars','False'],['Comets grow tails near the Sun','True'],['The Moon has lots of air','False'],['Mercury has two moons','False'],['City lights help us see more stars','False'],['Most asteroids are between Mars and Jupiter','True']]);
+        return {ask:L[0]+'.',ans:L[1],wrong:[L[1]==='True'?'False':'True']}; },
+      ()=>{ const L=pick1([['The Moon goes round the Earth in about…','27 days',['365 days','2 days']],['The Sun is about … away from Earth','150 million km',['150 km','1,000 km']],['The Moon is about … away from Earth','3,84,000 km',['384 km','150 million km']],['Earth spins once in about…','24 hours',['27 days','1 year']],['Earth goes round the Sun in about…','1 year',['1 day','76 years']],['Halley’s Comet returns every…','76 years',['7 years','1 year']],['Vikram landed on the Moon on…','23 August 2023',['15 August 1947','26 January 2008']],['Chandrayaan-1 was launched in…','2008',['2023','1986']],['The sky is divided into … constellations','88',['8','12']],['Across the Sun, about … Earths would fit','100',['2','10']]]);
+        return {ask:L[0],ans:L[1],wrong:L[2]}; }
+    ],
+    badges:[
+      {min:150,name:'Star Captain',c:P.sun,msg:'Gold! The whole universe is your playground.'},
+      {min:80,name:'Space Cadet',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+      {min:0,name:'Sky Spotter',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+      'Stars make their own light. They are in the sky in the daytime too, but the bright Sun hides them.',
+      'A constellation is a pattern of stars; scientists divide the whole sky into 88 constellations. Orion (the hunter) has a belt of three stars that points to Sirius, the brightest star of the night sky.',
+      'Indian names: Ardra (Betelgeuse in Orion), Krittika (the Pleiades) and Rohini (Aldebaran), both in Taurus.',
+      'The Big Dipper (Saptarishi) is part of Ursa Major. Its two pointer stars lead about five gaps away to the Pole Star (Dhruva tara), at the end of the Little Dipper.',
+      'The Pole Star stays almost still in the north while other stars seem to turn around it. It cannot be seen from far south on Earth.',
+      'Light pollution is too much artificial light at night. Watch the sky from a dark, open place on a moonless, cloudless night, with an adult. The Hanle Dark Sky Reserve in Ladakh (December 2022) protects dark skies.',
+      'The Sun is our nearest star: a huge hot ball of gases about 100 times as wide as Earth and about 150 million km (1 au) away. Never look straight at the Sun.',
+      'Eight planets go round the Sun (revolution): Mercury, Venus, Earth, Mars (small, rocky) and Jupiter, Saturn, Uranus, Neptune (giant, mostly gas, with rings). Earth spins once in about 24 hours and goes round the Sun in about a year.',
+      'Venus is the brightest planet (morning or evening “star”) and is hotter than Mercury because of its thick air. Mars is red; Earth is blue. Pluto became a dwarf planet in 2006.',
+      'The Moon is Earth’s natural satellite: about 27 days per trip, about 3,84,000 km away, a quarter of Earth’s width, with no air or water, so its craters last.',
+      'Chandrayaan-1 (2008), Chandrayaan-2 (2019), Chandrayaan-3 (July 2023). Vikram, carrying the Pragyan rover, landed near the Moon’s south pole on 23 August 2023, now National Space Day.',
+      'Asteroids are lumpy rocks, mostly between Mars and Jupiter. Comets (Dhumaketu) are balls of ice, dust and rock that grow tails near the Sun; Halley’s Comet returns every 76 years.',
+      'Our solar system is part of the Milky Way galaxy (Akash Ganga). The universe has countless galaxies. Planets of other stars are exoplanets; no life has been found beyond Earth yet.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+      {marks:'1 mark',q:'Which one of these is NOT a member of our solar system: the Moon, Sirius, Mars, Halley’s Comet?',a:'<b>Sirius</b>. It is a star far outside our solar system. The others go round the Sun (the Moon goes round the Earth).'},
+      {marks:'2 marks',q:'How can you find the Pole Star with the help of the Big Dipper? Why is the Pole Star useful?',a:'Find the two <b>pointer stars</b> at the open end of the Big Dipper’s cup. Follow the line through them for about <b>five times</b> the gap between them: the faint star there is the <b>Pole Star</b>.<br>It stays almost still in the <b>north</b>, so it helps us find the north direction.'},
+      {marks:'2 marks',q:'Venus is called the morning star or evening star. Is it a star? Why is Venus hotter than Mercury?',a:'No, Venus is a <b>planet</b>. It shines because it <b>reflects sunlight</b>, and we see it near the east before sunrise or in the west after sunset.<br>Venus has a <b>thick atmosphere</b> that traps heat, so it is hotter than Mercury even though Mercury is closer to the Sun.'},
+      {marks:'3 marks',q:'Name the inner and the outer planets. Give two differences between them.',a:'<b>Inner:</b> Mercury, Venus, Earth, Mars. <b>Outer:</b> Jupiter, Saturn, Uranus, Neptune.<br>1. Inner planets are <b>small</b>; outer planets are <b>much bigger</b> (giants).<br>2. Inner planets have <b>solid, rocky surfaces</b>; outer planets are <b>mostly gas</b>.<br>3. Outer planets have <b>rings</b>; the inner ones do not.'},
+      {marks:'3 marks',q:'Give two facts about the Moon. Why do craters on the Moon last so long? What did Chandrayaan-3 achieve?',a:'Facts (any two): it is Earth’s <b>natural satellite</b>; it goes round the Earth in about <b>27 days</b>; it is about <b>3,84,000 km</b> away; it is about a quarter of Earth’s width.<br>Craters last because the Moon has <b>no air, water or life</b> to wear them away.<br>Chandrayaan-3’s <b>Vikram</b> lander, carrying the <b>Pragyan</b> rover, landed near the Moon’s <b>south pole</b> on <b>23 August 2023</b>. India was the first country to land there.'}
+    ]}
+};
+function shuffleA(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function rnd(i){ const x=Math.sin(i*91.7+13.1)*43758.5453; return x-Math.floor(x); }
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+
+
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
