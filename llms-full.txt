@@ -1,6 +1,6 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-24. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-25. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
 
 ## Class 6 Mathematics
 
@@ -42,6 +42,27 @@ Chapter page: https://notesflix101.com/learn/vi-maths/prime-time.html
 Common factors and multiples, primes, the sieve, factor trees and divisibility tests
 
 - Prime Time Party (free): https://notesflix101.com/notes/vim5-1.html — Animated lesson: the Idli-Vada game, common multiples and factors, prime and composite numbers, the Sieve of Eratosthenes, co-primes, factor trees and tests for 2, 4, 5, 8 and 10.
+
+### Perimeter and Area
+
+Chapter page: https://notesflix101.com/learn/vi-maths/perimeter-and-area.html
+Walking the border, counting squares, triangles as half rectangles
+
+- Area Adventure (free): https://notesflix101.com/notes/vim6-1.html — Animated lesson: perimeter of rectangles, squares and triangles, area by counting squares, splitting shapes, estimating area, a triangle as half a rectangle, same perimeter or same area, and area mazes.
+
+### Fractions
+
+Chapter page: https://notesflix101.com/learn/vi-maths/fractions.html
+Equal shares, the number line, equivalent fractions, adding and subtracting
+
+- Fraction Feast (free): https://notesflix101.com/notes/vim7-1.html — Animated lesson: equal shares, fractional units, measuring, fractions on the number line, mixed fractions, the fraction wall, equivalent and simplest form, comparing, adding and subtracting, and fractions in Indian history.
+
+### Playing with Constructions
+
+Chapter page: https://notesflix101.com/learn/vi-maths/playing-with-constructions.html
+Compass circles, curve art, squares, rectangles and diagonals
+
+- Compass Quest (free): https://notesflix101.com/notes/vim8-1.html — Animated lesson: the compass and circles, centre, radius and diameter, curve art, properties of rectangles and squares, constructing them with ruler and compass, diagonals, points equally far from two points, and the house design.
 
 ## Class 9 English (Kaveri)
 
