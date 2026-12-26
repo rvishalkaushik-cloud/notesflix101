@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viim11-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Finding Common Ground · Class 7 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 7 Maths, Ganita Prakash Part 2 Chapter 11 Finding Common Ground, with Riya and Kabir. It covers common factors with square floor tiles, the highest common factor (HCF, also called GCD) with equal bags of rice, prime numbers and prime factorisation with factor trees, finding the HCF by pairing shared primes, common multiples and the least common multiple (LCM) with toran strips, finding the LCM from prime factorisations, patterns such as one number dividing the other, consecutive numbers and co-prime (relatively prime) numbers, the division ladder method for HCF and LCM together, the rule HCF × LCM = product of two numbers and finding a missing number, and puzzles with gates and cows, packing cubes in a box, blinking lights and adding fractions, through a tile fitter, common factor and multiple hunts, a factor splitter, prime pairing, a toran builder, a division ladder, sorting games, step ordering, quizzes, a Maths Arcade, a Remember card and exam questions with worked answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* class 7 chapter 11 additions: read-outs, tool buttons, number taps, factor splits, prime pairs, ladders */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+.lad{display:flex;flex-direction:column;gap:4px;margin:8px auto 0;max-width:300px}
+.lr{display:flex;justify-content:flex-start;align-items:center;gap:8px;padding:3px 10px;border-radius:14px;background:#F4F0FF;font:700 17px Fredoka,sans-serif;flex-wrap:wrap}
+.lr.now{background:color-mix(in srgb,var(--c) 22%,#fff)}
+.ch.pr{background:var(--pc,#33BBFF)}
+.ch.cp{background:#fff;color:var(--ink);border:3px solid var(--purple);cursor:pointer}
+.ch.cp.sel{background:var(--sun)}
+button.ch{border:0;cursor:pointer;touch-action:manipulation}
+.pm{margin-top:8px}
+.pm .pl{font:700 16px Fredoka,sans-serif;text-align:center}
+.pm .seqrow{gap:5px}
+.pc{width:42px;height:42px;border-radius:50%;border:3px solid #fff;background:var(--pc);color:#fff;font:700 18px Fredoka,sans-serif;cursor:pointer;touch-action:manipulation;box-shadow:0 3px 0 rgba(42,26,74,.25);position:relative;padding:0}
+.pc.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.pc.pr{border-color:var(--ink);box-shadow:0 0 0 3px var(--sun)}
+.pc .tg2{position:absolute;right:-6px;top:-8px;background:var(--ink);color:#fff;border-radius:999px;font-size:11px;padding:0 5px;line-height:16px}
+.pc.dim{opacity:.45}
+.dl{display:grid;grid-template-columns:54px 1fr 1fr;gap:3px;max-width:260px;margin:8px auto 0;font:700 19px Fredoka,sans-serif;text-align:center}
+.dl span{padding:3px 0;border-radius:8px}
+.dl .dd{background:var(--c);color:#fff}
+.dl .nb{border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);background:#fff}
+.dl .lt{background:color-mix(in srgb,var(--c) 18%,#fff)}
+.tlin{animation:fadein .5s}
+@media (max-width:380px){ .rd{font-size:15px} .av{padding:2px 7px} .tools .btn{font-size:15px;padding:6px 10px} .lr{font-size:15px} .tn{font-size:16px} .pc{width:38px;height:38px;font-size:16px} .dl{font-size:17px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+
+<!--nf-seo--><meta name="description" content="Class 7 Mathematics · Finding Common Ground: Animated lesson: common factors and multiples, HCF and LCM with factor trees and primes, co-prime numbers, the division ladder, HCF times LCM, and puzzles."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Finding Common Ground — Common Ground","description":"Class 7 Mathematics · Finding Common Ground: Animated lesson: common factors and multiples, HCF and LCM with factor trees and primes, co-prime numbers, the division ladder, HCF times LCM, and puzzles.","url":"https://notesflix101.com/notes/viim11-1.html","inLanguage":"en-IN","educationalLevel":"Class 7 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Finding Common Ground","isPartOf":{"@type":"Course","name":"Class 7 Mathematics notes","url":"https://notesflix101.com/learn/vii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+/* ---------- CLASS 7 · CHAPTER 11 KIT: factors, primes, floor tiles, strips, the division ladder ---------- */
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const N = J.N = {};
+N.gcd = (a,b) => { while(b){ const t=a%b; a=b; b=t; } return a; };
+N.lcm = (a,b) => a/N.gcd(a,b)*b;
+N.pf = n => { const o=[]; for(let p=2;p*p<=n;p++) while(n%p===0){ o.push(p); n/=p; } if(n>1) o.push(n); return o; };
+N.prime = n => n>1&&N.pf(n).length===1;
+N.fac = n => { const o=[]; for(let i=1;i<=n;i++) if(n%i===0) o.push(i); return o; };
+N.x = a => a.join(' × ');
+N.prod = a => a.reduce((m,v)=>m*v,1);
+N.PC = {2:PAL.sky,3:PAL.orange,5:PAL.pink,7:'#3FAE2A',11:PAL.purple,13:PAL.teal};
+N.pc = p => N.PC[p]||PAL.red;
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+const G = J.G = {};
+/* a floor w × h (units) drawn at scale s from ox,oy, covered with square tiles of side t; tiles that would be cut are red */
+G.room = (w,hh,t,ox,oy,s,u) => { let g='';
+  if(t){ for(let x=0;x<w;x+=t) for(let y=0;y<hh;y+=t){ const tw=Math.min(t,w-x), th=Math.min(t,hh-y), cut=tw<t||th<t, k=(x/t+y/t)%2;
+    g+=`<rect x="${r1(ox+x*s)}" y="${r1(oy+y*s)}" width="${r1(tw*s)}" height="${r1(th*s)}" fill="${cut?'#FF9C9C':k?'#BFE8FF':'#8FD3FF'}" stroke="${cut?'#D12B2B':'#2D7FB8'}" stroke-width="${t*s>8?1.6:.8}"${cut?' stroke-dasharray="3 2"':''}/>`; } }
+  const W=r1(w*s), H=r1(hh*s);
+  return `<rect x="${ox-4}" y="${oy-4}" width="${W+8}" height="${H+8}" rx="5" fill="#E9D3AE" stroke="#8A5A2B" stroke-width="2"/><rect x="${ox}" y="${oy}" width="${W}" height="${H}" fill="#FFF7E6"/><g${J.calm?'':' class="tlin"'}>${g}</g>`+
+    `<text x="${r1(ox+W/2)}" y="${oy-9}" font-size="13" ${FONT} text-anchor="middle" fill="${PAL.ink}">${w} ${u}</text><text x="${r1(ox+W+9)}" y="${r1(oy+H/2+4)}" font-size="13" ${FONT} fill="${PAL.ink}">${hh} ${u}</text>`; };
+/* a round prime chip */
+G.pchip = (x,y,p,r,ring) => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r||13}" fill="${N.pc(p)}" stroke="${ring?PAL.sun:'#fff'}" stroke-width="${ring?4:2.5}"/><text x="${r1(x)}" y="${r1(y+5)}" font-size="${p>9?12:15}" ${FONT} text-anchor="middle" fill="#fff">${p}</text>`;
+/* strips: rows [{len, seg, c}] drawn from x0 at scale s, rows dy apart starting at y0 */
+G.strip = (len,seg,c,x0,y,s) => { let g=''; for(let a=0,k=0;a<len;a+=seg,k++) g+=`<rect x="${r1(x0+a*s)}" y="${y}" width="${r1(seg*s)}" height="20" rx="4" fill="${k%2?shade(c,.35):c}" stroke="${shade(c,-.35)}" stroke-width="1.5"/>`; return g; };
+G.ruler = (max,x0,y,s,ev) => { let g=`<line x1="${x0}" y1="${y}" x2="${r1(x0+max*s)}" y2="${y}" stroke="${PAL.ink}" stroke-width="2"/>`;
+  for(let v=0;v<=max;v+=ev) g+=`<line x1="${r1(x0+v*s)}" y1="${y-4}" x2="${r1(x0+v*s)}" y2="${y+4}" stroke="${PAL.ink}" stroke-width="1.5"/><text x="${r1(x0+v*s)}" y="${y-7}" font-size="10" ${FONT} text-anchor="middle" fill="${PAL.ink}">${v}</text>`; return g; };
+
+/* ---------- CLASS 7 · CHAPTER 11 WIDGETS: tile floor, tap-all, factor split, prime pairs, strips, division ladder ---------- */
+
+/* tile a floor. rounds {w, h, opts:[tile sides], ans (largest side that fits), ask, why} */
+W.tile = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🟦',c,names); let r=0, R, lock=false;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const {svg}=svgBox(w.body,[320,180],cfg.title);
+  const rd=h('div',{class:'rd','aria-live':'polite'}), tools=h('div',{class:'tools'}), nx=nextBtn(ui); w.body.append(rd,tools,h('div',{class:'row'},nx));
+  const U=cfg.unit||'ft';
+  function draw(t){ const s=Math.min(270/R.w,138/R.h); svg.innerHTML=G.room(R.w,R.h,t,r1(150-R.w*s/2),r1(28+(138-R.h*s)/2),s,U); }
+  function load(){ R=cfg.rounds[r]; lock=false; q.textContent=R.ask; rd.textContent=''; nx.style.display='none'; tools.innerHTML='';
+    R.opts.forEach(t=>tools.append(h('button',{class:'btn',onclick:e=>pick(t,e.currentTarget)},`${t} ${U}`))); draw(0); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function pick(t,b){ if(lock) return false; draw(t); [...tools.children].forEach(x=>x.classList.toggle('pk',x===b));
+    if(R.w%t||R.h%t){ const bad=R.w%t?R.w:R.h; rd.textContent=`${bad} ÷ ${t} ${cfg.notExact||'is not exact'}`; shakeIt(rd); w.say(`${cfg.cutTxt||'Cut tiles!'} ${t} ${cfg.notDiv||'does not divide'} ${bad}.`,'oops','kabir'); return false; }
+    const n=(R.w/t)*(R.h/t); rd.textContent=`${R.w/t} × ${R.h/t} = ${n} ${cfg.tilesWord||'tiles'}`;
+    if(t!==R.ans){ w.say(`${cfg.fitsTxt||'It fits!'} ${n} ${cfg.tilesWord||'tiles'}. ${cfg.biggerTxt||'Try a bigger tile.'}`,'happy','riya'); return 'small'; }
+    lock=true; w.say(R.why,'cheer'); confetti(rd); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>pick(R.ans,[...tools.children][R.opts.indexOf(R.ans)])===true;
+  w.wrong=()=>{ const t=R.opts.find(t=>R.w%t||R.h%t); return t!=null&&pick(t,null)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; w.svg=svg; return w; };
+
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    R.nums.forEach(v=>{ const b=h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* split a number into primes: tap a composite, pick a factor pair, until every piece is prime. rounds {n, ask, why} */
+W.split = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🌳',c,names); let r=0, R, leaves=[], sel=-1, lock=false;
+  const q=h('div',{class:'qtext'}), hist=h('div',{class:'lad'}), row=h('div',{class:'seqrow'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,hist,row,opts,h('div',{class:'row'},re,nx));
+  function line(){ hist.append(h('div',{class:'lr'},(hist.children.length?'= ':`${R.n} = `)+N.x(leaves))); [...hist.children].forEach((x,i,a)=>x.classList.toggle('now',i===a.length-1)); }
+  function draw(){ row.innerHTML=''; leaves.forEach((v,i)=>{ const p=N.prime(v); row.append(h('button',{class:'ch '+(p?'pr':'cp')+(i===sel?' sel':''),style:p?`--pc:${N.pc(v)}`:null,'aria-label':String(v),onclick:()=>tapL(i)},String(v))); }); }
+  function load(){ R=cfg.rounds[r]; leaves=[R.n]; sel=-1; lock=false; q.textContent=R.ask; hist.innerHTML=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function pairs(n){ const o=[]; for(let a=2;a*a<=n;a++) if(n%a===0) o.push([a,n/a]); return o; }
+  function tapL(i){ if(lock) return false; const v=leaves[i]; if(N.prime(v)){ shakeIt(row.children[i]); w.say(`${v} ${cfg.isPrime||'is prime. It cannot split!'}`,'oops','kabir'); return false; }
+    sel=i; draw(); const ps=pairs(v), real=[ps[0]].concat(ps.length>1?[ps[ps.length-1]]:[]), sp=N.pf(v)[0], fake=[sp,v/sp+1];
+    opts.innerHTML=''; shuffle(real.concat([fake])).forEach(p=>{ const b=h('button',{class:'opt',onclick:()=>choose(p,b)},N.x(p)); b._p=p; opts.append(b); }); w.say(`${cfg.splitTxt||'Split'} ${v} ${cfg.intoTwo||'into two factors.'}`,'think','riya'); return true; }
+  function choose(p,b){ if(lock||sel<0) return false; const v=leaves[sel];
+    if(p[0]*p[1]!==v){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(`${N.x(p)} = ${p[0]*p[1]}, ${cfg.notWord||'not'} ${v}.`,'oops','kabir'); return false; }
+    leaves.splice(sel,1,p[0],p[1]); leaves.sort((a,b2)=>a-b2); sel=-1; opts.innerHTML=''; line(); draw();
+    if(leaves.every(N.prime)){ lock=true; w.say(R.why,'cheer'); confetti(row); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+    else w.say(cfg.moreTxt||'Good! Tap a white number to split it again.','happy','riya'); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(!lock&&g++<30){ const i=leaves.findIndex(v=>!N.prime(v)); tapL(i); const sp=N.pf(leaves[i])[0]; choose([sp,leaves[i]/sp]); } return lock; };
+  w.wrong=()=>{ const i=leaves.findIndex(v=>!N.prime(v)); if(i<0) return false; tapL(i); const b=[...opts.children].find(x=>x._p[0]*x._p[1]!==leaves[i]); return choose(b._p,b)===false; };
+  w.leaves=()=>leaves.slice(); w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* pair the same primes of two numbers, then find the HCF (paired primes) or LCM (all of one + the other's spares). rounds {a, b, mode:'hcf'|'lcm', ask, why} */
+W.match = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔗',c,names); let r=0, R, A=[], B=[], sel=null, ph='pair', np=0, ans=0;
+  const q=h('div',{class:'qtext'}), pa=h('div',{class:'pm'}), pb=h('div',{class:'pm'}), out=h('div',{class:'rd'}), q2=h('div',{class:'qtext'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,pa,pb,out,q2,opts,h('div',{class:'row'},re,nx)); const TAG='abcdefgh';
+  function rowOf(box,n,L,side){ box.innerHTML=''; const sr=h('div',{class:'seqrow'}); box.append(h('div',{class:'pl'},`${n} =`),sr);
+    L.forEach((it,i)=>{ const b=h('button',{class:'pc'+(it.m>=0?' pr':'')+(sel&&sel.side===side&&sel.i===i?' sel':''),style:`--pc:${N.pc(it.p)}`,'aria-label':`${it.p}${it.m>=0?' paired':''}`,onclick:()=>tap(side,i)},String(it.p),it.m>=0?h('span',{class:'tg2'},TAG[it.m]):null);
+      if(ph!=='pair'&&R.mode==='hcf'&&it.m<0) b.classList.add('dim'); if(ph!=='pair'&&R.mode==='lcm'&&side==='b'&&it.m>=0) b.classList.add('dim'); sr.append(b); }); }
+  function draw(){ rowOf(pa,R.a,A,'a'); rowOf(pb,R.b,B,'b'); }
+  const more=()=>A.some(x=>x.m<0&&B.some(y=>y.m<0&&y.p===x.p));
+  function load(){ R=cfg.rounds[r]; A=N.pf(R.a).map(p=>({p,m:-1})); B=N.pf(R.b).map(p=>({p,m:-1})); sel=null; ph='pair'; np=0; q.textContent=R.ask; out.textContent=''; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw();
+    if(!more()) toAns(); else w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(side,i){ if(ph!=='pair') return false; const L=side==='a'?A:B, it=L[i]; if(it.m>=0){ w.say(cfg.paired||'That one is paired already.','oops','kabir'); return false; }
+    if(!sel||sel.side===side){ sel={side,i}; draw(); w.say(cfg.otherTxt||'Now tap the same prime in the other row.','think','riya'); return true; }
+    const o=(sel.side==='a'?A:B)[sel.i]; if(o.p!==it.p){ sel=null; draw(); w.say(`${o.p} ${cfg.andWord||'and'} ${it.p} ${cfg.diffTxt||'are different primes. Pick a match!'}`,'oops','kabir'); return false; }
+    o.m=np; it.m=np; np++; sel=null; draw(); if(more()){ w.say(cfg.goodTxt||'A pair! Find another.','happy','riya'); return true; } toAns(); return true; }
+  function toAns(){ ph='ans'; draw(); const pr=A.filter(x=>x.m>=0).map(x=>x.p), sp=B.filter(x=>x.m<0).map(x=>x.p);
+    if(R.mode==='hcf'){ ans=N.prod(pr); out.textContent=pr.length?`${cfg.pairedWord||'Paired'}: ${N.x(pr)}`:(cfg.noPair||'No pairs at all!'); q2.textContent=cfg.askH||'So the HCF is…'; }
+    else { ans=R.a*N.prod(sp); out.textContent=N.x(A.map(x=>x.p).concat(sp).sort((x,y)=>x-y)); q2.textContent=cfg.askL||'So the LCM is…'; }
+    const ps=[...new Set(A.concat(B).map(x=>x.p))]; const cand=[...new Set([ans*ps[0],ans/ps[0],R.mode==='hcf'?N.lcm(R.a,R.b):N.gcd(R.a,R.b),R.a*R.b,ans*(ps[1]||3),ans+R.a].filter(v=>Number.isInteger(v)&&v>0&&v!==ans))];
+    opts.innerHTML=''; shuffle([ans,...shuffle(cand).slice(0,2)]).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(cfg.multTxt||'Multiply them!','think','kabir'); }
+  function pick(o,b){ if(ph!=='ans') return false; if(o!==ans){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(cfg.multHint||'Multiply the bright chips carefully.','oops','kabir'); return false; }
+    ph='done'; if(b) b.classList.add('ok'); w.say(R.why,'cheer'); confetti(opts); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(ph==='pair'&&g++<40){ const i=A.findIndex(x=>x.m<0&&B.some(y=>y.m<0&&y.p===x.p)); const j=B.findIndex(y=>y.m<0&&y.p===A[i].p); tap('a',i); tap('b',j); }
+    return pick(ans,[...opts.children].find(x=>x.textContent===String(ans))); };
+  w.wrong=()=>{ const i=A.findIndex(x=>x.m<0), j=B.findIndex(y=>y.m<0&&y.p!==A[i].p); if(i<0||j<0) return false; tap('a',i); return tap('b',j)===false; };
+  w.ans=()=>ans; w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* build strips (or count beats) until all rows are equal: a common multiple. rounds {ns:[…], names:[…], max, ev, unit, ask, why} */
+W.strips = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎀',c,names); let r=0, R, L=[], lock=false;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const {svg}=svgBox(w.body,[320,120],cfg.title);
+  const rd=h('div',{class:'rd'}), tools=h('div',{class:'tools'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(rd,tools,h('div',{class:'row'},re,nx)); const COL=[PAL.pink,PAL.sky,PAL.orange];
+  function draw(){ const n=R.ns.length, s=280/R.max; svg.setAttribute('viewBox',`0 0 320 ${44+n*32}`); let g=G.ruler(R.max,22,26,s,R.ev);
+    R.ns.forEach((v,i)=>{ const y=38+i*32; g+=G.strip(L[i],v,COL[i],22,y,s); g+=`<text x="${r1(Math.min(300,24+L[i]*s+4))}" y="${y+15}" font-size="12" ${FONT} text-anchor="${L[i]*s>250?'end':'start'}" fill="${PAL.ink}" stroke="#fff" stroke-width="3" paint-order="stroke">${L[i]?L[i]+' '+R.unit:R.names[i]}</text>`; });
+    if(lock) g+=`<line x1="${r1(22+L[0]*s)}" y1="30" x2="${r1(22+L[0]*s)}" y2="${40+n*32}" stroke="${PAL.purple}" stroke-width="3" stroke-dasharray="5 4"/>`;
+    svg.innerHTML=g; rd.innerHTML=''; R.ns.forEach((v,i)=>{ const ms=[]; for(let k=v;k<=L[i];k+=v) ms.push(k); rd.append(h('span',{class:'av',style:`--ac:${COL[i]}`},`${R.names[i]}: ${ms.length?ms.slice(-4).join(', '):'0'}`)); }); }
+  function load(){ R=cfg.rounds[r]; L=R.ns.map(()=>0); lock=false; q.textContent=R.ask; nx.style.display='none'; tools.innerHTML='';
+    R.ns.forEach((v,i)=>tools.append(h('button',{class:'btn',style:`background:${COL[i]}`,onclick:()=>add(i)},`＋ ${R.names[i]} ${v}`))); draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function add(i){ if(lock) return false; const mx=Math.max(...L); if(L[i]===mx&&L.some(v=>v<mx)){ shakeIt(tools.children[i]); w.say(cfg.shortTxt||'That one is already longest. Grow a shorter one!','oops','kabir'); return false; }
+    if(L[i]+R.ns[i]>R.max){ w.say(cfg.tooLong||'Too long! Press reset.','oops','kabir'); return false; }
+    L[i]+=R.ns[i]; if(L.every(v=>v===L[0])){ lock=true; draw(); w.say(R.why,'cheer'); confetti(rd); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+    draw(); w.say(cfg.goTxt||'Keep growing the shorter one.','happy','riya'); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(!lock&&g++<80){ add(L.indexOf(Math.min(...L))); } return lock; };
+  w.wrong=()=>{ if(L.every(v=>v===L[0])) add(0); return add(L.indexOf(Math.max(...L)))===false; };
+  w.len=()=>L[0]; w.next=()=>nx.click(); w.R=()=>R; w.svg=svg; return w; };
+
+/* the division ladder: divide both numbers by a common factor until nothing is shared; then read the HCF and LCM. rounds {a, b, ask, why} */
+W.divl = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🪜',c,names); let r=0, R, cur=[], divs=[], ph='div', hcf=0, lcm=0;
+  const q=h('div',{class:'qtext'}), lad=h('div',{class:'dl'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,lad,tools,q2,opts,h('div',{class:'row'},re,nx));
+  function draw(){ lad.innerHTML=''; let a=R.a, b=R.b; divs.forEach(d=>{ lad.append(h('span',{class:'dd'},String(d)),h('span',{class:'nb'},String(a)),h('span',{class:'nb'},String(b))); a/=d; b/=d; });
+    lad.append(h('span',{},''),h('span',{class:'lt'},String(a)),h('span',{class:'lt'},String(b))); }
+  function cands(){ const [a,b]=cur, g=N.gcd(a,b), v=[]; if(g>1){ v.push(N.pf(g)[0]); if(g%10===0&&!v.includes(10)) v.push(10); else if(g!==v[0]&&g<=30) v.push(g); }
+    const bad=[2,3,5,7,4,9,10,11].find(d=>!v.includes(d)&&((a%d===0)!==(b%d===0)))||[2,3,5,7,11,13].find(d=>a%d&&b%d); return shuffle(v.concat(bad?[bad]:[])); }
+  function tl(){ tools.innerHTML=''; if(ph!=='div') return; cands().forEach(d=>tools.append(h('button',{class:'btn',onclick:e=>pickD(d,e.currentTarget)},`÷ ${d}`))); tools.append(h('button',{class:'btn y',onclick:()=>stop()},cfg.stopTxt||'✋ Nothing shared')); }
+  function load(){ R=cfg.rounds[r]; cur=[R.a,R.b]; divs=[]; ph='div'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); tl(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function pickD(d,b){ if(ph!=='div') return false; const [x,y]=cur; if(x%d||y%d){ if(b) shakeIt(b); w.say(`${d} ${cfg.notBoth||'does not divide both'} ${x} ${cfg.andWord||'and'} ${y}.`,'oops','kabir'); return false; }
+    divs.push(d); cur=[x/d,y/d]; draw(); tl(); w.say(`${x} ÷ ${d} = ${x/d}, ${y} ÷ ${d} = ${y/d}`,'happy','riya'); return true; }
+  function stop(){ if(ph!=='div') return false; const g=N.gcd(cur[0],cur[1]); if(g>1){ w.say(`${cur[0]} ${cfg.andWord||'and'} ${cur[1]} ${cfg.stillTxt||'still share'} ${N.pf(g)[0]}!`,'oops','kabir'); return false; }
+    hcf=N.prod(divs); lcm=hcf*cur[0]*cur[1]; ph='hcf'; tl(); ask(hcf,cfg.askH||'HCF = product of the left column =',[hcf*cur[0],hcf*cur[1],lcm,divs[0]]); return true; }
+  function ask(v,t,c2){ q2.textContent=t; opts.innerHTML=''; const ws=[...new Set(c2.filter(x=>x!==v&&x>0))].slice(0,2); shuffle([v,...ws]).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pickA(o,e.currentTarget)},String(o)))); w.say(cfg.readTxt||'Read it off the ladder!','think','kabir'); }
+  function pickA(o,b){ if(ph!=='hcf'&&ph!=='lcm') return false; const want=ph==='hcf'?hcf:lcm; if(o!==want){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(ph==='hcf'?(cfg.hintH||'Multiply only the left column.'):(cfg.hintL||'Multiply the left column and the bottom row.'),'oops','kabir'); return false; }
+    if(ph==='hcf'){ ph='lcm'; ask(lcm,cfg.askL||'LCM = left column × bottom row =',[lcm/cur[0],lcm*2,R.a*R.b,hcf*cur[0]]); w.say(`HCF = ${N.x(divs)} = ${hcf}`,'happy','riya'); return true; }
+    ph='done'; if(b) b.classList.add('ok'); w.say(R.why,'cheer'); confetti(opts); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(ph==='div'&&g++<20){ const k=N.gcd(cur[0],cur[1]); if(k===1) stop(); else pickD(N.pf(k)[0]); } pickA(hcf); pickA(lcm); return ph==='done'; };
+  w.wrong=()=>{ const [a,b]=cur; const d=[2,3,4,5,7,9,10,11,13].find(d=>a%d||b%d); return pickD(d)===false; };
+  w.hl=()=>[hcf,lcm]; w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 7 Maths · Ganita Prakash Part 2 · Chapter 11 · Finding Common Ground
+    (All wording is original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, N = J.N, G = J.G;
+const shuffle = J.shuffle;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const r1 = v => Math.round(v*10)/10;
+const FF = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const RAW = (id,s,a,d,x,y) => ({k:'rw'+id,x:x||0,y:y||0,s,a:a||'fade',d});
+const PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=r1(t.length*fz*.56+20); return {k:'pl'+id,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${r1(fz*.36)}" font-size="${fz}" ${FF} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop',d}; };
+
+/* ---------- floors and factor rows ---------- */
+const ROOM = (w,hh,t,u) => { const s=Math.min(250/w,128/hh); return RAW('room',G.room(w,hh,t,r1(160-w*s/2),r1(30+(128-hh*s)/2),s,u||'ft')); };
+const FROW = (id,y,n,hi,d) => { const f=N.fac(n), st=Math.min(30,250/(f.length-1)), it=[TX('fl'+id,24,y+5,String(n),15,P.purple,d)];
+  f.forEach((v,i)=>{ const on=hi&&hi.includes(v), x=r1(58+i*st); it.push({k:'fc'+id+v,x,y,s:`<circle r="11" fill="${on?P.sun:'#fff'}" stroke="${on?P.orange:P.purple}" stroke-width="${on?3:2}"/><text y="4" font-size="${v>99?8.5:v>9?10:12}" ${FF} text-anchor="middle" fill="${P.ink}">${v}</text>`,a:'pop',d:d!=null?d+i*.04:null}); }); return it; };
+/* ---------- rice sacks and bags ---------- */
+const SACK = (id,x,y,t,c,d) => RAW('sk'+id,`<path d="M-34 -30 Q-40 -42 -26 -44 L26 -44 Q40 -42 34 -30 Q48 10 36 38 Q0 50 -36 38 Q-48 10 -34 -30Z" fill="${c}" stroke="${SH(c,-.4)}" stroke-width="2.5"/><path d="M-26 -36 H26" stroke="${SH(c,-.4)}" stroke-width="3"/><text y="10" font-size="17" ${FF} text-anchor="middle" fill="${P.ink}">${t}</text>`,'pop',d,x,y);
+const BAG = (id,x,y,t,c,d) => ({k:'bg'+id,x,y,s:`<path d="M-10 -12 L10 -12 L13 13 Q0 17 -13 13Z" fill="${c}" stroke="${SH(c,-.4)}" stroke-width="1.5"/><text y="6" font-size="9" ${FF} text-anchor="middle" fill="${P.ink}">${t}</text>`,a:'pop',d});
+const BAGS = (id,n,x0,y,c,d0) => Array.from({length:n},(_,i)=>BAG(id+i,x0+(i%5)*27,y+Math.floor(i/5)*30,'12',c,(d0||0)+i*.05));
+/* ---------- factor trees ---------- */
+const TREE = (id,node,dep,x,y,dx,dy,path,out) => { out=out||[]; path=path||'r'; const v=Array.isArray(node)?node[0]:node, pr=N.prime(v);
+  out.push({k:'tn'+id+path,x,y,s:pr?G.pchip(0,0,v,13):`<rect x="-19" y="-12" width="38" height="24" rx="10" fill="#fff" stroke="${P.purple}" stroke-width="2.5"/><text y="5" font-size="14" ${FF} text-anchor="middle" fill="${P.ink}">${v}</text>`,a:'pop'});
+  if(Array.isArray(node)&&dep>0){ [[node[1],-1],[node[2],1]].forEach(([ch,sg],j)=>{ const cx=x+sg*dx, cy=y+dy; out.unshift(RAW('tl'+id+path+j,`<line x1="${x}" y1="${y+12}" x2="${r1(cx)}" y2="${cy-13}" stroke="${P.ink}" stroke-width="2"/>`));
+    TREE(id,ch,dep-1,r1(cx),cy,dx*.62,dy,path+j,out); }); }
+  return out; };
+const T84 = [84,2,[42,2,[21,3,7]]], T84B = [84,[4,2,2],[21,3,7]], T108 = [108,[12,[4,2,2],3],[9,3,3]];
+/* ---------- prime rows and links ---------- */
+const PX = (i,x0) => (x0||110)+i*34;
+const PROW = (id,y,n,ring,x0,d) => { const it=[TX('pn'+id,(x0||110)-24,y+5,`${n} =`,15,P.ink,d,'end')]; N.pf(n).forEach((p,i)=>it.push({k:'pc'+id+i,x:PX(i,x0),y,s:G.pchip(0,0,p,13,ring&&ring.includes(i)),a:'pop',d:d!=null?d+i*.05:null})); return it; };
+const LNK = (id,i,j,y1,y2,x0,d) => RAW('lk'+id,`<path d="M${PX(i,x0)} ${y1+14} L${PX(j,x0)} ${y2-14}" stroke="${P.purple}" stroke-width="3" stroke-dasharray="5 4"/>`,'fade',d);
+/* ---------- strips ---------- */
+const BAR = (id,y,seg,cnt,c,max,d) => RAW('br'+id,G.strip(seg*cnt,seg,c,22,y,280/max),'fade',d);
+const RUL = (max,ev) => RAW('rul'+max,G.ruler(max,22,30,280/max,ev));
+const VL = (id,v,max,d) => RAW('vl'+id,`<line x1="${r1(22+v*280/max)}" y1="36" x2="${r1(22+v*280/max)}" y2="112" stroke="${P.purple}" stroke-width="3" stroke-dasharray="5 4"/>`,'fade',d);
+/* ---------- the division ladder ---------- */
+const LD = [[10,630,770],[7,63,77],[0,9,11]];
+const LADR = (k,hiL,hiB) => { const it=[]; for(let i=0;i<=k;i++){ const rw=LD[i], y=44+i*38;
+  if(i<k){ it.push(RAW('ldl'+i,`<path d="M132 ${y-18} V${y+14} H268" fill="none" stroke="${P.ink}" stroke-width="2.5"/>`,'fade'));
+    it.push({k:'ldd'+i,x:108,y,s:`<circle r="16" fill="${hiL?P.sun:P.sky}" stroke="#fff" stroke-width="2.5"/><text y="6" font-size="16" ${FF} text-anchor="middle" fill="${P.ink}">${rw[0]}</text>`,a:'pop'}); }
+  const c=i===k&&hiB?SH(P.pink,-.2):P.ink; it.push(TX('lda'+i,170,y+6,String(rw[1]),19,c)); it.push(TX('ldb'+i,236,y+6,String(rw[2]),19,c)); } return it; };
+/* ---------- puzzle pictures ---------- */
+const GATES = (id,x,y,n,each,d) => { let s=''; for(let i=0;i<n;i++){ const gx=i*11; s+=`<path d="M${gx} 0 V-22 Q${gx+4} -28 ${gx+8} -22 V0" fill="none" stroke="#8A5A2B" stroke-width="2.5"/>`; }
+  return RAW('gt'+id,`<g transform="translate(${-n*5.5+1.5} 0)">${s}</g><text y="18" font-size="13" ${FF} text-anchor="middle" fill="${P.ink}">${n} gates</text>${each?`<text y="34" font-size="12" ${FF} text-anchor="middle" fill="${SH(P.lime,-.45)}">${each}</text>`:''}`,'pop',d,x,y); };
+const BOX = d => RAW('box',`<path d="M70 70 L190 70 L230 44 L110 44Z" fill="#F3D9A4" stroke="#8A5A2B" stroke-width="2.5"/><path d="M190 70 L230 44 L230 120 L190 146Z" fill="#E2BE7E" stroke="#8A5A2B" stroke-width="2.5"/><rect x="70" y="70" width="120" height="76" fill="#FBE7BE" stroke="#8A5A2B" stroke-width="2.5"/><text x="130" y="164" font-size="13" ${FF} text-anchor="middle" fill="${P.ink}">36 cm</text><text x="56" y="112" font-size="13" ${FF} text-anchor="end" fill="${P.ink}">12 cm</text><text x="234" y="92" font-size="13" ${FF} fill="${P.ink}">18 cm</text>`,'fade',d);
+const CUBES = (t,d) => { let s=''; const sc=120/36; for(let x=0;x<36;x+=t) for(let y=0;y<12;y+=t) s+=`<rect x="${r1(70+x*sc)}" y="${r1(70+y*sc*76/40)}" width="${r1(t*sc)}" height="${r1(t*sc*76/40)}" fill="none" stroke="${P.purple}" stroke-width="1.5"/>`; return RAW('cb'+t,s,'fade',d); };
+const BLINK = (id,y,ev,max,c,lab,d) => { const s0=280/max; let s=`<line x1="22" y1="${y}" x2="302" y2="${y}" stroke="${P.ink}" stroke-width="2"/><text x="22" y="${y-12}" font-size="12" ${FF} fill="${P.ink}">${lab}</text>`;
+  for(let v=0;v<=max;v+=ev) s+=`<circle cx="${r1(22+v*s0)}" cy="${y}" r="7" fill="${c}" stroke="#fff" stroke-width="2"/>`; return RAW('bl'+id,s,'fade',d); };
+const TLINE = (max,ev,y) => { let s=''; for(let v=0;v<=max;v+=ev) s+=`<text x="${r1(22+v*280/max)}" y="${y}" font-size="10" ${FF} text-anchor="middle" fill="${P.ink}">${v}</text>`; return RAW('tl'+max,s); };
+const FR = (id,x,y,a,b,c,d) => RAW('fr'+id,`<text y="-4" font-size="18" ${FF} text-anchor="middle" fill="${c||P.ink}">${a}</text><line x1="-13" y1="2" x2="13" y2="2" stroke="${c||P.ink}" stroke-width="2.5"/><text y="22" font-size="18" ${FF} text-anchor="middle" fill="${c||P.ink}">${b}</text>`,'pop',d,x,y);
+const OP = (id,x,y,t,d) => TX('op'+id,x,y+8,t,20,P.ink,d);
+
+window.CONTENT = {
+  meta:{
+    short:'Finding Common Ground',
+    kicker:'Class 7 · Maths · Chapter 11',
+    title:'Finding Common Ground',
+    tag:'Tiles, rice bags, torans and ladders: meet HCF and LCM!',
+    hello:'Two numbers can share factors and share multiples. Today we find the biggest factor they share and the smallest multiple they share!',
+    go:'Start exploring ➜',
+    foot:'Ganita Prakash · Class 7 · Part 2 · Finding Common Ground · common factors and square tiles, the highest common factor (HCF or GCD) with rice bags, prime factorisation with factor trees, HCF from shared primes, common multiples and the LCM with toran strips, LCM from primes, patterns and co-prime numbers, the division ladder, HCF × LCM = product, and puzzles'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Common factors: square tiles ---------- */
+  { id:'tiles', icon:'🟦', short:'Tiles', title:'Common factors and tiles', color:P.sky, sub:'A tile must fit both sides exactly',
+    scene:{steps:[
+    SAY(SCN([ROOM(16,12,0),PILL('nc',160,184,'no cut tiles allowed!',P.pink,.4)]),'Sameeksha wants square tiles for her floor','riya','happy','No tile may be cut!'),
+    SAY(SCN([ROOM(16,12,3)],'3 ft tiles: 16 ÷ 3 is not exact'),'3 ft tiles? Some tiles get cut','kabir','oops','3 does not divide 16.'),
+    SAY(SCN([ROOM(16,12,2)],'2 ft tiles: 8 × 6 = 48 tiles'),'2 ft tiles fit with no cutting','riya','happy','2 divides both 16 and 12.'),
+    SAY(SCN([ROOM(16,12,4)],'4 ft tiles: 4 × 3 = 12 tiles'),'4 ft tiles fit too, with fewer tiles','kabir','cheer','Bigger tiles, less work!'),
+    SAY(SCN([FROW('a',70,12,[1,2,4],0),FROW('b',120,16,[1,2,4],.3)],'Common factors of 12 and 16: 1, 2, 4'),'The tile side must divide 12 and 16','riya','think','Those are the common factors.'),
+    SAY(SCN([ROOM(16,12,4),PILL('bt',160,184,'biggest tile: 4 ft',P.purple,.3)]),'The largest common factor gives the biggest tile','kabir','wow','8 ft fails: 8 does not divide 12.')
+    ]},
+    widgets:[
+    {type:'tile',title:'Tile the floor',how:'Tap a tile size. Find the biggest one that fits exactly.',host:'kabir',hello:'Red tiles are cut tiles. We want none!',
+    rounds:[{w:16,h:12,opts:[2,3,4,6,8],ans:4,ask:'Floor: 16 ft by 12 ft. Biggest square tile?',why:'4 divides 16 and 12: 4 × 3 = 12 tiles.'},
+    {w:15,h:9,opts:[2,3,5,9],ans:3,ask:'Floor: 15 ft by 9 ft. Biggest square tile?',why:'3 divides 15 and 9: 5 × 3 = 15 tiles.'},
+    {w:24,h:18,opts:[3,4,6,8,9],ans:6,ask:'Floor: 24 ft by 18 ft. Biggest square tile?',why:'6 divides 24 and 18: 4 × 3 = 12 tiles.'}],end:'Tiling expert!'},
+    {type:'tapall',title:'Common factor hunt',how:'Tap every number that divides both.',hello:'A common factor divides both numbers exactly.',
+    rounds:[{ask:'Tap every common factor of 18 and 30.',nums:[1,2,3,4,5,6,7,8,9,10,12,15],good:[1,2,3,6],why:'1, 2, 3 and 6 divide both 18 and 30.',hint:v=>`${v} does not divide ${18%v?18:30}.`},
+    {ask:'Tap every common factor of 20 and 28.',nums:[1,2,3,4,5,6,7,8,10,14],good:[1,2,4],why:'1, 2 and 4. 20 = 4 × 5 and 28 = 4 × 7.',hint:v=>`${v} does not divide ${20%v?20:28}.`}],end:'Factor finder!'}
+    ]},
+  /* ---------- 2. HCF: rice bags ---------- */
+  { id:'hcf', icon:'🌾', short:'HCF', title:'The greatest of all: HCF', color:P.orange, sub:'The biggest factor two numbers share',
+    scene:{steps:[
+    SAY(SCN([SACK('a',95,96,'84 kg','#F6E3B4'),SACK('b',225,96,'108 kg','#F2D49A',.2)],'Farm A: 84 kg  ·  Farm B: 108 kg'),'Lekhana packs rice into equal bags','riya','happy','Same weight in every bag.'),
+    SAY(SCN([SACK('a',95,96,'84 kg','#F6E3B4'),SACK('b',225,96,'108 kg','#F2D49A'),PILL('a7',95,30,'84 ÷ 7 = 12 ✓',P.lime,.2),PILL('b7',225,30,'108 ÷ 7 ✗',P.red,.4)],'108 ÷ 7 = 15, remainder 3'),'7 kg bags leave some rice over','kabir','oops','7 does not divide 108.'),
+    SAY(SCN([FROW('a',66,84,[1,2,3,4,6,12],0),FROW('b',124,108,[1,2,3,4,6,12],.3)],'Common factors: 1, 2, 3, 4, 6, 12'),'List both factors, then spot the common ones','riya','think','Six common factors!'),
+    SAY(SCN([FROW('a',66,84,[12]),FROW('b',124,108,[12]),PILL('hc',160,160,'HCF = 12',P.purple,.3,18)],'Highest Common Factor (HCF) = 12'),'The biggest common factor is the HCF','kabir','wow','HCF: highest common factor.'),
+    SAY(SCN([BAGS('x',7,40,60,'#F6E3B4'),BAGS('y',9,190,60,'#F2D49A',.3),TX('nx',94,150,'7 bags',15),TX('ny',244,150,'9 bags',15,P.ink,.3)],'84 ÷ 12 = 7 and 108 ÷ 12 = 9'),'12 kg bags: 16 bags, nothing left over','riya','cheer','7 + 9 = 16 bags in all.'),
+    SAY(SCN([PILL('g1',160,70,'HCF = GCD',P.orange,0,20),TX('g2',160,124,'Greatest Common Divisor',18,P.purple,.3)],'divisor = factor'),'Another name for HCF is GCD','kabir','happy','Divisor means the same as factor.')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Find the HCF',how:'Tap all common factors, then pick the HCF.',host:'riya',hello:'Find every common factor first.',thenHello:'All found! Which is the highest?',
+    rounds:[{ask:'Tap all common factors of 84 and 108.',nums:[1,2,3,4,5,6,7,8,9,10,12,14,18],good:[1,2,3,4,6,12],then:{ask:'So the HCF of 84 and 108 is…',opts:[12,6,84],a:12,hint:'Pick the biggest common factor.'},why:'HCF(84, 108) = 12: 7 + 9 = 16 bags of 12 kg.',hint:v=>`${v} does not divide ${84%v?84:108}.`},
+    {ask:'Tap all common factors of 45 and 60.',nums:[1,2,3,4,5,6,9,10,12,15,20],good:[1,3,5,15],then:{ask:'So the HCF of 45 and 60 is…',opts:[15,5,3],a:15,hint:'Pick the biggest common factor.'},why:'45 = 15 × 3 and 60 = 15 × 4. HCF = 15.',hint:v=>`${v} does not divide ${45%v?45:60}.`}],end:'HCF hunter!'},
+    {type:'quiz',title:'HCF quick check',how:'Tap the right answer.',
+    qs:[
+    {q:'HCF of 50 and 60?',opts:['10','5','300'],a:0,why:'50 = 10 × 5 and 60 = 10 × 6. 5 and 6 share nothing more.',hint:'Find the biggest number that divides both.'},
+    {q:'Ribbons of 18 cm and 24 cm are cut into equal pieces, as long as possible. How long is each piece?',opts:['6 cm','3 cm','72 cm'],a:0,why:'HCF(18, 24) = 6. That gives 3 + 4 = 7 pieces.',hint:'Longest equal pieces: think HCF.'},
+    {q:'HCF of 81 and 243?',opts:['81','3','27'],a:0,why:'243 = 81 × 3, so 81 divides both.',hint:'Does 81 divide 243?'},
+    {q:'Which is a common factor of 35 and 56?',opts:['7','5','8'],a:0,why:'35 = 7 × 5 and 56 = 7 × 8.',hint:'Try each one on both numbers.'}
+    ]}
+    ]},
+  /* ---------- 3. Prime factorisation ---------- */
+  { id:'tree', icon:'🌳', short:'Primes', title:'Prime factorisation', color:P.lime, sub:'Break a number into primes',
+    scene:{steps:[
+    SAY(SCN([[2,3,5,7,11,13].map((p,i)=>({k:'pp'+i,x:60+i*40,y:80,s:G.pchip(0,0,p,16),a:'pop'})),TX('pq',160,136,'only 1 and itself divide a prime',15,P.purple,.4)],'Primes: 2, 3, 5, 7, 11, 13, …'),'A prime has exactly two factors','riya','happy','1 is not a prime.'),
+    SAY(SCN([TREE('a',T84,1,160,34,60,42)],'84 = 2 × 42'),'Split 84 into any two factors','kabir','think','Any pair will do!'),
+    SAY(SCN([TREE('a',T84,3,160,34,60,42)],'42 = 2 × 21  ·  21 = 3 × 7'),'Keep splitting until every piece is prime','riya','happy','Primes are the leaves.'),
+    SAY(SCN([TREE('a',T84,3,160,34,60,42)],'84 = 2 × 2 × 3 × 7',{lc:SH(P.lime,-.45)}),'Multiply the leaves: the prime factorisation','kabir','cheer','Every leaf is a prime.'),
+    SAY(SCN([TREE('b',T84B,2,160,34,60,42)],'84 = 4 × 21 = 2 × 2 × 3 × 7'),'Start with 4 × 21: same primes!','riya','wow','The primes never change.'),
+    SAY(SCN([TREE('c',T108,3,160,30,60,38)],'108 = 2 × 2 × 3 × 3 × 3'),'Each number has just one prime factorisation','kabir','happy','Only the order can change.')
+    ]},
+    widgets:[
+    {type:'split',title:'Factor splitter',how:'Tap a white number, then pick a factor pair. Stop when all are prime.',hello:'Coloured circles are primes. White numbers can still split.',
+    rounds:[{n:60,ask:'Break 60 into primes.',why:'60 = 2 × 2 × 3 × 5.'},{n:90,ask:'Break 90 into primes.',why:'90 = 2 × 3 × 3 × 5.'},{n:108,ask:'Break 108 into primes.',why:'108 = 2 × 2 × 3 × 3 × 3.'}],end:'Prime splitter!'},
+    {type:'quiz',title:'Prime check',how:'Tap the right answer.',
+    qs:[
+    {q:'Which is the prime factorisation of 72?',opts:['2 × 2 × 2 × 3 × 3','8 × 9','2 × 3 × 12'],a:0,why:'Every factor is prime. 8, 9 and 12 are not prime.',hint:'Every factor must be a prime.'},
+    {q:'Which number is 2 × 3 × 5 × 7?',opts:['210','17','105'],a:0,why:'2 × 3 = 6, 6 × 5 = 30, 30 × 7 = 210.',hint:'Multiply step by step.'},
+    {q:'Is 1 a prime number?',opts:['No, it has only one factor','Yes','Only sometimes'],a:0,why:'A prime has exactly two factors. 1 has just one.',hint:'Count the factors of 1.'}
+    ]}
+    ]},
+  /* ---------- 4. HCF using primes ---------- */
+  { id:'hcfp', icon:'🔗', short:'HCF by primes', title:'HCF using primes', color:P.purple, sub:'Pair the primes both numbers share',
+    scene:{steps:[
+    SAY(SCN([PROW('a',70,84),PROW('b',140,108,null,110,.3)],'Write both numbers as primes'),'Write both numbers as products of primes','riya','happy','Factor trees help here.'),
+    SAY(SCN([PROW('a',70,84),PROW('b',140,108),LNK('1',0,0,70,140,110,0),LNK('2',1,1,70,140,110,.3),LNK('3',2,2,70,140,110,.6)],'Pair the primes they share'),'Join each prime that appears in both','kabir','think','Two 2s and one 3 match.'),
+    SAY(SCN([PROW('a',70,84,[0,1,2]),PROW('b',140,108,[0,1,2]),LNK('1',0,0,70,140),LNK('2',1,1,70,140),LNK('3',2,2,70,140)],'HCF = 2 × 2 × 3 = 12',{lc:SH(P.purple,-.3)}),'Multiply the shared primes to get the HCF','riya','cheer','Same answer as listing!'),
+    SAY(SCN([PILL('l1',160,70,'84 = 12 × 7',P.sky,0,17),PILL('l2',160,124,'108 = 12 × 9',P.orange,.3,17)],'7 and 9 share no factor except 1'),'The leftovers share nothing more','kabir','wow','So 12 really is the highest.'),
+    SAY(SCN([PROW('c',70,72,[0,1,2,3,4],120),PROW('d',140,144,[0,1,2,4,5],120),[0,1,2].map(i=>LNK('c'+i,i,i,70,140,120,i*.15)),LNK('c3',3,4,70,140,120,.45),LNK('c4',4,5,70,140,120,.6)],'72 = 6 × 12, 144 = 8 × 18, yet HCF = 72'),'Composite pieces can hide shared primes','riya','think','Always go down to primes.'),
+    SAY(SCN([PROW('e',70,35,null,130),PROW('f',140,72,null,130,.3),PILL('h1',250,70,'HCF = 1',P.purple,.5)],'35 and 72 share no prime'),'Nothing shared? Then the HCF is 1','kabir','happy','Only 1 divides both.')
+    ]},
+    widgets:[
+    {type:'match',title:'Prime pairs: HCF',how:'Tap a prime in one row, then the same prime in the other row.',hello:'Pair every prime the two numbers share.',
+    rounds:[{a:24,b:180,mode:'hcf',ask:'Find the HCF of 24 and 180.',why:'Shared: 2 × 2 × 3 = 12. HCF = 12.'},
+    {a:240,b:378,mode:'hcf',ask:'Find the HCF of 240 and 378.',why:'Shared: 2 × 3 = 6. HCF = 6.'},
+    {a:400,b:2500,mode:'hcf',ask:'Find the HCF of 400 and 2500.',why:'Shared: 2 × 2 × 5 × 5 = 100. HCF = 100.'}],end:'Prime pairer!'},
+    {type:'quiz',title:'HCF by primes',how:'Tap the right answer.',
+    qs:[
+    {q:'HCF of 42, 75 and 24?',opts:['3','6','1'],a:0,why:'42 = 2 × 3 × 7, 75 = 3 × 5 × 5, 24 = 2 × 2 × 2 × 3. Only 3 is in all three.',hint:'Which prime is in all three?'},
+    {q:'72 = 6 × 12 and 144 = 8 × 18. Do 72 and 144 share only the factor 1?',opts:['No, their HCF is 72','Yes, only 1','Their HCF is 6'],a:0,why:'144 = 72 × 2, so 72 divides both.',hint:'Break them into primes first.'},
+    {q:'HCF of 77 and 725?',opts:['1','7','11'],a:0,why:'77 = 7 × 11 and 725 = 5 × 5 × 29. No prime is shared.',hint:'Write both as primes.'}
+    ]}
+    ]},
+  /* ---------- 5. Common multiples and LCM ---------- */
+  { id:'lcm', icon:'🎀', short:'LCM', title:'Least, but not last: LCM', color:P.pink, sub:'The smallest multiple two numbers share',
+    scene:{steps:[
+    SAY(SCN([RUL(48,4),BAR('a',44,6,1,P.pink,48),BAR('b',84,8,1,P.sky,48,.3),TX('an',80,74,'Anshu: 6 cm',13,P.ink,.2,'start'),TX('gn',80,114,'Guna: 8 cm',13,P.ink,.4,'start')],'Each toran is made of equal strips'),'Anshu and Guna make torans from strips','riya','happy','Both torans must be equal.'),
+    SAY(SCN([RUL(48,4),BAR('a',44,6,4,P.pink,48),BAR('b',84,8,1,P.sky,48)],'Anshu: 6, 12, 18, 24, …'),"Anshu's lengths are multiples of 6",'kabir','happy','Add 6 each time.'),
+    SAY(SCN([RUL(48,4),BAR('a',44,6,4,P.pink,48),BAR('b',84,8,3,P.sky,48)],'Guna: 8, 16, 24, …'),"Guna's lengths are multiples of 8",'riya','happy','Add 8 each time.'),
+    SAY(SCN([RUL(48,4),BAR('a',44,6,4,P.pink,48),BAR('b',84,8,3,P.sky,48),VL('1',24,48,.2)],'Both reach 24 cm!'),'They first match at 24 cm','kabir','wow','24 is in both lists.'),
+    SAY(SCN([RUL(48,4),BAR('a',44,6,8,P.pink,48),BAR('b',84,8,6,P.sky,48),VL('1',24,48),VL('2',48,48,.3)],'Common multiples: 24, 48, 72, …'),'They match again at 48, 72, and so on','riya','think','The list never ends!'),
+    SAY(SCN([RUL(48,4),BAR('a',44,6,4,P.pink,48),BAR('b',84,8,3,P.sky,48),VL('1',24,48),PILL('lc',160,150,'LCM = 24',P.purple,.3,18)],'Least Common Multiple (LCM) = 24'),'The smallest common multiple is the LCM','kabir','cheer','LCM: least common multiple.')
+    ]},
+    widgets:[
+    {type:'strips',title:'Toran builder',how:'Add strips to the shorter toran until both match.',hello:'Grow the shorter toran each time.',
+    rounds:[{ns:[6,8],names:['Anshu','Guna'],max:50,ev:4,unit:'cm',ask:'6 cm and 8 cm strips. Make both torans equal.',why:'Both are 24 cm. LCM(6, 8) = 24.'},
+    {ns:[4,10],names:['Anshu','Guna'],max:44,ev:4,unit:'cm',ask:'4 cm and 10 cm strips this time.',why:'Both are 20 cm. LCM(4, 10) = 20.'},
+    {ns:[9,12],names:['Anshu','Guna'],max:40,ev:4,unit:'cm',ask:'9 cm and 12 cm strips now.',why:'Both are 36 cm. LCM(9, 12) = 36.'}],end:'Toran maker!'},
+    {type:'tapall',title:'Common multiple hunt',how:'Tap every number in both tables, then pick the LCM.',host:'kabir',hello:'A common multiple is in both times tables.',thenHello:'All found! Which is the least?',
+    rounds:[{ask:'Tap the common multiples of 4 and 6.',nums:[8,10,12,14,16,18,20,24,28,30,32,36],good:[12,24,36],then:{ask:'So the LCM of 4 and 6 is…',opts:[12,24,2],a:12,hint:'Pick the smallest common multiple.'},why:'12, 24 and 36 are in both tables. LCM = 12.',hint:v=>`${v} is not in the ${v%4?4:6} times table.`},
+    {ask:'Tap the common multiples of 5 and 6.',nums:[10,12,15,18,20,24,25,30,35,36,40,60],good:[30,60],then:{ask:'So the LCM of 5 and 6 is…',opts:[30,60,11],a:30,hint:'Pick the smallest common multiple.'},why:'30 and 60 are in both tables. LCM = 30.',hint:v=>`${v} is not in the ${v%5?5:6} times table.`}],end:'Multiple master!'}
+    ]},
+  /* ---------- 6. LCM using primes ---------- */
+  { id:'lcmp', icon:'🧮', short:'LCM by primes', title:'LCM using primes', color:P.teal, sub:'Each prime as many times as it appears most',
+    scene:{steps:[
+    SAY(SCN([PROW('a',62,6),PROW('b',122,8,null,110,.3)],'6 = 2 × 3  ·  8 = 2 × 2 × 2'),'The LCM must hold all primes of both','riya','happy','So both numbers divide it.'),
+    SAY(SCN([PROW('a',62,6,[0]),PROW('b',122,8,[0]),LNK('1',0,0,62,122,110,.2)],'A shared 2 is counted once'),'A shared prime is counted only once','kabir','think','One 2 can serve both.'),
+    SAY(SCN([PROW('a',62,6,[0]),PROW('b',122,8,[0]),LNK('1',0,0,62,122),PILL('r',160,158,'2 × 2 × 2 × 3 = 24',P.teal,.3,16)],'All of 8, plus the spare 3 from 6'),'Take all of 8, plus the spare 3','riya','cheer','Same 24 as the strips!'),
+    SAY(SCN([PROW('c',62,30,[0,1],120),PROW('d',122,72,[0,3],120,.3),LNK('c1',0,0,62,122,120,.5),LNK('c2',1,3,62,122,120,.7)],'30 = 2 × 3 × 5  ·  72 = 2 × 2 × 2 × 3 × 3'),'Now try 30 and 72','kabir','think','Pair the shared primes first.'),
+    SAY(SCN([PROW('c',62,30,[0,1],120),PROW('d',122,72,[0,3],120),LNK('c1',0,0,62,122,120),LNK('c2',1,3,62,122,120)],'LCM = 2 × 2 × 2 × 3 × 3 × 5 = 360',{lc:SH(P.teal,-.45)}),'Each prime as many times as it appears most','riya','happy','72 gives three 2s, 30 adds a 5.'),
+    SAY(SCN([PILL('k1',160,70,'360 ÷ 30 = 12 ✓',P.sky,0,17),PILL('k2',160,124,'360 ÷ 72 = 5 ✓',P.orange,.3,17)],'LCM(30, 72) = 360'),'Check: the LCM divides by both numbers','kabir','cheer','It works!')
+    ]},
+    widgets:[
+    {type:'match',title:'Prime pairs: LCM',how:'Pair the shared primes, then find the LCM.',host:'kabir',hello:'Shared primes count once. Spares all come along.',askL:'LCM = all of the top row × the spare primes below =',
+    rounds:[{a:36,b:54,mode:'lcm',ask:'Find the LCM of 36 and 54.',why:'2 × 2 × 3 × 3 × 3 = 108. LCM = 108.'},
+    {a:20,b:30,mode:'lcm',ask:'Find the LCM of 20 and 30.',why:'2 × 2 × 3 × 5 = 60. LCM = 60.'},
+    {a:222,b:370,mode:'lcm',ask:'Find the LCM of 222 and 370.',why:'2 × 3 × 5 × 37 = 1110. LCM = 1110.'}],end:'LCM builder!'},
+    {type:'quiz',title:'LCM quick check',how:'Tap the right answer.',
+    qs:[
+    {q:'LCM of 12 and 18?',opts:['36','216','6'],a:0,why:'12 = 2 × 2 × 3, 18 = 2 × 3 × 3. LCM = 2 × 2 × 3 × 3 = 36.',hint:'Each prime as many times as it appears most.'},
+    {q:'Which number is a multiple of both 8 and 12?',opts:['48','36','20'],a:0,why:'48 = 8 × 6 = 12 × 4.',hint:'Check each in both tables.'},
+    {q:'LCM of 3 and 24?',opts:['24','72','3'],a:0,why:'3 divides 24, so 24 is already a multiple of 3.',hint:'Is 24 in the 3 times table?'}
+    ]}
+    ]},
+  /* ---------- 7. Patterns and properties ---------- */
+  { id:'props', icon:'🔍', short:'Patterns', title:'Patterns and co-prime numbers', color:P.red, sub:'Shortcuts that always work',
+    scene:{steps:[
+    SAY(SCN([PILL('p1',160,62,'18 = 6 × 3',P.sky,0,18),TX('p2',160,116,'6 divides 18',17,P.purple,.3)],'HCF(6, 18) = 6  ·  LCM(6, 18) = 18'),'One divides the other? Then it is easy','riya','happy','HCF is the small one, LCM the big one.'),
+    SAY(SCN([FROW('a',70,8,[1]),FROW('b',124,9,[1],.3)],'Neighbours 8 and 9 share only 1'),'Consecutive numbers always have HCF 1','kabir','think','A common factor must divide 1.'),
+    SAY(SCN([PILL('c1',160,62,'8 and 9',P.orange,0,18),PILL('c2',160,116,'co-prime!',P.purple,.3,18)],'HCF = 1 means co-prime (relatively prime)'),'HCF 1 means the numbers are co-prime','riya','wow','They need not be primes!'),
+    SAY(SCN([PILL('d1',160,70,'LCM(8, 9) = 8 × 9 = 72',P.teal,0,17),PILL('d2',160,124,'LCM(7, 11) = 77',P.pink,.3,17)],'Co-prime: LCM = product'),'For co-prime numbers, LCM is the product','kabir','happy','Nothing shared, so multiply.'),
+    SAY(SCN([PILL('e1',160,62,'HCF(10, 12) = 2',P.sky,0,17),PILL('e2',160,116,'HCF(14, 16) = 2',P.orange,.3,17)],'Consecutive even numbers: HCF = 2'),'Two consecutive even numbers have HCF 2','riya','think','Both even, and they differ by 2.'),
+    SAY(SCN([PILL('f1',160,62,'HCF(12, 18) = 6',P.purple,0,17),PILL('f2',160,116,'LCM(12, 18) = 36',P.teal,.3,17),TX('f3',160,156,'36 = 6 × 6',16,P.ink,.6)],'The HCF always divides the LCM'),'The HCF always divides the LCM','kabir','cheer','HCF ≤ each number ≤ LCM.')
+    ]},
+    widgets:[
+    {type:'sortBins',title:'Co-prime or not?',how:'Drag (or tap) each pair into a box.',hello:'Co-prime means the HCF is 1.',
+    bins:[{label:'Co-prime (HCF 1)',c:P.lime},{label:'Share a factor',c:P.orange}],
+    items:[{t:'8, 9',a:8,b:9},{t:'15, 28',a:15,b:28},{t:'7, 11',a:7,b:11},{t:'25, 36',a:25,b:36},{t:'12, 18',a:12,b:18},{t:'14, 21',a:14,b:21},{t:'16, 24',a:16,b:24},{t:'21, 35',a:21,b:35}],
+    bin:v=>N.gcd(v.a,v.b)===1?0:1, hint:v=>`Look for a number that divides both ${v.a} and ${v.b}.`, right:v=>`HCF(${v.a}, ${v.b}) = ${N.gcd(v.a,v.b)}.`, end:'Co-prime spotter!'},
+    {type:'quiz',title:'Pattern check',how:'Tap the right answer.',
+    qs:[
+    {q:'m and n are two different primes. Their LCM is…',opts:['m × n','m + n','1'],a:0,why:'Two different primes share nothing, so the LCM is the product.',hint:'What do two primes share?'},
+    {q:'HCF of two consecutive odd numbers, like 15 and 17?',opts:['1','2','15'],a:0,why:'They differ by 2 and are odd, so only 1 divides both.',hint:'Can 2 divide an odd number?'},
+    {q:'LCM(5, k) = k. What must be true?',opts:['5 divides k','k divides 5','k is prime'],a:0,why:'The LCM equals one number when the other number divides it.',hint:'Think of 6 and 18.'}
+    ]}
+    ]},
+  /* ---------- 8. The division ladder ---------- */
+  { id:'ladder', icon:'🪜', short:'Ladder', title:'The division ladder', color:P.sky, sub:'A fast way to get HCF and LCM together',
+    scene:{steps:[
+    SAY(SCN([LADR(0)],'630 and 770'),'A faster way: the division ladder','riya','happy','Divide both numbers together.'),
+    SAY(SCN([LADR(1)],'630 ÷ 10 = 63  ·  770 ÷ 10 = 77'),'Both end in 0, so divide by 10','kabir','happy','10 divides both exactly.'),
+    SAY(SCN([LADR(2)],'63 ÷ 7 = 9  ·  77 ÷ 7 = 11'),'63 and 77 share 7: divide again','riya','happy','9 and 11 are left.'),
+    SAY(SCN([LADR(2),PILL('st',160,170,'9 and 11: nothing shared',P.red,.2,14)]),'9 and 11 share nothing, so stop','kabir','think','They are co-prime.'),
+    SAY(SCN([LADR(2,true)],'HCF = 10 × 7 = 70',{lc:SH(P.sky,-.45)}),'Multiply the left column to get the HCF','riya','cheer','Any common divisor can be used.'),
+    SAY(SCN([LADR(2,true,true)],'LCM = 10 × 7 × 9 × 11 = 6930',{lc:SH(P.pink,-.3)}),'Left column times bottom row gives the LCM','kabir','wow','Shared part once, spares once.')
+    ]},
+    widgets:[
+    {type:'divl',title:'Climb the ladder',how:'Tap a divisor that divides both. Stop when nothing is shared.',hello:'Pick a number that divides both, or stop.',
+    rounds:[{a:48,b:60,ask:'Ladder for 48 and 60.',why:'HCF = 12, LCM = 12 × 4 × 5 = 240.'},{a:84,b:108,ask:'Ladder for 84 and 108.',why:'HCF = 12, LCM = 12 × 7 × 9 = 756.'},{a:90,b:150,ask:'Ladder for 90 and 150.',why:'HCF = 30, LCM = 30 × 3 × 5 = 450.'}],end:'Ladder climber!'},
+    {type:'order',title:'Ladder steps',how:'Tap the steps in the right order.',hello:'What comes first?',
+    rounds:[{ask:'Put the ladder method in order.',items:[{t:'Write the two numbers side by side'},{t:'Divide both by a number that divides both'},{t:'Write the answers on the next row'},{t:'Repeat until nothing is shared'},{t:'HCF = left column multiplied'},{t:'LCM = left column × bottom row'}],why:'That is the whole ladder method!'}],end:'Method master!'}
+    ]},
+  /* ---------- 9. HCF × LCM = product ---------- */
+  { id:'prod', icon:'✖️', short:'HCF × LCM', title:'HCF × LCM = product', color:P.lime, sub:'A rule for any two numbers',
+    scene:{steps:[
+    SAY(SCN([PROW('a',62,12,[0,2]),PROW('b',122,18,[0,1]),LNK('1',0,0,62,122),LNK('2',2,1,62,122)],'HCF(12, 18) = 6  ·  LCM(12, 18) = 36'),'Take 12 and 18 again','riya','happy','HCF is 6 and LCM is 36.'),
+    SAY(SCN([PILL('a',160,90,'HCF × LCM = 6 × 36 = 216',P.purple,0,17)],'6 × 36 = 216'),'Multiply the HCF and the LCM','kabir','think','We get 216.'),
+    SAY(SCN([PILL('a',160,70,'HCF × LCM = 6 × 36 = 216',P.purple,0,17),PILL('b',160,124,'12 × 18 = 216',P.orange,.3,17)],'Same answer!'),'Multiply the two numbers: also 216!','riya','wow','Not just luck!'),
+    SAY(SCN([TX('h',160,54,'HCF = 2 × 3',17,P.purple),TX('l',160,90,'LCM = (2 × 3) × 2 × 3',17,P.teal,.2),TX('t',160,130,'12 × 18 = (2 × 2 × 3) × (2 × 3 × 3)',15,P.ink,.4)],'HCF × LCM uses every prime of both'),'Together they use each prime exactly once','kabir','happy','Same primes as 12 × 18.'),
+    SAY(SCN([TX('m1',160,52,'HCF 4, LCM 48, one number 12',16,P.ink),TX('m2',160,96,'4 × 48 = 192',18,P.purple,.3),TX('m3',160,138,'192 ÷ 12 = 16',18,SH(P.lime,-.45),.6)],'The other number is 16'),'Use it to find a missing number','riya','cheer','Other = HCF × LCM ÷ 12.'),
+    SAY(SCN([PILL('c',160,70,'HCF(12, 16) = 4 ✓',P.sky,0,17),PILL('d',160,124,'LCM(12, 16) = 48 ✓',P.teal,.3,17)],'This rule is for two numbers only'),'Always check your answer','kabir','happy','Careful: it works for pairs.')
+    ]},
+    widgets:[
+    {type:'tapall',title:'HCF 1, LCM 66',how:'Tap every number that could be in the pair.',hello:'Each number must divide the LCM.',thenHello:'Now find a partner.',
+    rounds:[{ask:'Two numbers have HCF 1 and LCM 66. Tap each number that could be one of them.',nums:[1,2,3,4,6,9,11,12,22,33,44,66],good:[1,2,3,6,11,22,33,66],then:{ask:'If one number is 6, the other is…',opts:[11,33,12],a:11,hint:'1 × 66 = 6 × ?'},why:'Pairs: (1, 66), (2, 33), (3, 22), (6, 11).',hint:v=>`${v} does not divide 66, so it cannot be in the pair.`}],end:'Pair finder!'},
+    {type:'quiz',title:'Missing numbers',how:'Tap the right answer.',
+    qs:[
+    {q:'HCF = 6, LCM = 180 and one number is 36. The other number is…',opts:['30','60','6480'],a:0,why:'6 × 180 = 1080 and 1080 ÷ 36 = 30.',hint:'Other = HCF × LCM ÷ 36.'},
+    {q:'Two numbers multiply to 300. Their HCF is 5. Their LCM is…',opts:['60','1500','295'],a:0,why:'LCM = 300 ÷ 5 = 60. For example 15 and 20.',hint:'HCF × LCM = product.'},
+    {q:'Can two numbers have HCF 4 and LCM 30?',opts:['No, 4 does not divide 30','Yes','Only if both are even'],a:0,why:'The HCF must always divide the LCM.',hint:'Does the HCF divide the LCM?'}
+    ]}
+    ]},
+  /* ---------- 10. Puzzles ---------- */
+  { id:'puzzles', icon:'🧩', short:'Puzzles', title:'Puzzles with HCF and LCM', color:P.orange, sub:'Split into parts, or meet again',
+    scene:{steps:[
+    SAY(SCN([GATES('a',60,100,3),GATES('b',160,100,5,null,.2),GATES('c',260,100,7,null,.4)],'Fewer than 200 cows'),'Cows split equally into 3, 5, 7 gates','riya','think','How many cows are there?'),
+    SAY(SCN([GATES('a',60,100,3,'35 each'),GATES('b',160,100,5,'21 each'),GATES('c',260,100,7,'15 each'),PILL('cw',160,170,'LCM(3, 5, 7) = 105',P.purple,.3,16)]),'The count must be a common multiple','kabir','cheer','105 cows! 210 is too many.'),
+    SAY(SCN([BOX()],'Box: 36 cm × 18 cm × 12 cm'),'Which cubes fill a box with no gaps?','riya','think','The side must divide all three.'),
+    SAY(SCN([BOX(),CUBES(6,.2)],'2, 3 or 6 cm cubes fit. HCF = 6'),'Common factors of 12, 18, 36 work','kabir','happy','9 fails: 9 does not divide 12.'),
+    SAY(SCN([TLINE(24,4,40),BLINK('r',72,4,24,P.red,'every 4 s'),BLINK('b',106,6,24,P.sky,'every 6 s',.3),VL('x',12,24,.6),VL('y',24,24,.8)],'Together at 0, 12, 24 seconds'),'Lights blink every 4 s and 6 s','riya','wow','LCM(4, 6) = 12 seconds.'),
+    SAY(SCN([FR('a',40,90,1,4),OP('a',70,90,'+'),FR('b',100,90,1,6),OP('b',130,90,'='),FR('c',160,90,3,12,P.purple),OP('c',190,90,'+'),FR('d',220,90,2,12,P.purple),OP('d',250,90,'='),FR('e',282,90,5,12,SH(P.lime,-.45),.4)],'Common denominator = LCM(4, 6) = 12'),'Adding fractions? Use the LCM as denominator','kabir','cheer','Mahaviracharya used this idea!'),
+    SAY(SCN([PILL('s1',160,66,'HCF: biggest equal parts',P.purple,0,16),PILL('s2',160,120,'LCM: first time they meet',P.pink,.3,16)],'Which one does the puzzle need?'),'HCF splits up, LCM meets up','riya','cheer','Now try the puzzles!')
+    ]},
+    widgets:[
+    {type:'strips',title:'Blink together',how:'Tap the light that is behind until they line up.',icon:'💡',hello:'Move the one that is behind.',
+    rounds:[{ns:[4,6],names:['Red','Blue'],max:30,ev:2,unit:'s',ask:'Lights blink every 4 s and 6 s. When together again?',why:'Together at 12 s. LCM(4, 6) = 12.'},
+    {ns:[3,4,6],names:['A','B','C'],max:28,ev:2,unit:'s',ask:'Three bells ring every 3, 4 and 6 s. When together?',why:'Together at 12 s. LCM(3, 4, 6) = 12.'}],end:'Timing star!'},
+    {type:'tapall',title:'Cube packer',how:'Tap the cube sides that fill the box, then pick the biggest.',host:'kabir',hello:'The side must divide 12, 18 and 36.',thenHello:'Now the biggest cube!',
+    rounds:[{ask:'Box: 12 cm × 18 cm × 36 cm. Tap the cube sides that fill it with no gaps.',nums:[2,3,4,5,6,8,9,12],good:[2,3,6],then:{ask:'Biggest cube that fits?',opts:[6,12,3],a:6,hint:'It must divide all three sides.'},why:'HCF(12, 18, 36) = 6, so 6 cm cubes are the biggest.',hint:v=>`${v} does not divide ${[12,18,36].find(x=>x%v)}.`}],end:'Box packer!'},
+    {type:'quiz',title:'Puzzle time',how:'Tap the right answer.',
+    qs:[
+    {q:'Cows pass equally through 3, 5 or 7 gates. There are fewer than 200. How many cows?',opts:['105','35','210'],a:0,why:'LCM(3, 5, 7) = 105, and 210 is over 200.',hint:'It must be a multiple of 3, 5 and 7.'},
+    {q:'In a game, groups of 6 or 9 leave no one out, but groups of 10 do. How many children could play?',opts:['36','90','45'],a:0,why:'36 is a multiple of 6 and 9, not of 10. 90 is a multiple of 10.',hint:'A multiple of 6 and 9, but not of 10.'},
+    {q:'Smallest number that is a multiple of 1, 2, 3, 4, 5, 6, 8, 9 and 10?',opts:['360','720','180'],a:0,why:'8 = 2 × 2 × 2, 9 = 3 × 3, and 5: 8 × 9 × 5 = 360.',hint:'Each prime as many times as it appears most.'}
+    ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Maths Arcade', intro:'60 seconds of HCF and LCM action. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const W3=(ans,c)=>[...new Set(c.map(String).filter(x=>x!==ans&&x!=='0'&&!x.includes('.')))].slice(0,3);
+    const cop=()=>{ let m,n; do{ m=rnd(1,8); n=rnd(2,9); }while(m===n||N.gcd(m,n)!==1); return [m,n]; };
+    return [
+    ()=>{ const g=rnd(2,12), [m,n]=cop(), a=g*m, b=g*n; return {ask:`HCF of ${a} and ${b}?`,ans:String(g),wrong:W3(String(g),[g*2,g*m*n,Math.max(a,b),g+1,g-1])}; },
+    ()=>{ let a,b; do{ a=rnd(2,12); b=rnd(2,12); }while(a===b); const l=N.lcm(a,b); return {ask:`LCM of ${a} and ${b}?`,ans:String(l),wrong:W3(String(l),[a*b,l*2,N.gcd(a,b),a+b,l+a])}; },
+    ()=>{ const g=rnd(2,9), [m,n]=cop(), a=g*m, b=g*n; const bad=[2,3,4,5,6,7,8,9,10,11].filter(d=>(a%d===0)!==(b%d===0)); if(bad.length<2) return {ask:`HCF of ${a} and ${b}?`,ans:String(g),wrong:W3(String(g),[g*2,a*b,g+1,g+2])};
+    return {ask:`Which is a common factor of ${a} and ${b}?`,ans:String(g),wrong:shuffle(bad).slice(0,2).map(String)}; },
+    ()=>{ const P2=[[8,9],[7,10],[9,16],[11,15],[5,12],[4,15],[14,15],[13,20]], Q=[[6,9],[8,12],[10,15],[14,21],[12,16],[9,15],[6,10],[15,25]]; const p=pick1(P2), q=shuffle(Q).slice(0,2);
+    return {ask:'Which pair is co-prime?',ans:p.join(', '),wrong:q.map(x=>x.join(', '))}; },
+    ()=>{ const g=rnd(2,6), [m,n]=cop(), a=g*m, b=g*n, l=g*m*n; return {ask:`HCF ${g}, LCM ${l}, one number ${a}. The other?`,ans:String(b),wrong:W3(String(b),[l/g,a,b+g,l,b*2])}; },
+    ()=>{ const n=pick1([12,18,20,24,28,30,36,40,42,45,48,50,54,60,63,72,84,90,96,100]), f=N.pf(n), ans=N.x(f);
+    const w1=N.x(f.slice(1)), w2=f.length>2?N.x([f[0]*f[1]].concat(f.slice(2))):N.x(f.concat([2])); return {ask:`Prime factorisation of ${n}?`,ans,wrong:[...new Set([w1,w2,N.x(f.concat([f[0]]))].filter(x=>x!==ans))].slice(0,2)}; },
+    ()=>{ const a=pick1([4,6,8,9,10,12,15]), b=pick1([6,8,10,12,14,15,20].filter(x=>x!==a)), l=N.lcm(a,b); return {ask:`Bells ring every ${a} min and ${b} min. Together again after?`,ans:`${l} min`,wrong:W3(`${l} min`,[a*b===l?l*2:a*b,N.gcd(a,b),a+b].map(v=>v+' min'))}; }
+    ]; })(),
+    badges:[
+    {min:150,name:'Common Ground Champion',c:P.sun,msg:'Gold! HCF and LCM are your friends.'},
+    {min:80,name:'Factor Finder',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+    {min:0,name:'Multiple Explorer',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+    'A common factor divides two numbers exactly. 1, 2 and 4 are the common factors of 12 and 16.',
+    'HCF (or GCD) = the highest common factor. HCF(84, 108) = 12, so the biggest equal bags of 84 kg and 108 kg rice are 12 kg.',
+    'Prime factorisation: split into factors until every piece is prime. 84 = 2 × 2 × 3 × 7. Every number has only one prime factorisation.',
+    'HCF by primes: multiply the primes the two numbers share. 84 = 2 × 2 × 3 × 7 and 108 = 2 × 2 × 3 × 3 × 3, so HCF = 2 × 2 × 3 = 12.',
+    'A common multiple is in both times tables. LCM = the least common multiple. LCM(6, 8) = 24.',
+    'LCM by primes: take each prime as many times as it appears most. LCM(30, 72) = 2 × 2 × 2 × 3 × 3 × 5 = 360.',
+    'If one number divides the other, HCF = smaller and LCM = bigger: HCF(6, 18) = 6, LCM(6, 18) = 18.',
+    'HCF 1 means co-prime. Consecutive numbers are always co-prime. For co-prime numbers, LCM = product: LCM(8, 9) = 72.',
+    'Division ladder: divide both by common factors until nothing is shared. HCF = left column multiplied; LCM = left column × bottom row.',
+    'For two numbers, HCF × LCM = product of the numbers: 6 × 36 = 12 × 18. The HCF always divides the LCM.',
+    'Puzzle tip: splitting into the biggest equal parts needs the HCF; meeting again or matching up needs the LCM.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+    {marks:'1 mark',q:'Write the prime factorisation of 180.',a:`180 = 2 × 90 = 2 × 2 × 45 = 2 × 2 × 3 × 15 = 2 × 2 × 3 × 3 × 5.<br><b>180 = 2 × 2 × 3 × 3 × 5</b>`},
+    {marks:'2 marks',q:'Find the HCF and LCM of 36 and 54 using prime factorisation.',a:`36 = 2 × 2 × 3 × 3 and 54 = 2 × 3 × 3 × 3.<br>Shared primes: 2 × 3 × 3, so <b>HCF = 18</b>.<br>Each prime as many times as it appears most: 2 × 2 × 3 × 3 × 3, so <b>LCM = 108</b>.<br>Check: 18 × 108 = 1944 = 36 × 54.`},
+    {marks:'2 marks',q:'Two ropes are 84 m and 120 m long. They are cut into pieces of equal length, as long as possible, with nothing left over. Find the length of each piece and the number of pieces.',a:`The piece length must divide 84 and 120, and be as big as possible, so we need the HCF.<br>84 = 2 × 2 × 3 × 7 and 120 = 2 × 2 × 2 × 3 × 5. Shared: 2 × 2 × 3 = 12.<br>Each piece = <b>12 m</b>. Pieces = 84 ÷ 12 + 120 ÷ 12 = 7 + 10 = <b>17 pieces</b>.`},
+    {marks:'3 marks',q:'The HCF of two numbers is 6 and their LCM is 180. One number is 36. (a) Find the other number. (b) Check your answer.',a:`(a) For two numbers, HCF × LCM = product.<br>6 × 180 = 1080, so the other number = 1080 ÷ 36 = <b>30</b>.<br>(b) 36 = 2 × 2 × 3 × 3 and 30 = 2 × 3 × 5.<br>HCF = 2 × 3 = 6 ✓ and LCM = 2 × 2 × 3 × 3 × 5 = 180 ✓.`},
+    {marks:'3 marks',q:'Find the smallest number that is divisible by 3, 4, 5 and 7, and leaves a remainder of 10 when divided by 11.',a:`The number must be a multiple of LCM(3, 4, 5, 7) = 3 × 4 × 5 × 7 = 420 (they share no primes, since 4 = 2 × 2).<br>Test the multiples of 420 on division by 11:<br>420 → remainder 2, 840 → 4, 1260 → 6, 1680 → 8, 2100 → 10 ✓.<br>The number is <b>2100</b> (2100 = 11 × 190 + 10).`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
