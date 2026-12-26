@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viim10-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Operations with Integers · Class 7 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 7 Maths, Ganita Prakash Part 2 Chapter 10 Operations with Integers, with Riya and Kabir. It covers integers on the number line, adding and subtracting as carrom-coin moves where the final position is the sum of the moves, comparing integers, green and red tokens with zero pairs for adding and subtracting, subtracting as adding the opposite, multiplying a positive number as repeated jumps on the number line, the token bag model where a positive first number puts groups in and a negative first number takes groups out after adding zero pairs, why negative times positive is negative and negative times negative is positive, patterns in multiplication tables, even and odd numbers of negative factors, Brahmagupta’s rules of fortunes and debts for multiplying and dividing, a magic grid of integers with a constant product, dividing integers as undoing multiplication with the same sign rules, division by zero not defined and quotients that are not integers, and the commutative, associative and distributive properties, multiplying by 1, 0 and −1, smart calculation and test scoring, through a carrom-coin line, a token bag, frog jumps, a pattern ladder, a magic grid, sorting games, step ordering, quizzes, a Maths Arcade, a Remember card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* class 7 chapter 10 additions: read-outs, tool buttons, pattern ladder, magic grid */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.chip.tx{max-width:160px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.mvg{transition:transform .55s cubic-bezier(.35,1.35,.5,1)}
+.mvg.nod{transition:none}
+.lad{display:flex;flex-direction:column;gap:4px;margin:8px auto 0;max-width:300px}
+.lr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 10px;border-radius:14px;background:#F4F0FF;font:700 19px Fredoka,sans-serif;border:3px solid transparent}
+.lr .lv{min-width:56px;text-align:center;border-radius:10px;background:#fff;border:2px dashed #CFC4F0;color:var(--purple)}
+.lr.got .lv{border:2px solid var(--c);color:var(--ink);background:color-mix(in srgb,var(--c) 22%,#fff)}
+.lr.now{border-color:var(--c)}.lr.now .lv{animation:pulseb 1.1s infinite}
+.mg{display:grid;gap:5px;max-width:330px;margin:8px auto 0}
+.mh{display:grid;place-items:center;min-height:40px;border-radius:12px;background:#EDE7FB;font:700 17px Fredoka,sans-serif;color:var(--purple)}
+.mh.on{background:var(--sun);color:var(--ink)}.mh.c{background:none}
+.mc{min-height:44px;border:3px solid var(--c);border-radius:12px;background:#fff;font:700 18px Fredoka,sans-serif;cursor:pointer;touch-action:manipulation;padding:0;color:var(--ink);min-width:0}
+.mc.pk{background:var(--c);color:#fff;box-shadow:0 0 0 3px var(--sun)}
+.mc.x{opacity:.3;text-decoration:line-through;cursor:default}
+@media (max-width:380px){ .rd{font-size:15px} .av{padding:2px 7px} .tools .btn{font-size:15px;padding:6px 10px} .lr{font-size:17px} .mc{font-size:15px} .mh{font-size:15px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+
+<!--nf-seo--><meta name="description" content="Class 7 Mathematics · Operations with Integers: Animated lesson: integers on the number line, tokens, multiplying integers, why negative times negative is positive, Brahmagupta's rules, dividing integers and properties."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Operations with Integers — Integer Jumps","description":"Class 7 Mathematics · Operations with Integers: Animated lesson: integers on the number line, tokens, multiplying integers, why negative times negative is positive, Brahmagupta's rules, dividing integers and properties.","url":"https://notesflix101.com/notes/viim10-1.html","inLanguage":"en-IN","educationalLevel":"Class 7 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Operations with Integers","isPartOf":{"@type":"Course","name":"Class 7 Mathematics notes","url":"https://notesflix101.com/learn/vii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+/* ---------- CLASS 7 · CHAPTER 10 KIT: number lines, jumps, tokens, the token bag, sign patterns ---------- */
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+/* integers written with a true minus sign: fm −4, fb (−4), fs +4 / −4 */
+const fm = J.fm = v => v<0?'−'+(-v):String(v===0?0:v);
+const fb = J.fb = v => v<0?'('+fm(v)+')':fm(v);
+const fs = J.fs = v => v>0?'+'+v:fm(v);
+const K = J.K = {GR:'#2EA84A',RD:'#E8403F'};
+K.X = (lo,hi,v,x0,x1) => { x0=x0==null?22:x0; x1=x1==null?298:x1; return x0+(v-lo)*(x1-x0)/(hi-lo); };
+/* a number line from lo to hi at height y; labels every 1, 2 or 5 */
+K.nl = (lo,hi,y,o) => { o=o||{}; const X=v=>r1(K.X(lo,hi,v,o.x0,o.x1)); const span=hi-lo, ev=o.every||(span<=16?1:span<=30?2:5), fz=o.fs||(span<=16?12:11);
+  const xa=X(lo)-12, xb=X(hi)+12;
+  let s=`<line x1="${xa}" y1="${y}" x2="${xb}" y2="${y}" stroke="${PAL.ink}" stroke-width="3" stroke-linecap="round"/><path d="M${xa-3} ${y} l9 -5.5 v11z M${xb+3} ${y} l-9 -5.5 v11z" fill="${PAL.ink}"/>`;
+  for(let v=lo;v<=hi;v++){ const x=X(v), z=v===0, big=v%ev===0; s+=`<line x1="${x}" y1="${y-(z?8:big?5:3)}" x2="${x}" y2="${y+(z?8:big?5:3)}" stroke="${z?PAL.purple:PAL.ink}" stroke-width="${z?3:2}"/>`;
+    if(big) s+=`<text x="${x}" y="${y+21}" font-size="${z?fz+2:fz}" ${FONT} text-anchor="middle" fill="${z?PAL.purple:v<0?'#C0392B':'#1E7B34'}">${fm(v)}</text>`; }
+  return s; };
+/* a curved jump arrow from xa to xb above a line at height y */
+K.arc = (xa,xb,y,c,hh) => { const y0=y-6, m=(xa+xb)/2, top=y0-(hh!=null?hh:Math.min(36,8+Math.abs(xb-xa)*.3)), cy=2*top-y0;
+  const ang=Math.atan2(y0-cy,xb-m)*180/Math.PI;
+  return `<path d="M${r1(xa)} ${y0} Q${r1(m)} ${r1(cy)} ${r1(xb)} ${y0}" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M0 0 l-10 -5.5 v11z" fill="${c}" transform="translate(${r1(xb)} ${y0}) rotate(${r1(ang)})"/>`; };
+K.coin = () => `<circle r="11" fill="#F2D9A6" stroke="#A8692A" stroke-width="2.5"/><circle r="6.5" fill="none" stroke="#A8692A" stroke-width="1.6"/><circle r="2" fill="#A8692A"/>`;
+K.frog = () => { const g='#5CC24A', d='#2E7D32'; return `<ellipse cx="0" cy="4" rx="13" ry="9" fill="${g}" stroke="${d}" stroke-width="2"/><circle cx="-6" cy="-5" r="5" fill="${g}" stroke="${d}" stroke-width="2"/><circle cx="6" cy="-5" r="5" fill="${g}" stroke="${d}" stroke-width="2"/><circle cx="-6" cy="-5" r="2.2" fill="${PAL.ink}"/><circle cx="6" cy="-5" r="2.2" fill="${PAL.ink}"/><path d="M-5 6 Q0 10 5 6" stroke="${d}" stroke-width="2" fill="none" stroke-linecap="round"/>`; };
+/* a token: green +1 or red −1 */
+K.tok = (pos,r) => { r=r||11; const c=pos?K.GR:K.RD, a=r1(r*.48); return `<circle r="${r}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/><path d="M${-a} 0 H${a}${pos?` M0 ${-a} V${a}`:''}" stroke="#fff" stroke-width="${r>8?3:2}" stroke-linecap="round"/>`; };
+/* a cloth bag drawn around 0,0 */
+K.bag = (w,hh) => { const L=-w/2, R=w/2, T=-hh/2, B=hh/2;
+  return `<path d="M${L+16} ${T} Q${L} ${T} ${L} ${T+24} V${B-26} Q${L} ${B} ${L+30} ${B} H${R-30} Q${R} ${B} ${R} ${B-26} V${T+24} Q${R} ${T} ${R-16} ${T} Z" fill="#F6E7C8" stroke="#B5762E" stroke-width="3"/><path d="M${L+16} ${T} Q0 ${T+16} ${R-16} ${T}" fill="none" stroke="#B5762E" stroke-width="2" stroke-dasharray="5 4"/><path d="M-12 ${T-8} L0 ${T+2} L12 ${T-8} M0 ${T+2} L-6 ${T+12} M0 ${T+2} L6 ${T+12}" stroke="#B5762E" stroke-width="3" fill="none" stroke-linecap="round"/>`; };
+/* slot i of a grid of tokens: cols across, centred on cx, first row at y0 */
+K.slot = (i,cols,cx,y0,gx,gy) => [cx+((i%cols)-(cols-1)/2)*gx, y0+Math.floor(i/cols)*gy];
+
+/* ---------- CLASS 7 · CHAPTER 10 WIDGETS: coin and frog lines, token bag, pattern ladder, magic grid ---------- */
+
+/* number line. rounds kind 'land': {s, moves:[…], lo, hi, ask, why, hint} (move the pointer to where the coin stops)
+   kind 'jump': {s, opts:[jump sizes], jump, times, lo, hi, ask, why, hint} (pick the jump, then hop) */
+W.line = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎯',c,names); let r=0, R, cur=0, pos=0, k=0, ph='', lock=false, tm=[];
+  const q=h('div',{class:'qtext'}), mv=h('div',{class:'seqrow'}); w.body.append(q,mv); const {svg}=svgBox(w.body,[320,112],cfg.title);
+  const big=h('div',{class:'big','aria-live':'polite'}), tools=h('div',{class:'tools'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(big,tools,h('div',{class:'row'},re,nx));
+  const Y=72, X=v=>K.X(R.lo,R.hi,v);
+  const gL=mkS('g'), gA=mkS('g'), gP=mkS('g'), gC=mkS('g'); svg.append(gL,gA,gP,gC); gC.setAttribute('class','mvg'); gP.setAttribute('class','mvg');
+  const put=(g,v,dy)=>{ g.style.transform=`translate(${r1(X(v))}px,${dy}px)`; };
+  const clearT=()=>{ tm.forEach(clearTimeout); tm=[]; };
+  function addArc(a,b){ const g=mkS('g'); g.innerHTML=K.arc(X(a),X(b),Y,b>a?K.GR:K.RD); if(!J.calm) g.setAttribute('class','in fade'); gA.append(g); }
+  const sum=()=>{ const s=R.s||0; return (s?fm(s)+' + ':'')+R.moves.map(fb).join(' + ')+' = '+fm(R.end); };
+  function load(){ clearT(); R=cfg.rounds[r]; lock=false; k=0; pos=R.s||0; cur=pos; gA.innerHTML=''; big.textContent=''; nx.style.display='none'; mv.innerHTML=''; tools.innerHTML='';
+    gL.innerHTML=K.nl(R.lo,R.hi,Y); const jump=R.kind==='jump'; gC.innerHTML=jump?K.frog():K.coin(); gC.classList.add('nod'); put(gC,pos,jump?Y-15:Y-13); void gC.getBoundingClientRect(); gC.classList.remove('nod');
+    q.textContent=R.ask;
+    if(!jump){ ph='land'; R.end=R.moves.reduce((a,b)=>a+b,R.s||0); mv.append(h('span',{class:'stepno',style:'width:auto'},(cfg.movesWord||'Moves')+':'),...R.moves.map(m=>h('span',{class:'ch',style:`background:${m>0?K.GR:K.RD}`},fs(m))));
+      gP.innerHTML=`<path d="M0 0 l-8 -12 h16z" fill="${PAL.purple}" stroke="#fff" stroke-width="2"/>`; gP.style.display=''; gP.classList.add('nod'); setPtr(cur); void gP.getBoundingClientRect(); gP.classList.remove('nod');
+      tools.append(h('button',{class:'btn ghost','aria-label':cfg.leftTxt||'Pointer left',onclick:()=>setPtr(cur-1)},'◀'),h('button',{class:'btn ghost','aria-label':cfg.rightTxt||'Pointer right',onclick:()=>setPtr(cur+1)},'▶'),h('button',{class:'btn y',onclick:()=>check()},'✓ '+(cfg.checkTxt||'Land here'))); }
+    else { ph='pick'; gP.style.display='none'; R.opts.forEach(v=>tools.append(h('button',{class:'btn',onclick:e=>pick(v,e.currentTarget)},(cfg.jumpWord||'Jumps of')+' '+fb(v)))); }
+    w.say(R.hello||cfg.hello,'think','kabir'); }
+  function setPtr(v){ if(lock||ph!=='land') return; cur=Math.max(R.lo,Math.min(R.hi,v)); put(gP,cur,Y-27); big.textContent=`${cfg.spotWord||'Your spot'}: ${fm(cur)}`; }
+  svg.addEventListener('click',e=>{ if(ph!=='land'||lock||!R) return; const p=svgLoc(svg,e); if(!p) return; setPtr(Math.round(R.lo+(p.x-22)/276*(R.hi-R.lo))); });
+  function finish(){ w.say(R.why,'cheer'); confetti(big); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  function check(){ if(lock||ph!=='land') return false;
+    if(cur!==R.end){ w.say(R.hint||cfg.hint,'oops','kabir'); shakeIt(big); return false; }
+    lock=true; gP.style.display='none'; let p=R.s||0; R.moves.forEach((m,i)=>{ const a=p; p+=m; const f=()=>{ addArc(a,a+m); put(gC,a+m,Y-13); }; if(J.calm) f(); else tm.push(setTimeout(f,i*650)); });
+    big.textContent=sum(); finish(); return true; }
+  function lbH(b){ b.textContent=`🐸 ${cfg.hopWord||'Hop'} ${fb(R.jump)} · ${k}/${R.times}`; }
+  function pick(v,b){ if(ph!=='pick'||lock) return false; if(v!==R.jump){ if(b) shakeIt(b); w.say(R.hint||cfg.hint,'oops','kabir'); return false; }
+    ph='hop'; tools.innerHTML=''; const hb=h('button',{class:'btn y',onclick:()=>hop()}); tools.append(hb); R._hb=hb; lbH(hb); w.say(R.go||`Good! Now hop ${R.times} times.`,'happy','riya'); return true; }
+  function hop(){ if(ph!=='hop'||lock) return false; const a=pos; pos+=R.jump; k++; addArc(a,pos); put(gC,pos,Y-15); lbH(R._hb); big.textContent=`${cfg.atWord||'At'} ${fm(pos)}`;
+    if(k===R.times){ lock=true; R._hb.disabled=true; const s=R.s||0; big.textContent=(s?fm(s)+' + ':'')+`${R.times} × ${fb(R.jump)} = ${fm(pos)}`; finish(); } return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ if(R.kind!=='jump'){ setPtr(R.end); return check(); } pick(R.jump); let g=0; while(!lock&&g++<40) hop(); return lock; };
+  w.wrong=()=>{ if(R.kind!=='jump'){ setPtr(R.end===R.hi?R.end-1:R.end+1); return check()===false&&!lock; } return pick(R.opts.find(x=>x!==R.jump))===false; };
+  w.next=()=>nx.click(); w.R=()=>R; w.pos=()=>pos; w.svg=svg; return w; };
+
+/* token bag. rounds {ask, start:{g,r}, act:'put'|'take', col:'g'|'r', size, groups, zp (zero pairs per tap), ans, why, actHint}
+   green = +1, red = −1. Put in or take out groups; add zero pairs when there are not enough to take; cancel pairs; read the value. */
+W.bag = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👜',c,names); let r=0, R, toks=[], nid=0, done=0, ph='do', lock=false;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const d=h('div',{class:'stg'}); w.body.append(d); const st=Stage(d,{vb:[320,170]});
+  const rd=h('div',{class:'rd'}), tools=h('div',{class:'tools'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  const bZ=h('button',{class:'btn ghost',onclick:()=>act('zp')}), bPut=h('button',{class:'btn',onclick:()=>act('put')}), bTake=h('button',{class:'btn',onclick:()=>act('take')}), bZap=h('button',{class:'btn y',onclick:()=>zap()},cfg.zapTxt||'✨ Cancel zero pairs');
+  tools.append(bZ,bPut,bTake,bZap); w.body.append(rd,tools,opts,h('div',{class:'row'},re,nx));
+  const CN={g:cfg.green||'green',r:cfg.red||'red'}; const cnt=k=>toks.filter(t=>t.c===k).length;
+  function draw(){ const L=toks.slice().sort((a,b)=>a.c===b.c?a.id-b.id:(a.c==='g'?-1:1)); const it=[{k:'bag',x:160,y:88,s:K.bag(296,150),a:'fade'}];
+    L.forEach((t,i)=>{ const p=K.slot(i,8,160,88-(Math.ceil(L.length/8)-1)*14,30,28); it.push({k:'t'+t.id,x:p[0],y:p[1],s:K.tok(t.c==='g',11),a:'pop'}); });
+    st.set(it,`Bag: ${cnt('g')} green, ${cnt('r')} red`);
+    rd.innerHTML=''; rd.append(h('span',{class:'av',style:`--ac:${K.GR}`},`🟢 ${cnt('g')}`),h('span',{class:'av',style:`--ac:${K.RD}`},`🔴 ${cnt('r')}`),R.groups>1?h('span',{class:'av'},`${cfg.grpWord||'Groups done'} ${done}/${R.groups}`):null); }
+  function setBtns(){ const z=R.zp||R.size; bZ.textContent=`＋ ${z} ${z>1?(cfg.pairsWord||'zero pairs'):(cfg.pairWord||'zero pair')}`; bPut.textContent=`⬇ ${cfg.putWord||'Put in'} ${R.size} ${CN[R.col]}`; bTake.textContent=`⬆ ${cfg.takeWord||'Take out'} ${R.size} ${CN[R.col]}`;
+    const on=ph==='do'&&!lock; [bZ,bPut,bTake].forEach(b=>{ b.style.display=on?'':'none'; }); bZap.style.display=ph==='zap'?'':'none'; }
+  function load(){ R=cfg.rounds[r]; toks=[]; done=0; ph='do'; lock=false; const s=R.start||{}; for(let i=0;i<(s.g||0);i++) toks.push({id:nid++,c:'g'}); for(let i=0;i<(s.r||0);i++) toks.push({id:nid++,c:'r'});
+    q.textContent=R.ask; opts.innerHTML=''; nx.style.display='none'; setBtns(); draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function act(t){ if(ph!=='do'||lock) return false;
+    if(t==='zp'){ const z=R.zp||R.size; if(toks.length+2*z>32){ w.say(cfg.fullTxt||'The bag is full! Use the tokens inside.','oops','kabir'); return false; }
+      for(let i=0;i<z;i++){ toks.push({id:nid++,c:'g'}); toks.push({id:nid++,c:'r'}); } draw(); w.say(cfg.zpSay||'Zero pairs added. The value has not changed!','happy','riya'); return true; }
+    if(t!==R.act){ w.say(R.actHint||cfg.actHint,'oops','kabir'); shakeIt(t==='put'?bPut:bTake); return false; }
+    if(t==='put'){ for(let i=0;i<R.size;i++) toks.push({id:nid++,c:R.col}); }
+    else { if(cnt(R.col)<R.size){ w.say(`${cfg.notEnough||'Not enough'} ${CN[R.col]}! ${cfg.addFirst||'Add zero pairs first.'}`,'oops','kabir'); shakeIt(bTake); return false; }
+      let n=R.size; for(let i=toks.length-1;i>=0&&n>0;i--) if(toks[i].c===R.col){ toks.splice(i,1); n--; } }
+    done++; draw();
+    if(done<R.groups){ w.say(`${done} / ${R.groups}. ${cfg.keepTxt||'Keep going!'}`,'happy','riya'); return true; }
+    if(cnt('g')&&cnt('r')){ ph='zap'; setBtns(); w.say(cfg.zapSay||'Both colours are left. Cancel the zero pairs!','think','riya'); } else ask();
+    return true; }
+  function zap(){ if(ph!=='zap') return false; const n=Math.min(cnt('g'),cnt('r')); let a=n, b=n; toks=toks.filter(t=>{ if(t.c==='g'&&a>0){ a--; return false; } if(t.c==='r'&&b>0){ b--; return false; } return true; }); draw(); ask(); return true; }
+  function ask(){ ph='ask'; setBtns(); const v=cnt('g')-cnt('r'); R._v=v; const s=R.size||1; const ws=[...new Set([-v,v+s,v-s,v+1].filter(x=>x!==v))].slice(0,2);
+    opts.innerHTML=''; shuffle([v,...ws]).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},fm(o)))); w.say(R.q||cfg.askTxt||'So what is the value now?','think','kabir'); }
+  function pick(o,b){ if(lock||ph!=='ask') return false; if(o===R._v){ lock=true; b.classList.add('ok'); w.say(R.why,'cheer'); confetti(b); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+    b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(cfg.countHint||'Each green is +1 and each red is −1.','oops','kabir'); return false; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(ph==='do'&&g++<60){ if(R.act==='take'&&cnt(R.col)<R.size) act('zp'); else act(R.act); } if(ph==='zap') zap(); const b=[...opts.children].find(x=>x.textContent===fm(R._v)); if(b) b.click(); return lock; };
+  w.wrong=()=>act(R.act==='put'?'take':'put')===false&&ph==='do';
+  w.next=()=>nx.click(); w.R=()=>R; w.ph=()=>ph; w.svg=st.svg; return w; };
+
+/* pattern ladder: fill each missing product going down. rounds {ask, rows:[[a,b],…], given, why, hint, say} */
+W.ladder = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🪜',c,names); let r=0, R, k=0, lock=false;
+  const q=h('div',{class:'qtext'}), list=h('div',{class:'lad'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui); w.body.append(q,list,opts,h('div',{class:'row'},nx));
+  const val=i=>R.rows[i][0]*R.rows[i][1];
+  function load(){ R=cfg.rounds[r]; k=R.given; lock=false; q.textContent=R.ask; nx.style.display='none'; list.innerHTML='';
+    R.rows.forEach((rw,i)=>{ const v=h('b',{class:'lv'},i<k?fm(val(i)):'?'); const row=h('div',{class:'lr'+(i<k?' got':'')},h('span',{},`${fb(rw[0])} × ${fb(rw[1])} =`),v); row._v=v; list.append(row); });
+    mark(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function mark(){ [...list.children].forEach((x,i)=>x.classList.toggle('now',i===k)); opts.innerHTML=''; if(k>=R.rows.length) return;
+    const v=val(k), st=k>0?val(k)-val(k-1):1; const ws=[...new Set([-v,v-st,v+st,v+1,v-1].filter(x=>x!==v))].slice(0,2);
+    shuffle([v,...ws]).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},fm(o)))); }
+  function pick(o,b){ if(lock||k>=R.rows.length) return false;
+    if(o!==val(k)){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.hint||cfg.hint,'oops','kabir'); return false; }
+    const row=list.children[k]; row._v.textContent=fm(o); row.classList.add('got'); k++;
+    if(k===R.rows.length){ lock=true; mark(); w.say(R.why,'cheer'); confetti(list); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+    w.say(R.say||cfg.say||'Yes! Keep the pattern going.','happy','riya'); mark(); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ let g=0; while(!lock&&g++<30) pick(val(k)); return lock; };
+  w.wrong=()=>pick(-val(k)||val(k)+1)===false;
+  w.next=()=>nx.click(); return w; };
+
+/* magic grid: each cell is (row number) × (column number), numbers hidden. Circle one cell, its row and column are crossed out; repeat.
+   Do it twice with different cells: the product is the same. rounds {rh:[…], ch:[…], ask, why} */
+W.magic = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔮',c,names); let r=0, R, n=0, picks=[], tries=[], lock=false, cells=[];
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'mg'}), out=h('div',{class:'big','aria-live':'polite',style:'font-size:20px'}), bAgain=h('button',{class:'btn y',style:'display:none',onclick:()=>clear()},'↺ '+(cfg.againTxt||'Try other cells')), nx=nextBtn(ui);
+  w.body.append(q,grid,out,h('div',{class:'row'},bAgain,nx));
+  const key=()=>picks.map(p=>p.join('-')).sort().join('|');
+  function build(reveal){ grid.innerHTML=''; grid.style.gridTemplateColumns=`repeat(${n+1},minmax(0,1fr))`; grid.append(h('span',{class:'mh c'},'×'));
+    R.ch.forEach(v=>grid.append(h('span',{class:'mh'+(reveal?' on':'')},reveal?fm(v):'?'))); cells=[];
+    R.rh.forEach((rv,i)=>{ grid.append(h('span',{class:'mh'+(reveal?' on':'')},reveal?fm(rv):'?')); cells[i]=[];
+      R.ch.forEach((cv,j)=>{ const b=h('button',{class:'mc','aria-label':`${cfg.rowWord||'Row'} ${i+1}, ${cfg.colWord||'column'} ${j+1}: ${fm(rv*cv)}`,onclick:()=>tap(i,j)},fm(rv*cv)); cells[i][j]=b; grid.append(b); }); }); }
+  function load(){ R=cfg.rounds[r]; n=R.rh.length; picks=[]; tries=[]; lock=false; q.textContent=R.ask; out.textContent=''; bAgain.style.display='none'; nx.style.display='none'; build(false); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function clear(){ if(lock) return; picks=[]; out.textContent=''; bAgain.style.display='none'; cells.flat().forEach(b=>b.classList.remove('pk','x')); w.say(cfg.againSay||'Circle a new set of cells.','think','kabir'); }
+  function tap(i,j){ if(lock||picks.length>=n) return false; const b=cells[i][j]; if(b.classList.contains('x')||b.classList.contains('pk')){ w.say(cfg.crossed||'That cell is crossed out. Pick a free one.','oops','kabir'); shakeIt(b); return false; }
+    picks.push([i,j]); b.classList.add('pk'); cells[i].forEach(x=>{ if(!x.classList.contains('pk')) x.classList.add('x'); }); cells.forEach(row=>{ if(!row[j].classList.contains('pk')) row[j].classList.add('x'); });
+    if(picks.length<n){ w.say(`${picks.length} ${cfg.circledWord||'circled'}. ${cfg.freeTxt||'Pick from the free cells.'}`,'happy','riya'); return true; }
+    const vals=picks.map(([a,b2])=>R.rh[a]*R.ch[b2]), p=vals.reduce((a,b2)=>a*b2,1), txt=vals.map(fb).join(' × ')+' = '+fm(p); out.textContent=txt; const kk=key();
+    if(tries.includes(kk)){ w.say(cfg.same||'Same cells as before! Try a different set.','oops','kabir'); bAgain.style.display=''; return true; }
+    tries.push(kk); if(tries.length<2){ w.say(`${cfg.prodWord||'Product'} ${fm(p)}. ${cfg.tryTxt||'Now clear and circle different cells!'}`,'wow','riya'); bAgain.style.display=''; return true; }
+    lock=true; const keep=picks.slice(); build(true); keep.forEach(([a,b2])=>cells[a][b2].classList.add('pk')); out.textContent=txt; bAgain.style.display='none'; w.say(R.why,'cheer'); confetti(out);
+    if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ if(picks.length) clear(); for(let i=0;i<n;i++) tap(i,i); clear(); for(let i=0;i<n;i++) tap(i,(i+1)%n); return lock; };
+  w.wrong=()=>{ if(picks.length) clear(); tap(0,0); const ok=tap(0,n>1?1:0)===false; clear(); return ok; };
+  w.prod=()=>R.rh.concat(R.ch).reduce((a,b)=>a*b,1); w.out=()=>out.textContent;
+  w.next=()=>nx.click(); return w; };
+
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+   CONTENT · Class 7 Maths · Ganita Prakash Part 2 · Chapter 10 · Operations with Integers
+   (All wording is original. Only this object changes per chapter.)
+   ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, K = J.K, fm = J.fm, fb = J.fb, fs = J.fs;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const r1 = v => Math.round(v*10)/10;
+const FF = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const RAW = (id,s,a,d,x,y) => ({k:'rw'+id,x:x||0,y:y||0,s,a:a||'fade',d});
+const PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=r1(t.length*fz*.56+20); return {k:'pl'+id,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${r1(fz*.36)}" font-size="${fz}" ${FF} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop',d}; };
+const GR = K.GR, RD = K.RD, DG = '#1E7B34', DR = '#C0392B';
+
+/* ---------- number-line pictures ---------- */
+const NL = (lo,hi,y) => RAW('nl'+lo+'_'+hi+'_'+y,K.nl(lo,hi,y));
+const XL = (lo,hi,v) => r1(K.X(lo,hi,v));
+const COIN = (lo,hi,y,v) => ({k:'coin',x:XL(lo,hi,v),y:y-13,s:K.coin(),a:'pop'});
+const FROG = (lo,hi,y,v) => ({k:'frog',x:XL(lo,hi,v),y:y-15,s:K.frog(),a:'pop'});
+const ARC = (id,lo,hi,y,a,b,d) => RAW('ar'+id,K.arc(K.X(lo,hi,a),K.X(lo,hi,b),y,b>a?GR:RD),'fade',d);
+const HOPS = (id,lo,hi,y,s,moves,d0,gap) => { let p=s; return moves.map((m,i)=>{ const a=p; p+=m; return ARC(id+i,lo,hi,y,a,p,(d0||0)+i*(gap||.35)); }); };
+const DOT = (id,lo,hi,y,v,c,d) => RAW('dt'+id,`<circle cx="${XL(lo,hi,v)}" cy="${y}" r="6.5" fill="${c}" stroke="#fff" stroke-width="2"/>`,'pop',d);
+
+/* ---------- token pictures ---------- */
+const TXS = i => 55+i*30;
+const TK = (id,pos,i,y,d) => ({k:'tk'+id,x:TXS(i),y,s:K.tok(pos,11),a:'pop',d});
+const TKAT = (id,pos,x,y,rr) => ({k:'tk'+id,x,y,s:K.tok(pos,rr||11),a:'pop'});
+const GROW = (a,b,y) => { const o=[]; for(let i=a;i<b;i++) o.push(TK('g'+i,true,i,y||70)); return o; };
+const RROW = (a,b,slot,y) => { const o=[]; for(let i=a;i<b;i++) o.push(TK('r'+i,false,slot+i-a,y||120)); return o; };
+const LOOP = (id,i,d) => RAW('lp'+id,`<rect x="${TXS(i)-15}" y="54" width="30" height="82" rx="15" fill="none" stroke="${P.purple}" stroke-width="2.5" stroke-dasharray="5 4"/>`,'pop',d);
+const BAGS = RAW('bag',K.bag(292,150),'fade',0,160,92);
+const BT = (g,r) => { const L=[]; for(let i=0;i<g;i++) L.push('g'+i); for(let i=0;i<r;i++) L.push('r'+i); return L.map((id,i)=>{ const p=K.slot(i,8,160,92-(Math.ceil(L.length/8)-1)*14,30,28); return {k:'bt'+id,x:p[0],y:p[1],s:K.tok(id[0]==='g',11),a:'pop'}; }); };
+
+/* ---------- tables, sign grid, magic grid ---------- */
+const TROW = (id,i,a,b,show,hi,d) => TX('tr'+id,160,34+i*22,`${fb(a)} × ${fb(b)} = ${show?fm(a*b):'?'}`,17,hi?SH(P.teal,-.4):P.ink,d);
+const SGRID = op => { const t=(x,y,s,c,z)=>`<text x="${x}" y="${y}" font-size="${z||24}" ${FF} text-anchor="middle" fill="${c}">${s}</text>`;
+  return RAW('sg'+op,`<rect x="100" y="52" width="180" height="114" rx="12" fill="#fff" stroke="${P.ink}" stroke-width="2.5"/><path d="M160 52 V166 M220 52 V166 M100 90 H280 M100 128 H280" stroke="${P.ink}" stroke-width="2"/>`+
+    t(130,79,op,P.purple)+t(190,79,'+',DG)+t(250,79,'−',DR)+t(130,117,'+',DG)+t(130,155,'−',DR)+t(190,117,'+',GR,28)+t(250,117,'−',RD,28)+t(190,155,'−',RD,28)+t(250,155,'+',GR,28)); };
+const MGX = j => 140+j*56, MGY = i => 66+i*40;
+const HDR = (x,y,t) => `<rect x="${x-22}" y="${y-14}" width="44" height="28" rx="9" fill="${t==='?'?'#EDE7FB':P.sun}"/><text x="${x}" y="${y+6}" font-size="15" ${FF} text-anchor="middle" fill="${t==='?'?P.purple:P.ink}">${t}</text>`;
+const CELL = (x,y,t,on,cr) => `<g opacity="${cr?.3:1}"><rect x="${x-25}" y="${y-16}" width="50" height="32" rx="9" fill="${on?P.sky:'#fff'}" stroke="${SH(P.sky,-.3)}" stroke-width="2.5"/><text x="${x}" y="${y+6}" font-size="16" ${FF} text-anchor="middle" fill="${on?'#fff':P.ink}">${t}</text>${cr?`<path d="M${x-20} ${y} H${x+20}" stroke="${P.ink}" stroke-width="2"/>`:''}${on?`<rect x="${x-29}" y="${y-20}" width="58" height="40" rx="13" fill="none" stroke="${P.sun}" stroke-width="3"/>`:''}</g>`;
+const MGRID = (rh,ch,pk,rev) => { pk=pk||[]; const R=new Set(pk.map(p=>p[0])), C=new Set(pk.map(p=>p[1])), it=[TX('mgx',84,36,'×',18,P.purple)];
+  ch.forEach((v,j)=>it.push(RAW('mgch'+j,HDR(MGX(j),30,rev?fm(v):'?'))));
+  rh.forEach((v,i)=>{ it.push(RAW('mgrh'+i,HDR(84,MGY(i),rev?fm(v):'?'))); ch.forEach((w,j)=>{ const on=pk.some(p=>p[0]===i&&p[1]===j), cr=!on&&(R.has(i)||C.has(j)); it.push(RAW('mgc'+i+j,CELL(MGX(j),MGY(i),fm(v*w),on,cr))); }); });
+  return it; };
+const MRH = [2,-1,3], MCH = [-4,5,-2];
+/* 12 red tokens shared into 3 groups */
+const SHARE = d => { const it=[], G=[70,160,250], off=[[-13,-13],[13,-13],[-13,13],[13,13]]; G.forEach((gx,g)=>{ it.push(RAW('gl'+g,`<rect x="${gx-34}" y="66" width="68" height="68" rx="20" fill="none" stroke="${P.purple}" stroke-width="2.5" stroke-dasharray="5 4"/>`,'pop',d)); off.forEach((o,k)=>it.push({k:'tkr'+(g*4+k),x:gx+o[0],y:100+o[1],s:K.tok(false,11),a:'pop'})); }); return it; };
+const SHARE0 = () => { const it=[]; for(let i=0;i<12;i++) it.push({k:'tkr'+i,x:TXS(i%8),y:i<8?84:116,s:K.tok(false,11),a:'pop'}); return it; };
+
+window.CONTENT = {
+  meta:{
+    short:'Operations with Integers',
+    kicker:'Class 7 · Maths · Chapter 10',
+    title:'Operations with Integers',
+    tag:'Jump, flip and fill a token bag to see why minus times minus is plus!',
+    hello:'Adding and subtracting integers is old news. Today we multiply and divide them, and find out why the sign rules work!',
+    go:'Start exploring ➜',
+    foot:'Ganita Prakash · Class 7 · Part 2 · Operations with Integers · the number line and carrom-coin moves, green and red tokens and zero pairs, multiplying as jumps, the token bag for negative × positive and negative × negative, sign patterns, Brahmagupta’s rules of fortunes and debts, a magic grid of integers, dividing integers, and the properties of multiplication and division'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+      keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+      stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+      jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Integers and the carrom coin ---------- */
+  { id:'coin', icon:'🎯', short:'Moves', title:'Integers as moves', color:P.sky, sub:'Right is plus, left is minus',
+    scene:{steps:[
+      SAY(SCN([NL(-8,8,128),COIN(-8,8,128,0),TX('pz',222,76,'positive →',16,DG),TX('nz',98,76,'← negative',16,DR),TX('hm',160,92,'0 is home',13,P.purple,.4)],'Integers: … −3, −2, −1, 0, 1, 2, 3 …'),'Integers: negatives, zero and positives','riya','happy','Right of 0 is positive.'),
+      SAY(SCN([NL(-8,8,128),ARC('a',-8,8,128,0,3),COIN(-8,8,128,3),PILL('m1',96,62,'strike: +3',GR)],'Moving right is a + move'),'Strike right: the coin moves +3','kabir','happy','Right means a plus move.'),
+      SAY(SCN([NL(-8,8,128),ARC('a',-8,8,128,0,3),ARC('b',-8,8,128,3,-2,.3),COIN(-8,8,128,-2),PILL('m1',96,62,'strike: +3',GR),PILL('m2',228,62,'strike: −5',RD,.3)],'3 + (−5) = −2'),'Then strike left: a move of −5','riya','wow','The coin lands on −2!'),
+      SAY(SCN([NL(-8,8,128),HOPS('c',-8,8,128,0,[4,-7,2]),COIN(-8,8,128,-1),PILL('m3',160,56,'+4, then −7, then +2',P.purple,.2)],'4 + (−7) + 2 = −1'),'The final spot is the sum of moves','kabir','happy','Add all the moves together.'),
+      SAY(SCN([NL(-8,8,128),ARC('d',-8,8,128,0,-4),ARC('e',-8,8,128,-4,5,.5),COIN(-8,8,128,5),PILL('m4',160,56,'first −4, ends at 5. Second?',P.purple,.2,14)],'−4 + 9 = 5, so the second move is +9'),'First move −4, final spot 5. Second?','riya','wow','Count from −4 to 5: it is +9!'),
+      SAY(SCN([NL(-8,8,128),DOT('p',-8,8,128,-6,DR),DOT('q',-8,8,128,-2,P.purple,.3),TX('c1',XL(-8,8,-6),104,'−6',17,DR),TX('c2',XL(-8,8,-2),104,'−2',17,P.purple,.3),PILL('gt',160,56,'−2 > −6',P.purple,.5,17)],'Further right means greater'),'Further right is greater: −2 > −6','kabir','cheer','−2 is to the right of −6.'),
+      SAY(SCN([NL(-8,8,128),ARC('f',-8,8,128,0,5),ARC('g',-8,8,128,5,8,.4),COIN(-8,8,128,8),PILL('m5',160,56,'5 − (−3) = 5 + 3 = 8',P.purple,.2,16)],'Subtracting = adding the opposite'),'Subtracting −3 is the same as adding 3','riya','happy','So 5 − (−3) = 8.')
+    ]},
+    widgets:[
+      {type:'line',title:'Carrom coin',how:'Move the pointer with ◀ ▶ (or tap the line), then tap Land here.',host:'kabir',hello:'Follow the moves in your head. Where will the coin stop?',
+       hint:'Start at the coin. Go right for +, left for −.',
+       rounds:[{kind:'land',s:0,moves:[3,-5,4],lo:-8,hi:8,ask:'The coin starts at 0. Where does it stop?',why:'3 + (−5) + 4 = 2. Right, left, right!'},
+               {kind:'land',s:2,moves:[-6,-3,5],lo:-8,hi:8,ask:'Now it starts at 2. Where does it stop?',why:'2 + (−6) + (−3) + 5 = −2.'},
+               {kind:'land',s:-3,moves:[7,-2,-6],lo:-8,hi:8,ask:'It starts at −3. Where does it stop?',why:'−3 + 7 + (−2) + (−6) = −4.'}],end:'Coin champion!'},
+      {type:'quiz',title:'Quick recap',how:'Tap the right answer.',
+       qs:[
+        {q:'The first move is −4 and the coin ends at 5. What was the second move?',opts:['+9','+1','−9'],a:0,why:'From −4 to 5 is 9 steps right: +9.',hint:'Count the steps from −4 to 5.'},
+        {q:'Which is greater: −3 or −7?',opts:['−3','−7','They are equal'],a:0,why:'−3 is to the right of −7 on the line.',hint:'Which one is further right?'},
+        {q:'(−5) − (−8) = ?',opts:['3','−13','−3'],a:0,why:'Subtracting −8 means adding 8: −5 + 8 = 3.',hint:'Subtracting a negative is adding a positive.'},
+        {q:'Moves of +6 and −6 together give…',opts:['0, back home','+12','−12'],a:0,why:'+6 and −6 are opposites. They add to 0.',hint:'One goes right, one goes left.'}
+       ]}
+    ]},
+  /* ---------- 2. Tokens and zero pairs ---------- */
+  { id:'tokens', icon:'🟢', short:'Tokens', title:'Tokens and zero pairs', color:P.lime, sub:'Green is +1, red is −1',
+    scene:{steps:[
+      SAY(SCN([TKAT('g0',true,110,88,17),TKAT('r0',false,210,88,17),TX('v1',110,136,'+1',22,DG),TX('v2',210,136,'−1',22,DR)],'Green = +1      Red = −1'),'A green token is +1, a red is −1','riya','happy','Each token is worth 1.'),
+      SAY(SCN([TKAT('g0',true,144,88,17),TKAT('r0',false,180,88,17),RAW('zp',`<rect x="118" y="62" width="88" height="52" rx="26" fill="none" stroke="${P.purple}" stroke-width="3" stroke-dasharray="6 4"/>`,'pop',.4),TX('eq',246,96,'= 0',24,P.purple,.6)],'(+1) + (−1) = 0'),'A green and a red make 0','kabir','wow','We call this a zero pair.'),
+      SAY(SCN([GROW(0,7),RROW(0,4,0)],'7 + (−4) = ?'),'7 + (−4): seven green, four red','riya','think','Let us pair them up.'),
+      SAY(SCN([GROW(0,7),RROW(0,4,0),[0,1,2,3].map(i=>LOOP('p'+i,i,.2+i*.2))],'4 zero pairs = 0'),'Match each red with a green','kabir','happy','Four zero pairs!'),
+      SAY(SCN([GROW(4,7),TX('a3',160,140,'3 green left',17,DG,.3)],'7 + (−4) = 3'),'Zero pairs vanish. Three green are left.','riya','cheer','So 7 + (−4) = 3.'),
+      SAY(SCN([GROW(0,6),TX('q6',160,140,'take out 8 green?',17,P.purple,.3)],'6 − 8 = ?'),'6 − 8: take out eight green tokens?','kabir','oops','But there are only 6!'),
+      SAY(SCN([GROW(0,8),RROW(0,2,6),LOOP('q0',6,.3),LOOP('q1',7,.5)],'6 + 0 = 6'),'Add two zero pairs: value is still 6','riya','happy','Zero pairs change nothing.'),
+      SAY(SCN([RROW(0,2,6),TX('b2',160,160,'2 red left',17,DR,.3)],'6 − 8 = −2'),'Take out 8 green: two red remain','kabir','cheer','So 6 − 8 = −2.')
+    ]},
+    widgets:[
+      {type:'bag',title:'Token bag: add and subtract',how:'Tap the buttons, then pick the value.',hello:'Adding puts tokens in. Subtracting takes tokens out.',actHint:'Adding puts in; subtracting takes out.',
+       rounds:[{ask:'Show 7 + (−4).',start:{g:7},act:'put',col:'r',size:4,groups:1,ans:3,why:'4 zero pairs cancel. 7 + (−4) = 3.'},
+               {ask:'Show (−5) + 3.',start:{r:5},act:'put',col:'g',size:3,groups:1,ans:-2,why:'3 zero pairs cancel. (−5) + 3 = −2.'},
+               {ask:'Show 6 − 8.',start:{g:6},act:'take',col:'g',size:8,groups:1,zp:1,ans:-2,why:'6 − 8 = −2. Zero pairs saved the day!'},
+               {ask:'Show 2 − (−3).',start:{g:2},act:'take',col:'r',size:3,groups:1,zp:1,ans:5,why:'2 − (−3) = 5, the same as 2 + 3.'}],end:'Token tamer!'},
+      {type:'sortBins',title:'Positive, zero or negative?',how:'Drag each card (or tap it, then tap a box).',
+       bins:[{label:'Positive',c:GR},{label:'Zero',c:P.sun},{label:'Negative',c:RD}],
+       items:[{t:'(−7) + 4',k:2},{t:'5 + (−5)',k:1},{t:'(−2) − (−6)',k:0},{t:'3 − 9',k:2},{t:'(−4) + (−1)',k:2},{t:'8 + (−3)',k:0},{t:'(−6) − (−6)',k:1},{t:'0 − (−2)',k:0}],
+       bin:v=>v.k,hint:()=>'Work it out first: tokens or the number line.',hello:'Find each answer, then sort it!',end:'Sign sorter!'}
+    ]},
+  /* ---------- 3. Multiplying as jumps ---------- */
+  { id:'jumps', icon:'🐸', short:'Jumps', title:'Multiplying with jumps', color:P.orange, sub:'Positive × anything',
+    scene:{steps:[
+      SAY(SCN([NL(-13,13,128),FROG(-13,13,128,0),TX('e1',160,52,'3 × 4 = 4 + 4 + 4',22,SH(P.orange,-.4))],'Times means groups of the same jump'),'3 × 4 means three 4s added together','riya','happy','Multiplying is repeated adding.'),
+      SAY(SCN([NL(-13,13,128),HOPS('p',-13,13,128,0,[4,4,4]),FROG(-13,13,128,12),TX('e1',160,52,'3 × 4 = 4 + 4 + 4',22,SH(P.orange,-.4))],'3 × 4 = 12'),'Three jumps of +4 land on 12','kabir','cheer','So 3 × 4 = 12.'),
+      SAY(SCN([NL(-13,13,128),HOPS('n',-13,13,128,0,[-4,-4,-4]),FROG(-13,13,128,-12),TX('e1',160,52,'3 × (−4) = (−4) + (−4) + (−4)',17,SH(P.orange,-.4))],'(−4) + (−4) + (−4) = −12'),'Now 3 × (−4): three jumps of −4','riya','think','Each jump goes to the left.'),
+      SAY(SCN([NL(-13,13,128),HOPS('n',-13,13,128,0,[-4,-4,-4]),FROG(-13,13,128,-12),PILL('an',160,52,'3 × (−4) = −12',RD,.2,18)],'Three jumps left, 4 each'),'Positive × negative gives a negative','kabir','wow','3 × (−4) = −12'),
+      SAY(SCN([NL(-13,13,128),HOPS('t',-13,13,128,0,[-2,-2,-2,-2,-2],0,.3),FROG(-13,13,128,-10),TX('e1',150,52,'5 × (−2) = −10',20,SH(P.orange,-.4))],'Change = 5 × (−2) = −10 °C'),'It cools 2°C every hour for 5 hours','riya','happy','The change is −10°C.'),
+      SAY(SCN([NL(-13,13,128),HOPS('l',-13,13,128,0,[-3,-3,-3,-3],0,.3),FROG(-13,13,128,-12),TX('e1',160,52,'4 × (−3) = −12',20,SH(P.orange,-.4))],'4 × (−3) = 3 × (−4) = −12'),'A lift drops 3 floors, four times','kabir','wow','4 × (−3) = −12, same as 3 × (−4)!'),
+      SAY(SCN([NL(-13,13,128),FROG(-13,13,128,0),TX('e1',160,52,'(−3) × 4 = ?',22,SH(P.orange,-.4)),PILL('hm',160,90,'−3 jumps??',P.purple,.3)],'Next: a new model to help us'),'But what could (−3) × 4 mean?','riya','think','You cannot do −3 jumps! Hmm.')
+    ]},
+    widgets:[
+      {type:'line',title:'Frog jumps',how:'Pick the jump size, then tap Hop.',hello:'The first number says how many jumps. Pick the jump size!',hint:'The second number is the size of each jump.',
+       rounds:[{kind:'jump',s:0,opts:[3,-3,4,-4],jump:4,times:3,lo:-13,hi:13,ask:'Show 3 × 4 with frog jumps.',why:'3 jumps of 4 land on 12. 3 × 4 = 12.'},
+               {kind:'jump',s:0,opts:[3,-3,4,-4],jump:-4,times:3,lo:-13,hi:13,ask:'Show 3 × (−4).',why:'3 jumps of −4: 3 × (−4) = −12.'},
+               {kind:'jump',s:0,opts:[4,-4,3,-3],jump:-3,times:4,lo:-13,hi:13,ask:'Show 4 × (−3).',why:'4 × (−3) = −12. Same as 3 × (−4)!'},
+               {kind:'jump',s:0,opts:[5,-5,2,-2],jump:-2,times:5,lo:-13,hi:13,ask:'It cools 2°C an hour for 5 hours. Show 5 × (−2).',why:'5 × (−2) = −10. It is 10°C colder.'}],end:'Jump star!'},
+      {type:'quiz',title:'Jumps in real life',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'6 × (−3) = ?',opts:['−18','18','−9'],a:0,why:'Six jumps of −3 reach −18.',hint:'Six jumps to the left, 3 each.'},
+        {q:'A lift goes down 3 floors every minute. What is the change after 4 minutes?',opts:['−12 floors','+12 floors','−7 floors'],a:0,why:'4 × (−3) = −12: 12 floors down.',hint:'Down is negative. How many lots of −3?'},
+        {q:'Which jumps show 2 × (−5)?',opts:['Two jumps of −5','Five jumps of +2','Two jumps of +5'],a:0,why:'First number: how many jumps. Second: each jump.',hint:'The second number is the jump size.'},
+        {q:'It is 10°C. It cools 3°C each hour. What is it after 4 hours?',opts:['−2°C','22°C','2°C'],a:0,why:'10 + 4 × (−3) = 10 − 12 = −2°C.',hint:'Find the change first: 4 × (−3).'}
+       ]}
+    ]},
+  /* ---------- 4. The token bag ---------- */
+  { id:'bag', icon:'👜', short:'Bag', title:'The token bag', color:P.purple, sub:'Negative × positive',
+    scene:{steps:[
+      SAY(SCN([BAGS,TX('v0',160,98,'empty bag: value 0',17,SH(P.purple,-.3))],'Green +1, red −1, empty bag = 0'),'An empty bag has the value 0','riya','happy','Tokens go in or come out.'),
+      SAY(SCN([BAGS,PILL('r1',160,58,'1st number +: put in groups',GR,0,13),PILL('r2',160,96,'1st number −: take out groups',RD,.3,13),PILL('r3',160,134,'2nd number: what is in a group',P.purple,.6,13)],'The bag rule'),'The first number tells: put in or take out','kabir','think','The second says which tokens.'),
+      SAY(SCN([BAGS,BT(0,6)],'3 × (−2) = −6'),'3 × (−2): three groups of 2 red','riya','cheer','Value −6. So 3 × (−2) = −6.'),
+      SAY(SCN([BAGS,TX('v0',160,98,'(−3) × 2 = ?',20,SH(P.purple,-.3))],'(−3) × 2 = ?'),'(−3) × 2: take out green, three times','kabir','oops','But the bag is empty!'),
+      SAY(SCN([BAGS,BT(6,6)],'6 green + 6 red = 0'),'Add 6 zero pairs: the value stays 0','riya','happy','Now there is green to take.'),
+      SAY(SCN([BAGS,BT(0,6)],'(−3) × 2 = −6'),'Take out 2 green, three times','kabir','wow','6 red are left: −6!'),
+      SAY(SCN([BAGS,PILL('s1',160,74,'3 × (−2) = −6',RD,0,18),PILL('s2',160,118,'(−3) × 2 = −6',RD,.3,18)],'One negative sign: a negative answer'),'Either way, one negative gives a negative','riya','cheer','Both of them are −6.')
+    ]},
+    widgets:[
+      {type:'bag',title:'Token bag: times',how:'Put in or take out groups. Add zero pairs if you need to.',hello:'First number: put in (+) or take out (−). Second: which tokens.',actHint:'Look at the sign of the first number!',
+       rounds:[{ask:'Show 2 × 3.',act:'put',col:'g',size:3,groups:2,ans:6,why:'2 groups of 3 green: 2 × 3 = 6.',actHint:'The first number is positive: put in!'},
+               {ask:'Show 4 × (−2).',act:'put',col:'r',size:2,groups:4,ans:-8,why:'4 groups of 2 red: 4 × (−2) = −8.',actHint:'The first number is positive: put in!'},
+               {ask:'Show (−3) × 2.',act:'take',col:'g',size:2,groups:3,ans:-6,why:'Taking out 6 green leaves 6 red: −6.',actHint:'The first number is negative: take out!'},
+               {ask:'Show (−2) × 5.',act:'take',col:'g',size:5,groups:2,ans:-10,why:'Taking out 10 green leaves 10 red: −10.',actHint:'The first number is negative: take out!'}],end:'Bag boss!'},
+      {type:'quiz',title:'Bag check',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'(−4) × 3 = ?',opts:['−12','12','−7'],a:0,why:'Take out 3 green, 4 times: 12 red stay.',hint:'A negative first number means take out.'},
+        {q:'In (−5) × 2, what does −5 tell us?',opts:['Take out 5 groups','Put in 5 groups','Put in 2 groups'],a:0,why:'A negative first number means take out.',hint:'Is the first number positive or negative?'},
+        {q:'Why do we add zero pairs first?',opts:['So there is something to take out','To change the value','To make the bag heavy'],a:0,why:'Zero pairs add tokens but keep the value.',hint:'What is in an empty bag to take?'},
+        {q:'(−6) × 1 = ?',opts:['−6','6','−7'],a:0,why:'Take out one green, 6 times: −6.',hint:'One green taken out, six times.'}
+       ]}
+    ]},
+  /* ---------- 5. Negative × negative ---------- */
+  { id:'negneg', icon:'✨', short:'− × −', title:'Negative times negative', color:P.pink, sub:'Two minus signs make a plus',
+    scene:{steps:[
+      SAY(SCN([BAGS,TX('v0',160,98,'(−3) × (−2) = ?',20,SH(P.pink,-.35))],'(−3) × (−2) = ?'),'(−3) × (−2): take out red, three times','riya','think','First fill the bag with zero pairs.'),
+      SAY(SCN([BAGS,BT(6,6)],'6 green + 6 red = 0'),'Add 6 zero pairs: value still 0','kabir','happy','Now there are reds to take.'),
+      SAY(SCN([BAGS,BT(6,0)],'(−3) × (−2) = +6'),'Take out 2 red, three times','riya','wow','Six green are left!'),
+      SAY(SCN([BAGS,BT(6,0),PILL('nn',160,126,'(−3) × (−2) = +6',GR,.2,19)],'Removing negatives leaves positives'),'Negative × negative gives a positive!','kabir','cheer','Two minus signs make a plus.'),
+      SAY(SCN([PILL('d1',80,68,'−₹2',RD),PILL('d2',160,68,'−₹2',RD,.15),PILL('d3',240,68,'−₹2',RD,.3),TX('cl',160,122,'3 debts of ₹2 cleared',17,DG,.6),TX('cl2',160,150,'you are ₹6 better off',17,DG,.9)],'Taking away 3 debts of ₹2 = +₹6'),'Clearing debts is like gaining money','riya','happy','Lose a ₹6 debt: you gain ₹6!'),
+      SAY(SCN([SGRID('×')],'+ × + = +,  − × − = +,  + × − = −,  − × + = −'),'Same signs: positive. Different signs: negative.','kabir','cheer','That is the sign rule.')
+    ]},
+    widgets:[
+      {type:'bag',title:'Minus times minus',how:'Take out red tokens. Add zero pairs first!',hello:'Both numbers negative: take out red tokens.',actHint:'Look at the sign of the first number!',
+       rounds:[{ask:'Show (−3) × (−2).',act:'take',col:'r',size:2,groups:3,ans:6,why:'Taking out 6 red leaves 6 green: +6!',actHint:'The first number is negative: take out!'},
+               {ask:'Show (−2) × (−4).',act:'take',col:'r',size:4,groups:2,ans:8,why:'(−2) × (−4) = +8. Positive again!',actHint:'The first number is negative: take out!'},
+               {ask:'Show (−4) × (−1).',act:'take',col:'r',size:1,groups:4,ans:4,why:'(−4) × (−1) = +4.',actHint:'The first number is negative: take out!'},
+               {ask:'Compare: show 3 × (−3).',act:'put',col:'r',size:3,groups:3,ans:-9,why:'Put in red: 3 × (−3) = −9. Negative!',actHint:'The first number is positive: put in!'}],end:'Sign wizard!'},
+      {type:'sortBins',title:'Positive or negative product?',how:'Drag each card (or tap it, then tap a box).',
+       bins:[{label:'Positive',c:GR},{label:'Negative',c:RD}],
+       items:[{t:'(−3) × (−5)',k:0},{t:'4 × (−6)',k:1},{t:'(−7) × 2',k:1},{t:'(−1) × (−1)',k:0},{t:'8 × 3',k:0},{t:'(−9) × 4',k:1},{t:'6 × (−6)',k:1},{t:'(−2) × (−10)',k:0}],
+       bin:v=>v.k,hint:()=>'Same signs: positive. Different signs: negative.',hello:'Look at the signs, then sort!',end:'Rule ruler!'}
+    ]},
+  /* ---------- 6. Patterns ---------- */
+  { id:'pattern', icon:'📉', short:'Patterns', title:'Patterns that prove it', color:P.teal, sub:'Let the table decide',
+    scene:{steps:[
+      SAY(SCN([TROW('a3',0,3,4,1),TROW('a2',1,2,4,1,0,.2),TROW('a1',2,1,4,1,0,.4),TROW('a0',3,0,4,1,0,.6),TROW('am1',4,-1,4,0,0,.8),TROW('am2',5,-2,4,0,0,1)],'Down by 4 each time'),'Count down the first number. Watch!','riya','think','Each answer drops by 4.'),
+      SAY(SCN([TROW('a3',0,3,4,1),TROW('a2',1,2,4,1),TROW('a1',2,1,4,1),TROW('a0',3,0,4,1),TROW('am1',4,-1,4,1,1),TROW('am2',5,-2,4,1,1,.4)],'Negative × positive = negative'),'Keep going below zero: −4, then −8','kabir','wow','So (−1) × 4 = −4.'),
+      SAY(SCN([TROW('b3',0,-3,3,1),TROW('b2',1,-3,2,1,0,.2),TROW('b1',2,-3,1,1,0,.4),TROW('b0',3,-3,0,1,0,.6),TROW('bm1',4,-3,-1,0,0,.8),TROW('bm2',5,-3,-2,0,0,1)],'−9, −6, −3, 0, … up by 3'),'Now multiply −3 by smaller numbers','riya','think','Each answer goes up by 3!'),
+      SAY(SCN([TROW('b3',0,-3,3,1),TROW('b2',1,-3,2,1),TROW('b1',2,-3,1,1),TROW('b0',3,-3,0,1),TROW('bm1',4,-3,-1,1,1),TROW('bm2',5,-3,-2,1,1,.4)],'Up by 3: 0, 3, 6'),'The pattern says (−3) × (−1) = 3','kabir','cheer','Negative × negative is positive!'),
+      SAY(SCN([TX('m1',160,56,'(−2) × (−3) = 6',18,DG),TX('m2',160,96,'(−2) × (−3) × (−4) = −24',18,DR,.4),TX('m3',160,136,'(−2) × (−3) × (−4) × (−5) = 120',16,DG,.8)],'2 negatives: +   3 negatives: −   4 negatives: +'),'Count the negative signs in a product','riya','happy','Even count: +. Odd count: −.'),
+      SAY(SCN([TX('f1',160,50,'5 × 4 = 20',18,DG),TX('f2',160,82,'(−5) × (−4) = 20',18,DG,.3),TX('f3',160,122,'5 × (−4) = −20',18,DR,.6),TX('f4',160,154,'(−5) × 4 = −20',18,DR,.9)],'Flip one sign: the answer flips too'),'Flip both signs: the product stays the same','kabir','wow','(−5) × (−4) = 5 × 4 = 20')
+    ]},
+    widgets:[
+      {type:'ladder',title:'Pattern ladder',how:'Tap the next answer in the table.',hello:'Look at how the answers change, row by row.',hint:'Look at how much it changes each row.',
+       rounds:[{ask:'The first number goes down by 1 each row.',rows:[[3,-2],[2,-2],[1,-2],[0,-2],[-1,-2],[-2,-2],[-3,-2]],given:3,say:'Yes! Up by 2 each time.',why:'Up by 2 each row: (−3) × (−2) = 6.'},
+               {ask:'Now the second number goes down by 1.',rows:[[-5,2],[-5,1],[-5,0],[-5,-1],[-5,-2],[-5,-3]],given:2,say:'Yes! Up by 5 each time.',why:'(−5) × (−3) = 15. The pattern never lies!'}],end:'Pattern pro!'},
+      {type:'sortBins',title:'Count the negatives',how:'Drag each card (or tap it, then tap a box).',
+       bins:[{label:'Positive',c:GR},{label:'Negative',c:RD}],
+       items:[{t:'(−1) × (−1) × (−1)',k:1},{t:'(−2) × (−3) × (−4) × (−5)',k:0},{t:'(−4) × 5 × (−2)',k:0},{t:'3 × (−2) × 7',k:1},{t:'(−5) × (−6) × (−1)',k:1},{t:'(−10) × (−10)',k:0},{t:'2 × 4 × (−3)',k:1},{t:'(−1) × (−1) × (−1) × (−1)',k:0}],
+       bin:v=>v.k,hint:()=>'Count the negative signs: even or odd?',hello:'No need to multiply. Just count the minus signs!',end:'Sign counter!'}
+    ]},
+  /* ---------- 7. Brahmagupta's rules ---------- */
+  { id:'rules', icon:'📜', short:'Brahmagupta', title:'Brahmagupta’s rules', color:P.red, sub:'Fortunes and debts',
+    scene:{steps:[
+      SAY(SCN([RAW('sc',`<rect x="60" y="34" width="200" height="96" rx="14" fill="#FFF3D6" stroke="#C99A4A" stroke-width="3"/><path d="M60 46 q-14 -10 0 -12 M260 46 q14 -10 0 -12" stroke="#C99A4A" stroke-width="3" fill="none"/>`),TX('n',160,74,'Brahmagupta',24,SH(P.red,-.35),.2),TX('b',160,106,'Brāhmasphuṭasiddhānta',14,P.ink,.5)],'Brahmagupta wrote his book in 628 CE'),'An Indian mathematician wrote rules for negatives','riya','wow','That was about 1400 years ago!'),
+      SAY(SCN([PILL('f',160,70,'fortune (dhana) = positive',GR,0,15),PILL('d',160,122,'debt (ṛṇa) = negative',RD,.4,15)],'He used fortunes and debts'),'He called positives fortunes and negatives debts','kabir','happy','Dhana is fortune, ṛṇa is debt.'),
+      SAY(SCN([TX('l1',160,70,'fortune × fortune = fortune',17,DG),TX('l2',160,118,'debt × debt = fortune',17,DG,.4)],'(+) × (+) = +      (−) × (−) = +'),'Two fortunes, or two debts, make a fortune','riya','cheer','Same signs give a positive.'),
+      SAY(SCN([TX('l3',160,70,'debt × fortune = debt',17,DR),TX('l4',160,118,'fortune × debt = debt',17,DR,.4)],'(−) × (+) = −      (+) × (−) = −'),'A debt with a fortune makes a debt','kabir','happy','Different signs give a negative.'),
+      SAY(SCN([TX('l5',160,70,'12 ÷ (−3) = −4',19,DR),TX('l6',160,118,'(−12) ÷ (−3) = 4',19,DG,.4)],'Same signs +, different signs −'),'His rules work for division too','riya','happy','Debt ÷ debt is a fortune.'),
+      SAY(SCN([TX('l7',160,70,'(−7) × 0 = 0',19,P.purple),TX('l8',160,118,'0 × 5 = 0',19,P.purple,.4)],'a × 0 = 0 for every integer a'),'Zero times any number gives zero','kabir','wow','He wrote rules for zero too!')
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Fortune or debt?',how:'Drag each card (or tap it, then tap a box).',
+       bins:[{label:'Fortune (+)',c:GR},{label:'Debt (−)',c:RD}],
+       items:[{t:'fortune × fortune',k:0},{t:'debt × debt',k:0},{t:'debt × fortune',k:1},{t:'fortune ÷ debt',k:1},{t:'(−8) ÷ (−2)',k:0},{t:'(−6) × 3',k:1},{t:'20 ÷ (−5)',k:1},{t:'(−4) × (−4)',k:0}],
+       bin:v=>v.k,hint:()=>'Same kinds give a fortune. Mixed give a debt.',hello:'Use Brahmagupta’s rules to sort!',end:'Ancient rule keeper!'},
+      {type:'quiz',title:'Rules check',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'For Brahmagupta, debt × debt is…',opts:['a fortune','a debt','zero'],a:0,why:'Two debts make a fortune: (−) × (−) = +.',hint:'Same signs or different signs?'},
+        {q:'(−36) ÷ (−4) = ?',opts:['9','−9','−32'],a:0,why:'Same signs: positive. 36 ÷ 4 = 9.',hint:'Both are negative.'},
+        {q:'Which one is a debt (negative)?',opts:['(−7) × 5','(−7) × (−5)','7 × 5'],a:0,why:'(−7) × 5 = −35: one negative sign.',hint:'Find the mixed signs.'},
+        {q:'Fortune ÷ debt gives…',opts:['a debt','a fortune','nothing'],a:0,why:'Different signs give a negative.',hint:'One positive, one negative.'}
+       ]}
+    ]},
+  /* ---------- 8. Magic grid ---------- */
+  { id:'magic', icon:'🔮', short:'Magic grid', title:'A magic grid of integers', color:P.sky, sub:'Same product, every time',
+    scene:{steps:[
+      SAY(SCN(MGRID(MRH,MCH,[],0),'Circle one number, cross its row and column'),'A grid of integers hides a secret','riya','think','Let us play a picking game.'),
+      SAY(SCN(MGRID(MRH,MCH,[[0,0]],0),'Circled: −8'),'Circle a number, cross its row and column','kabir','happy','Now pick from what is left.'),
+      SAY(SCN(MGRID(MRH,MCH,[[0,0],[1,1],[2,2]],0),'(−8) × (−5) × (−6) = −240'),'Multiply the circled numbers: −240','riya','wow','Three numbers, one from each row.'),
+      SAY(SCN(MGRID(MRH,MCH,[[0,1],[1,2],[2,0]],0),'10 × 2 × (−12) = −240'),'Different numbers, but the same product!','kabir','wow','10 × 2 × (−12) = −240 again!'),
+      SAY(SCN(MGRID(MRH,MCH,[[0,1],[1,2],[2,0]],1),'−8 = 2 × (−4),  10 = 2 × 5, …'),'Secret: each cell is row × column','riya','cheer','The hidden numbers are on the edges.'),
+      SAY(SCN(MGRID(MRH,MCH,[],1),'2 × (−1) × 3 × (−4) × 5 × (−2) = −240'),'Every pick uses all six edge numbers','kabir','cheer','So the product never changes.')
+    ]},
+    widgets:[
+      {type:'magic',title:'Magic grid',how:'Tap to circle. Its row and column get crossed out.',hello:'Circle one cell in each row and column. Then do it again!',
+       rounds:[{rh:[3,-2,1],ch:[2,-5,-1],ask:'Circle 3 cells, one in each row and column. Then do it again!',why:'Always −60! The edges 3, −2, 1 and 2, −5, −1 multiply to −60.'},
+               {rh:[2,-1,3,-2],ch:[-3,4,-1,1],ask:'A 4 × 4 grid now. Circle 4 cells, twice!',why:'Always 144: the eight edge numbers multiply to 144.'}],end:'Grid magician!'},
+      {type:'quiz',title:'Why is it magic?',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'Edges: rows 1 and −2, columns 3 and −1. Circle 2 cells (one per row and column). Product?',opts:['6','−6','−5'],a:0,why:'3 × 2 = 6, and (−1) × (−6) = 6. Same!',hint:'Cells: 3, −1, −6, 2.'},
+        {q:'Why is the product always the same?',opts:['Each pick uses every edge number once','The cells are small','It is just luck'],a:0,why:'Each cell is row × column, and every row and column is used once.',hint:'Think about how each cell was made.'},
+        {q:'A grid’s product is −240. One edge number changes from 5 to −5. New product?',opts:['240','−240','0'],a:0,why:'One more negative flips the sign: 240.',hint:'One extra negative sign.'}
+       ]}
+    ]},
+  /* ---------- 9. Division ---------- */
+  { id:'divide', icon:'➗', short:'Divide', title:'Dividing integers', color:P.lime, sub:'Undo the multiplying',
+    scene:{steps:[
+      SAY(SCN([TX('d1',160,58,'3 × (−4) = −12',20,SH(P.teal,-.4)),TX('d2',160,100,'(−12) ÷ 3 = −4',20,DR,.4),TX('d3',160,142,'(−12) ÷ (−4) = 3',20,DG,.8)],'One fact, two divisions'),'Division undoes multiplication','riya','happy','One times fact gives two divisions.'),
+      SAY(SCN(SHARE0(),'(−12) ÷ 3 = ?'),'Share 12 red tokens into 3 groups','kabir','think','How many in each group?'),
+      SAY(SCN(SHARE(.3),'(−12) ÷ 3 = −4'),'Each group gets 4 red tokens','riya','cheer','So (−12) ÷ 3 = −4.'),
+      SAY(SCN([TX('d4',160,62,'(−4) × ? = −12',21,P.purple),TX('d5',160,108,'(−4) × 3 = −12',21,DG,.5),PILL('d6',160,148,'(−12) ÷ (−4) = 3',GR,.9,17)],'Use the times fact backwards'),'What times (−4) makes −12?','kabir','think','3 does! So the answer is 3.'),
+      SAY(SCN([SGRID('÷')],'(+) ÷ (+) = +   (−) ÷ (−) = +   (+) ÷ (−) = −'),'Division signs follow the same rules','riya','cheer','Just like multiplying!'),
+      SAY(SCN([TX('z1',160,70,'0 ÷ (−5) = 0  ✓',20,DG),TX('z2',160,118,'(−5) ÷ 0 = ✗ not defined',18,DR,.4)],'Division by 0 is not defined'),'Never divide by zero!','kabir','oops','No number times 0 gives −5.'),
+      SAY(SCN([TX('q1',160,80,'(−7) ÷ 2 = −3.5',22,P.purple),TX('q2',160,122,'−3.5 is not an integer',16,DR,.4)],'Integers are not closed under division'),'Some quotients are not integers','riya','think','Not every division comes out whole.'),
+      SAY(SCN([NL(-18,0,140),HOPS('dv',-18,0,140,0,[-3,-3,-3,-3,-3,-3],0,.25),TX('t1',160,60,'fell 18°C in 6 equal hours',16,P.ink)],'(−18) ÷ 6 = −3 °C each hour'),'It fell 18°C in 6 equal hours','kabir','happy','That is −3°C each hour.')
+    ]},
+    widgets:[
+      {type:'quiz',title:'Divide it',how:'Tap the right answer.',
+       qs:[
+        {q:'(−45) ÷ 9 = ?',opts:['−5','5','−36'],a:0,why:'Different signs: −5. Check: 9 × (−5) = −45.',hint:'What times 9 makes −45?'},
+        {q:'(−56) ÷ (−8) = ?',opts:['7','−7','−48'],a:0,why:'Same signs: +7. Check: (−8) × 7 = −56.',hint:'Both negative: what sign?'},
+        {q:'63 ÷ (−7) = ?',opts:['−9','9','56'],a:0,why:'Different signs: −9.',hint:'One positive, one negative.'},
+        {q:'A diver goes 60 m down in 5 equal steps. Each step is…',opts:['−12 m','12 m','−55 m'],a:0,why:'(−60) ÷ 5 = −12 m.',hint:'Down is negative: (−60) ÷ 5.'},
+        {q:'? ÷ (−3) = 6. What is the missing number?',opts:['−18','18','−2'],a:0,why:'6 × (−3) = −18, so (−18) ÷ (−3) = 6.',hint:'Multiply back: 6 × (−3).'}
+       ]},
+      {type:'sortBins',title:'Integer answer or not?',how:'Drag each card (or tap it, then tap a box).',
+       bins:[{label:'Integer answer',c:P.lime},{label:'Not an integer, or not defined',c:P.red}],
+       items:[{t:'(−20) ÷ 4',k:0},{t:'(−9) ÷ (−3)',k:0},{t:'0 ÷ (−7)',k:0},{t:'15 ÷ (−5)',k:0},{t:'(−7) ÷ 2',k:1},{t:'5 ÷ 0',k:1},{t:'(−10) ÷ 4',k:1},{t:'(−6) ÷ 0',k:1}],
+       bin:v=>v.k,hint:v=>v.k?'Does it divide exactly? Is it dividing by 0?':'Check: it divides exactly.',hello:'Does each division give a whole number?',end:'Division detective!'}
+    ]},
+  /* ---------- 10. Properties ---------- */
+  { id:'props', icon:'🛠️', short:'Properties', title:'Properties and smart tricks', color:P.purple, sub:'Swap, group, split',
+    scene:{steps:[
+      SAY(SCN([TX('p1',160,74,'3 × (−4) = −12',21,P.purple),TX('p2',160,120,'(−4) × 3 = −12',21,P.purple,.4)],'Commutative: a × b = b × a'),'Swapping the order does not change products','riya','happy','3 × (−4) = (−4) × 3'),
+      SAY(SCN([TX('p3',160,74,'[(−2) × 5] × (−3) = (−10) × (−3) = 30',13,P.purple),TX('p4',160,120,'(−2) × [5 × (−3)] = (−2) × (−15) = 30',13,P.purple,.4)],'Associative: (a × b) × c = a × (b × c)'),'Regrouping does not change the product either','kabir','wow','Both ways give 30.'),
+      SAY(SCN([TX('p5',160,56,'(−6) × 13 = (−6) × (10 + 3)',17,P.purple),TX('p6',160,98,'= (−60) + (−18)',17,P.purple,.4),TX('p7',160,140,'= −78',22,DR,.8)],'Distributive: a × (b + c) = a × b + a × c'),'Split a number to multiply quickly','riya','cheer','So (−6) × 13 = −78.'),
+      SAY(SCN([TX('p8',160,56,'(−9) × 1 = −9',19,P.ink),TX('p9',160,98,'(−9) × 0 = 0',19,P.ink,.4),TX('p10',160,140,'(−9) × (−1) = 9',19,DG,.8)],'1 keeps it, 0 wipes it out, −1 flips it'),'Times 1 stays. Times 0 is 0.','kabir','wow','Times −1 flips the sign!'),
+      SAY(SCN([TX('p11',160,56,'25 × (−37) × 4',19,P.ink),TX('p12',160,98,'= (25 × 4) × (−37)',19,P.purple,.4),TX('p13',160,140,'= 100 × (−37) = −3700',19,DR,.8)],'25 × (−37) × 4 = −3700'),'Pair friendly numbers to multiply faster','riya','cheer','Do 25 × 4 = 100 first!'),
+      SAY(SCN([TX('p14',160,62,'12 ÷ (−3) = −4',19,P.ink),TX('p15',160,104,'(−3) ÷ 12 = −0.25',19,P.ink,.4),TX('p16',160,146,'−4 ≠ −0.25',20,DR,.8)],'a ÷ b is usually not b ÷ a'),'In division, swapping changes the answer','kabir','think','So division is not commutative.'),
+      SAY(SCN([TX('p17',160,56,'+4 for right, −1 for wrong',17,P.ink),TX('p18',160,98,'15 right, 5 wrong',17,P.ink,.4),TX('p19',160,140,'15 × 4 + 5 × (−1) = 60 − 5 = 55',16,DG,.8)],'Integers keep the score'),'A test gives +4 right, −1 wrong','riya','happy','Score: 60 + (−5) = 55.')
+    ]},
+    widgets:[
+      {type:'order',title:'Smart steps',how:'Tap the steps in the right order.',hello:'Which step comes first?',hint:'Not yet. Which step comes before that?',
+       rounds:[{ask:'Work out 25 × (−37) × 4 the smart way.',items:[{t:'25 × 4 × (−37)'},{t:'(25 × 4) × (−37)'},{t:'100 × (−37)'},{t:'= −3700'}],why:'Swap, group, then multiply: −3700.'},
+               {ask:'Work out (−8) × 102 by splitting 102.',items:[{t:'(−8) × (100 + 2)'},{t:'(−8) × 100 + (−8) × 2'},{t:'(−800) + (−16)'},{t:'= −816'}],why:'Split and share out: (−8) × 102 = −816.'},
+               {ask:'A test gives +4 for right, −1 for wrong. Score for 15 right, 5 wrong?',items:[{t:'15 × 4 = 60'},{t:'5 × (−1) = −5'},{t:'60 + (−5)'},{t:'= 55'}],why:'Right marks plus wrong marks: 55.'}],end:'Smart worker!'},
+      {type:'quiz',title:'Property check',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'Which property is (−5) × 7 = 7 × (−5)?',opts:['Commutative','Associative','Distributive'],a:0,why:'Swapping the order: commutative.',hint:'Only the order changed.'},
+        {q:'(−1) × (−1) × (−1) × (−1) = ?',opts:['1','−1','−4'],a:0,why:'Four negatives is an even count: +1.',hint:'Count the negatives.'},
+        {q:'A test gives +3 for right, −2 for wrong. Asha gets 10 right and 4 wrong. Her score?',opts:['22','38','26'],a:0,why:'10 × 3 + 4 × (−2) = 30 − 8 = 22.',hint:'Work out the right marks and the wrong marks.'},
+        {q:'Is (−20) ÷ 5 the same as 5 ÷ (−20)?',opts:['No, the order matters','Yes, always','Only for negatives'],a:0,why:'(−20) ÷ 5 = −4, but 5 ÷ (−20) = −0.25.',hint:'Work out both.'},
+        {q:'(−7) × 98 + (−7) × 2 = ?',opts:['−700','700','−686'],a:0,why:'Distributive: (−7) × (98 + 2) = (−7) × 100 = −700.',hint:'Both parts have (−7) in them.'}
+       ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Maths Arcade', intro:'60 seconds of integer action: times, divide, signs and moves. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const nz=(a,b)=>{ let v=0; while(!v) v=rnd(a,b); return v; }, W3=(ans,c)=>[...new Set(c.map(fm).filter(x=>x!==ans))].slice(0,3);
+      return [
+      ()=>{ const a=nz(-9,9), b=nz(-9,9), p=a*b; return {ask:`${fb(a)} × ${fb(b)} = ?`,ans:fm(p),wrong:W3(fm(p),[-p,a+b,p+a,p-b,p+1,p-1])}; },
+      ()=>{ const a=nz(-9,9), b=nz(-9,9), p=a*b; return {ask:`${fm(p)} ÷ ${fb(a)} = ?`,ans:fm(b),wrong:W3(fm(b),[-b,b+1,b-1,p+a,b+2])}; },
+      ()=>{ const n=rnd(3,4), f=Array.from({length:n},()=>nz(-5,5)), neg=f.filter(x=>x<0).length, ans=neg%2?'Negative':'Positive'; return {ask:`${f.map(fb).join(' × ')}: what sign?`,ans,wrong:[neg%2?'Positive':'Negative','Zero']}; },
+      ()=>{ const m=[nz(-6,6),nz(-6,6),nz(-6,6)], e=m[0]+m[1]+m[2]; return {ask:`Coin at 0. Moves ${m.map(fs).join(', ')}. It lands on?`,ans:fm(e),wrong:W3(fm(e),[-e,e+2,e-2,e+1])}; },
+      ()=>{ const a=nz(-9,9), b=nz(-9,9); return {ask:`${fb(a)} × ? = ${fm(a*b)}`,ans:fm(b),wrong:W3(fm(b),[-b,b+1,b-1,a])}; },
+      ()=>{ const a=rnd(-15,15), b=nz(-15,15), v=a-b; return {ask:`${fm(a)} − ${fb(b)} = ?`,ans:fm(v),wrong:W3(fm(v),[a+b,-v,v+1,v-1])}; },
+      ()=>{ const a=nz(-20,20); return {ask:`${fb(a)} × (−1) = ?`,ans:fm(-a),wrong:W3(fm(-a),[a,-a+1,-a-1])}; }
+    ]; })(),
+    badges:[
+      {min:150,name:'Integer Master',c:P.sun,msg:'Gold! Signs hold no secrets for you.'},
+      {min:80,name:'Sign Spotter',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+      {min:0,name:'Number Hopper',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+      'Integers: …, −3, −2, −1, 0, 1, 2, 3, … On the number line, further right is greater, so −2 > −6.',
+      'Adding is moving: + goes right, − goes left. The final position is the sum of the moves: 3 + (−5) = −2.',
+      'Green token = +1, red token = −1. A green and a red make a zero pair, worth 0. Adding zero pairs never changes the value.',
+      'Subtracting means taking out. If there are not enough, add zero pairs first: 6 − 8 = −2. Subtracting a number is adding its opposite: 5 − (−3) = 8.',
+      'A positive times anything is repeated jumps: 3 × (−4) = (−4) + (−4) + (−4) = −12.',
+      'Token bag: a positive first number puts groups in; a negative first number takes groups out (after adding zero pairs). (−3) × 2 = −6 and (−3) × (−2) = +6.',
+      'Sign rule: same signs give a positive, different signs give a negative. Brahmagupta: debt × debt is a fortune; debt × fortune is a debt.',
+      'Many factors: an even number of negatives gives +, an odd number gives −. (−2) × (−3) × (−4) = −24.',
+      'Division undoes multiplication and has the same sign rules: (−12) ÷ (−4) = 3, 12 ÷ (−3) = −4. Never divide by 0. Some answers are not integers: (−7) ÷ 2 = −3.5.',
+      'a × b = b × a, (a × b) × c = a × (b × c), a × (b + c) = a × b + a × c. a × 1 = a, a × 0 = 0, a × (−1) = −a. Division is not commutative.',
+      'Magic grid: each cell is row number × column number, so one cell from each row and column always multiplies to the product of all the edge numbers.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+      {marks:'1 mark',q:'Find (a) (−14) × (−15) and (b) (−84) ÷ 7.',a:`(a) 14 × 15 = 210, and same signs give a positive: <b>(−14) × (−15) = 210</b>.<br>(b) 84 ÷ 7 = 12, and different signs give a negative: <b>(−84) ÷ 7 = −12</b>.`},
+      {marks:'2 marks',q:'A freezer is at 20°C. It cools by 3°C every hour. What is its temperature after 9 hours?',a:`Change in 9 hours = 9 × (−3) = −27°C.<br>New temperature = 20 + (−27) = <b>−7°C</b>.`},
+      {marks:'2 marks',q:'A shop earns ₹6 profit on each bag of white cement and makes a ₹4 loss on each bag of grey cement. One month it sells 300 white bags and 500 grey bags. Find its profit or loss.',a:`Profit is positive, loss is negative.<br>White: 300 × 6 = ₹1800. Grey: 500 × (−4) = −₹2000.<br>Total = 1800 + (−2000) = −200, so a <b>loss of ₹200</b>.`},
+      {marks:'3 marks',q:'A test has 20 questions: +3 for a right answer, −1 for a wrong answer, 0 if left out. (a) Ravi answers 15 questions and gets 10 right. Find his score. (b) Meena gets 4 right and still scores 0. How many did she get wrong?',a:`(a) 10 right and 5 wrong: 10 × 3 + 5 × (−1) = 30 + (−5) = <b>25</b>.<br>(b) Right answers give 4 × 3 = 12. To bring the score to 0, the wrong answers must give −12. Each wrong is −1, so <b>12 wrong</b> (4 + 12 = 16 questions tried, which fits in 20).`},
+      {marks:'3 marks',q:'(a) Fill the box: (−3) × ☐ = 27. (b) Find [32 × (−18)] ÷ (−36). (c) Find three consecutive integers whose product is −24.',a:`(a) 27 ÷ (−3) = −9, so <b>☐ = −9</b>. Check: (−3) × (−9) = 27.<br>(b) 32 × (−18) = −576, and (−576) ÷ (−36) = <b>16</b> (same signs, positive).<br>(c) The product is negative, so try negatives: <b>−4, −3, −2</b>. (−4) × (−3) = 12, and 12 × (−2) = −24.`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
