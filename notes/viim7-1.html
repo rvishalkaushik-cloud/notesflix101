@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viim7-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>A Tale of Three Intersecting Lines · Class 7 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 7 Maths, Ganita Prakash Chapter 7 A Tale of Three Intersecting Lines, with Riya and Kabir. It covers how three intersecting lines make a triangle, vertices, sides and angles of triangle ABC, equilateral, isosceles and scalene triangles, constructing an equilateral triangle with a compass, constructing a triangle from three sides with arcs, whether any three lengths make a triangle (arcs that cross, touch or miss), the triangle inequality and the range of the third side, constructing a triangle from two sides and the included angle (SAS) and from two angles and the included side (ASA), when triangles exist, the angle sum property of 180 degrees with tearing corners and a parallel-line proof, acute, right and obtuse triangles and the hypotenuse, exterior angles equal to the sum of the interior opposite angles, and altitudes drawn with a set square, through a drag-the-corners triangle lab, a stick tester, SAS and ASA builders, sorting games, step ordering, quizzes, a Maths Arcade, a Remember card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* class 7 chapter 7 additions: triangle lab, sliders, arcs that draw themselves */
+.lab svg.stage{touch-action:none;cursor:grab;outline-offset:-4px}
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.av.eq{background:var(--sun);border-color:#D9A800}
+.pads{margin-top:4px}
+.dlrow{display:flex;align-items:center;gap:8px}
+.dlrow .vl{flex:0 0 104px;font:700 15px Fredoka,sans-serif}
+.dlrow input[type=range]{flex:1 1 auto;min-width:0;margin:0}
+.dlrow input:disabled{opacity:.35}
+.apic svg,.exfig svg{display:block;width:100%;max-width:300px;height:auto;margin:4px auto;background:#fff;border-radius:16px}
+.exfig svg{max-width:280px;border:2px solid #F3E3A0}
+.chip.tx{max-width:160px}
+.ph{opacity:.7;font-weight:700;font-size:13px;text-align:center;margin-top:4px}
+.drw{stroke-dasharray:1;stroke-dashoffset:1;animation:drw 1.1s ease .2s forwards}
+@keyframes drw{to{stroke-dashoffset:0}}
+.calm .drw{stroke-dashoffset:0}
+@media (max-width:380px){ .rd{font-size:15px} .dlrow .vl{flex-basis:92px;font-size:14px} .av{padding:2px 7px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+
+<!--nf-seo--><meta name="description" content="Class 7 Mathematics · A Tale of Three Intersecting Lines: Animated lesson: triangles from three lines, types of triangles, constructions, the triangle inequality, the angle sum property, exterior angles and altitudes."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"A Tale of Three Intersecting Lines — Triangle Tales","description":"Class 7 Mathematics · A Tale of Three Intersecting Lines: Animated lesson: triangles from three lines, types of triangles, constructions, the triangle inequality, the angle sum property, exterior angles and altitudes.","url":"https://notesflix101.com/notes/viim7-1.html","inLanguage":"en-IN","educationalLevel":"Class 7 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"A Tale of Three Intersecting Lines","isPartOf":{"@type":"Course","name":"Class 7 Mathematics notes","url":"https://notesflix101.com/learn/vii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+/* ---------- CLASS 7 · CHAPTER 7 KIT: triangles, compasses, arcs ---------- */
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.geo = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const G = J.G = {};
+const rad = d => d*Math.PI/180;
+const P2 = p => `${r1(p[0])} ${r1(p[1])}`;
+/* math angles: 0° points right, angles grow anticlockwise (y is flipped for the screen) */
+G.pt = (x,y,d,r) => [x+r*Math.cos(rad(d)), y-r*Math.sin(rad(d))];
+G.seg = (a,b,c,w,dash) => `<line x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}" stroke="${c}" stroke-width="${w||4}" stroke-linecap="round"${dash?` stroke-dasharray="${dash}"`:''}/>`;
+G.head = (p,d,c,s) => { const a=G.pt(p[0],p[1],d+152,s||10), b=G.pt(p[0],p[1],d-152,s||10); return `<path d="M${P2(a)} L${P2(p)} L${P2(b)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`; };
+G.line = (x,y,d,L1,L2,c,w,o) => { o=o||{}; const a=G.pt(x,y,d,L1), b=G.pt(x,y,d+180,L2==null?L1:L2); return G.seg(a,b,c,w,o.dash)+(o.noHead?'':G.head(a,d,c)+G.head(b,d+180,c)); };
+G.ray = (p,d,L,c,w,dash) => { const b=G.pt(p[0],p[1],d,L); return G.seg(p,b,c,w||3.5,dash); };
+G.span = (a0,a1) => { let d=(a1-a0)%360; if(d<0) d+=360; return d; };
+G.wedge = (x,y,r,a0,a1,c,op) => { const d=G.span(a0,a1), p0=G.pt(x,y,a0,r), p1=G.pt(x,y,a1,r);
+  return `<path d="M${r1(x)} ${r1(y)} L${P2(p0)} A${r} ${r} 0 ${d>180?1:0} 0 ${P2(p1)}Z" fill="${c}" fill-opacity="${op}" stroke="${shade(c,-.3)}" stroke-width="${op>.3?2:1}"/>`; };
+G.arc = (x,y,r,a0,a1,c,w,draw,dash) => { const d=G.span(a0,a1), p0=G.pt(x,y,a0,r), p1=G.pt(x,y,a1,r);
+  return `<path d="M${P2(p0)} A${r1(r)} ${r1(r)} 0 ${d>180?1:0} 0 ${P2(p1)}" fill="none" stroke="${c}" stroke-width="${w||3}" stroke-linecap="round"${dash?` stroke-dasharray="${dash}"`:''}${draw?' pathLength="1" class="drw"':''}/>`; };
+G.circ = (p,r,c,w,dash,op) => `<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="${r1(r)}" fill="none" stroke="${c}" stroke-width="${w||2.5}"${dash?` stroke-dasharray="${dash}"`:''}${op!=null?` stroke-opacity="${op}"`:''}/>`;
+G.lab = (x,y,r,a0,a1,t,c,size) => { if(t==null||t==='') return ''; const m=a0+G.span(a0,a1)/2, p=G.pt(x,y,m,r); size=size||14; return S.text(p[0],p[1]+size*.36,t,size,c||PAL.ink); };
+G.right = (x,y,a0,s,c) => { const p1=G.pt(x,y,a0,s), p3=G.pt(x,y,a0+90,s), p2=[p1[0]+p3[0]-x,p1[1]+p3[1]-y]; return `<path d="M${P2(p1)} L${P2(p2)} L${P2(p3)}" fill="${c}" fill-opacity=".35" stroke="${shade(c,-.35)}" stroke-width="2.5"/>`; };
+G.chev = (x,y,d,n,c) => { let s=''; for(let i=0;i<n;i++){ const p=G.pt(x,y,d,(i-(n-1)/2)*8); s+=G.head(p,d,c||PAL.ink,8); } return s; };
+G.dot = (p,c,t,dx,dy) => `<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="4.5" fill="${c||PAL.ink}" stroke="#fff" stroke-width="2"/>`+(t?S.text(p[0]+(dx||0),p[1]+(dy==null?-10:dy),t,15):'');
+G.svg = (inner,label) => `<svg viewBox="0 0 320 200" role="img" aria-label="${label||'Figure'}">${inner}</svg>`;
+G.dir = (P,Q) => { let a=Math.atan2(P[1]-Q[1],Q[0]-P[0])*180/Math.PI; return a<0?a+360:a; };
+G.dist = (P,Q) => Math.hypot(Q[0]-P[0],Q[1]-P[1]);
+/* the inside angle at P of triangle PQR, as an anticlockwise range [from, to] */
+G.corner = (P,Q,R) => { const a=G.dir(P,Q), b=G.dir(P,R); return G.span(a,b)<=180?[a,b]:[b,a]; };
+G.angs = (A,B,C) => [[A,B,C],[B,C,A],[C,A,B]].map(([P,Q,R])=>{ const [a0,a1]=G.corner(P,Q,R); return G.span(a0,a1); });
+/* whole degrees that still add up to exactly 180 */
+G.round3 = v => { const r=v.map(Math.round); const d=180-r[0]-r[1]-r[2]; if(d){ const s=Math.sign(d), idx=[0,1,2].sort((i,j)=>s*((v[j]-r[j])-(v[i]-r[i]))); for(let k=0;k<Math.abs(d);k++) r[idx[k%3]]+=s; } return r; };
+/* tick marks that show equal sides */
+G.ticks = (P,Q,n,c) => { const M=[(P[0]+Q[0])/2,(P[1]+Q[1])/2], d=G.dir(P,Q); let s=''; for(let i=0;i<n;i++){ const m=G.pt(M[0],M[1],d,(i-(n-1)/2)*6); s+=G.seg(G.pt(m[0],m[1],d+90,6),G.pt(m[0],m[1],d-90,6),c||PAL.ink,2.5); } return s; };
+/* a triangle from three points. o: angs:'val'|'name' or labs[3], names, sides[3] (AB, BC, CA), shi, hi, ext, alt, ticks */
+G.tri = (st,o) => { o=o||{}; const A=[st.ax,st.ay],B=[st.bx,st.by],C=[st.cx,st.cy], V=[A,B,C], nm=o.names||['A','B','C'];
+  const dv=G.round3(G.angs(A,B,C)), rr=o.r||18, cols=o.cols||[PAL.sky,PAL.pink,PAL.lime]; let s='', lab='';
+  const G0=[(A[0]+B[0]+C[0])/3,(A[1]+B[1]+C[1])/3];
+  if(o.fill!==false) s+=`<path d="M${P2(A)} L${P2(B)} L${P2(C)}Z" fill="${o.fill||'#FFF0A8'}" fill-opacity="${o.fo||.75}"/>`;
+  if(o.alt!=null) [].concat(o.alt).forEach(k=>{ const X=V[k], Q=V[(k+1)%3], R=V[(k+2)%3], d=[R[0]-Q[0],R[1]-Q[1]], L2=d[0]*d[0]+d[1]*d[1], t=((X[0]-Q[0])*d[0]+(X[1]-Q[1])*d[1])/L2, F=[Q[0]+t*d[0],Q[1]+t*d[1]];
+    if(t<0) s+=G.seg(Q,[F[0]-d[0]/Math.sqrt(L2)*14,F[1]-d[1]/Math.sqrt(L2)*14],'#9A8FB8',3,'6 5');
+    if(t>1) s+=G.seg(R,[F[0]+d[0]/Math.sqrt(L2)*14,F[1]+d[1]/Math.sqrt(L2)*14],'#9A8FB8',3,'6 5');
+    const fa=G.dir(F,X); if(G.dist(F,X)>14) s+=G.right(F[0],F[1],(t>.5?fa-90:fa-90),10,PAL.teal);
+    s+=G.seg(X,F,SH0(PAL.teal),3.5,'7 5')+G.dot(F,SH0(PAL.teal))+(o.altLab&&k===[].concat(o.alt)[0]?S.text(F[0]+(t<0?-12:12),F[1]+18,o.altLab,15,shade(PAL.teal,-.4)):''); });
+  if(o.ext){ const D=[C[0]+(C[0]-B[0])/G.dist(B,C)*(o.ext===true?70:o.ext),C[1]+(C[1]-B[1])/G.dist(B,C)*(o.ext===true?70:o.ext)]; const a0=G.dir(C,D), a1=G.dir(C,A);
+    s+=G.seg(C,D,PAL.ink,4)+G.head(D,a0,PAL.ink); s+=G.wedge(C[0],C[1],o.er||24,a0,a1,PAL.orange,.55);
+    lab+=G.lab(C[0],C[1],(o.er||24)+16,a0,a1,o.extLab!=null?o.extLab:(180-dv[2])+'°',shade(PAL.orange,-.45),14); if(o.dName!==false) lab+=S.text(D[0]-4,D[1]+20,'D',15); }
+  if(o.angs||o.labs) V.forEach((P,i)=>{ if(o.only&&!o.only.includes(i)) return; const Q=V[(i+1)%3], R=V[(i+2)%3]; const [a0,a1]=G.corner(P,Q,R); const col=(o.hi&&o.hi[i])||cols[i];
+    s+= (dv[i]===90&&o.sq!==false) ? G.right(P[0],P[1],a0,12,col) : G.wedge(P[0],P[1],rr,a0,a1,col,.5);
+    const L=o.labs?o.labs[i]:o.angs==='val'?dv[i]+'°':o.angs==='name'?'∠'+nm[i]:''; const sp=G.span(a0,a1);
+    if(L!=null&&L!==''){ const big=String(L).length>2; lab+=G.lab(P[0],P[1],rr+(big?15:10)+(sp<36?12:0)+(sp<22?8:0),a0,a1,L,shade(col,-.5),big?13:14); } });
+  const sides=[[0,1,2],[1,2,0],[2,0,1]];
+  sides.forEach(([i,j],k)=>{ const c=(o.shi&&o.shi[k])||o.stroke||PAL.ink; s+=G.seg(V[i],V[j],c,o.sw||4); if(o.ticks&&o.ticks[k]) s+=G.ticks(V[i],V[j],o.ticks[k],c); });
+  if(o.sides) sides.forEach(([i,j,m],k)=>{ const t=o.sides[k]; if(!t) return; const M=[(V[i][0]+V[j][0])/2,(V[i][1]+V[j][1])/2]; let n=[-(V[j][1]-V[i][1]),V[j][0]-V[i][0]]; const L=Math.hypot(n[0],n[1])||1; n=[n[0]/L,n[1]/L];
+    if((M[0]-V[m][0])*n[0]+(M[1]-V[m][1])*n[1]<0) n=[-n[0],-n[1]]; const sz=o.ssz||14; lab+=S.text(M[0]+n[0]*(sz+2),M[1]+n[1]*(sz+2)+sz*.36,t,sz,(o.shi&&o.shi[k])?shade(o.shi[k],-.35):'#5C4F82'); });
+  s+=lab;
+  if(o.names!==false) V.forEach((P,i)=>{ let dx=P[0]-G0[0], dy=P[1]-G0[1]; const L=Math.hypot(dx,dy)||1; s+=G.dot(P,PAL.ink)+S.text(P[0]+dx/L*15,P[1]+dy/L*15+5,nm[i],16); });
+  return s; };
+const SH0 = c => shade(c,-.15);
+G.T = (A,B,C) => ({ax:A[0],ay:A[1],bx:B[0],by:B[1],cx:C[0],cy:C[1]});
+/* third corner from a base and the two base angles (A at left, B at right; null when the rays never meet) */
+G.apex = (A,B,a,b) => { if(a+b>=180) return null; const d=G.dist(A,B), base=G.dir(A,B), s=Math.sin(rad(b))/Math.sin(rad(a+b))*d; return G.pt(A[0],A[1],base+a,s); };
+/* a compass: needle at p, pencil at q */
+G.compass = (p,q) => { const m=[(p[0]+q[0])/2,(p[1]+q[1])/2], L=G.dist(p,q), up=Math.max(26,L*.55), d=G.dir(p,q), h1=G.pt(m[0],m[1],d+90,up), h2=G.pt(m[0],m[1],d-90,up), hinge=h1[1]<=h2[1]?h1:h2;
+  return G.seg(p,hinge,'#7D879A',4.5)+G.seg(hinge,q,'#F0A020',4.5)+`<circle cx="${r1(hinge[0])}" cy="${r1(hinge[1])}" r="5.5" fill="#5A6478"/>`+`<circle cx="${r1(q[0])}" cy="${r1(q[1])}" r="2.8" fill="${PAL.ink}"/>`; };
+/* a half-circle protractor centred at p */
+G.prot = (p,r) => { let s=`<path d="M${r1(p[0]-r)} ${r1(p[1])} A${r} ${r} 0 0 1 ${r1(p[0]+r)} ${r1(p[1])}Z" fill="#BFE9FF" fill-opacity=".55" stroke="${shade(PAL.sky,-.3)}" stroke-width="2"/>`;
+  for(let a=0;a<=180;a+=15){ const o=G.pt(p[0],p[1],a,r), i=G.pt(p[0],p[1],a,r-(a%45?5:9)); s+=G.seg(o,i,shade(PAL.sky,-.45),1.5); } return s; };
+/* a set square standing on a base line at x, right angle at the bottom */
+G.setsq = (x,y,hgt,w) => `<path d="M${r1(x)} ${r1(y)} L${r1(x)} ${r1(y-hgt)} L${r1(x-w)} ${r1(y)}Z" fill="#9FE3FF" fill-opacity=".55" stroke="${shade(PAL.sky,-.35)}" stroke-width="3" stroke-linejoin="round"/>`+G.right(x,y,90,10,PAL.orange);
+/* three sticks tested with two circles: base AB, circle round A of radius ac, circle round B of radius bc (cm) */
+G.stickCase = (ab,ac,bc) => { const e=1e-9; if(ac+bc<ab-e||Math.abs(ac-bc)>ab+e) return 'miss'; if(Math.abs(ac+bc-ab)<e||Math.abs(Math.abs(ac-bc)-ab)<e) return 'touch'; return 'cross'; };
+G.sticks = (st,o) => { o=o||{}; const sc=o.sc||14, y=o.y||170, ab=st.ab, ac=st.ac, bc=st.bc, A=[160-ab*sc/2,y], B=[160+ab*sc/2,y], cs=G.stickCase(ab,ac,bc); let s='';
+  if(o.circles!==false) s+=G.circ(A,ac*sc,PAL.sky,2.5,'5 5',.8)+G.circ(B,bc*sc,PAL.pink,2.5,'5 5',.8);
+  if(cs==='cross'){ const x=(ac*ac-bc*bc+ab*ab)/(2*ab), hh=Math.sqrt(Math.max(0,ac*ac-x*x)), C=[A[0]+x*sc,y-hh*sc];
+    s+=G.tri(G.T(A,B,C),{shi:[PAL.purple,PAL.pink,PAL.sky],sides:o.labels===false?null:[r1(ab)+' cm',r1(bc)+' cm',r1(ac)+' cm'],sw:5,fo:.6});
+    if(o.both&&y+hh*sc<200) s+=G.dot([C[0],y+hh*sc],PAL.ink); }
+  else { s+=G.seg(A,B,PAL.purple,5);
+    if(cs==='touch'){ const x=ac+bc<=ab+1e-9?ac:(ac>bc?ac:-ac); const T=[A[0]+x*sc,y]; s+=G.seg(A,T,PAL.sky,8)+G.seg(B,T,PAL.pink,4)+`<circle cx="${r1(T[0])}" cy="${y}" r="7" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="3"/>`; }
+    else { s+=G.ray(A,62,ac*sc,PAL.sky,5)+G.ray(B,118,bc*sc,PAL.pink,5); }
+    if(o.labels!==false) s+=S.text(160,y+19,r1(ab)+' cm',14,shade(PAL.purple,-.2)); s+=G.dot(A,PAL.ink,'A',-12,6)+G.dot(B,PAL.ink,'B',12,6); }
+  return s; };
+
+/* ---------- CLASS 7 · CHAPTER 7 WIDGETS: triangle lab, stick tester, builder ---------- */
+const btnRow = (...k) => h('div',{class:'row'},...k);
+const winRound = (w,cfg,r,nx,el,why) => { w.say(why,'cheer'); confetti(el); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); };
+/* triangle lab: drag the yellow corners; angles update live.
+   cfg: {pts:{A,B,C}, drag:['A'], o:{G.tri options}, read:T=>html, rounds:[{ask,start:{A,B,C},drag,goal:T=>bool,near:T=>text,why}]} */
+W.tri = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔺',c,names); let r=0, R=null, lock=false, dn=null, sel=0; const P={};
+  const q=h('div',{class:'qtext'}); w.body.append(q); const st=stageIn(w.body); const svg=st.svg; svg.parentNode.classList.add('lab'); svg.setAttribute('tabindex','0');
+  const rd=h('div',{class:'rd','aria-live':'polite'}), nx=nextBtn(ui); w.body.append(rd,h('div',{class:'ph'},cfg.tip||'Drag a yellow corner. On a keyboard, use the arrow keys.'),btnRow(nx));
+  const GR=8, snap=p=>[Math.max(16,Math.min(304,Math.round(p[0]/GR)*GR)),Math.max(16,Math.min(184,Math.round(p[1]/GR)*GR))];
+  const area=(A,B,C)=>Math.abs((B[0]-A[0])*(C[1]-A[1])-(C[0]-A[0])*(B[1]-A[1]))/2;
+  const drg=()=>(R&&R.drag)||cfg.drag||['A','B','C'];
+  const info=()=>{ const d=G.round3(G.angs(P.A,P.B,P.C)), mx=Math.max(...d); const T={A:d[0],B:d[1],C:d[2],ext:180-d[2],type:mx>90?'obtuse':mx===90?'right':'acute'};
+    const Bq=P.B, d2=[P.C[0]-Bq[0],P.C[1]-Bq[1]], t=((P.A[0]-Bq[0])*d2[0]+(P.A[1]-Bq[1])*d2[1])/(d2[0]*d2[0]+d2[1]*d2[1]); T.foot=Math.abs(t)<1e-9||Math.abs(t-1)<1e-9?'side':t<0||t>1?'out':'in'; return T; };
+  function draw(){ const T=info(); const o=Object.assign({angs:'val'},cfg.o||{},(R&&R.o)||{}); let s=G.tri(G.T(P.A,P.B,P.C),o);
+    drg().forEach((k,i)=>{ const p=P[k]; s+=`<circle cx="${p[0]}" cy="${p[1]}" r="10" fill="${PAL.sun}" fill-opacity=".7" stroke="${i===sel?PAL.red:PAL.orange}" stroke-width="3"/><circle cx="${p[0]}" cy="${p[1]}" r="24" fill="#000" fill-opacity="0" style="cursor:grab"/>`; });
+    st.set([{k:'fig',s,a:'fade'}],`${cfg.aria||'Triangle lab'}: angle A ${T.A}, angle B ${T.B}, angle C ${T.C} degrees`); rd.innerHTML=cfg.read(T); return T; }
+  function upd(moved){ const T=draw(); if(!moved||lock||!R) return; if(R.goal(T)){ lock=true; winRound(w,cfg,r,nx,svg.parentNode,R.why); } else if(R.near) w.say(R.near(T),'think',T.A%2?'kabir':'riya'); }
+  function place(k,p){ const np=snap(p), old=P[k]; P[k]=np; if(area(P.A,P.B,P.C)<260){ P[k]=old; return false; } if(old[0]!==np[0]||old[1]!==np[1]) upd(true); return true; }
+  svg.addEventListener('pointerdown',e=>{ if(e.button>0) return; const p=svgLoc(svg,e); if(!p) return; let best=null, bd=34; drg().forEach((k,i)=>{ const d=Math.hypot(P[k][0]-p.x,P[k][1]-p.y); if(d<bd){ bd=d; best=k; sel=i; } }); if(!best) return; dn=best; e.preventDefault(); try{svg.setPointerCapture(e.pointerId);}catch(_){} draw(); });
+  svg.addEventListener('pointermove',e=>{ if(!dn) return; e.preventDefault(); const p=svgLoc(svg,e); if(p) place(dn,[p.x,p.y]); });
+  const up=()=>{ dn=null; }; svg.addEventListener('pointerup',up); svg.addEventListener('pointercancel',up);
+  svg.addEventListener('keydown',e=>{ const mv={ArrowLeft:[-GR,0],ArrowRight:[GR,0],ArrowUp:[0,-GR],ArrowDown:[0,GR]}[e.key]; const ks=drg();
+    if(e.key==='Tab'||!mv&&e.key!==' ') return; e.preventDefault(); if(e.key===' '){ sel=(sel+1)%ks.length; draw(); return; } const k=ks[sel%ks.length]; place(k,[P[k][0]+mv[0],P[k][1]+mv[1]]); });
+  function load(){ R=cfg.rounds[r]; lock=false; sel=0; nx.style.display='none'; q.textContent=R.ask; const s0=Object.assign({},cfg.pts,R.start||{}); ['A','B','C'].forEach(k=>P[k]=s0[k].slice()); upd(false); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.place=(k,p)=>place(k,p); w.info=info; w.svg=svg; w.locked=()=>lock; w.next=()=>nx.click();
+  w.solve=()=>{ const k=drg()[0]; for(let x=16;x<=304;x+=GR) for(let y=16;y<=184;y+=GR){ const old=P[k]; P[k]=[x,y]; const ok=area(P.A,P.B,P.C)>=260&&R.goal(info()); P[k]=old; if(ok){ place(k,[x,y]); return lock; } } return false; };
+  return w; };
+
+/* sliders for a few lengths or angles */
+function pads(host,ctl,V,on){ const box=h('div',{class:'pads'}); host.append(box);
+  return ctl.map(k=>{ const lab=h('b',{class:'vl'}); const rg=h('input',{type:'range',min:k.min,max:k.max,step:k.step||1,value:k.start,'aria-label':k.label});
+    rg.addEventListener('input',()=>{ V[k.n]=+rg.value; on(); }); box.append(h('label',{class:'dlrow'},lab,rg)); return {k,rg,lab}; }); }
+
+/* stick tester: base AB and two more sticks; the circles show where the third corner could be.
+   cfg: {start:{ab,ac,bc}, rounds:[{ask,start,fix:['ab'],goal:(V,case)=>bool,near,why}]} */
+W.sticks = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🥢',c,names); let r=0, R=null, lock=false; const V={};
+  const q=h('div',{class:'qtext'}); w.body.append(q); const st=stageIn(w.body); const rd=h('div',{class:'rd','aria-live':'polite'}); w.body.append(rd);
+  const ctl=pads(w.body,[{n:'ab',label:'AB',min:1,max:10,step:.5,start:6},{n:'ac',label:'AC',min:1,max:10,step:.5,start:5},{n:'bc',label:'BC',min:1,max:10,step:.5,start:4}],V,()=>upd(true));
+  const nx=nextBtn(ui); w.body.append(btnRow(nx));
+  const fmt=v=>String(v);
+  function draw(){ const cs=G.stickCase(V.ab,V.ac,V.bc); st.set([{k:'fig',s:G.sticks({ab:V.ab,ac:V.ac,bc:V.bc},{}),a:'fade'}],`Sticks AB ${V.ab}, AC ${V.ac}, BC ${V.bc} centimetres: ${cs==='cross'?'a triangle':cs==='touch'?'a flat line, no triangle':'the circles do not meet, no triangle'}`);
+    const L=[V.ab,V.ac,V.bc].sort((a,b)=>a-b), sm=L[0]+L[1], sg=sm>L[2]?'&gt;':sm===L[2]?'=':'&lt;';
+    ctl.forEach(({k,lab})=>lab.textContent=`${k.label} = ${fmt(V[k.n])} cm`);
+    rd.innerHTML=`<span class="av" style="--ac:${PAL.sky}">${fmt(L[0])} + ${fmt(L[1])} = ${fmt(sm)} ${sg} ${fmt(L[2])}</span><span class="av ${cs==='cross'?'eq':''}" style="--ac:${cs==='cross'?PAL.lime:PAL.red}">${cs==='cross'?'✔ Triangle!':cs==='touch'?'✘ Flat: just a line':'✘ Arcs do not meet'}</span>`; return cs; }
+  function upd(moved){ const cs=draw(); if(!moved||lock||!R) return; if(R.goal(V,cs)){ lock=true; winRound(w,cfg,r,nx,st.svg.parentNode,R.why); } else if(R.near) w.say(R.near(V,cs),'think',cs==='cross'?'riya':'kabir'); }
+  function load(){ R=cfg.rounds[r]; lock=false; nx.style.display='none'; q.textContent=R.ask; const s0=Object.assign({ab:6,ac:5,bc:4},cfg.start||{},R.start||{});
+    ctl.forEach(({k,rg})=>{ V[k.n]=s0[k.n]; rg.value=V[k.n]; rg.disabled=!!(R.fix&&R.fix.includes(k.n)); }); upd(false); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=(n,v)=>{ const x=ctl.find(c=>c.k.n===n); x.rg.value=v; x.rg.dispatchEvent(new Event('input')); };
+  w.solve=()=>{ const free=ctl.filter(x=>!(R.fix&&R.fix.includes(x.k.n))).map(x=>x.k.n), keep=Object.assign({},V); const vals=[]; for(let v=1;v<=10;v+=.5) vals.push(v);
+    const rec=i=>{ if(i===free.length) return R.goal(V,G.stickCase(V.ab,V.ac,V.bc)); for(const v of vals){ V[free[i]]=v; if(rec(i+1)) return true; } return false; };
+    if(rec(0)){ const sol=Object.assign({},V); Object.assign(V,keep); free.forEach(n=>{ if(sol[n]!==V[n]) w.set(n,sol[n]); }); if(!lock) upd(true); return lock; } Object.assign(V,keep); return false; };
+  w.svg=st.svg; w.next=()=>nx.click(); w.locked=()=>lock; w.V=V; return w; };
+
+/* triangle builder. mode 'sas': AB fixed, slide angle A and side AC. mode 'asa': AB fixed, slide angles A and B.
+   cfg: {mode, base:5, rounds:[{ask,start,goal:(V,T)=>bool,near,why}]} */
+W.build = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.mode==='sas'?'📐':'📏',c,names); let r=0, R=null, lock=false; const V={}; const sas=cfg.mode==='sas', SC=20, base=cfg.base||5;
+  const q=h('div',{class:'qtext'}); w.body.append(q); const st=stageIn(w.body); const rd=h('div',{class:'rd','aria-live':'polite'}); w.body.append(rd);
+  const ctl=pads(w.body,sas?[{n:'a',label:'∠A',min:10,max:170,step:5,start:45},{n:'ac',label:'AC',min:1,max:7,step:.5,start:4}]:[{n:'a',label:'∠A',min:10,max:170,step:5,start:70},{n:'b',label:'∠B',min:10,max:170,step:5,start:50}],V,()=>upd(true));
+  const nx=nextBtn(ui); w.body.append(btnRow(nx));
+  const A=sas?[140,170]:[110,170], B=[A[0]+base*SC,170];
+  const calc=()=>{ if(sas){ const C=G.pt(A[0],A[1],V.a,V.ac*SC), bc=Math.round(G.dist(B,C)/SC*10)/10, d=G.round3(G.angs(A,B,C)); return {C,bc,A:d[0],B:d[1],Cg:d[2],ok:true}; }
+    const C=G.apex(A,B,V.a,V.b); return {C,ok:!!C,A:V.a,B:V.b,Cg:180-V.a-V.b,far:C&&C[1]<8}; };
+  function draw(){ const T=calc(); let s='';
+    if(sas){ s+=G.tri(G.T(A,B,T.C),{angs:'val',sides:[base+' cm',T.bc+' cm',V.ac+' cm'],shi:[PAL.purple,PAL.orange,PAL.sky],fo:.6}); }
+    else if(T.ok&&!T.far){ s+=G.tri(G.T(A,B,T.C),{angs:'val',sides:[base+' cm','',''],shi:[PAL.purple,PAL.pink,PAL.sky],fo:.6}); }
+    else { s+=G.seg(A,B,PAL.purple,4)+G.ray(A,V.a,330,PAL.sky,3.5)+G.ray(B,180-V.b,330,PAL.pink,3.5)+G.wedge(A[0],A[1],18,0,V.a,PAL.sky,.5)+G.wedge(B[0],B[1],18,180-V.b,180,PAL.pink,.5)
+      +S.text(A[0]+32,A[1]-6,V.a+'°',13,shade(PAL.sky,-.5))+S.text(B[0]-32,B[1]-6,V.b+'°',13,shade(PAL.pink,-.5))+G.dot(A,PAL.ink,'A',-12,6)+G.dot(B,PAL.ink,'B',12,6)+S.text(160,A[1]+20,base+' cm',14,shade(PAL.purple,-.2))
+      +S.text(160,30,T.far?'They meet far up, off the page':'These rays never meet!',15,T.far?PAL.ink:PAL.red); }
+    st.set([{k:'fig',s,a:'fade'}],sas?`Triangle with AB ${base} cm, angle A ${V.a} degrees, AC ${V.ac} cm. BC is ${T.bc} cm`:T.ok?`Angles ${V.a} and ${V.b} degrees on a ${base} cm base. The third angle is ${T.Cg} degrees`:`Angles ${V.a} and ${V.b} degrees: the rays never meet`);
+    ctl.forEach(({k,lab})=>lab.textContent=`${k.label} = ${V[k.n]}${k.n==='ac'?' cm':'°'}`);
+    rd.innerHTML=sas?`<span class="av" style="--ac:${PAL.orange}">BC ≈ ${T.bc} cm</span><span class="av eq">✔ Triangle</span>`
+      :T.ok?`<span class="av" style="--ac:${PAL.lime}">∠C = 180° − ${V.a}° − ${V.b}° = ${T.Cg}°</span>`:`<span class="av" style="--ac:${PAL.red}">${V.a}° + ${V.b}° = ${V.a+V.b}° (not less than 180°)</span>`;
+    return T; }
+  function upd(moved){ const T=draw(); if(!moved||lock||!R) return; if(R.goal(V,T)){ lock=true; winRound(w,cfg,r,nx,st.svg.parentNode,R.why); } else if(R.near) w.say(R.near(V,T),'think',V.a%10?'kabir':'riya'); }
+  function load(){ R=cfg.rounds[r]; lock=false; nx.style.display='none'; q.textContent=R.ask; const s0=Object.assign({},R.start||{}); ctl.forEach(({k,rg})=>{ V[k.n]=s0[k.n]!=null?s0[k.n]:k.start; rg.value=V[k.n]; }); upd(false); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=(n,v)=>{ const x=ctl.find(c=>c.k.n===n); x.rg.value=v; x.rg.dispatchEvent(new Event('input')); };
+  w.solve=()=>{ const cs=ctl.map(x=>x.k), keep=Object.assign({},V); const rec=i=>{ if(i===cs.length) return R.goal(V,calc()); for(let v=cs[i].min;v<=cs[i].max+1e-9;v+=cs[i].step){ V[cs[i].n]=Math.round(v*10)/10; if(rec(i+1)) return true; } return false; };
+    if(rec(0)){ const sol=Object.assign({},V); Object.assign(V,keep); cs.forEach(k=>{ if(sol[k.n]!==V[k.n]) w.set(k.n,sol[k.n]); }); if(!lock) upd(true); return lock; } Object.assign(V,keep); return false; };
+  w.svg=st.svg; w.next=()=>nx.click(); w.locked=()=>lock; w.V=V; return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+   CONTENT · Class 7 Maths · Ganita Prakash · Chapter 7 · A Tale of Three Intersecting Lines
+   (All wording is original. Only this object changes per chapter.)
+   ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, G = J.G, D = J.D, fl = J.fl;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const r1 = v => Math.round(v*10)/10;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+/* every scene picture sits 10 units higher, leaving room for its label */
+const GEO = (items,lbl,o) => ({kind:'geo',n:0,o:Object.assign({items:items.flat(Infinity).map(it=>Object.assign({},it,{y:(it.y||0)-10})),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const RAW = (id,s,a,d,x,y,r) => ({k:'rw'+id,x:x||0,y:y||0,r,s,a:a||'fade',d});
+const deg = n => Math.round(n)+'°';
+/* morphing figures: every state is stored once; the stage slides the corners from one state to the next */
+const REG = [];
+const reg = (fn,st,o) => { REG.push({fn,st,o}); return REG.length-1; };
+const FIGF = (x,a,b) => { const one=REG[Math.round(x)]; if(a==null||b==null||a===b||!REG[a]||!REG[b]) return one.fn(one.st,one.o);
+  const A=REG[a], B=REG[b]; if(A.fn!==B.fn) return B.fn(B.st,B.o); const p=Math.max(0,Math.min(1,(x-a)/(b-a))), st={};
+  for(const k in B.st) st[k]=A.st[k]!=null?A.st[k]+(B.st[k]-A.st[k])*p:B.st[k]; return B.fn(st,B.o); };
+const MORPH = (fn,st,o,id) => ({k:'fig'+(id||''),s:'fig',tw:{v:reg(fn,st,o),f:FIGF,ms:1200},a:'fade'});
+const TRI = (T,o,id) => MORPH(G.tri,T,o||{},id);
+const STK = (ab,ac,bc,o) => MORPH(G.sticks,{ab,ac,bc},Object.assign({y:140},o||{}));
+const PIC = (id,s) => ({kind:'geo',n:0,o:{items:[{k:'pf'+id,s,a:'fade'}],aria:'Figure for the question'}});
+const AV = (name,v,c,eq) => `<span class="av${eq?' eq':''}" style="--ac:${c}">${name} = ${deg(v)}</span>`;
+const PL = t => `<span>${t}</span>`;
+const CHIP = (t,c,eq) => `<span class="av${eq?' eq':''}" style="--ac:${c}">${t}</span>`;
+const T3 = G.T, apex = G.apex;
+/* a triangle on a flat base from its two base angles */
+const BA = (B,C,b,c) => T3(apex(B,C,b,c),B,C);
+/* same, but shrink the base when the top corner would leave the picture */
+const FIT = (B,w,b,c,top) => { const k=Math.sin((b+c)*Math.PI/180)/(Math.sin(b*Math.PI/180)*Math.sin(c*Math.PI/180)); const ww=Math.min(w,(B[1]-(top||26))*k); return BA(B,[B[0]+ww,B[1]],b,c); };
+
+/* ---------- the picture kit for this chapter ---------- */
+const ext = (P1,Q,e) => { const d=G.dist(P1,Q), u=[(Q[0]-P1[0])/d,(Q[1]-P1[1])/d]; return [[P1[0]-u[0]*e,P1[1]-u[1]*e],[Q[0]+u[0]*e,Q[1]+u[1]*e]]; };
+const LN = (P1,Q,c,e) => { const [a,b]=ext(P1,Q,e||34); return G.seg(a,b,c,4)+G.head(a,G.dir(b,a),c)+G.head(b,G.dir(a,b),c); };
+const VA=[150,48], VB=[62,158], VC=[262,140];
+const L1 = RAW('L1',LN(VA,VB,P.purple)), L2 = RAW('L2',LN(VA,VC,P.orange)), L3 = RAW('L3',LN(VB,VC,P.sky));
+const FILL1 = RAW('F1',`<path d="M${VA} L${VB} L${VC}Z" fill="#FFF0A8" fill-opacity=".85"/>`,'pop');
+const DOTS = (...ps) => ps.map(p=>G.dot(p,P.red)).join('');
+const T1 = T3(VA,VB,VC);
+const NOTRI = RAW('nt',G.line(80,92,20,62,62,P.purple,3.5)+G.line(80,92,75,62,62,P.orange,3.5)+G.line(80,92,140,62,62,P.sky,3.5)+G.dot([80,92],P.red)+S.text(80,172,'one shared point',13)
+  +G.line(240,62,0,64,64,P.purple,3.5)+G.line(240,118,0,64,64,P.orange,3.5)+G.line(240,90,70,72,72,P.sky,3.5)+G.chev(212,62,0,1,P.purple)+G.chev(212,118,0,1,P.orange)+S.text(240,172,'two lines parallel',13)
+  +S.text(80,30,'✘',26,P.red)+S.text(240,30,'✘',26,P.red));
+/* equilateral triangle of side 4 cm (30 px to a cm) */
+const EA=[100,160], EB=[220,160], EC=[160,160-120*Math.sin(Math.PI/3)];
+const BASE = (A,B,t,c) => RAW('bs'+t,G.seg(A,B,c||P.purple,4.5)+G.dot(A,P.ink,'A',-12,6)+G.dot(B,P.ink,'B',12,6)+S.text((A[0]+B[0])/2,A[1]+20,t,14,SH(P.purple,-.2)));
+const CMP = (p,q) => RAW('cp',G.compass(p,q),'fade');
+const ARC = (id,c,r,a0,a1,col) => RAW('ar'+id,G.arc(c[0],c[1],r,a0,a1,col||P.sky,3,true),'fade');
+/* scalene 6, 5, 4 cm triangle (24 px to a cm) */
+const SA=[88,160], SB=[232,160], SC=[178,160-Math.sqrt(6300)];
+const SA2=[100,104], SB2=[220,104], SC2=[175,104-Math.sqrt(6300)*20/24], SD2=[175,104+Math.sqrt(6300)*20/24];
+const triSides = (x0,y0,ab,ac,bc,sc) => { const A=[x0,y0], B=[x0+ab*sc,y0], x=(ac*ac-bc*bc+ab*ab)/(2*ab), hh=Math.sqrt(ac*ac-x*x); return T3([x0+x*sc,y0-hh*sc],A,B); };
+const KINDS = [triSides(18,136,5,5,5,12),triSides(130,136,4,6,6,12),triSides(222,136,6,5,4,12)].map((t,i)=>RAW('kd'+i,G.tri(t,{names:false,sides:[['5','5','5'],['6','4','6'],['5','6','4']][i],ssz:12,ticks:[[1,1,1],[1,0,1],null][i],sw:3.5,fill:['#FFD6EC','#D8F5C8','#CDEBFF'][i]}),'pop',i*.3));
+const KLAB = [TX('k1',48,174,'Equilateral',15),TX('k2',154,174,'Isosceles',15,null,.3),TX('k3',258,174,'Scalene',15,null,.6)];
+const STICKS = [[6,P.purple],[5,P.sky],[4,P.pink]].map(([n,c],i)=>RAW('sk'+i,G.seg([60,48+i*42],[60+n*24,48+i*42],c,9)+S.text(60+n*24+28,54+i*42,n+' cm',16,SH(c,-.3)),'pop',i*.25));
+/* a road map for the triangle inequality */
+const HM=[46,150], SP=[150,46], SL=[272,150];
+const ROAD = (hot) => RAW('rd'+(hot?1:0),G.seg(HM,SP,P.orange,5,'9 7')+G.seg(SP,SL,P.orange,5,'9 7')+G.seg(HM,SL,P.lime,7)+[[HM,'🏠 Home',0,26],[SP,'🛒 Shop',0,-14],[SL,'🏫 School',0,26]].map(([p,t,dx,dy])=>G.dot(p,P.ink)+S.text(p[0]+dx,p[1]+dy,t,14)).join('')
+  +(hot?S.text(160,120,'HS + SL > HL',20,SH(P.orange,-.3)):''),'fade');
+const NUMLINE = (() => { const x=v=>24+v*17; let s=G.seg([x(0),120],[x(16),120],P.ink,3); for(let v=0;v<=16;v+=2) s+=G.seg([x(v),114],[x(v),126],P.ink,2)+S.text(x(v),144,v,12);
+  s+=G.seg([x(4),120],[x(14),120],P.lime,9)+`<circle cx="${x(4)}" cy="120" r="7" fill="#fff" stroke="${SH(P.lime,-.3)}" stroke-width="3.5"/><circle cx="${x(14)}" cy="120" r="7" fill="#fff" stroke="${SH(P.lime,-.3)}" stroke-width="3.5"/>`
+  +S.text(x(9),98,'third side here',15,SH(P.lime,-.45))+S.text(x(4),78,'9 − 5 = 4',14,P.red)+S.text(x(14),78,'9 + 5 = 14',14,P.red); return RAW('nl',s,'fade'); })();
+/* SAS: AB = 5 cm, angle A = 45°, AC = 4 cm (24 px to a cm) */
+const QA=[80,160], QB=[200,160], QC=G.pt(80,160,45,96);
+const CARD = (id,lines,x) => lines.map((t,i)=>TX(id+i,x||160,62+i*34,t,22,[P.purple,P.orange,P.sky][i%3],i*.25));
+/* ASA: AB = 5 cm, angles 70° and 50° */
+const RA=[100,160], RB=[220,160], RC=apex(RA,RB,70,50);
+const RAYS = (id,a,b,hot) => RAW('ry'+id,G.seg(RA,RB,P.purple,4)+G.ray(RA,a,260,P.sky,3.5)+G.ray(RB,180-b,260,P.pink,3.5)+G.wedge(RA[0],RA[1],20,0,a,P.sky,.5)+G.wedge(RB[0],RB[1],20,180-b,180,P.pink,.5)
+  +S.text(RA[0]+(a>100?-4:34),RA[1]-(a>100?30:6),a+'°',14,SH(P.sky,-.5))+S.text(RB[0]-(b>100?-4:34),RB[1]-(b>100?30:6),b+'°',14,SH(P.pink,-.5))+G.dot(RA,P.ink,'A',-12,6)+G.dot(RB,P.ink,'B',12,6)
+  +(hot?S.text(160,24,hot,16,P.red):''),'fade');
+/* angle sum */
+const KB=[70,160], KC=[250,160], K1=BA(KB,KC,60,50), K2=BA([50,160],[270,160],35,40), K3=BA(KB,KC,65,45);
+const KA=[K1.ax,K1.ay];
+const SB_=[30,150], SC_=[150,150], SA_=apex(SB_,SC_,60,50), TS=T3(SA_,SB_,SC_), X0=[235,150];
+const PIECES = (joined) => { const V=[SA_,SB_,SC_], cols=[P.sky,P.pink,P.lime], tgt=[[50,120],[120,180],[0,50]], G0=[(SA_[0]+SB_[0]+SC_[0])/3,(SA_[1]+SB_[1]+SC_[1])/3];
+  return V.map((p,i)=>{ const [a0,a1]=G.corner(p,V[(i+1)%3],V[(i+2)%3]); let rot=tgt[i][0]-a0; rot=((rot%360)+540)%360-180; const out=[p[0]-G0[0],p[1]-G0[1]], L=Math.hypot(...out);
+    const pos=joined?X0:[p[0]+out[0]/L*12,p[1]+out[1]/L*12]; return {k:'pc'+i,x:pos[0],y:pos[1],r:joined?-rot:0,s:G.wedge(0,0,32,a0,a1,cols[i],.85),a:'pop',d:i*.15}; }); };
+const PARLINE = RAW('pl',G.line(KA[0],KA[1],0,110,110,P.teal,3.5,{dash:'8 6'})+G.chev(KA[0]+70,KA[1],0,1,P.teal)+G.chev(160,160,0,1,P.ink),'fade');
+const ATA = (labs) => RAW('aa'+(labs?1:0),G.wedge(KA[0],KA[1],26,180,240,P.pink,.6)+G.wedge(KA[0],KA[1],26,310,360,P.lime,.6)+(labs?G.lab(KA[0],KA[1],40,180,240,'60°',SH(P.pink,-.5),13)+G.lab(KA[0],KA[1],40,310,360,'50°',SH(P.lime,-.5),13):''),'pop');
+/* kinds of triangles by angles */
+const KR=T3([70,160-180*Math.tan(Math.PI/6)],[70,160],[250,160]), KO=BA([40,160],[280,160],25,35), KI=BA([90,160],[230,160],50,50);
+const TWO90 = RAW('t90',G.seg([110,160],[210,160],P.purple,4)+G.ray([110,160],90,140,P.sky,4)+G.ray([210,160],90,140,P.pink,4)+G.right(110,160,0,12,P.sky)+G.right(210,160,90,12,P.pink)+S.text(160,92,'never meet',16,P.red),'fade');
+/* exterior angle */
+const XT=BA([40,165],[150,165],60,70), XW=BA([40,165],[150,165],65,55);
+/* altitudes */
+const TA=T3([190,50],[50,160],[270,160]), TR=T3([80,50],[80,160],[260,160]), TO=T3([50,60],[130,160],[280,160]);
+const RULER = RAW('ru',`<rect x="30" y="161" width="260" height="16" rx="3" fill="#FFE9A8" stroke="#C9A23A" stroke-width="2"/>`+[...Array(26)].map((_,i)=>G.seg([36+i*10,161],[36+i*10,i%5?166:170],'#B08A20',1.5)).join(''),'fade');
+const SQF = st => G.setsq(st.x,160,116,70);
+const SQ = x => MORPH(SQF,{x},{},'sq');
+
+window.CONTENT = {
+  meta:{
+    short:'A Tale of Three Intersecting Lines',
+    kicker:'Class 7 · Maths · Chapter 7',
+    title:'A Tale of Three Intersecting Lines',
+    tag:'Three lines, three corners: build triangles, test their sides and add up their angles!',
+    hello:'Three lines can fence in a triangle. Let us build some and discover their secrets!',
+    go:'Start exploring ➜',
+    foot:'Ganita Prakash · Class 7 · Chapter 7 · A Tale of Three Intersecting Lines · vertices, sides and angles, equilateral, isosceles and scalene triangles, constructing triangles with a compass, when three lengths make a triangle, the triangle inequality, constructing with two sides and the angle between, two angles and the side between, the angle sum property, acute, right and obtuse triangles, exterior angles and altitudes'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+      keepGoing:'Nice! Keep going!',yes:'Yes! Right bin.',pickBin:'Now tap a bin.',tapAnswer:'Tap your answer!',
+      stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+      jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer',
+      pickMore:n=>`Good. Tap ${n} more.`},
+  ideas:[
+  /* ---------- 1. Three lines make a triangle ---------- */
+  { id:'three', icon:'🔺', short:'Three lines', title:'Three lines make a triangle', color:P.sky, sub:'Vertices, sides and angles',
+    scene:{steps:[
+      SAY(GEO([L1,L2,RAW('d1',DOTS(VA),'pop')],'Lines l and m meet at one point'),'Two lines cross at one point','riya','happy','That is our first meeting point.'),
+      SAY(GEO([L1,L2,L3,RAW('d3',DOTS(VA,VB,VC),'pop')],'Now there are three meeting points'),'A third line cuts both lines','kabir','wow','It makes two more crossings!'),
+      SAY(GEO([FILL1,L1,L2,L3,RAW('d3',DOTS(VA,VB,VC),'pop')],'The lines fence in a region'),'Three crossings fence in a triangle!','riya','cheer','Tri means three.'),
+      SAY(GEO([FILL1,L1,L2,L3,RAW('nm',G.tri(T1,{fill:false,sw:0.01}),'pop'),TX('tn',258,40,'△ABC',22,SH(P.sky,-.3))],'Corners A, B, C are its vertices'),'Name it: triangle ABC, or △ABC','kabir','happy','A, B and C are the vertices.'),
+      SAY(GEO([TRI(T1,{shi:[P.purple,P.sky,P.orange],sides:['AB','BC','CA'],sw:6})],'Sides: AB, BC and CA'),'Its sides are AB, BC and CA','riya','think','Each side joins two vertices.'),
+      SAY(GEO([TRI(T1,{angs:'name'})],'Angles: ∠A, ∠B and ∠C'),'Its angles are ∠A, ∠B and ∠C','kabir','cheer','3 vertices, 3 sides, 3 angles.',3400),
+      SAY(GEO([NOTRI],'These three lines make no triangle'),'No triangle: lines through one point, or parallels','riya','oops','We need three different crossings.',3800)
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Name the parts',how:'Drag each label (or tap it, then tap a box).',
+       bins:[{label:'Vertex',c:P.sky},{label:'Side',c:P.orange},{label:'Angle',c:P.pink}],
+       items:[{t:'A',k:0},{t:'Q',k:0},{t:'AB',k:1},{t:'BC',k:1},{t:'PR',k:1},{t:'∠A',k:2},{t:'∠C',k:2},{t:'∠PQR',k:2}],bin:v=>v.k,
+       hint:v=>v.k===0?'One letter: a corner point.':v.k===1?'Two letters: a segment joining two corners.':'The ∠ sign means an angle.',hello:'Sort the parts of a triangle!',end:'Part namer!'},
+      {type:'quiz',title:'Triangle check',how:'Look carefully. Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'Which side is opposite vertex A in △ABC?',pic:PIC('opp',G.tri(T1,{shi:[null,P.orange,null],angs:'name',only:[0]})),opts:['BC','AB','AC'],a:0,why:'BC does not touch A. It faces A.',hint:'Find the side that does not touch A.'},
+        {q:'Three lines all pass through one point. They make…',opts:['no triangle','one triangle','three triangles'],a:0,why:'All three crossings are the same point, so nothing is fenced in.',hint:'How many different meeting points are there?'},
+        {q:'∠B in △ABC lies between which two sides?',opts:['BA and BC','AB and AC','CA and CB'],a:0,why:'The sides that meet at B are BA and BC.',hint:'Which sides touch B?'},
+        {q:'How many parts (vertices + sides + angles) does a triangle have?',opts:['9','6','3'],a:0,why:'3 vertices + 3 sides + 3 angles = 9.',hint:'Count each kind: 3 + 3 + 3.'}
+       ]}
+    ]},
+  /* ---------- 2. Equilateral triangle with a compass ---------- */
+  { id:'equi', icon:'🧭', short:'Equilateral', title:'An equilateral triangle with a compass', color:P.pink, sub:'Same radius, equal sides',
+    scene:{steps:[
+      SAY(GEO([BASE(EA,EB,'4 cm')],'Step 1: the base AB'),'Draw a line segment AB = 4 cm','riya','happy','Use a ruler. Mark A and B.'),
+      SAY(GEO([BASE(EA,EB,'4 cm'),ARC('a',EA,120,35,90),CMP(EA,G.pt(EA[0],EA[1],90,120))],'Every point on this arc is 4 cm from A'),'Compass on A, radius 4 cm: draw an arc','kabir','think','Every point on it is 4 cm from A.',3600),
+      SAY(GEO([BASE(EA,EB,'4 cm'),ARC('a',EA,120,35,90),ARC('b',EB,120,90,145,P.pink),CMP(EB,G.pt(EB[0],EB[1],90,120))],'The two arcs cross at C'),'Compass on B, same radius: another arc','riya','wow','The two arcs cross at C!',3600),
+      SAY(GEO([ARC('a',EA,120,35,90),ARC('b',EB,120,90,145,P.pink),TRI(T3(EC,EA,EB),{names:['C','A','B'],sides:['4 cm','4 cm','4 cm'],ticks:[1,1,1]})],'AB = BC = CA = 4 cm'),'Join C to A and to B','kabir','cheer','All three sides are 4 cm.'),
+      SAY(GEO([TRI(T3(EC,EA,EB),{names:['C','A','B'],angs:'val',ticks:[1,1,1]})],'Each angle measures 60°'),'Measure the angles: each one is 60°','riya','wow','Equal sides, equal angles.'),
+      SAY(GEO([...KINDS,...KLAB],'Three equal, two equal, none equal'),'Sorted by sides: three kinds of triangles','kabir','happy','Isosceles has two equal sides.',3800)
+    ]},
+    widgets:[
+      {type:'order',title:'Construction steps',how:'Tap the steps in the right order.',host:'kabir',
+       rounds:[{ask:'Build an equilateral triangle with sides of 4 cm.',items:[{t:'Draw AB = 4 cm with a ruler'},{t:'Open the compass to 4 cm'},{t:'Needle on A: draw an arc above AB'},{t:'Needle on B: draw an arc that cuts it'},{t:'Mark C where the arcs cross'},{t:'Join C to A and to B'}],why:'Both arcs have radius 4 cm, so CA = CB = AB = 4 cm.',hint:'Start with the base, then the compass.'}],end:'Compass champion!'},
+      {type:'sortBins',title:'Sort by sides',how:'Each card gives three side lengths.',
+       bins:[{label:'Equilateral (3 equal)',c:P.pink},{label:'Isosceles (2 equal)',c:P.lime},{label:'Scalene (none equal)',c:P.sky}],
+       items:[{t:'7, 7, 7 cm',k:0},{t:'4, 4, 4 cm',k:0},{t:'6, 6, 3 cm',k:1},{t:'5, 8, 5 cm',k:1},{t:'4, 9, 9 cm',k:1},{t:'3, 4, 5 cm',k:2},{t:'6, 7, 8 cm',k:2},{t:'5, 9, 11 cm',k:2}],bin:v=>v.k,
+       hint:v=>'Count how many lengths are the same.',hello:'Equal sides decide the name!',end:'Side sorter!'}
+    ]},
+  /* ---------- 3. Triangle from three sides ---------- */
+  { id:'sss', icon:'📏', short:'Three sides', title:'Building a triangle from three sides', color:P.orange, sub:'Arcs find the third corner',
+    scene:{steps:[
+      SAY(GEO(STICKS,'Sides 6 cm, 5 cm and 4 cm'),'Build a triangle with sides 6, 5, 4 cm','riya','happy','Start with the longest side.'),
+      SAY(GEO([BASE(SA,SB,'6 cm')],'AB = 6 cm'),'Draw the base AB = 6 cm','kabir','happy','Mark A and B at its ends.'),
+      SAY(GEO([BASE(SA,SB,'6 cm'),ARC('s1',SA,120,22,66),CMP(SA,G.pt(SA[0],SA[1],66,120))],'C must be 5 cm from A'),'From A, draw an arc of radius 5 cm','riya','think','C will be somewhere on it.',3600),
+      SAY(GEO([BASE(SA,SB,'6 cm'),ARC('s1',SA,120,22,66),ARC('s2',SB,96,100,150,P.pink),CMP(SB,G.pt(SB[0],SB[1],100,96))],'C must be 4 cm from B'),'From B, draw an arc of radius 4 cm','kabir','wow','C is on this arc too!',3600),
+      SAY(GEO([ARC('s1',SA,120,22,66),ARC('s2',SB,96,100,150,P.pink),TRI(T3(SC,SA,SB),{names:['C','A','B'],sides:['5 cm','6 cm','4 cm'],shi:[P.sky,P.purple,P.pink]})],'AC = 5 cm and BC = 4 cm'),'The arcs cross at C. Join up!','riya','cheer','Check every side with a ruler.'),
+      SAY(GEO([RAW('two',G.circ(SA2,100,P.sky,2,'5 5',.7)+G.circ(SB2,80,P.pink,2,'5 5',.7)+G.tri(T3(SC2,SA2,SB2),{names:['C','A','B']})+G.tri(T3(SD2,SA2,SB2),{fill:'#DDF3FF',names:["C'",'',''],stroke:'#8FA3C0'}),'fade')],"C and C' give the same shape"),'The arcs cross twice: above and below AB','kabir','think','Either point gives a triangle.',3800)
+    ]},
+    widgets:[
+      {type:'sticks',title:'Stick builder',how:'Slide the three lengths. The circles show where C can be.',
+       rounds:[
+        {ask:'Build the triangle: AB = 6 cm, AC = 5 cm, BC = 4 cm.',start:{ab:6,ac:3,bc:3},goal:V=>V.ab===6&&V.ac===5&&V.bc===4,near:V=>`AB = ${V.ab}, AC = ${V.ac}, BC = ${V.bc}.`,why:'The circles cross at C: AC = 5 cm and BC = 4 cm.'},
+        {ask:'Now make an equilateral triangle with sides of 7 cm.',start:{ab:4,ac:4,bc:4},goal:V=>V.ab===7&&V.ac===7&&V.bc===7,near:V=>'All three must be 7 cm.',why:'Three equal sides of 7 cm. Each angle is 60°.'},
+        {ask:'AB stays 6 cm. Make an isosceles triangle with AC = BC.',start:{ab:6,ac:5,bc:4},fix:['ab'],goal:(V,cs)=>cs==='cross'&&V.ac===V.bc&&V.ac!==6,near:(V,cs)=>V.ac===V.bc&&cs!=='cross'?'Equal, but too short to meet!':'Make AC and BC equal.',why:'AC = BC: C sits right above the middle of AB.'}
+       ],end:'Triangle builder!'},
+      {type:'quiz',title:'Arc thinking',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'AB = 6 cm, AC = 5 cm, BC = 4 cm. The arc drawn from A has radius…',opts:['5 cm','4 cm','6 cm'],a:0,why:'C must be 5 cm from A, so we use radius AC = 5 cm.',hint:'Which side starts at A?'},
+        {q:'Why does an arc help us find C?',opts:['Every point on it is the same distance from its centre','Arcs look neat','A ruler cannot draw lines'],a:0,why:'An arc keeps the exact distance from its centre point.',hint:'Think of what a compass keeps the same.'},
+        {q:'O is the centre of a circle. P and Q lie on the circle. △OPQ is…',pic:PIC('opq',G.circ([160,96],72,P.sky,2.5)+G.tri(T3([160,96],G.pt(160,96,215,72),G.pt(160,96,-35,72)),{names:['O','P','Q'],ticks:[1,0,1],fo:.5})),opts:['isosceles: OP = OQ','always equilateral','always scalene'],a:0,why:'OP and OQ are both radii, so they are equal.',hint:'Compare OP and OQ.'}
+       ]}
+    ]},
+  /* ---------- 4. Any three lengths? ---------- */
+  { id:'maybe', icon:'🥢', short:'Any lengths?', title:'Can any three lengths make a triangle?', color:P.purple, sub:'Watch the arcs: cross, touch or miss',
+    scene:{steps:[
+      SAY(GEO([STK(8,3,4)],'AB = 8 cm, AC = 3 cm, BC = 4 cm'),'Can 3, 4 and 8 cm make a triangle?','riya','think','Let us test with arcs.'),
+      SAY(GEO([STK(8,3,4),TX('m1',160,40,'3 + 4 = 7, less than 8',18,P.red)],'The arcs miss: no triangle'),'The arcs do not even meet!','kabir','oops','The two short sticks fall short.'),
+      SAY(GEO([STK(8,4,4)],'AB = 8 cm, AC = 4 cm, BC = 4 cm'),'Try 4, 4 and 8: the arcs just touch','riya','wow','They touch on AB itself.',3400),
+      SAY(GEO([STK(8,4,4),TX('m2',160,40,'4 + 4 = 8: flat!',18,P.red)],'A flat shape is not a triangle'),'A flat "triangle" is only a line','kabir','think','No room for a third corner.'),
+      SAY(GEO([STK(8,4,5)],'AB = 8 cm, AC = 4 cm, BC = 5 cm'),'Try 4, 5 and 8: the arcs cross!','riya','cheer','4 + 5 = 9, more than 8.',3400),
+      SAY(GEO([STK(8,4,5),TX('m3',160,40,'short + short > long',18,SH(P.lime,-.4))],'The secret test'),'The short sides must beat the long side','kabir','cheer','Then the arcs always cross.')
+    ]},
+    widgets:[
+      {type:'sticks',title:'Arc tester',how:'Change the sliders. Do the arcs cross, touch or miss?',host:'kabir',
+       rounds:[
+        {ask:'AB = 8, AC = 3 and BC = 4 do not work. Change BC to make a triangle.',start:{ab:8,ac:3,bc:4},fix:['ab','ac'],goal:(V,cs)=>cs==='cross',near:(V,cs)=>cs==='touch'?'Just touching: a bit longer!':'Still too short.',why:'3 + BC is now more than 8. A triangle!'},
+        {ask:'Make the arcs just touch: a flat line, not a triangle.',start:{ab:6,ac:2,bc:3},goal:(V,cs)=>cs==='touch',near:(V,cs)=>cs==='cross'?'That makes a real triangle.':'They do not meet yet.',why:'Two sides add up exactly to the third: flat!'},
+        {ask:'Now make the arcs miss each other completely.',start:{ab:5,ac:4,bc:4},goal:(V,cs)=>cs==='miss',near:()=>'Make one stick much longer, or two much shorter.',why:'No meeting point at all: no triangle.'}
+       ],end:'Arc detective!'},
+      {type:'quiz',title:'Cross, touch or miss?',how:'Tap the right answer.',
+       qs:[
+        {q:'Here the arcs just touch on AB. What does that tell us?',pic:PIC('tch',G.sticks({ab:7,ac:3,bc:4})),opts:['No triangle: the sides lie flat','A very thin triangle','Two triangles'],a:0,why:'3 + 4 = 7. The corner C lands on AB itself.',hint:'Is there any room above AB?'},
+        {q:'Which set of lengths makes a triangle?',opts:['4, 5, 8 cm','2, 3, 8 cm','3, 5, 8 cm'],a:0,why:'4 + 5 = 9, more than 8. The others give 5 and 8: not more.',hint:'Add the two shorter ones.'},
+        {q:'If the two arcs cross, how many places can C go?',opts:['2: above or below AB','Only 1','None'],a:0,why:'Two circles that cross meet at two points.',hint:'Circles cross twice.'}
+       ]}
+    ]},
+  /* ---------- 5. Triangle inequality ---------- */
+  { id:'ineq', icon:'⚖️', short:'Inequality', title:'The triangle inequality', color:P.teal, sub:'Two sides together beat the third',
+    scene:{steps:[
+      SAY(GEO([ROAD(0)],'Straight road (green) or detour (orange)?'),'Home to school: straight, or via the shop?','riya','think','Which way is shorter?'),
+      SAY(GEO([ROAD(1)],'The detour is always longer'),'Any two sides together beat the third','kabir','wow','That is the triangle inequality.',3600),
+      SAY(GEO([RAW('i5',G.tri(triSides(20,160,9,5,7,12),{names:false,sides:['9','7','5'],ssz:13}),'pop'),TX('c1',232,62,'5 + 7 = 12 > 9 ✔',17,SH(P.lime,-.45)),TX('c2',232,96,'7 + 9 = 16 > 5 ✔',17,SH(P.lime,-.45),.3),TX('c3',232,130,'5 + 9 = 14 > 7 ✔',17,SH(P.lime,-.45),.6)],'All three checks pass'),'Check every pair for 5, 7 and 9 cm','riya','happy','All three pass: a triangle!',3800),
+      SAY(GEO([TX('s1',160,62,'2, 6, 7:  2 + 6 = 8 > 7  ✔',19,SH(P.lime,-.45)),TX('s2',160,108,'3, 4, 8:  3 + 4 = 7 &lt; 8  ✘',19,P.red,.3),TX('s3',160,154,'Only the longest side needs checking',15,P.ink,.6)],'Add the two shorter sides only'),'Shortcut: add the two shorter sides only','kabir','cheer','If they beat the longest, done!',3800),
+      SAY(GEO([NUMLINE],'More than 4 cm and less than 14 cm'),'Sides 5, 9: third is between 4 and 14','riya','wow','More than 9 − 5, less than 9 + 5.',3800)
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Triangle or not?',how:'Each card gives three lengths in cm.',host:'kabir',
+       bins:[{label:'Makes a triangle',c:P.lime},{label:'No triangle',c:P.red}],
+       items:[[3,4,5],[2,2,5],[6,6,6],[1,2,3],[4,7,10],[5,5,11],[7,8,14],[3,6,10]].map(s=>({t:s.join(', '),s})),
+       bin:v=>{ const a=v.s.slice().sort((x,y)=>x-y); return a[0]+a[1]>a[2]?0:1; },
+       hint:v=>{ const a=v.s.slice().sort((x,y)=>x-y); const t=a[0]+a[1]; return `${a[0]} + ${a[1]} = ${t}, ${t>a[2]?'more':t===a[2]?'equal to':'less'} than ${a[2]}.`; },
+       hello:'Add the two shorter lengths!',end:'Inequality expert!'},
+      {type:'quiz',title:'Third side puzzles',how:'Tap the right answer.',
+       qs:[
+        {q:'Two sides are 5 cm and 9 cm. Which can be the third side?',opts:['10 cm','4 cm','15 cm'],a:0,why:'It must be more than 4 cm and less than 14 cm.',hint:'Between 9 − 5 and 9 + 5.'},
+        {q:'Can 4 cm, 4 cm and 9 cm make a triangle?',opts:['No: 4 + 4 = 8 < 9','Yes, an isosceles one','Yes, a flat one'],a:0,why:'The two short sides fall short of 9 cm.',hint:'Add the two shorter ones.'},
+        {q:'Does a triangle with sides 50, 50 and 50 cm exist?',opts:['Yes: 50 + 50 > 50','No: too long','Only with a big compass'],a:0,why:'Every pair adds to 100, more than 50. Big, but fine!',hint:'Check the rule, not the size.'},
+        {q:'Two sides are 6 cm and 6 cm. The third side must be…',opts:['more than 0 and less than 12 cm','exactly 6 cm','more than 12 cm'],a:0,why:'Less than 6 + 6 = 12, and more than 6 − 6 = 0.',hint:'Use the difference and the sum.'}
+       ]}
+    ]},
+  /* ---------- 6. Two sides and the angle between ---------- */
+  { id:'sas', icon:'📐', short:'Two sides + angle', title:'Two sides and the angle between them', color:P.lime, sub:'Ruler, protractor, done',
+    scene:{steps:[
+      SAY(GEO(CARD('g',['AB = 5 cm','∠A = 45°','AC = 4 cm']),'The angle sits between the two sides'),'Given: two sides and the angle between','riya','think','Can we draw this triangle?'),
+      SAY(GEO([BASE(QA,QB,'5 cm')],'AB = 5 cm'),'Draw the base AB = 5 cm','kabir','happy','Mark A and B.'),
+      SAY(GEO([BASE(QA,QB,'5 cm'),RAW('pr',G.prot(QA,52),'fade'),RAW('ry',G.ray(QA,45,150,P.sky,3.5)+G.wedge(QA[0],QA[1],22,0,45,P.sky,.5)+S.text(QA[0]+40,QA[1]-12,'45°',13,SH(P.sky,-.5)),'fade',.4)],'A 45° ray from A'),'At A, mark 45° and draw a ray','riya','happy','Use a protractor at A.',3600),
+      SAY(GEO([BASE(QA,QB,'5 cm'),RAW('ry',G.ray(QA,45,150,P.sky,3.5)+G.wedge(QA[0],QA[1],22,0,45,P.sky,.5)+S.text(QA[0]+40,QA[1]-12,'45°',13,SH(P.sky,-.5)),'fade'),ARC('q1',QA,96,30,62,P.orange),CMP(QA,QC),RAW('qc',G.dot(QC,P.ink,'C',-12,-8),'pop',.8)],'AC = 4 cm along the ray'),'Mark C on the ray, 4 cm from A','kabir','think','A compass set to 4 cm helps.',3600),
+      SAY(GEO([TRI(T3(QC,QA,QB),{names:['C','A','B'],angs:'val',sides:['4 cm','5 cm','≈ 3.6 cm'],shi:[P.sky,P.purple,P.orange]})],'BC comes out about 3.6 cm'),'Join B and C. The triangle is done!','riya','cheer','BC is about 3.6 cm.'),
+      SAY(GEO([TRI(T3(QC,QA,QB),{names:['C','A','B'],fill:'#D8F5C8'}),TX('aw',160,30,'Two sides + angle between = ✔',17,SH(P.lime,-.45))],'Such a triangle can always be drawn'),'Two sides and the angle between: always works','kabir','cheer','The angle just needs to be under 180°.',3800)
+    ]},
+    widgets:[
+      {type:'build',mode:'sas',title:'SAS builder',how:'AB is 5 cm. Slide ∠A and the length of AC.',hello:'Any choice gives a triangle!',
+       rounds:[
+        {ask:'Build it: ∠A = 45° and AC = 4 cm. How long is BC?',start:{a:90,ac:2},goal:V=>V.a===45&&V.ac===4,near:V=>`∠A = ${V.a}°, AC = ${V.ac} cm.`,why:'BC comes out about 3.6 cm.'},
+        {ask:'Make ∠A = 60° and AC = 5 cm. What kind of triangle is it?',start:{a:45,ac:4},goal:V=>V.a===60&&V.ac===5,near:()=>'Keep sliding.',why:'BC is 5 cm too: an equilateral triangle!'},
+        {ask:'Make a right angle at A with AC = 3 cm.',start:{a:60,ac:5},goal:V=>V.a===90&&V.ac===3,near:V=>V.a===90?'Right angle! Now AC = 3 cm.':'Make ∠A = 90°.',why:'BC ≈ 5.8 cm: the side facing the right angle is the longest.'}
+       ],end:'SAS star!'},
+      {type:'order',title:'SAS steps',how:'Tap the steps in the right order.',host:'kabir',
+       rounds:[{ask:'Construct △ABC with AB = 5 cm, ∠A = 45°, AC = 4 cm.',items:[{t:'Draw AB = 5 cm'},{t:'Put the protractor on A and mark 45°'},{t:'Draw a long ray from A through the mark'},{t:'Mark C on the ray, with AC = 4 cm'},{t:'Join B and C'}],why:'Side, angle, side: the triangle is fixed.',hint:'You need the base before the angle.'}],end:'Step master!'}
+    ]},
+  /* ---------- 7. Two angles and the side between ---------- */
+  { id:'asa', icon:'📏', short:'Two angles + side', title:'Two angles and the side between them', color:P.red, sub:'Do the rays always meet?',
+    scene:{steps:[
+      SAY(GEO(CARD('h',['AB = 5 cm','∠A = 70°','∠B = 50°']),'One side, and an angle at each end'),'Given: one side and the angles at its ends','riya','think','Two angles and the side between.'),
+      SAY(GEO([RAW('ab',G.seg(RA,RB,P.purple,4)+G.dot(RA,P.ink,'A',-12,6)+G.dot(RB,P.ink,'B',12,6)+S.text(160,180,'5 cm',14,SH(P.purple,-.2)),'fade'),RAW('pa',G.prot(RA,48),'fade'),RAW('r1',G.ray(RA,70,150,P.sky,3.5)+G.wedge(RA[0],RA[1],20,0,70,P.sky,.5)+S.text(RA[0]+34,RA[1]-8,'70°',13,SH(P.sky,-.5)),'fade',.4)],'A 70° ray from A'),'Draw AB, then a 70° ray at A','kabir','happy','Protractor on A.',3400),
+      SAY(GEO([RAW('ab',G.seg(RA,RB,P.purple,4)+G.dot(RA,P.ink,'A',-12,6)+G.dot(RB,P.ink,'B',12,6)+S.text(160,180,'5 cm',14,SH(P.purple,-.2)),'fade'),RAW('r1',G.ray(RA,70,150,P.sky,3.5)+G.wedge(RA[0],RA[1],20,0,70,P.sky,.5)+S.text(RA[0]+34,RA[1]-8,'70°',13,SH(P.sky,-.5)),'fade'),RAW('pb',G.prot(RB,48),'fade'),RAW('r2',G.ray(RB,130,150,P.pink,3.5)+G.wedge(RB[0],RB[1],20,130,180,P.pink,.5)+S.text(RB[0]-34,RB[1]-8,'50°',13,SH(P.pink,-.5)),'fade',.4)],'A 50° ray from B'),'Make 50° at B and draw a ray','riya','wow','The two rays cross at C!',3400),
+      SAY(GEO([TRI(T3(RC,RA,RB),{names:['C','A','B'],angs:'val',cols:[P.lime,P.sky,P.pink]})],'∠C = 180° − 70° − 50° = 60°'),'They meet at C, and ∠C = 60°','kabir','cheer','70 + 50 + 60 = 180.'),
+      SAY(GEO([RAYS('x',120,70,'These rays never meet!')],'120° + 70° = 190°'),'Try 120° and 70°: the rays never meet!','riya','oops','They lean away from each other.',3400),
+      SAY(GEO([RAYS('y',90,90,'Parallel: never meet')],'90° + 90° = 180°'),'90° and 90°: parallel rays, no triangle','kabir','think','They stay the same gap apart.',3400),
+      SAY(GEO([TRI(T3(RC,RA,RB),{names:['C','A','B'],fill:'#FFD6D6'}),TX('lt',160,26,'∠A + ∠B &lt; 180°  ✔',18,SH(P.red,-.3))],'Then the rays always meet'),'Two given angles must total less than 180°','riya','cheer','Then the third angle fits.',3800)
+    ]},
+    widgets:[
+      {type:'build',mode:'asa',title:'ASA builder',how:'AB is 5 cm. Slide the angles at A and B.',host:'kabir',hello:'Watch the two rays!',
+       rounds:[
+        {ask:'Set ∠A = 70° and ∠B = 50°. What is ∠C?',start:{a:40,b:40},goal:V=>V.a===70&&V.b===50,near:V=>`∠A = ${V.a}°, ∠B = ${V.b}°.`,why:'∠C = 60°. The three add up to 180°.'},
+        {ask:'Make a right angle at C.',start:{a:70,b:50},goal:V=>180-V.a-V.b===90,near:V=>V.a+V.b<180?`∠C = ${180-V.a-V.b}°.`:'The rays do not meet now.',why:'∠A + ∠B = 90°, so ∠C = 90°.'},
+        {ask:'Now make the rays never meet.',start:{a:70,b:50},goal:V=>V.a+V.b>=180,near:V=>`${V.a}° + ${V.b}° = ${V.a+V.b}°.`,why:'180° or more at the base: no triangle.'}
+       ],end:'Ray master!'},
+      {type:'quiz',title:'Will it close?',how:'Tap the right answer.',
+       qs:[
+        {q:'Angles 100° and 85° at the two ends of a side. A triangle?',opts:['No: 100 + 85 = 185','Yes','Only if the side is long'],a:0,why:'They add to more than 180°, so the rays never meet.',hint:'Add the two angles.'},
+        {q:'Two angles of a triangle are 35° and 65°. The third is…',opts:['80°','100°','90°'],a:0,why:'180° − 35° − 65° = 80°.',hint:'Take both away from 180°.'},
+        {q:'Two sides and the angle between them (under 180°) are given. A triangle…',opts:['can always be drawn','never exists','exists only if the sides are equal'],a:0,why:'Draw the angle, mark both sides, join the ends.',hint:'Think of the SAS builder.'}
+       ]}
+    ]},
+  /* ---------- 8. Angle sum property ---------- */
+  { id:'sum', icon:'➕', short:'Angle sum', title:'The angles of a triangle add up to 180°', color:P.sky, sub:'Tear, fit, and prove',
+    scene:{steps:[
+      SAY(GEO([TRI(K1,{angs:'val'})],'70° + 60° + 50° = ?'),'Measure the three angles of a triangle','riya','think','Here: 70°, 60° and 50°.'),
+      SAY(GEO([TRI(K2,{angs:'val'})],'105° + 35° + 40° = 180°'),'Change the shape: still 180° in total!','kabir','wow','70 + 60 + 50 was 180 too!',3600),
+      SAY(GEO([RAW('ts',G.tri(TS,{fill:'#FFF6D8',names:false,stroke:'#C9BFA8',sw:2.5}),'fade'),...PIECES(false)],'A paper triangle with coloured corners'),'Tear off the three corners of a paper triangle','riya','happy','Cut a paper triangle first!',3400),
+      SAY(GEO([RAW('ts',G.tri(TS,{fill:'#FFF6D8',names:false,stroke:'#C9BFA8',sw:2.5}),'fade'),RAW('sl',G.seg([170,150],[300,150],P.ink,3),'fade'),...PIECES(true),TX('ss',236,100,'a straight angle!',15,P.ink,.6)],'∠A + ∠B + ∠C = 180°'),'Fit the corners together: a straight line!','kabir','cheer','So they add up to 180°.',4000),
+      SAY(GEO([TRI(K1,{angs:'name'}),PARLINE],'Through A, a line parallel to BC'),'Why? Draw a line through A parallel to BC','riya','think','Now look for Z shapes!',3600),
+      SAY(GEO([TRI(K1,{angs:'val',only:[1,2]}),PARLINE,ATA(true)],'Pink = ∠B and green = ∠C'),'Alternate angles: they equal ∠B and ∠C','kabir','wow','Z shapes give equal angles.',3800),
+      SAY(GEO([TRI(K1,{angs:'val'}),PARLINE,ATA(true),TX('st',160,186,'60° + 70° + 50° = 180°',18,SH(P.sky,-.4))],'',{}),'Three angles on a straight line: 180°','riya','cheer','So ∠A + ∠B + ∠C = 180°.',3800),
+      SAY(GEO([TRI(K3,{labs:['?','65°','45°']})],'∠A = 180° − 65° − 45° = 70°'),'Two angles 65° and 45°? The third is 70°','kabir','happy','180 − 65 − 45 = 70.',3600)
+    ]},
+    widgets:[
+      {type:'tri',title:'Angle sum lab',how:'Drag the yellow corner. Watch the three angles.',hello:'The total never changes!',
+       pts:{A:[144,40],B:[64,160],C:[256,160]},drag:['A'],
+       read:T=>AV('∠A',T.A,P.sky)+PL('+')+AV('∠B',T.B,P.pink)+PL('+')+AV('∠C',T.C,P.lime)+PL('= 180°'),
+       rounds:[
+        {ask:'Drag A down low. Make ∠A bigger than 100°.',goal:T=>T.A>100,near:T=>`∠A = ${T.A}°. ∠B and ∠C shrink to make room.`,why:'∠A grew, the others shrank: still 180° in all.'},
+        {ask:'Make a right angle at B.',goal:T=>T.B===90,near:T=>`∠B = ${T.B}°.`,why:'∠B = 90°, so ∠A + ∠C = 90°.'},
+        {ask:'Make all three angles almost equal (each 58° to 62°).',start:{A:[160,96],B:[96,160],C:[224,160]},goal:T=>[T.A,T.B,T.C].every(v=>v>=58&&v<=62),near:T=>`${T.A}°, ${T.B}°, ${T.C}°.`,why:'About 60° each: that is an equilateral shape!'}
+       ],end:'Angle sum ace!'},
+      {type:'quiz',title:'Find the missing angle',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'Two angles of a triangle are 50° and 75°. The third is…',opts:['55°','65°','45°'],a:0,why:'180° − 50° − 75° = 55°.',hint:'Take both from 180°.'},
+        {q:'Find x.',pic:PIC('x100',G.tri(BA([70,160],[250,160],40,40),{labs:['x','40°','40°']})),opts:['100°','40°','140°'],a:0,why:'x = 180° − 40° − 40° = 100°.',hint:'All three add up to 180°.'},
+        {q:'All three angles of a triangle are equal. Each one is…',opts:['60°','90°','45°'],a:0,why:'180° ÷ 3 = 60°.',hint:'Share 180° into 3 equal parts.'},
+        {q:'The angles are in the ratio 1 : 2 : 3. The largest is…',opts:['90°','60°','120°'],a:0,why:'x + 2x + 3x = 180°, so x = 30° and 3x = 90°.',hint:'6 parts make 180°.'}
+       ]}
+    ]},
+  /* ---------- 9. Kinds by angles ---------- */
+  { id:'kinds', icon:'🔍', short:'Acute, right, obtuse', title:'Acute, right and obtuse triangles', color:P.orange, sub:'Name a triangle by its biggest angle',
+    scene:{steps:[
+      SAY(GEO([TRI(K1,{angs:'val'})],'70°, 60°, 50°: all less than 90°'),'All angles under 90°: acute triangle','riya','happy','Every corner is sharp.'),
+      SAY(GEO([TRI(KR,{angs:'val',sides:['','','hypotenuse'],shi:[null,null,P.red]})],'The hypotenuse faces the right angle'),'One angle exactly 90°: right triangle','kabir','wow','The side facing it is the hypotenuse.',3600),
+      SAY(GEO([TRI(KO,{angs:'val'})],'120° is more than 90°'),'One angle more than 90°: obtuse triangle','riya','think','This corner is wide open.'),
+      SAY(GEO([TWO90],'90° + 90° = 180°: nothing left'),'Two right angles? The sides never meet!','kabir','oops','No room for a third angle.',3600),
+      SAY(GEO([TRI(T3(EC,EA,EB),{names:['C','A','B'],angs:'val',ticks:[1,1,1]})],'Equilateral: always acute'),'Equilateral: 180° ÷ 3 = 60° each','riya','cheer','So it is never right or obtuse.'),
+      SAY(GEO([TRI(KI,{angs:'val',ticks:[1,0,1]})],'AB = AC, so ∠B = ∠C'),'Isosceles: angles opposite equal sides are equal','kabir','cheer','Fold it in half: they match!',3600)
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Sort by angles',how:'Each card gives the three angles.',
+       bins:[{label:'Acute',c:P.lime},{label:'Right',c:P.sky},{label:'Obtuse',c:P.orange}],
+       items:[[50,60,70],[80,55,45],[60,60,60],[30,60,90],[45,45,90],[15,75,90],[20,40,120],[100,40,40],[25,35,120]].map(s=>({t:s.join('°, ')+'°',s})),
+       bin:v=>{ const m=Math.max(...v.s); return m<90?0:m===90?1:2; },
+       hint:v=>`The biggest angle is ${Math.max(...v.s)}°.`,hello:'Look at the biggest angle!',end:'Angle sorter!'},
+      {type:'quiz',title:'Possible or not?',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'Can a triangle have two obtuse angles?',opts:['No: they add to more than 180°','Yes','Only an isosceles one'],a:0,why:'Two angles over 90° already pass 180°.',hint:'Add two angles bigger than 90°.'},
+        {q:'An isosceles triangle has a top angle of 40°. Each base angle is…',opts:['70°','40°','140°'],a:0,why:'(180° − 40°) ÷ 2 = 70°.',hint:'The two base angles are equal.'},
+        {q:'Can an equilateral triangle be right-angled?',opts:['No: each angle is 60°','Yes','Sometimes'],a:0,why:'All its angles are 60°, never 90°.',hint:'What is each angle?'},
+        {q:'A right triangle has one angle of 35°. The third angle is…',opts:['55°','65°','145°'],a:0,why:'180° − 90° − 35° = 55°.',hint:'One angle is already 90°.'}
+       ]}
+    ]},
+  /* ---------- 10. Exterior angles ---------- */
+  { id:'ext', icon:'↗️', short:'Exterior angle', title:'Exterior angles', color:P.pink, sub:'Stretch a side and see',
+    scene:{steps:[
+      SAY(GEO([TRI(XT,{angs:'val'})],'∠A = 50°, ∠B = 60°, ∠C = 70°'),'A triangle with angles 50°, 60° and 70°','riya','happy','Now let us stretch one side.'),
+      SAY(GEO([TRI(XT,{angs:'val',ext:80,extLab:'?'})],'∠ACD is outside the triangle'),'Extend BC to D: a new angle at C','kabir','wow','∠ACD is an exterior angle.'),
+      SAY(GEO([TRI(XT,{angs:'val',ext:80,only:[2]}),TX('e1',232,50,'110° + 70° = 180°',17,SH(P.pink,-.4))],'A linear pair on line BD'),'∠ACD and ∠ACB make a linear pair','riya','think','Together they make 180°.',3600),
+      SAY(GEO([TRI(XT,{angs:'val',ext:80,only:[0,1],hi:[P.sun,P.sun]}),TX('e2',232,50,'50° + 60° = 110°',17,SH(P.orange,-.4))],'∠A and ∠B are far from C'),'∠A + ∠B also equals 110°!','kabir','wow','They are the interior opposite angles.',3600),
+      SAY(GEO([TRI(XT,{angs:'val',ext:80,hi:[P.sun,P.sun]}),TX('e3',232,40,'exterior angle',15,SH(P.orange,-.4)),TX('e4',232,62,'= ∠A + ∠B',18,SH(P.orange,-.4),.3)],'Both equal 180° − ∠C'),'Exterior angle = sum of interior opposite angles','riya','cheer','Both equal 180° − ∠C.',3800),
+      SAY(GEO([TRI(XW,{labs:['60°','?',''],ext:80,extLab:'125°'})],'? = 125° − 60° = 65°'),'Exterior 125°, one inside angle 60°: other?','kabir','think','125 − 60 = 65°.',3600)
+    ]},
+    widgets:[
+      {type:'tri',title:'Exterior angle lab',how:'Drag the yellow corner A.',host:'kabir',hello:'Watch the orange angle!',
+       pts:{A:[104,48],B:[40,168],C:[152,168]},drag:['A'],o:{ext:70},
+       read:T=>AV('∠A',T.A,P.sky)+PL('+')+AV('∠B',T.B,P.pink)+PL('=')+AV('∠ACD',T.ext,P.orange,true),
+       rounds:[
+        {ask:'Make the exterior angle at C bigger than 130°.',goal:T=>T.ext>130,near:T=>`∠ACD = ${T.ext}°.`,why:'A big exterior angle means a small ∠C.'},
+        {ask:'Make the exterior angle exactly 90°.',goal:T=>T.ext===90,near:T=>`∠ACD = ${T.ext}°.`,why:'Then ∠C = 90° too, and ∠A + ∠B = 90°.'},
+        {ask:'Make ∠A equal to ∠B.',goal:T=>T.A===T.B,near:T=>`∠A = ${T.A}°, ∠B = ${T.B}°.`,why:'Now the exterior angle is 2 × ∠A.'}
+       ],end:'Exterior expert!'},
+      {type:'quiz',title:'Outside angle puzzles',how:'Tap the right answer.',
+       qs:[
+        {q:'Find the exterior angle ∠ACD.',pic:PIC('x110',G.tri(BA([40,165],[150,165],65,70),{labs:['45°','65°',''],ext:80,extLab:'?'})),opts:['110°','70°','20°'],a:0,why:'45° + 65° = 110°.',hint:'Add the two far angles.'},
+        {q:'An exterior angle is 130°. One interior opposite angle is 70°. The other is…',opts:['60°','50°','110°'],a:0,why:'130° − 70° = 60°.',hint:'Exterior = sum of the two far angles.'},
+        {q:'An exterior angle and the inside angle next to it add up to…',opts:['180°','90°','360°'],a:0,why:'They form a linear pair.',hint:'They sit on one straight line.'}
+       ]}
+    ]},
+  /* ---------- 11. Altitudes ---------- */
+  { id:'alt', icon:'📍', short:'Altitudes', title:'Altitudes: how tall is a triangle?', color:P.purple, sub:'Straight down from a vertex',
+    scene:{steps:[
+      SAY(GEO([TRI(TA,{})],'How far is A from the line BC?'),'How tall is this triangle?','riya','think','Go straight down from A.'),
+      SAY(GEO([TRI(TA,{}),RULER,SQ(110)],'A ruler on BC, a set square on the ruler'),'Put a ruler on BC and a set square','kabir','happy','Slide the set square along.',3400),
+      SAY(GEO([TRI(TA,{}),RULER,SQ(190)],'Its upright edge now touches A'),'Slide until its edge touches A','riya','wow','Now draw the line down.',3400),
+      SAY(GEO([TRI(TA,{alt:0,altLab:'D'})],'AD ⊥ BC'),'AD is the altitude from A to BC','kabir','cheer','It meets BC at a right angle.'),
+      SAY(GEO([TRI(TA,{alt:[0,1,2]})],'One altitude from each vertex'),'Every triangle has three altitudes','riya','wow','One from each vertex.'),
+      SAY(GEO([TRI(TR,{alt:0,angs:'val',only:[1]})],'∠B = 90°'),'Right triangle: the altitude from A is AB itself','kabir','think','AB already stands at 90°.',3600),
+      SAY(GEO([TRI(TO,{alt:0,altLab:'D'})],'D lies on CB extended'),'Obtuse triangle: the altitude falls outside','riya','oops','Extend CB beyond B first.',3600)
+    ]},
+    widgets:[
+      {type:'tri',title:'Altitude lab',how:'Drag the yellow corner A. Where does the altitude land?',
+       pts:{A:[176,48],B:[64,160],C:[256,160]},drag:['A'],o:{alt:0,angs:'val'},
+       read:T=>CHIP(T.foot==='in'?'Altitude inside':T.foot==='side'?'Altitude along a side':'Altitude outside',T.foot==='in'?P.lime:T.foot==='side'?P.sky:P.orange,true)+CHIP(T.type+' triangle',P.purple),
+       rounds:[
+        {ask:'Drag A so that the altitude falls outside the triangle.',goal:T=>T.foot==='out',near:()=>'Move A beyond B or beyond C.',why:'Now ∠B or ∠C is obtuse: the altitude lands on BC extended.'},
+        {ask:'Make the altitude lie along a side (AB or AC).',goal:T=>T.foot==='side',near:T=>`∠B = ${T.B}°, ∠C = ${T.C}°.`,why:'A right angle at B or C: that side is the altitude.'},
+        {ask:'Bring the altitude back inside the triangle.',start:{A:[24,64]},goal:T=>T.foot==='in',near:()=>'Move A above BC.',why:'∠B and ∠C are both acute now: it falls inside.'}
+       ],end:'Altitude explorer!'},
+      {type:'quiz',title:'Altitude check',how:'Tap the right answer.',host:'kabir',
+       qs:[
+        {q:'An altitude meets the opposite side (or its extension) at…',opts:['90°','60°','180°'],a:0,why:'An altitude is perpendicular to the opposite side.',hint:'Think of a set square.'},
+        {q:'△ABC has an obtuse angle at B. The altitude from A falls…',pic:PIC('ob',G.tri(TO,{alt:0})),opts:['outside, on CB extended','inside the triangle','along AB'],a:0,why:'It lands beyond B, so we extend CB.',hint:'Look where the dashed line lands.'},
+        {q:'How many altitudes does every triangle have?',opts:['3','1','2'],a:0,why:'One from each of the three vertices.',hint:'Count the vertices.'},
+        {q:'Which tools help draw an altitude neatly?',opts:['A ruler and a set square','Only a compass','A protractor set to 45°'],a:0,why:'Slide the set square along a ruler on the base until it touches the vertex.',hint:'You need a right angle.'}
+       ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Maths Arcade', intro:'60 seconds of triangles: missing angles, exterior angles and triangle tests. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const A=(ask,ans,wrong,pic)=>({ask,pic,ans:deg(ans),wrong:[...new Set(wrong.filter(v=>v>0&&v<360&&v!==ans))].map(deg)});
+      const SV=(s,l)=>G.svg(s,l||'Triangle'); const two=()=>{ let a=5*rnd(4,18), b=5*rnd(4,18); while(a+b>165){ a=5*rnd(4,14); b=5*rnd(4,14); } return [a,b]; };
+      return [
+      ()=>{ const [a,b]=two(); return A(`Two angles are ${a}° and ${b}°. The third is…`,180-a-b,[180-a,a+b,190-a-b,170-a-b]); },
+      ()=>{ const [a,b]=two(); return A('Find the angle marked ?',180-a-b,[a+b,180-a,170-a-b],SV(G.tri(FIT([70,160],180,a,b),{labs:['?',deg(a),deg(b)]}))); },
+      ()=>{ const [a,b]=two(); return A('Find the exterior angle ?',a+b,[180-a-b,Math.abs(a-b),a+b+10,a+b-10,180-a],SV(G.tri(FIT([40,165],110,b,180-a-b),{labs:[deg(a),deg(b),''],ext:80,extLab:'?'}))); },
+      ()=>{ const s=[rnd(2,9),rnd(2,9),rnd(2,12)].sort((x,y)=>x-y), ok=s[0]+s[1]>s[2]; return {ask:`Sticks of ${s.join(', ')} cm. A triangle?`,ans:ok?'Yes':'No',wrong:ok?['No','Only flat']:['Yes','Two of them']}; },
+      ()=>{ const [a,b]=two(), c=180-a-b, m=Math.max(a,b,c), k=m<90?'Acute':m===90?'Right':'Obtuse'; return {ask:`Angles ${a}°, ${b}°, ${c}°. What kind?`,ans:k,wrong:['Acute','Right','Obtuse'].filter(x=>x!==k)}; },
+      ()=>{ const t=10*rnd(2,16); return A(`Isosceles: the top angle is ${t}°. Each base angle is…`,(180-t)/2,[t,180-t,(180-t)/2+10]); },
+      ()=>{ const a=5*rnd(3,15); return A(`A right triangle has a ${a}° angle. The third angle is…`,90-a,[180-a,90+a,100-a]); },
+      ()=>{ const p=rnd(3,9), q=p+rnd(1,8), ok=rnd(q-p+1,p+q-1); return {ask:`Two sides: ${p} cm and ${q} cm. The third can be…`,ans:ok+' cm',wrong:[(p+q)+' cm',(q-p)+' cm',(p+q+2)+' cm']}; },
+      ()=>{ const e=5*rnd(16,30), a=5*rnd(4,Math.floor(e/5)-4); return A(`Exterior angle ${e}°, one far angle ${a}°. The other far angle?`,e-a,[180-e,e+a,180-a]); },
+      ()=>A('Each angle of an equilateral triangle is…',60,[90,45,120])
+    ]; })(),
+    badges:[
+      {min:150,name:'Triangle Titan',c:P.sun,msg:'Gold! Every angle and side, spot on.'},
+      {min:80,name:'Angle Hunter',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+      {min:0,name:'Triangle Starter',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+      'Three lines that cross each other at three different points fence in a triangle. △ABC has 3 vertices (A, B, C), 3 sides (AB, BC, CA) and 3 angles (∠A, ∠B, ∠C).',
+      'By sides: equilateral (all 3 sides equal), isosceles (2 equal sides), scalene (no equal sides).',
+      'To draw a triangle from three sides: draw one side, then arcs from its ends with the other two lengths as radii. The arcs cross at the third vertex.',
+      'Triangle inequality: any two sides together are longer than the third. Quick test: the two shorter sides must add up to more than the longest.',
+      'If the two shorter sides add up exactly to the longest, the arcs only touch and the shape is flat. If they add up to less, the arcs miss: no triangle.',
+      'With two sides a and b (a bigger), the third side is more than a − b and less than a + b.',
+      'Two sides and the angle between them (under 180°) always give a triangle (SAS).',
+      'Two angles and the side between them give a triangle only if the two angles add up to less than 180° (ASA).',
+      'Angle sum property: ∠A + ∠B + ∠C = 180°. Proof: a line through A parallel to BC and alternate angles.',
+      'Acute: all angles under 90°. Right: one angle 90° (the side opposite it is the hypotenuse). Obtuse: one angle over 90°. A triangle can have at most one right or obtuse angle.',
+      'Each angle of an equilateral triangle is 60°. In an isosceles triangle, the angles opposite the equal sides are equal.',
+      'Exterior angle = sum of the two interior opposite angles (and exterior angle + its neighbouring inside angle = 180°).',
+      'An altitude is the perpendicular from a vertex to the opposite side (or that side extended). Every triangle has three. It falls inside an acute triangle, along a side in a right triangle, and outside for an obtuse triangle.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+      {marks:'1 mark',q:'Can a triangle have sides 4 cm, 6 cm and 11 cm? Give a reason.',a:'Add the two shorter sides: 4 + 6 = 10.<br>10 is <b>less than</b> 11, so the two short sides cannot reach.<br><b>No such triangle exists.</b>'},
+      {marks:'2 marks',q:'Two angles of a triangle are 48° and 67°. Find the third angle. Is the triangle acute, right or obtuse?',a:'Angle sum: 48° + 67° + x = 180°.<br>115° + x = 180°, so x = <b>65°</b>.<br>All three angles (48°, 67°, 65°) are less than 90°, so it is an <b>acute triangle</b>.'},
+      {marks:'2 marks',q:'In the figure, BC is extended to D. ∠ACD = 130° and ∠A = 55°. Find x = ∠B and y = ∠ACB.',fig:G.svg(G.tri(BA([40,165],[160,165],75,50),{labs:['55°','x','y'],ext:80,extLab:'130°'}),'Triangle with BC extended to D'),
+       a:'Exterior angle = sum of the interior opposite angles: 130° = 55° + x, so x = <b>75°</b>.<br>y and 130° make a linear pair: y = 180° − 130° = <b>50°</b>.<br>Check: 55° + 75° + 50° = 180°.'},
+      {marks:'3 marks',q:'Two sides of a triangle are 6 cm and 10 cm. (a) Between which lengths must the third side lie? (b) Give three whole-number lengths it could have. (c) Can it be 4 cm?',
+       a:'(a) More than 10 − 6 = 4 cm and less than 10 + 6 = 16 cm: <b>4 cm &lt; third side &lt; 16 cm</b>.<br>(b) For example <b>5 cm, 9 cm, 15 cm</b> (any whole number from 5 to 15).<br>(c) <b>No.</b> 6 + 4 = 10, which only equals 10: the shape would be flat.'},
+      {marks:'3 marks',q:'Write the steps to construct △PQR with QR = 6 cm, ∠Q = 60° and ∠R = 45°. Then find ∠P without measuring.',fig:G.svg(G.tri(BA([60,165],[204,165],60,45),{names:['P','Q','R'],labs:['?','60°','45°'],sides:['','6 cm','']}),'Rough figure of triangle PQR'),
+       a:'1. Draw QR = 6 cm.<br>2. At Q, use a protractor to make a 60° angle and draw a long ray.<br>3. At R, make a 45° angle on the same side and draw a ray.<br>4. The rays meet at P. △PQR is ready.<br>∠P = 180° − 60° − 45° = <b>75°</b>. (The rays meet because 60° + 45° = 105° is less than 180°.)'}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
