@@ -579,6 +579,20 @@ Data, mean, median, dot plots and bar graphs
 
 - Data Detectives (free): https://notesflix101.com/notes/viim13-1.html — Animated lesson: statistical questions, the mean as a fair share, the median, outliers, dot plots, spread, bar graphs and double bar graphs.
 
+### Constructions and Tilings
+
+Chapter page: https://notesflix101.com/learn/vii-maths/constructions-and-tilings.html
+Compass constructions and shapes that tile
+
+- Build and Tile (free): https://notesflix101.com/notes/viim14-1.html — Animated lesson: compass and circles, perpendicular bisectors, perpendiculars, angle bisectors, copying angles, parallel lines, hexagons, arches, tangrams, and which shapes tile without gaps.
+
+### Finding the Unknown
+
+Chapter page: https://notesflix101.com/learn/vii-maths/finding-the-unknown.html
+Balances, equations and solving for x
+
+- Solve for x (free): https://notesflix101.com/notes/viim15-1.html — Animated lesson: balance puzzles, guess and check, doing the same to both sides, transposing, unknowns on both sides, Brahmagupta's method, story problems and a number trick.
+
 ## Class 7 Science
 
 Page: https://notesflix101.com/learn/vii-science.html
@@ -749,6 +763,13 @@ Chapter page: https://notesflix101.com/learn/vii-sst/from-barter-to-money.html
 Barter, the story of money and digital payments
 
 - Money Matters (free): https://notesflix101.com/notes/viisst11-1.html — Animated lesson: barter and the double coincidence of wants, the Jonbeel Mela, unusual early money, functions of money, the history of coins and notes in India, and UPI.
+
+### Understanding Markets
+
+Chapter page: https://notesflix101.com/learn/vii-sst/understanding-markets.html
+Demand, supply, prices and kinds of markets
+
+- Market Day (free): https://notesflix101.com/notes/viisst12-1.html — Animated lesson: what a market is, the markets of Hampi, how prices are set, demand and supply, kinds of markets, the chain from producer to buyer, the government's role and quality marks.
 
 ## Class 9 English (Kaveri)
 
