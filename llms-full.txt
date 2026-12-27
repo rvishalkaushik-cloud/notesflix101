@@ -1,6 +1,6 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-26. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-27. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
 
 ## Class 6 English
 
@@ -537,6 +537,20 @@ A story about a young inventor and his big idea
 
 - The Inventor (free): https://notesflix101.com/notes/viie7-1.html — Animated lesson on Poorvi Class 7 Chapter 7: the story as a comic, characters, theme, sound words, word pairs and idioms, past perfect tense and practice questions.
 
+### Paper Boats
+
+Chapter page: https://notesflix101.com/learn/vii-english/paper-boats.html
+Tagore's poem about a child's dreams
+
+- Boats of Dreams (free): https://notesflix101.com/notes/viie8-1.html — Animated lesson on Poorvi Class 7 Chapter 8: the poem stanza by stanza, the child's dreams and imagery, message, poetic devices, vocabulary and practice questions.
+
+### North, South, East, West
+
+Chapter page: https://notesflix101.com/learn/vii-english/north-south-east-west.html
+A story about finding your way
+
+- Which Way? (free): https://notesflix101.com/notes/viie9-1.html — Animated lesson on Poorvi Class 7 Chapter 9: the story as a comic, characters and setting, theme, vocabulary, grammar from the exercises and practice questions.
+
 ## Class 7 Hindi
 
 Page: https://notesflix101.com/learn/vii-hindi.html
@@ -562,6 +576,13 @@ Chapter page: https://notesflix101.com/learn/vii-hindi/vii-hin-ch3.html
 हरिऔध की कविता
 
 - फूल और काँटा (free): https://notesflix101.com/notes/viih3-1.html — मल्हार कक्षा 7 अध्याय 3 का एनिमेटेड पाठ: कवि परिचय, कविता का भावार्थ, काव्य-सौंदर्य, शब्दार्थ, विशेषण और प्रश्न-अभ्यास।
+
+### पानी रे पानी
+
+Chapter page: https://notesflix101.com/learn/vii-hindi/vii-hin-ch4.html
+अनुपम मिश्र का पाठ
+
+- पानी रे पानी (free): https://notesflix101.com/notes/viih4-1.html — मल्हार कक्षा 7 अध्याय 4 का एनिमेटेड पाठ: जल-चक्र, धरती की गुल्लक, तालाब, पानी बचाना, शब्दार्थ, भाषा और प्रश्न-अभ्यास।
 
 ## Class 7 Mathematics
 
