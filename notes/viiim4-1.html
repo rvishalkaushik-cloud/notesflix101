@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiim4-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Quadrilaterals · Class 8 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Maths, Ganita Prakash Part 1 Chapter 4 Quadrilaterals, with Riya and Kabir. It covers sides, angles and diagonals of a quadrilateral, convex and concave shapes, the rectangle (all angles 90°, opposite sides equal and parallel, equal diagonals that bisect each other, proved with congruent triangles), the square (diagonals equal, perpendicular, 45° with the sides, perpendicular diameters of a circle), the angle sum of 360° using two triangles, the parallelogram (opposite sides and angles equal, neighbour angles add to 180°, diagonals bisect each other), the rhombus (diagonals perpendicular bisectors that halve the angles), building shapes from their diagonals and on a geoboard, joining two triangles by a flip or a turn, the kite and the dart, the trapezium and the isosceles trapezium, and the family of quadrilaterals as a Venn diagram, through drag-a-corner labs, a diagonal maker, a triangle joiner, shape sorting and tapping games, quizzes, a Quad Arcade, a Remember card and exam questions with worked answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* shared read-outs, tool buttons and number taps */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+/* class 7 chapter 15 additions: wide number taps, trick rows, machine chain */
+.tg.wide{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.tg.wide .tn{font-size:16px;padding:4px 6px;min-height:46px}
+.seqrow{align-items:center}
+.rd.big{font-size:22px}
+@media (max-width:380px){ .rd{font-size:15px} .rd.big{font-size:19px} .tools .btn{font-size:15px;padding:6px 10px} .tn{font-size:16px} .ch{min-width:38px;height:40px;font-size:17px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+/* class 8 chapter 4: shape lab, diagonal maker, picture taps */
+.lab svg{touch-action:none;cursor:grab}
+.ph{font-size:13px;font-weight:600;opacity:.7;text-align:center;margin-top:2px}
+.av.nm{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tg.pics{grid-template-columns:repeat(auto-fill,minmax(76px,1fr))}
+.tn.pic{padding:3px;display:flex;flex-direction:column;align-items:center;font-size:13px;line-height:1.1}
+.tn.pic svg{display:block;width:100%;max-width:70px;height:auto}
+.dc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin-top:6px}
+.dcb{display:flex;align-items:center;justify-content:space-between;gap:4px;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:14px;padding:3px 5px;font-weight:700;font-size:15px}
+.dcb .btn{padding:4px 12px;font-size:17px}
+.apic svg{width:100%;max-width:240px;display:block;margin:4px auto;background:#fff;border-radius:14px}
+.exfig svg{background:#fff;border-radius:14px}
+@media (max-width:380px){ .dcb{font-size:14px} .dcb .btn{padding:3px 10px} .tools .btn{font-size:14px} }
+</style>
+<!--nf-seo--><meta name="description" content="Class 8 Mathematics · Quadrilaterals: Animated lesson on Ganita Prakash Class 8 Chapter 4: kinds of quadrilaterals, sides, angles and diagonals, the 360° angle sum, how the types relate, games and practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Quadrilaterals — The Quadrilateral Family","description":"Class 8 Mathematics · Quadrilaterals: Animated lesson on Ganita Prakash Class 8 Chapter 4: kinds of quadrilaterals, sides, angles and diagonals, the 360° angle sum, how the types relate, games and practice questions.","url":"https://notesflix101.com/notes/viiim4-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Quadrilaterals","isPartOf":{"@type":"Course","name":"Class 8 Mathematics notes","url":"https://notesflix101.com/learn/viii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'+(cfg.wide?' wide':'')+(cfg.pics?' pics':'')}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(typeof v==='object'?v.id:v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    (R.shuffle?shuffle(R.nums):R.nums).forEach(v=>{ const ob=typeof v==='object'; const b=ob?h('button',{class:'tn pic','aria-label':v.label,onclick:()=>tap(b),html:v.svg+`<span>${v.t||''}</span>`}):h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+function thenQ(w,q2,opts,T,done){ q2.textContent=T.ask; opts.innerHTML=''; shuffle(T.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>w._pick(o,e.currentTarget)},String(o))));
+  w._pick=(o,b)=>{ if(w._ph!=='then') return false; if(o!==T.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(T.hint||'Not quite. Look again!','oops','kabir'); return false; } if(b) b.classList.add('ok'); w._ph='done'; done(); return true; }; }
+const pickOpt = (w,opts) => o => w._pick?w._pick(o,[...opts.children].find(x=>x.textContent===String(o))):false;
+
+/* ---------- CLASS 8 · CHAPTER 4 KIT: quadrilateral geometry (angles, sides, diagonals, names, drawing, morphs) ---------- */
+const G = J.G = {};
+const vsub=(a,b)=>[a[0]-b[0],a[1]-b[1]], vadd=(a,b)=>[a[0]+b[0],a[1]+b[1]], vmul=(a,k)=>[a[0]*k,a[1]*k];
+const crs=(a,b)=>a[0]*b[1]-a[1]*b[0], dot=(a,b)=>a[0]*b[0]+a[1]*b[1], nrm=a=>Math.hypot(a[0],a[1]);
+const unit=a=>{ const l=nrm(a)||1; return [a[0]/l,a[1]/l]; };
+const rot=(a,deg)=>{ const t=deg*Math.PI/180, c=Math.cos(t), s=Math.sin(t); return [a[0]*c-a[1]*s,a[0]*s+a[1]*c]; };
+G.v={vsub,vadd,vmul,crs,dot,nrm,unit,rot};
+const pt=q=>r1(q[0])+','+r1(q[1]);
+G.len=(P,Q)=>nrm(vsub(P,Q));
+G.ang=(P,Q,R)=>{ const a=vsub(P,Q), b=vsub(R,Q), d=nrm(a)*nrm(b); return d?Math.acos(Math.max(-1,Math.min(1,dot(a,b)/d)))*180/Math.PI:90; };
+G.area=p=>{ let s=0; for(let i=0;i<p.length;i++){ const a=p[i], b=p[(i+1)%p.length]; s+=a[0]*b[1]-b[0]*a[1]; } return s/2; };
+const segX=(p1,p2,p3,p4)=>{ const d1=crs(vsub(p2,p1),vsub(p3,p1)), d2=crs(vsub(p2,p1),vsub(p4,p1)), d3=crs(vsub(p4,p3),vsub(p1,p3)), d4=crs(vsub(p4,p3),vsub(p2,p3)); return d1*d2<0&&d3*d4<0; };
+G.crossed=p=>segX(p[0],p[1],p[2],p[3])||segX(p[1],p[2],p[3],p[0]);
+G.inside=(q,p)=>{ let c=false; for(let i=0,j=p.length-1;i<p.length;j=i++){ const a=p[i], b=p[j]; if((a[1]>q[1])!==(b[1]>q[1])&&q[0]<(b[0]-a[0])*(q[1]-a[1])/(b[1]-a[1])+a[0]) c=!c; } return c; };
+/* interior angles, a dent gives a reflex angle */
+G.angs=p=>{ const s=Math.sign(G.area(p))||1; return p.map((q,i)=>{ const a=p[(i+p.length-1)%p.length], b=p[(i+1)%p.length]; const v=G.ang(a,q,b); return crs(vsub(q,a),vsub(b,q))*s<0?360-v:v; }); };
+/* round to whole degrees so the four still add up to exactly 360 */
+G.r360=a=>{ const f=a.map(v=>Math.floor(v+1e-9)); const left=360-f.reduce((x,y)=>x+y,0); a.map((v,i)=>[v-f[i],i]).sort((x,y)=>y[0]-x[0]).slice(0,Math.max(0,Math.min(4,left))).forEach(([,i])=>f[i]++); return f; };
+/* where the diagonals AC and BD meet */
+G.meet=p=>{ const [A,B,C,D]=p, r=vsub(C,A), s=vsub(D,B), den=crs(r,s); if(Math.abs(den)<1e-9) return null; const t=crs(vsub(B,A),s)/den, u=crs(vsub(B,A),r)/den; return {o:vadd(A,vmul(r,t)),t,u,ang:G.ang(A,vadd(A,vmul(r,t)),B),in:t>0&&t<1&&u>0&&u<1}; };
+G.NAMES={square:'Square',rectangle:'Rectangle',rhombus:'Rhombus',parallelogram:'Parallelogram',kite:'Kite',dart:'Dart (a concave kite)','isosceles trapezium':'Isosceles trapezium',trapezium:'Trapezium',quadrilateral:'Quadrilateral','concave quadrilateral':'Concave quadrilateral',crossed:'Sides cross: not a quadrilateral'};
+G.info=(p,u)=>{ u=u||20; const L=[0,1,2,3].map(i=>G.len(p[i],p[(i+1)%4])), DG=[G.len(p[0],p[2]),G.len(p[1],p[3])], X=G.crossed(p);
+  const raw=X?[0,0,0,0]:G.angs(p), A=X?raw:G.r360(raw), m=G.meet(p), tol=Math.max(1,.008*Math.max(...L)), eq=(a,b)=>Math.abs(a-b)<tol;
+  const par=(i,j)=>Math.abs(crs(unit(vsub(p[(i+1)%4],p[i])),unit(vsub(p[(j+1)%4],p[j]))))<.01;
+  const I={p,L,D:DG,raw,A,X,m,eq,u,convex:!X&&raw.every(v=>v<180),P1:!X&&par(0,2),P2:!X&&par(1,3),cm:v=>Math.round(v/u*10)/10};
+  I.half=m?[m.t*DG[0],(1-m.t)*DG[0],m.u*DG[1],(1-m.u)*DG[1]]:null; I.cross=m&&m.in?Math.round(m.ang):null;
+  I.name=G.name(I); return I; };
+G.name=I=>{ if(I.X) return 'crossed'; const [a,b,c,d]=I.L, eq=I.eq, allR=I.raw.every(v=>Math.abs(v-90)<.5), allE=eq(a,b)&&eq(b,c)&&eq(c,d);
+  if(I.P1&&I.P2) return allR&&allE?'square':allR?'rectangle':allE?'rhombus':'parallelogram';
+  if((eq(a,b)&&eq(c,d))||(eq(b,c)&&eq(d,a))) return I.convex?'kite':'dart';
+  if(I.P1||I.P2){ const lg=I.P1?[b,d]:[a,c]; return eq(lg[0],lg[1])?'isosceles trapezium':'trapezium'; }
+  return I.convex?'quadrilateral':'concave quadrilateral'; };
+/* little drawing helpers */
+const ln=(a,b,c,w,da)=>`<line x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}" stroke="${c||PAL.ink}" stroke-width="${w||2.5}" stroke-linecap="round"${da?` stroke-dasharray="${da}"`:''}/>`;
+G.ln=ln;
+G.tx=(q,t,size,c)=>`<text x="${r1(q[0])}" y="${r1(q[1]+(size||14)*.36)}" font-size="${size||14}" ${FONT} text-anchor="middle" fill="${c||PAL.ink}" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
+const ticks=(a,b,k,c)=>{ const m=vmul(vadd(a,b),.5), d=unit(vsub(b,a)), n=rot(d,90); let s=''; for(let j=0;j<k;j++){ const o=vadd(m,vmul(d,(j-(k-1)/2)*5)); s+=ln(vadd(o,vmul(n,-6)),vadd(o,vmul(n,6)),c||PAL.red,2.5); } return s; };
+const arrows=(a,b,k,c)=>{ const m=vmul(vadd(a,b),.5), d=unit(vsub(b,a)), n=rot(d,90); let s=''; for(let j=0;j<k;j++){ const o=vadd(m,vmul(d,(j-(k-1)/2)*7+3)); s+=`<path d="M${pt(vadd(vadd(o,vmul(d,-6)),vmul(n,5)))} L${pt(o)} L${pt(vadd(vadd(o,vmul(d,-6)),vmul(n,-5)))}" fill="none" stroke="${c||PAL.purple}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`; } return s; };
+const rmark=(q,a,b,z,c)=>{ z=z||9; const d1=unit(vsub(a,q)), d2=unit(vsub(b,q)); return `<path d="M${pt(vadd(q,vmul(d1,z)))} L${pt(vadd(vadd(q,vmul(d1,z)),vmul(d2,z)))} L${pt(vadd(q,vmul(d2,z)))}" fill="none" stroke="${c||PAL.ink}" stroke-width="2"/>`; };
+G.rmark=rmark;
+/* angle arc at q (neighbours a, b, interior angle v), its value written inside */
+const arcAt=(p,i,v,o)=>{ const q=p[i], a=p[(i+3)%4], b=p[(i+1)%4]; const d1=unit(vsub(a,q)); let dir=1; if(!G.inside(vadd(q,vmul(rot(d1,v/2),5)),p)) dir=-1;
+  const rr=o.ar||(v>150?13:17), e=vadd(q,vmul(rot(d1,dir*v),rr)), s0=vadd(q,vmul(d1,rr)), col=RAIN[i%8]; let s='';
+  if(Math.abs(v-90)<.5) s+=rmark(q,a,b,10,PAL.ink); else s+=`<path d="M${pt(q)} L${pt(s0)} A${rr} ${rr} 0 ${v>180?1:0} ${dir>0?1:0} ${pt(e)} Z" fill="${col}" fill-opacity=".45" stroke="${shade(col,-.3)}" stroke-width="1.5"/>`;
+  if(o.angv!==false){ const lr=v>200?24:v<40?36:29; s+=G.tx(vadd(q,vmul(rot(d1,dir*v/2),lr)),o.A[i]+'°',13,shade(col,-.45)); }
+  return s; };
+/* the main drawing: p = 4 points; o = {c, lab, split, dg, dh, rO, ang, tk, pa, sn, sl, hd, sel, fo} */
+G.draw=(p,o)=>{ o=o||{}; const I=G.info(p,o.u); const lab=o.lab===false?null:(o.lab||['A','B','C','D']); const cen=vmul(p.reduce((s,q)=>vadd(s,q),[0,0]),.25); const col=o.c||PAL.sky; let s='';
+  if(o.split&&!I.X){ const T=o.split==='AC'?[[0,1,2],[0,2,3]]:[[0,1,3],[1,2,3]]; T.forEach((t,j)=>s+=`<polygon points="${t.map(k=>pt(p[k])).join(' ')}" fill="${j?PAL.orange:PAL.lime}" fill-opacity=".5"/>`); }
+  s+=`<polygon points="${p.map(pt).join(' ')}" fill="${col}" fill-opacity="${o.split?0:(o.fo||.3)}" stroke="${PAL.ink}" stroke-width="3" stroke-linejoin="round"/>`;
+  if(o.split) s+=ln(p[o.split==='AC'?0:1],p[o.split==='AC'?2:3],PAL.ink,2.5);
+  if(o.dg&&!I.X){ const both=o.dg===true; if(both||o.dg==='AC') s+=ln(p[0],p[2],PAL.purple,2.5,'7 5'); if(both||o.dg==='BD') s+=ln(p[1],p[3],PAL.pink,2.5,'7 5');
+    if(both&&I.m&&I.m.in){ const O=I.m.o;
+      if(o.dh){ const hv=I.half, ends=[p[0],p[2],p[1],p[3]], used=[0,0,0,0]; let k=0; for(let i=0;i<4;i++){ if(used[i]) continue; const g=[i]; for(let j=i+1;j<4;j++) if(!used[j]&&Math.abs(hv[i]-hv[j])<1.2) g.push(j); if(g.length<2) continue; k++; g.forEach(j=>{ used[j]=1; s+=ticks(O,ends[j],k,PAL.red); }); } }
+      if(o.rO&&Math.abs(I.m.ang-90)<.5) s+=rmark(O,p[0],p[1],9,PAL.red);
+      s+=`<circle cx="${r1(O[0])}" cy="${r1(O[1])}" r="3.5" fill="${PAL.ink}"/>`; if(o.oLab) s+=G.tx(vadd(O,[0,-13]),'O',14,PAL.purple); } }
+  if(o.tk&&!I.X){ let k=o.tk; if(k==='auto'){ k=[0,0,0,0]; let n=0; for(let i=0;i<4;i++){ if(k[i]) continue; const g=[i]; for(let j=i+1;j<4;j++) if(!k[j]&&I.eq(I.L[i],I.L[j])) g.push(j); if(g.length>1){ n++; g.forEach(j=>k[j]=n); } } } k.forEach((n,i)=>{ if(n) s+=ticks(p[i],p[(i+1)%4],n,PAL.red); }); }
+  if(o.pa&&!I.X){ let k=o.pa; if(k==='auto') k=[I.P1?1:0,I.P2?2:0,I.P1?1:0,I.P2?2:0]; k.forEach((n,i)=>{ if(!n) return; const a=p[i], b=p[(i+1)%4]; s+=i<2?arrows(a,b,n):arrows(b,a,n); }); }
+  if(o.ang&&!I.X){ const idx=o.ang===true?[0,1,2,3]:o.ang; idx.forEach(i=>s+=arcAt(p,i,I.raw[i],Object.assign({A:I.A},o))); }
+  if((o.sn||o.sl)&&!I.X) for(let i=0;i<4;i++){ const a=p[i], b=p[(i+1)%4], m=vmul(vadd(a,b),.5); let n=rot(unit(vsub(b,a)),90); if(G.inside(vadd(m,vmul(n,4)),p)) n=vmul(n,-1); const t=o.sn&&lab?lab[i]+lab[(i+1)%4]:(Math.round(I.L[i]/(o.u||20)*10)/10)+(o.unitTxt==null?' cm':o.unitTxt); s+=G.tx(vadd(m,vmul(n,14)),t,13,PAL.ink); }
+  if(lab) p.forEach((q,i)=>{ let d=vsub(q,cen); if(nrm(d)<1) d=[0,-1]; s+=G.tx(vadd(q,vmul(unit(d),15)),lab[i],16,PAL.purple); });
+  if(o.hd) o.hd.forEach((i,j)=>{ const q=p[i]; s+=`<circle cx="${r1(q[0])}" cy="${r1(q[1])}" r="10" fill="${PAL.sun}" fill-opacity=".85" stroke="${j===o.sel?PAL.red:PAL.orange}" stroke-width="3"/>`; });
+  return s; };
+G.lerp=(P,Q,t)=>P.map((a,i)=>[a[0]+(Q[i][0]-a[0])*t,a[1]+(Q[i][1]-a[1])*t]);
+/* a morphing shape for scenes: frames [{p,o}], step i; moving between steps slides every corner */
+G.mf=(id,frames,i,ms)=>({k:'mf'+id,s:'mf'+id+':'+i,a:'fade',tw:{v:i,ms:ms||1000,f:x=>{ const n=frames.length-1, a=Math.max(0,Math.min(n,Math.floor(x+1e-9))), b=Math.min(n,a+1), t=Math.max(0,x-a); return G.draw(G.lerp(frames[a].p,frames[b].p,t),frames[Math.max(0,Math.min(n,Math.round(x)))].o); }}});
+/* diagonal recipe: AC = L1, BD = L2 (cm), angle th between them, h1/h2 = cut in half or not */
+G.dq=(L1,L2,th,h1,h2,s,cy)=>{ s=s||18; const t1=h1?.5:.3, t2=h2?.5:.3, u=[Math.cos(th*Math.PI/180),-Math.sin(th*Math.PI/180)];
+  const p=[[-t1*L1*s,0],vmul(u,(1-t2)*L2*s),[(1-t1)*L1*s,0],vmul(u,-t2*L2*s)], xs=p.map(q=>q[0]), ys=p.map(q=>q[1]), cx=(Math.min(...xs)+Math.max(...xs))/2, cyy=(Math.min(...ys)+Math.max(...ys))/2;
+  return p.map(q=>[r1(q[0]-cx+160),r1(q[1]-cyy+(cy||98))]); };
+/* readout pills */
+const av=(t,c)=>`<span class="av" style="--ac:${c||PAL.purple}">${t}</span>`;
+G.read=(I,show,lab)=>{ lab=lab||['A','B','C','D']; const L=lab, out=[]; const cm=v=>I.cm(v)+' cm';
+  (show||['ang','name']).forEach(k=>{
+    if(k==='ang'&&!I.X) I.A.forEach((v,i)=>out.push(av(`∠${L[i]} ${v}°`,RAIN[i%8])));
+    if(k==='sum'&&!I.X) out.push(av(`Sum ${I.A.reduce((a,b)=>a+b,0)}°`,PAL.lime));
+    if(k==='sides'&&!I.X) I.L.forEach((v,i)=>out.push(av(`${L[i]}${L[(i+1)%4]} ${cm(v)}`,PAL.sky)));
+    if(k==='diag'&&!I.X) out.push(av(`${L[0]}${L[2]} ${cm(I.D[0])}`,PAL.purple),av(`${L[1]}${L[3]} ${cm(I.D[1])}`,PAL.pink));
+    if(k==='half'&&I.half&&I.m.in) ['O'+L[0],'O'+L[2],'O'+L[1],'O'+L[3]].forEach((t,i)=>out.push(av(`${t} ${cm(I.half[i])}`,PAL.teal)));
+    if(k==='cross'&&I.cross!=null) out.push(av(`Diagonals meet at ${I.cross}°`,PAL.red));
+    if(k==='name') out.push(`<span class="av nm">${G.NAMES[I.name]}</span>`); });
+  return out.join(''); };
+/* static picture for quizzes and exam questions */
+G.fig=(s,lab,vh,mw)=>`<svg viewBox="0 0 320 ${vh||200}" role="img" aria-label="${lab||'Figure'}" style="width:100%;max-width:${mw||380}px;display:block;margin:6px auto">${s}</svg>`;
+/* small shape icon for tap and sort games */
+G.icon=(p,c,extra)=>`<svg viewBox="0 0 64 52" aria-hidden="true">${p.length?`<polygon points="${p.map(pt).join(' ')}" fill="${c||PAL.sky}" fill-opacity=".45" stroke="${PAL.ink}" stroke-width="2.5" stroke-linejoin="round"/>`:''}${extra||''}</svg>`;
+
+/* ---------- CLASS 8 · CHAPTER 4 WIDGETS: shape lab, diagonal maker, triangle joiner ---------- */
+const svgLoc=(svg,e)=>{ const r=svg.getBoundingClientRect(); if(!r||!r.width) return null; const vb=svg.viewBox&&svg.viewBox.baseVal; const W=(vb&&vb.width)||320, H=(vb&&vb.height)||200; return [(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]; };
+const okShape=q=>!G.crossed(q)&&Math.abs(G.area(q))>500&&q.every((a,i)=>q.every((b,j)=>i>=j||G.len(a,b)>=20));
+const inView=q=>q.every(a=>a[0]>=8&&a[0]<=312&&a[1]>=8&&a[1]<=192);
+/* how each kind of lab may move: hd = draggable corners, fix(P,k,np) = new corners or null */
+G.MODES={
+  free:{hd:[0,1,2,3],fix:(P,k,np)=>{ const q=P.map(a=>a.slice()); q[k]=np; return okShape(q)?q:null; }},
+  rect:{hd:[2],fix:(P,k,np)=>{ const A=P[0], x=Math.max(A[0]+40,np[0]), y=Math.min(A[1]-40,np[1]); const q=[A.slice(),[x,A[1]],[x,y],[A[0],y]]; return inView(q)?q:null; }},
+  para:{hd:[1,3],fix:(P,k,np)=>{ const A=P[0]; let B=P[1].slice(), D=P[3].slice(); if(k===1) B=[Math.max(A[0]+40,np[0]),A[1]]; else D=[np[0],Math.min(A[1]-40,np[1])]; const q=[A.slice(),B,vsub(vadd(B,D),A),D]; return inView(q)&&okShape(q)?q:null; }},
+  rhom:{hd:[3],fix:(P,k,np)=>{ const A=P[0], sd=G.len(A,P[1]); let a=Math.atan2(A[1]-np[1],np[0]-A[0])*180/Math.PI; a=Math.max(20,Math.min(160,Math.round(a/5)*5)); const D=[r1(A[0]+sd*Math.cos(a*Math.PI/180)),r1(A[1]-sd*Math.sin(a*Math.PI/180))], B=P[1].slice(); const q=[A.slice(),B,vsub(vadd(B,D),A),D]; return inView(q)?q:null; }},
+  kite:{hd:[2,3],fix:(P,k,np)=>{ const B=P[1], x0=B[0]; let C=P[2].slice(), D=P[3].slice(); if(k===2) C=[Math.max(x0+20,np[0]),np[1]]; else D=[x0,Math.max(B[1]+20,np[1])]; const q=[[2*x0-C[0],C[1]],B.slice(),C,D]; return inView(q)&&okShape(q)?q:null; }},
+  trap:{hd:[3,2],fix:(P,k,np)=>{ const A=P[0], B=P[1]; let C=P[2].slice(), D=P[3].slice(); if(k===3){ D=[np[0],Math.min(A[1]-40,np[1])]; C=[C[0],D[1]]; } else C=[np[0],D[1]]; const q=[A.slice(),B.slice(),C,D]; return C[0]>D[0]+10&&inView(q)&&okShape(q)?q:null; }}
+};
+function roundDone(w,cfg,r,nx,el,why){ w.say(why,'cheer'); confetti(el); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+/* drag-a-corner lab. cfg {mode, show, o, rounds:[{ask, start:[4 pts], mode?, show?, o?, goal(I), near(I), then, why}]} */
+W.lab = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'📐',c,names); let r=0, R=null, P=null, dn=-1, sel=0; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg lab'}), st=Stage(d), rd=h('div',{class:'rd'}), tip=h('div',{class:'ph'},cfg.tip||'Drag a yellow dot. Keys: arrows move it, space picks the next dot.'), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,d,rd,tip,q2,opts,h('div',{class:'row'},re,nx)); const svg=st.svg; svg.setAttribute('tabindex','0');
+  const M=()=>G.MODES[R.mode||cfg.mode||'free'], lab=()=>R.lab||cfg.lab||['A','B','C','D'];
+  function draw(){ const I=G.info(P), hd=M().hd; st.set([{k:'fig',s:G.draw(P,Object.assign({lab:lab()},cfg.o||{},R.o||{},{hd,sel:sel%hd.length})),a:'fade'}],`${cfg.aria||'Shape lab'}: ${G.NAMES[I.name]}. Angles ${I.A.join(', ')} degrees.`); rd.innerHTML=G.read(I,R.show||cfg.show,lab()); return I; }
+  function check(){ const I=draw(); if(w._ph!=='move') return; if(R.goal(I)){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>roundDone(w,cfg,r,nx,d,R.why)); w.say(R.thenHello||cfg.thenHello||'You made it! Now one quick question.','wow','riya'); } else { w._ph='done'; roundDone(w,cfg,r,nx,d,R.why); } }
+    else if(R.near){ const t=R.near(I); if(t) w.say(t,'think',I.A[0]%2?'kabir':'riya'); } }
+  function place(k,p){ if(w._ph!=='move') return false; const gr=(R.mode||cfg.mode)==='rhom'?1:10; const np=[Math.max(10,Math.min(310,Math.round(p[0]/gr)*gr)),Math.max(10,Math.min(190,Math.round(p[1]/gr)*gr))]; const nP=M().fix(P,k,np); if(!nP) return false;
+    if(nP.every((a,i)=>a[0]===P[i][0]&&a[1]===P[i][1])) return false; P=nP; check(); return true; }
+  svg.addEventListener('pointerdown',e=>{ if(e.button>0) return; const p=svgLoc(svg,e); if(!p) return; let best=-1, bd=30; M().hd.forEach((k,j)=>{ const dd=G.len(P[k],p); if(dd<bd){ bd=dd; best=k; sel=j; } }); if(best<0) return; dn=best; e.preventDefault(); try{svg.setPointerCapture(e.pointerId);}catch(_){} draw(); });
+  svg.addEventListener('pointermove',e=>{ if(dn<0) return; e.preventDefault(); const p=svgLoc(svg,e); if(p) place(dn,p); });
+  const up=()=>{ dn=-1; }; svg.addEventListener('pointerup',up); svg.addEventListener('pointercancel',up);
+  svg.addEventListener('keydown',e=>{ const mv={ArrowLeft:[-10,0],ArrowRight:[10,0],ArrowUp:[0,-10],ArrowDown:[0,10]}[e.key]; const hd=M().hd; if(e.key===' '){ e.preventDefault(); sel=(sel+1)%hd.length; draw(); return; } if(!mv) return; e.preventDefault(); const k=hd[sel%hd.length];
+    let base=P[k]; if((R.mode||cfg.mode)==='rhom'){ const A=P[0], a=Math.atan2(A[1]-base[1],base[0]-A[0])+(mv[0]+mv[1]>0?-1:1)*5*Math.PI/180, sd=G.len(A,P[1]); base=[A[0]+sd*Math.cos(a),A[1]-sd*Math.sin(a)]; place(k,base); return; } place(k,vadd(base,mv)); });
+  function load(){ R=cfg.rounds[r]; w._ph='move'; sel=0; P=R.start.map(a=>a.slice()); q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.place=place; w.info=()=>G.info(P); w.P=()=>P; w.R=()=>R; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=svg;
+  w.solve=()=>{ for(const k of M().hd) for(let x=10;x<=310;x+=10) for(let y=10;y<=190;y+=10){ const nP=M().fix(P,k,[x,y]); if(nP&&R.goal(G.info(nP))){ place(k,[x,y]); return w._ph!=='move'; } } return false; };
+  return w; };
+
+/* diagonal maker: set the two diagonals, see which quadrilateral they make. rounds {ask, start:{L1,L2,th,h1,h2}, lock:[keys], circle, lab, goal(I), then, why} */
+W.diag = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'✖️',c,names); let r=0, R=null, V=null; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd'}), ctl=h('div',{class:'dc'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,d,rd,ctl,q2,opts,h('div',{class:'row'},re,nx));
+  const lab=()=>R.lab||['A','B','C','D'], LIM={L1:[2,8,1],L2:[2,8,1],th:[15,165,15]};
+  const pts=()=>G.dq(V.L1,V.L2,V.th,V.h1,V.h2,18,96);
+  function draw(){ const p=pts(), I=G.info(p,18), L=lab(); let s=''; if(R.circle){ const O=I.m.o; s+=`<circle cx="${r1(O[0])}" cy="${r1(O[1])}" r="${r1(V.L1*9)}" fill="none" stroke="${PAL.teal}" stroke-width="2.5" stroke-dasharray="3 4"/>`; }
+    s+=G.draw(p,{lab:L,dg:true,dh:true,rO:true,tk:'auto',c:PAL.sun,fo:.35});
+    st.set([{k:'d',s,a:'fade'}],`Diagonals ${V.L1} cm and ${V.L2} cm at ${V.th} degrees: ${G.NAMES[I.name]}`);
+    rd.innerHTML=[av(`${L[0]}${L[2]} ${V.L1} cm`,PAL.purple),av(`${L[1]}${L[3]} ${V.L2} cm`,PAL.pink),av(`meet at ${V.th>90?180-V.th:V.th}°`,PAL.red),av(`${L[0]}${L[2]} halved ${V.h1?'✓':'✗'}`,PAL.teal),av(`${L[1]}${L[3]} halved ${V.h2?'✓':'✗'}`,PAL.teal),`<span class="av nm">${G.NAMES[I.name]}</span>`].join('');
+    ctl.innerHTML=''; const L2=lab(), lk=R.lock||[];
+    const stepper=(key,txt,unitTxt)=>{ const [lo,hi,sp]=LIM[key]; const box=h('div',{class:'dcb'},h('button',{class:'btn ghost','aria-label':txt+' smaller',disabled:lk.includes(key)||V[key]<=lo,onclick:()=>set(key,V[key]-sp)},'−'),h('span',{},`${txt} ${V[key]}${unitTxt}`),h('button',{class:'btn','aria-label':txt+' bigger',disabled:lk.includes(key)||V[key]>=hi,onclick:()=>set(key,V[key]+sp)},'+')); ctl.append(box); };
+    stepper('L1',L2[0]+L2[2],' cm'); stepper('L2',L2[1]+L2[3],' cm'); stepper('th','angle','°');
+    ['h1','h2'].forEach((key,j)=>{ const t=j?L2[1]+L2[3]:L2[0]+L2[2]; ctl.append(h('div',{class:'dcb'},h('button',{class:'btn'+(V[key]?' y':' ghost'),style:'flex:1',disabled:lk.includes(key),'aria-pressed':String(!!V[key]),onclick:()=>set(key,!V[key])},`${t} cut in half: ${V[key]?'yes':'no'}`))); });
+    return I; }
+  function set(key,v){ if(w._ph!=='move'||(R.lock||[]).includes(key)) return false; if(LIM[key]){ const [lo,hi]=LIM[key]; v=Math.max(lo,Math.min(hi,v)); } if(V[key]===v) return false; V[key]=v; const I=draw();
+    if(R.goal(I)){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>roundDone(w,cfg,r,nx,d,R.why)); w.say(cfg.thenHello||'There it is! One quick question.','wow','riya'); } else { w._ph='done'; roundDone(w,cfg,r,nx,d,R.why); } draw(); }
+    else w.say(`${G.NAMES[I.name]}. ${R.near?R.near(I):''}`.trim(),'think',V.th%30?'kabir':'riya'); return true; }
+  function load(){ R=cfg.rounds[r]; V=Object.assign({},R.start); w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.V=()=>V; w.R=()=>R; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph;
+  w.solve=()=>{ const lk=R.lock||[]; const ch=k=>lk.includes(k)?[V[k]]:null; const L1s=ch('L1')||[2,3,4,5,6,7,8], L2s=ch('L2')||[2,3,4,5,6,7,8], ths=ch('th')||[15,30,45,60,75,90,105,120,135,150,165], b1=ch('h1')||[true,false], b2=ch('h2')||[true,false];
+    for(const a of L1s) for(const b of L2s) for(const t of ths) for(const x of b1) for(const y of b2){ if(R.goal(G.info(G.dq(a,b,t,x,y,18,96),18))){ const T={L1:a,L2:b,th:t,h1:x,h2:y}; for(const k of ['L1','L2','th','h1','h2']) if(V[k]!==T[k]) set(k,T[k]); return w._ph!=='move'; } } return false; };
+  return w; };
+
+/* triangle joiner: two copies of a triangle joined along one side, by a flip (mirror) or a turn (half-turn). rounds {tri:[a,b,c], ask, goal(name, I), then, why} */
+W.glue = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔺',c,names); let r=0, R=null, side=-1, mode=''; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd'}), sb=h('div',{class:'tools'}), mb=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,d,rd,sb,mb,q2,opts,h('div',{class:'row'},re,nx));
+  function shape(j,m){ const L=R.tri, s=L[j], a=L[(j+1)%3], b=L[(j+2)%3], x=(s*s+a*a-b*b)/(2*s), y=Math.sqrt(Math.max(0,a*a-x*x)); const P=[0,0], Q=[s,0], T=[x,-y];
+    const fin=m==='flip'?[[0,0],[s,0],[x,y]]:[[s,0],[0,0],[s-x,y]]; const quad=[P,T,Q,fin[2]]; return {t1:[P,Q,T],quad,m,s,x,y}; }
+  function fit(pts){ const xs=pts.map(q=>q[0]), ys=pts.map(q=>q[1]); const W=Math.max(...xs)-Math.min(...xs), H=Math.max(...ys)-Math.min(...ys), k=Math.min(230/(W||1),140/(H||1),22), cx=(Math.max(...xs)+Math.min(...xs))/2, cy=(Math.max(...ys)+Math.min(...ys))/2; const f=q=>[160+(q[0]-cx)*k,92+(q[1]-cy)*k]; f.k=k; return f; }
+  const tri=(p,col)=>`<polygon points="${p.map(pt).join(' ')}" fill="${col}" fill-opacity=".55" stroke="${PAL.ink}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  function base(){ const L=R.tri, P=[0,0], Q=[L[0],0], a=L[2], b=L[1], x=(L[0]*L[0]+a*a-b*b)/(2*L[0]), y=Math.sqrt(Math.max(0,a*a-x*x)); return [P,Q,[x,-y]]; }
+  function draw(){ const it=[]; let I=null;
+    if(side<0||!mode){ const t=base(), f=fit(t.concat([[t[0][0],t[0][1]+1]])), tp=t.map(f); it.push({k:'t0',s:tri(tp,PAL.lime)+R.tri.map((v,i)=>{ const a=tp[i], b=tp[(i+1)%3]; let n=rot(unit(vsub(b,a)),90); const m=vmul(vadd(a,b),.5); if(G.inside(vadd(m,vmul(n,4)),tp)) n=vmul(n,-1); return G.tx(vadd(m,vmul(n,13)),v+' cm',13); }).join(''),a:'pop'}); rd.innerHTML=av('Pick a side, then flip or turn',PAL.purple); }
+    else { const S=shape(side,mode), f=fit(S.quad); I=G.info(S.quad.map(f),f.k);
+      const frame=x=>{ let t2; if(mode==='flip') t2=S.t1.map(q=>[q[0],q[1]*(1-2*x)]); else { const M=[S.s/2,0]; t2=S.t1.map(q=>vadd(M,rot(vsub(q,M),180*x))); }
+        let s=tri(S.t1.map(f),PAL.lime)+tri(t2.map(f),PAL.orange); if(x>.999) s+=G.draw(S.quad.map(f),{lab:false,fo:0,tk:'auto',sl:true,u:f.k,ang:true}); return s; };
+      it.push({k:'g'+side+mode+r,s:'g'+side+mode,tw:{from:0,v:1,ms:1100,f:frame},a:'fade'});
+      rd.innerHTML=[av(`Joined on the ${R.tri[side]} cm side`,PAL.sky),av(mode==='flip'?'🪞 flipped':'🔄 turned',PAL.orange),`<span class="av nm">${G.NAMES[I.name]}</span>`].join(''); }
+    st.set(it,I?G.NAMES[I.name]:'Triangle'); return I; }
+  function pickSide(j){ if(w._ph!=='move') return false; side=j; [...sb.children].forEach((b,i)=>b.classList.toggle('pk',i===j)); return after(); }
+  function pickMode(m){ if(w._ph!=='move') return false; mode=m; [...mb.children].forEach(b=>b.classList.toggle('pk',b._m===m)); return after(); }
+  function after(){ const I=draw(); if(!I){ w.say(side<0?'Now pick a side to join on.':'Now choose: flip it or turn it.','happy','riya'); return true; }
+    if(R.goal(I.name,I)){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>roundDone(w,cfg,r,nx,d,R.why)); w.say(cfg.thenHello||'You built it! One quick question.','wow','riya'); } else { w._ph='done'; roundDone(w,cfg,r,nx,d,R.why); } }
+    else w.say(`That makes a ${G.NAMES[I.name].toLowerCase()}. ${R.hint||'Try another side or move.'}`,'think','kabir'); return true; }
+  function load(){ R=cfg.rounds[r]; side=-1; mode=''; w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; sb.innerHTML=''; mb.innerHTML='';
+    R.tri.forEach((v,j)=>sb.append(h('button',{class:'btn ghost',onclick:()=>pickSide(j)},`${['1st','2nd','3rd'][j]} side ${v} cm`)));
+    [['flip','🪞 Flip'],['turn','🔄 Turn']].forEach(([m,t])=>{ const b=h('button',{class:'btn',onclick:()=>pickMode(m)},t); b._m=m; mb.append(b); }); draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.side=pickSide; w.mode=pickMode; w.R=()=>R; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph;
+  w.solve=()=>{ for(let j=0;j<3;j++) for(const m of ['flip','turn']){ const S=shape(j,m); if(R.goal(G.info(S.quad.map(fit(S.quad)),20).name,null)){ side=-1; mode=''; pickSide(j); pickMode(m); return w._ph!=='move'; } } return false; };
+  return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false;
+  function makeQ(){ { const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+  }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 8 Maths · Ganita Prakash Part 1 · Chapter 4 · Quadrilaterals
+    (All wording and examples are original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, G = J.G;
+const FF = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity),aria:lbl||null},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=Math.round(t.length*fz*.56+20); return {k:'pl'+id,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${Math.round(fz*.36)}" font-size="${fz}" ${FF} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop',d}; };
+const RAW = (id,s,a,d) => ({k:'rw'+id,s,a:a||'pop',d});
+const MF = (fr,i) => G.mf('m',fr,i);
+const deg = v => v+'°';
+const ICON = {
+  quad:G.icon([[8,44],[54,46],[48,10],[16,14]],P.sky), tri:G.icon([[8,44],[56,44],[30,8]],P.lime), conc:G.icon([[6,46],[58,46],[44,6],[34,30]],P.pink),
+  pent:G.icon([[32,5],[58,22],[48,47],[16,47],[6,22]],P.orange), bow:G.icon([[8,44],[56,10],[56,44],[8,10]],P.red), open:G.icon([],0,`<path d="M10 42 L54 44 L50 10 L16 12" fill="none" stroke="${P.ink}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`),
+  rect:G.icon([[6,40],[58,40],[58,12],[6,12]],P.sun), sq:G.icon([[14,46],[50,46],[50,10],[14,10]],P.lime), rh:G.icon([[6,44],[40,44],[58,10],[24,10]],P.purple),
+  para:G.icon([[4,44],[42,44],[60,12],[22,12]],P.teal), kite:G.icon([[32,4],[52,18],[32,48],[12,18]],P.pink), trap:G.icon([[4,44],[60,44],[46,12],[22,12]],P.orange),
+  trap2:G.icon([[6,44],[58,44],[58,12],[26,12]],P.sky)
+};
+const pic = (id,svg,t,label) => ({id,svg,t,label:label||t});
+
+/* ---------- scene frames ---------- */
+const F1 = [
+  {p:[[70,150],[250,155],[225,45],[95,60]],o:{}},
+  {p:[[70,150],[250,155],[225,45],[95,60]],o:{sn:true}},
+  {p:[[70,150],[250,155],[225,45],[95,60]],o:{ang:true}},
+  {p:[[70,150],[250,155],[225,45],[95,60]],o:{dg:true}},
+  {p:[[70,155],[250,155],[220,40],[165,115]],o:{ang:true,dg:true,c:P.pink}},
+  {p:[[70,155],[250,155],[95,45],[230,50]],o:{c:P.red}}
+];
+const R1 = [[70,150],[250,150],[250,55],[70,55]], R2 = [[110,165],[210,165],[210,30],[110,30]];
+const F2 = [
+  {p:R1,o:{ang:true,c:P.sun}}, {p:R1,o:{split:'AC'}}, {p:R1,o:{split:'AC'}},
+  {p:R1,o:{tk:'auto',pa:'auto',c:P.sun}}, {p:R1,o:{dg:true,dh:true,c:P.sun,oLab:true}}, {p:R2,o:{dg:true,dh:true,ang:true,c:P.sun}}
+];
+const TRI_ACD = `<polygon points="-90,47.5 90,-47.5 -90,-47.5" fill="${P.orange}" fill-opacity=".75" stroke="${P.ink}" stroke-width="2.5" stroke-linejoin="round"/>`;
+const SQ1 = [[95,153],[225,153],[225,23],[95,23]], DIA = [[85,100],[160,175],[235,100],[160,25]];
+const F3 = [
+  {p:R1,o:{ang:true,c:P.sun}}, {p:SQ1,o:{ang:true,tk:'auto',c:P.lime}}, {p:SQ1,o:{dg:true,dh:true,rO:true,c:P.lime}},
+  {p:SQ1,o:{dg:'AC',c:P.lime}}, {p:DIA,o:{dg:true,rO:true,tk:'auto',lab:['L','M','P','A'],c:P.lime}}, {p:SQ1,o:{ang:true,tk:'auto',c:P.lime}}
+];
+const Q4a = [[60,160],[245,150],[260,55],[110,40]], Q4b = [[80,170],[270,130],[200,30],[50,70]], Q4c = [[60,165],[260,165],[200,40],[150,120]];
+const F4 = [
+  {p:Q4a,o:{ang:true,c:P.orange}}, {p:Q4a,o:{ang:true,split:'AC'}}, {p:Q4a,o:{split:'AC',ang:true,angv:false}}, {p:Q4a,o:{split:'AC',ang:true}},
+  {p:Q4b,o:{ang:true,c:P.orange}}, {p:Q4c,o:{ang:true,split:'BD'}}
+];
+const PG = [[40,145],[180,145],[270,55],[130,55]], PR = [[60,145],[200,145],[200,55],[60,55]];
+const F5 = [
+  {p:PG,o:{pa:'auto',c:P.teal}}, {p:PG,o:{pa:'auto',tk:'auto',c:P.teal}}, {p:PG,o:{ang:true,c:P.teal}}, {p:PG,o:{ang:[0,1],c:P.teal}},
+  {p:PG,o:{dg:true,dh:true,c:P.teal}}, {p:PR,o:{ang:true,pa:'auto',c:P.sun}}
+];
+const RH = [[70,150],[170,150],[220,63.4],[120,63.4]], SQ2 = [[100,150],[220,150],[220,30],[100,30]];
+const F6 = [
+  {p:RH,o:{tk:'auto',c:P.purple}}, {p:RH,o:{tk:'auto',pa:'auto',c:P.purple}}, {p:RH,o:{dg:true,dh:true,rO:true,c:P.purple}},
+  {p:RH,o:{dg:true,ang:[1,3],c:P.purple}}, {p:SQ2,o:{ang:true,tk:'auto',dg:true,rO:true,c:P.lime}}
+];
+const DQ = (a,b,t,x,y) => G.dq(a,b,t,x,y,18,92);
+const F7o = {dg:true,dh:true,rO:true,tk:'auto',c:P.sun,fo:.35};
+const GRIDPTS = [[70,145],[250,145],[250,55],[70,55]];
+const F7 = [
+  {p:DQ(8,5,60,1,1),o:F7o}, {p:DQ(7,7,60,1,1),o:F7o}, {p:DQ(8,5,90,1,1),o:F7o}, {p:DQ(7,7,90,1,1),o:F7o}, {p:DQ(8,5,90,0,1),o:F7o},
+  {p:GRIDPTS,o:{dg:true,c:P.sun,fo:.35}}
+];
+let GEO=''; for(let x=40;x<=280;x+=30) for(let y=25;y<=175;y+=30) GEO+=`<circle cx="${x}" cy="${y}" r="4" fill="${P.ink}" opacity=".45"/>`;
+const KT = [[105,80],[160,30],[215,80],[160,175]];
+const F8 = [
+  {p:KT,o:{split:'BD',lab:false}}, {p:KT,o:{split:'BD'}}, {p:KT,o:{tk:'auto',c:P.pink}}, {p:KT,o:{dg:true,dh:true,rO:true,c:P.pink,oLab:true}}, {p:KT,o:{ang:true,dg:'BD',c:P.pink}}
+];
+const EQT = `<polygon points="-46,26.6 46,26.6 0,-53.1" fill="${P.lime}" fill-opacity=".7" stroke="${P.ink}" stroke-width="2.5" stroke-linejoin="round"/>`;
+const EQT2 = EQT.replace(P.lime,P.orange);
+const TP1 = [[50,160],[270,160],[212.3,60],[150,60]], TP2 = [[50,160],[270,160],[200,60],[120,60]], TP3 = [[40,160],[280,160],[230,60],[150,60]];
+const F9 = [
+  {p:TP1,o:{pa:'auto',c:P.orange}}, {p:TP1,o:{pa:'auto',ang:true,c:P.orange}}, {p:TP2,o:{pa:'auto',tk:'auto',ang:true,c:P.orange}},
+  {p:TP2,o:{pa:'auto',tk:'auto',c:P.orange}}, {p:TP3,o:{pa:'auto',ang:true,c:P.orange}}
+];
+const PERP = RAW('pp',G.ln([120,60],[120,160],P.purple,2.5,'6 4')+G.ln([200,60],[200,160],P.purple,2.5,'6 4')+G.rmark([120,160],[120,60],[200,160],9,P.purple)+G.rmark([200,160],[200,60],[120,160],9,P.purple),'fade');
+/* the family picture */
+const ELL = (id,cx,cy,rx,ry,c,t,tx,ty,d) => RAW('e'+id,`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${c}" fill-opacity=".16" stroke="${c}" stroke-width="3"/>`+S.text(tx,ty,t,13,SH(c,-.35)),'fade',d);
+const VPARA = ELL('p',125,100,105,76,P.teal,'Parallelograms',62,40), VKITE = ELL('k',236,100,76,62,P.pink,'Kites',272,58), VRECT = ELL('r',150,116,56,40,P.orange,'Rectangles',122,146);
+const VLAB = RAW('vl',S.text(196,70,'Rhombuses',12,SH(P.purple,-.2))+S.text(185,118,'Squares',12,SH(P.lime,-.45)),'pop');
+const MINI = (id,p,x,y,c,d) => ({k:'mi'+id,x,y,s:`<polygon points="${p.map(q=>q.join(',')).join(' ')}" fill="${c}" fill-opacity=".6" stroke="${P.ink}" stroke-width="2"/>`,a:'pop',d});
+const mSq=[[-8,-8],[8,-8],[8,8],[-8,8]], mRe=[[-13,-7],[13,-7],[13,7],[-13,7]], mRh=[[-12,6],[4,6],[12,-6],[-4,-6]], mPa=[[-14,6],[4,6],[14,-6],[-4,-6]], mKi=[[0,-10],[8,-3],[0,10],[-8,-3]];
+const BOX = RAW('bx',`<rect x="8" y="10" width="304" height="176" rx="18" fill="#fff" fill-opacity=".5" stroke="${P.ink}" stroke-width="2" stroke-dasharray="6 5"/>`+S.text(255,178,'Quadrilaterals',13),'fade');
+/* exam and quiz figures */
+const RQ = [[60,160],[260,160],[260,44.5],[60,44.5]];
+const FIG_R30 = G.draw(RQ,{dg:true,oLab:true,c:P.sun})+G.tx([93,151],'30°',14,P.red);
+const FIG_RH = G.draw([[50,150],[170,150],[211,37.2],[91,37.2]],{dg:'AC',tk:'auto',c:P.purple})+G.tx([82,138],'70°',14,P.red);
+const FIG_TRAP = G.draw([[50,160],[270,160],[223.4,60],[96.6,60]],{pa:'auto',tk:'auto',c:P.orange})+G.tx([78,148],'65°',14,P.red);
+const FIG_PARA = G.draw([[40,150],[200,150],[263.1,59.9],[103.1,59.9]],{pa:'auto',c:P.teal})+G.tx([70,138],'55°',14,P.red);
+const FIG_SUM = G.draw([[50,160],[270,150],[230,50],[90,40]],{c:P.sky})+G.tx([80,140],'x',16,P.red)+G.tx([240,136],'2x',16,P.red)+G.tx([212,70],'3x',16,P.red)+G.tx([98,64],'4x',16,P.red);
+
+window.CONTENT = {
+  meta:{
+    short:'Quadrilaterals',
+    kicker:'Class 8 · Maths · Chapter 4',
+    title:'Quadrilaterals',
+    tag:'Rectangles, squares, rhombuses, kites and trapeziums: how they bend, fit and belong together!',
+    hello:'Four sides, four corners and so many shapes. Let’s drag, fold and join them!',
+    go:'Start exploring ➜',
+    foot:'Ganita Prakash · Class 8 · Part 1 · Quadrilaterals · sides, angles and diagonals, rectangles and squares, the angle sum 360°, parallelograms, rhombuses, building shapes from diagonals, joining triangles, kites, trapeziums and the quadrilateral family'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Meet the quadrilateral ---------- */
+  { id:'meet', icon:'🔷', short:'Meet it', title:'Meet the quadrilateral', color:P.sky, sub:'Sides, angles and diagonals',
+    scene:{steps:[
+    SAY(SCN([MF(F1,0)],'Quadrilateral ABCD'),'Four sides and four corners: a quadrilateral','riya','happy','“Quad” means four!'),
+    SAY(SCN([MF(F1,1)],'Sides AB, BC, CD, DA'),'Its sides are AB, BC, CD and DA','kabir','think','Name it going round: ABCD.'),
+    SAY(SCN([MF(F1,2),PILL('a',160,188,'∠A + ∠B + ∠C + ∠D',P.purple,.3,14)],'Four angles'),'Four angles: ∠A, ∠B, ∠C and ∠D','riya','wow','One angle at each corner.'),
+    SAY(SCN([MF(F1,3),PILL('d',160,188,'diagonals AC and BD',P.pink,.3,14)],'Diagonals AC and BD'),'Diagonals join corners that are opposite','kabir','happy','Two diagonals, AC and BD.'),
+    SAY(SCN([MF(F1,4),PILL('c',160,188,'concave: ∠D is more than 180°',P.pink,.3,14)],'Concave quadrilateral'),'A dent inside? A concave quadrilateral!','riya','wow','Diagonal AC goes outside!'),
+    SAY(SCN([MF(F1,5),PILL('x',160,188,'sides cross: not allowed',P.red,.3,14)],'Crossed sides'),'Sides that cross do not count','kabir','oops','That is two triangles, not one shape.')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Spot the quadrilaterals',how:'Tap every shape that is a quadrilateral.',host:'riya',pics:true,
+     rounds:[{ask:'Which of these are quadrilaterals?',shuffle:true,nums:[pic('q',ICON.quad,'','four sides'),pic('t',ICON.tri,'','triangle'),pic('c',ICON.conc,'','dented four sides'),pic('p',ICON.pent,'','five sides'),pic('b',ICON.bow,'','crossed sides'),pic('o',ICON.open,'','open shape'),pic('r',ICON.rect,'','rectangle'),pic('k',ICON.kite,'','kite')],good:['q','c','r','k'],
+       hint:v=>({t:'A triangle has only 3 sides.',p:'Count again: that one has 5 sides.',b:'Its sides cross each other. Not allowed!',o:'It is not closed. A quadrilateral is a closed shape.'})[v.id]||'Look again!',
+       say:'Yes! Four straight sides, closed, no crossing.',why:'A quadrilateral is a closed shape with 4 straight sides that do not cross. A dented one still counts!'}],end:'Shape spotter!'},
+    {type:'lab',title:'Bend a quadrilateral',how:'Drag the yellow corners and watch the angles.',host:'kabir',mode:'free',show:['ang','name'],o:{c:P.sky},
+     rounds:[
+     {ask:'Make ∠A bigger than 120°.',start:[[70,150],[240,160],[220,50],[100,60]],goal:I=>!I.X&&I.A[0]>120,near:I=>`∠A is ${I.A[0]}°. Keep going!`,why:'∠A is now obtuse. Did you see the other angles shrink?'},
+     {ask:'Now make it concave: one angle more than 180°.',start:[[70,150],[240,160],[220,50],[100,60]],goal:I=>!I.X&&!I.convex,near:I=>'Push one corner inwards, past the line joining its neighbours.',
+      then:{ask:'In a concave quadrilateral, where is one diagonal?',opts:['Outside the shape','Inside the shape'],a:'Outside the shape',hint:'Look at the dented corner.'},why:'One angle is now reflex (more than 180°). One diagonal lies outside!'}
+     ],end:'Corner bender!'},
+    {type:'quiz',title:'Name game',how:'Tap the right answer.',
+    qs:[
+    {q:'Which is a correct name for this shape?',pic:SCN([{k:'f',s:G.draw([[70,150],[250,155],[225,45],[95,60]],{c:P.sky})}],''),opts:['ABCD','ACBD','ABDC'],a:0,why:'Go round the edge: A, B, C, D. Also fine: BCDA or ADCB.',hint:'Walk along the sides, corner to corner.'},
+    {q:'How many diagonals does a quadrilateral have?',opts:['2','4','1'],a:0,why:'AC and BD: each joins two opposite corners.',hint:'Join each corner to the one opposite.'},
+    {q:'In ABCD, which side is opposite to AB?',opts:['CD','BC','DA'],a:0,why:'AB and CD have no corner in common.',hint:'Which side does not touch A or B?'},
+    {q:'Which angle is opposite to ∠B?',opts:['∠D','∠A','∠C'],a:0,why:'B and D are opposite corners; BD is a diagonal.',hint:'Skip one corner going round.'}
+    ]}
+    ]},
+  /* ---------- 2. Rectangle ---------- */
+  { id:'rect', icon:'▭', short:'Rectangle', title:'The rectangle', color:P.orange, sub:'Four right angles, and what follows',
+    scene:{steps:[
+    SAY(SCN([MF(F2,0)],'Rectangle ABCD'),'Rectangle: every angle is 90°','riya','happy','Four perfect corners!'),
+    SAY(SCN([MF(F2,1),{k:'tt',x:160,y:102.5,r:0,s:TRI_ACD,a:'fade'}],'Diagonal AC splits it'),'Diagonal AC makes two triangles','kabir','think','Do the two triangles match?'),
+    SAY(SCN([MF(F2,2),{k:'tt',x:160,y:102.5,r:180,s:TRI_ACD,a:'fade'},PILL('f',160,186,'△ACD fits exactly on △CAB',P.orange,.6,14)],'Turn one triangle'),'Turn one triangle: a perfect fit!','riya','wow','They are congruent (ASA).'),
+    SAY(SCN([MF(F2,3),PILL('s',160,186,'AB = DC,  AD = BC',P.red,.3,15)],'Opposite sides'),'Opposite sides: equal and parallel','kabir','cheer','Same marks, same length.'),
+    SAY(SCN([MF(F2,4),PILL('o',160,186,'OA = OB = OC = OD',P.purple,.3,15)],'Diagonals'),'Diagonals are equal and bisect each other','riya','wow','O is the middle of both!'),
+    SAY(SCN([MF(F2,5)],'Another rectangle'),'Stretch it: the same facts stay true','kabir','happy','Every rectangle behaves so.')
+    ]},
+    widgets:[
+    {type:'lab',title:'Rectangle stretcher',how:'Drag corner C. The shape stays a rectangle.',host:'riya',mode:'rect',show:['sides','diag','name'],o:{c:P.sun,dg:true},
+     rounds:[
+     {ask:'Make side AB exactly twice as long as BC.',start:[[60,150],[230,150],[230,70],[60,70]],goal:I=>Math.abs(I.L[0]-2*I.L[1])<.5,near:I=>`AB = ${I.cm(I.L[0])} cm, BC = ${I.cm(I.L[1])} cm. Look at the diagonals too!`,
+      then:{ask:'What did you notice about diagonals AC and BD?',opts:['Always equal','Always unequal','Equal only sometimes'],a:'Always equal',hint:'Check the two purple and pink read-outs.'},why:'However you stretch it, a rectangle’s diagonals stay equal.'},
+     {ask:'Now make all four sides equal.',start:[[60,150],[230,150],[230,70],[60,70]],goal:I=>I.name==='square',near:I=>`AB = ${I.cm(I.L[0])} cm, BC = ${I.cm(I.L[1])} cm.`,
+      then:{ask:'A rectangle with all sides equal is a…',opts:['Square','Kite','Trapezium'],a:'Square',hint:'Equal sides plus right angles.'},why:'A square is a special rectangle!'}
+     ],end:'Rectangle ruler!'},
+    {type:'quiz',title:'Rectangle detective',how:'Diagonals of rectangle ABCD meet at O.',
+    qs:[
+    {q:'∠OAB = 30°. Find ∠OBA.',pic:SCN([{k:'f',s:FIG_R30}],''),opts:['30°','60°','90°'],a:0,why:'OA = OB, so △OAB is isosceles: ∠OBA = ∠OAB = 30°.',hint:'Diagonals are equal and cut in half, so OA = OB.'},
+    {q:'Same figure. Find ∠AOB.',pic:SCN([{k:'f',s:FIG_R30}],''),opts:['120°','60°','150°'],a:0,why:'180° − 30° − 30° = 120°.',hint:'Angles of △OAB add to 180°.'},
+    {q:'Same figure. Find ∠BOC.',pic:SCN([{k:'f',s:FIG_R30}],''),opts:['60°','120°','30°'],a:0,why:'AC is a straight line: 180° − 120° = 60°.',hint:'∠AOB and ∠BOC sit on line AC.'},
+    {q:'A quadrilateral has three right angles. Its fourth angle is…',opts:['90°','180°','any size'],a:0,why:'360° − 270° = 90°. So it must be a rectangle!',hint:'All four angles add to 360°.'},
+    {q:'Can “opposite sides are parallel” be the definition of a rectangle?',opts:['No','Yes'],a:0,why:'A slanting parallelogram also has that. It is not a rectangle.',hint:'Think of a pushed-over rectangle.'}
+    ]}
+    ]},
+  /* ---------- 3. Square ---------- */
+  { id:'square', icon:'⬛', short:'Square', title:'The square', color:P.lime, sub:'A rectangle with all sides equal',
+    scene:{steps:[
+    SAY(SCN([MF(F3,0)],'A rectangle'),'Start with a rectangle…','riya','think','Can we make all sides equal?'),
+    SAY(SCN([MF(F3,1)],'Square ABCD'),'…all sides equal: now it is a square!','kabir','cheer','Equal sides AND right angles.'),
+    SAY(SCN([MF(F3,2),PILL('d',160,188,'equal · bisect · at 90°',P.red,.3,15)],'Diagonals of a square'),'Diagonals: equal, bisect, meet at 90°','riya','wow','All three at once!'),
+    SAY(SCN([MF(F3,3),TX('a1',128,142,'45°',14,P.red,.3),TX('a2',106,123,'45°',14,P.red,.4),TX('c1',192,34,'45°',14,P.red,.5),TX('c2',214,54,'45°',14,P.red,.6)],'Diagonal AC cuts corners'),'A diagonal splits each corner: 45° + 45°','kabir','think','Half of 90° is 45°.'),
+    SAY(SCN([RAW('ci',`<circle cx="160" cy="100" r="75" fill="none" stroke="${P.teal}" stroke-width="3" stroke-dasharray="4 4"/>`,'fade'),MF(F3,4)],'Two diameters of a circle'),'Two perpendicular diameters make a square','riya','wow','APML is a square!'),
+    SAY(SCN([MF(F3,5),PILL('s',160,188,'every square is a rectangle',P.lime,.3,15)],'Square'),'Every square is also a rectangle','kabir','cheer','But not every rectangle is a square.')
+    ]},
+    widgets:[
+    {type:'diag',title:'Diameters in a circle',how:'Turn one diameter with the angle buttons.',host:'kabir',
+     rounds:[
+     {ask:'AM and PL are diameters of a circle. Make APML a square.',circle:true,lab:['A','P','M','L'],start:{L1:7,L2:7,th:60,h1:true,h2:true},lock:['L1','L2','h1','h2'],goal:I=>I.name==='square',
+      then:{ask:'Why are the diagonals of APML equal?',opts:['Both are diameters','Both are radii','They are not equal'],a:'Both are diameters',hint:'Each one passes through the centre.'},why:'Equal diagonals that bisect at 90°: a square!'},
+     {ask:'Now turn it to make a rectangle that is not a square.',circle:true,lab:['A','P','M','L'],start:{L1:7,L2:7,th:90,h1:true,h2:true},lock:['L1','L2','h1','h2'],goal:I=>I.name==='rectangle',why:'Diameters are equal and bisect each other, so any angle gives a rectangle!'}
+     ],end:'Circle squarer!'},
+    {type:'quiz',title:'Square sense',how:'Tap the right answer.',
+    qs:[
+    {q:'The diagonals of a square meet at…',opts:['90°','60°','45°'],a:0,why:'Square diagonals are perpendicular.',hint:'Look at the red right-angle mark.'},
+    {q:'Angle between a side and a diagonal of a square?',opts:['45°','90°','30°'],a:0,why:'The diagonal halves the 90° corner: 45°.',hint:'The diagonal cuts a right angle in half.'},
+    {q:'Square ABCD has AC = 7.1 cm. Then BD = ?',opts:['7.1 cm','3.55 cm','5 cm'],a:0,why:'A square is a rectangle, so its diagonals are equal.',hint:'Do square diagonals match?'},
+    {q:'Which is true?',opts:['Every square is a rectangle','Every rectangle is a square'],a:0,why:'A square has 4 right angles, so it is a rectangle.',hint:'Check the rule for a rectangle.'}
+    ]}
+    ]},
+  /* ---------- 4. Angle sum ---------- */
+  { id:'sum', icon:'🔄', short:'360°', title:'Angles add to 360°', color:P.purple, sub:'Two triangles inside every quadrilateral',
+    scene:{steps:[
+    SAY(SCN([MF(F4,0)],'Quadrilateral ABCD with its angles'),'Add all four angles. What do you get?','riya','think','Let’s find out!'),
+    SAY(SCN([MF(F4,1)],'Diagonal AC'),'Diagonal AC makes two triangles','kabir','happy','△ABC and △ACD.'),
+    SAY(SCN([MF(F4,2),PILL('t1',205,125,'180°',P.lime,.2),PILL('t2',140,85,'180°',P.orange,.4)],'Two triangles'),'Each triangle’s angles add to 180°','riya','wow','We know this one!'),
+    SAY(SCN([MF(F4,3),PILL('s',160,188,'180° + 180° = 360°',P.purple,.2,16)],'Angle sum'),'Together: 180° + 180° = 360°','kabir','cheer','Every quadrilateral!'),
+    SAY(SCN([MF(F4,4),PILL('s',160,188,'still 360°',P.purple,0,16)],'Another quadrilateral'),'Change the shape: the sum stays 360°','riya','happy','Add the four numbers.'),
+    SAY(SCN([MF(F4,5),PILL('s2',160,188,'concave: still 360°',P.pink,0,16)],'Concave quadrilateral'),'Concave too: use diagonal BD instead','kabir','wow','The dent angle is reflex.')
+    ]},
+    widgets:[
+    {type:'lab',title:'360° tester',how:'Drag any corner. Watch the sum.',host:'riya',mode:'free',show:['ang','sum'],o:{c:P.purple,ang:true},
+     rounds:[
+     {ask:'Make ∠A exactly 90°.',start:[[60,160],[250,160],[260,60],[110,40]],goal:I=>!I.X&&I.A[0]===90,near:I=>`∠A = ${I.A[0]}°. Sum is still ${I.A.reduce((a,b)=>a+b,0)}°!`,
+      then:{ask:'Now ∠A = 90°. What do ∠B + ∠C + ∠D make?',opts:['270°','360°','180°'],a:'270°',hint:'360° − 90°'},why:'360° − 90° = 270° for the other three.'},
+     {ask:'Make it concave. Does the sum change?',start:[[60,160],[250,160],[260,60],[110,40]],goal:I=>!I.X&&!I.convex,near:()=>'Push a corner inwards.',
+      then:{ask:'Sum of the angles now?',opts:['360°','540°','180°'],a:'360°',hint:'Read the green pill.'},why:'Concave or not, the angles add to 360°.'}
+     ],end:'360° pro!'},
+    {type:'order',title:'Why 360°?',how:'Tap the steps in the right order.',
+     rounds:[{ask:'Put the reasoning in order.',hello:'Start with what we draw first.',items:[
+       {t:'Draw diagonal AC.'},{t:'It splits ABCD into △ABC and △ACD.'},{t:'The angles of each triangle add up to 180°.'},{t:'Together, those six angles make up ∠A, ∠B, ∠C and ∠D.'},{t:'So ∠A + ∠B + ∠C + ∠D = 360°.'}],why:'Two triangles, 180° each: 360°.'}],end:'Proof builder!'},
+    {type:'quiz',title:'Missing angle',how:'Use: all four add to 360°.',
+    qs:[
+    {q:'Three angles are 75°, 85° and 110°. The fourth?',opts:['90°','80°','100°'],a:0,why:'75 + 85 + 110 = 270. 360 − 270 = 90°.',hint:'Subtract the total from 360°.'},
+    {q:'The angles are x, x, 2x and 2x. Find x.',opts:['60°','45°','90°'],a:0,why:'6x = 360°, so x = 60°.',hint:'Add them: x + x + 2x + 2x.'},
+    {q:'A concave quadrilateral has angles 40°, 50°, 40°. The fourth?',opts:['230°','130°','50°'],a:0,why:'360 − 130 = 230°. It is the reflex angle at the dent.',hint:'It can be more than 180°.'},
+    {q:'Can a quadrilateral have four angles of 100° each?',opts:['No','Yes'],a:0,why:'They add to 400°, not 360°.',hint:'Add them up.'}
+    ]}
+    ]},
+  /* ---------- 5. Parallelogram ---------- */
+  { id:'para', icon:'▱', short:'Parallelogram', title:'The parallelogram', color:P.teal, sub:'Two pairs of parallel sides',
+    scene:{steps:[
+    SAY(SCN([MF(F5,0)],'Parallelogram ABCD'),'Opposite sides parallel: a parallelogram','riya','happy','Like a pushed rectangle.'),
+    SAY(SCN([MF(F5,1)],'Opposite sides'),'Its opposite sides are also equal','kabir','think','Same marks, same length.'),
+    SAY(SCN([MF(F5,2),PILL('o',160,188,'∠A = ∠C,  ∠B = ∠D',P.teal,.3,15)],'Opposite angles'),'Opposite angles are equal','riya','wow','45° and 45°, 135° and 135°.'),
+    SAY(SCN([MF(F5,3),PILL('n',160,188,'45° + 135° = 180°',P.orange,.3,15)],'Neighbour angles'),'Neighbour angles add up to 180°','kabir','cheer','Parallel lines do that!'),
+    SAY(SCN([MF(F5,4),PILL('d',160,188,'bisect each other, not equal',P.purple,.3,14)],'Diagonals'),'Diagonals bisect each other, but are unequal','riya','think','Same marks on each half.'),
+    SAY(SCN([MF(F5,5),PILL('r',160,188,'a rectangle is a parallelogram',P.sun,.3,14)],'Rectangle'),'Right angles? A rectangle is a parallelogram!','kabir','wow','A special one.')
+    ]},
+    widgets:[
+    {type:'lab',title:'Parallelogram pusher',how:'Drag B or D. The opposite sides stay parallel.',host:'kabir',mode:'para',show:['ang','sides','name'],o:{c:P.teal,pa:'auto',ang:true},
+     rounds:[
+     {ask:'Make ∠A exactly 45°. Then look at ∠C.',start:[[60,150],[190,150],[250,60],[120,60]],goal:I=>I.A[0]===45,near:I=>`∠A = ${I.A[0]}°, ∠C = ${I.A[2]}°.`,
+      then:{ask:'∠A = 45°. What is ∠B?',opts:['135°','45°','90°'],a:'135°',hint:'Neighbour angles add to 180°.'},why:'∠C = 45° and ∠B = ∠D = 135°.'},
+     {ask:'Make the two diagonals equal. What shape appears?',start:[[60,150],[190,150],[250,60],[120,60]],show:['diag','half','name'],o:{dg:true,dh:true,pa:'auto'},goal:I=>I.name==='rectangle'||I.name==='square',near:I=>`AC ${I.cm(I.D[0])} cm, BD ${I.cm(I.D[1])} cm.`,
+      then:{ask:'A parallelogram with equal diagonals is a…',opts:['Rectangle','Rhombus','Kite'],a:'Rectangle',hint:'Look at the angles now.'},why:'Equal diagonals turn a parallelogram into a rectangle.'}
+     ],end:'Parallel pro!'},
+    {type:'quiz',title:'Parallelogram puzzles',how:'Tap the right answer.',
+    qs:[
+    {q:'In parallelogram ABCD, ∠A = 70°. Find ∠C.',opts:['70°','110°','20°'],a:0,why:'Opposite angles are equal.',hint:'C is opposite A.'},
+    {q:'Same parallelogram. Find ∠B.',opts:['110°','70°','90°'],a:0,why:'Neighbours add to 180°: 180° − 70° = 110°.',hint:'A and B are neighbours.'},
+    {q:'AB = 4 cm, BC = 5 cm, ∠A = 30°. Find CD and ∠B.',opts:['4 cm, 150°','5 cm, 30°','4 cm, 30°'],a:0,why:'CD = AB = 4 cm and ∠B = 180° − 30° = 150°.',hint:'Opposite sides equal; neighbour angles 180°.'},
+    {q:'The diagonals of every parallelogram…',opts:['bisect each other','are equal','meet at 90°'],a:0,why:'They cut each other in half. Equal or 90° only in special ones.',hint:'Think of a slanted one.'},
+    {q:'A quadrilateral has both pairs of opposite sides equal. It is a…',opts:['Parallelogram','Kite','Trapezium'],a:0,why:'Equal opposite sides force them to be parallel.',hint:'Which shape has equal opposite sides?'}
+    ]}
+    ]},
+  /* ---------- 6. Rhombus ---------- */
+  { id:'rhombus', icon:'🔶', short:'Rhombus', title:'The rhombus', color:P.pink, sub:'All four sides equal',
+    scene:{steps:[
+    SAY(SCN([MF(F6,0)],'Rhombus ABCD'),'All four sides equal: a rhombus','riya','happy','Like a squashed square.'),
+    SAY(SCN([MF(F6,1),PILL('p',160,188,'a rhombus is a parallelogram',P.purple,.3,14)],'Parallel sides'),'Opposite sides parallel: it is a parallelogram','kabir','think','So all parallelogram facts hold.'),
+    SAY(SCN([MF(F6,2),PILL('d',160,188,'bisect each other at 90°',P.red,.3,15)],'Diagonals'),'Its diagonals bisect each other at 90°','riya','wow','Perpendicular bisectors!'),
+    SAY(SCN([MF(F6,3),TX('h1',103,142,'30°',13,P.red,.3),TX('h2',93,125,'30°',13,P.red,.4),PILL('h',160,188,'∠A = 60° = 30° + 30°',P.pink,.5,14)],'Diagonal halves the angle'),'Each diagonal cuts its corner angles in half','kabir','cheer','60° becomes 30° + 30°.'),
+    SAY(SCN([MF(F6,4),PILL('s',160,188,'rhombus + right angles = square',P.lime,.3,14)],'Square'),'Make the angles 90°: a square!','riya','wow','A square is a rhombus too.'),
+    SAY(SCN([ELL('a',118,100,88,70,P.pink,'Rhombuses',92,40),ELL('b',202,100,88,70,P.orange,'Rectangles',228,40),RAW('sq',S.text(160,104,'Squares',15,SH(P.lime,-.45)),'pop',.4),MINI('1',mRh,90,110,P.pink,.2),MINI('2',mRe,232,110,P.orange,.3),MINI('3',mSq,160,130,P.lime,.5)],'Squares are rhombuses and rectangles'),'Squares belong to both families','kabir','happy','Right where they overlap!')
+    ]},
+    widgets:[
+    {type:'lab',title:'Rhombus hinge',how:'Drag D round. All sides stay 5 cm.',host:'riya',mode:'rhom',show:['ang','cross','name'],o:{c:P.pink,dg:true,rO:true,tk:'auto'},
+     rounds:[
+     {ask:'Make ∠A exactly 60°. Watch where the diagonals meet.',start:[[60,150],[160,150],[194.2,56],[94.2,56]],goal:I=>I.A[0]===60,near:I=>`∠A = ${I.A[0]}°. Diagonals still meet at ${I.cross}°!`,
+      then:{ask:'At what angle do the diagonals of a rhombus meet?',opts:['90°','60°','It changes'],a:'90°',hint:'Read the red pill.'},why:'Always 90°, whatever the angles of the rhombus.'},
+     {ask:'Now make the rhombus a square.',start:[[60,150],[160,150],[194.2,56],[94.2,56]],goal:I=>I.name==='square',near:I=>`∠A = ${I.A[0]}°.`,why:'A rhombus with a right angle is a square.'}
+     ],end:'Hinge master!'},
+    {type:'quiz',title:'Rhombus riddles',how:'Tap the right answer.',
+    qs:[
+    {q:'Rhombus ABCD has ∠A = 50°. Find ∠B.',opts:['130°','50°','40°'],a:0,why:'A rhombus is a parallelogram: 180° − 50° = 130°.',hint:'Neighbour angles add to 180°.'},
+    {q:'Diagonals AC = 8 cm and BD = 6 cm meet at O. Find OA and OB.',opts:['4 cm and 3 cm','8 cm and 6 cm','4 cm and 6 cm'],a:0,why:'Diagonals bisect each other: halves of 8 and 6.',hint:'O is the midpoint of each diagonal.'},
+    {q:'Rhombus ABCD has ∠A = 70°. Diagonal AC makes ∠BAC = ?',pic:SCN([{k:'f',s:FIG_RH}],''),opts:['35°','70°','55°'],a:0,why:'A diagonal of a rhombus halves the angle: 70° ÷ 2 = 35°.',hint:'Look at how AC splits ∠A.'},
+    {q:'Four equal sides and one angle of 90°. It is a…',opts:['Square','Rhombus, not a square','Kite, not a rhombus'],a:0,why:'Neighbour angle = 180° − 90° = 90°, so all angles are 90°: a square.',hint:'A rhombus is a parallelogram. Find the next angle.'}
+    ]}
+    ]},
+  /* ---------- 7. Diagonal recipes ---------- */
+  { id:'diag', icon:'✖️', short:'Diagonals', title:'Build from diagonals', color:P.sun, sub:'The diagonals decide the shape',
+    scene:{steps:[
+    SAY(SCN([MF(F7,0),PILL('n',160,186,'parallelogram',P.teal,.4,16)],'Diagonals bisect each other'),'Diagonals bisect each other: a parallelogram','riya','happy','Cut each other in half.'),
+    SAY(SCN([MF(F7,1),PILL('n',160,186,'rectangle',P.orange,.4,16)],'Equal diagonals'),'Equal and bisecting: a rectangle','kabir','wow','Like two equal sticks.'),
+    SAY(SCN([MF(F7,2),PILL('n',160,186,'rhombus',P.pink,.4,16)],'Perpendicular diagonals'),'Bisecting at 90°: a rhombus','riya','think','Unequal, but at right angles.'),
+    SAY(SCN([MF(F7,3),PILL('n',160,186,'square',P.lime,.4,16)],'Equal and perpendicular'),'Equal AND at 90°: a square','kabir','cheer','Both rules at once!'),
+    SAY(SCN([MF(F7,4),PILL('n',160,186,'kite',P.purple,.4,16)],'Only one diagonal halved'),'Only one halved, at 90°: a kite','riya','wow','BD is cut in half; AC is not.'),
+    SAY(SCN([RAW('geo',GEO,'fade'),MF(F7,5),PILL('n',160,186,'try it on a geoboard!',P.sky,.4,15)],'Geoboard'),'Try it with rubber bands on a geoboard','kabir','happy','Pins make neat corners.')
+    ]},
+    widgets:[
+    {type:'diag',title:'Diagonal maker',how:'Change the diagonals. Watch the shape’s name.',host:'kabir',
+     rounds:[
+     {ask:'Make a parallelogram (not a rectangle, not a rhombus).',start:{L1:6,L2:4,th:60,h1:false,h2:false},goal:I=>I.name==='parallelogram',near:()=>'Hint: cut both diagonals in half.',why:'Diagonals that bisect each other give a parallelogram.'},
+     {ask:'Make a rhombus.',start:{L1:6,L2:4,th:60,h1:true,h2:true},goal:I=>I.name==='rhombus',near:()=>'Try the angle between them.',why:'Bisect each other at 90° (and unequal): a rhombus.'},
+     {ask:'Make a square.',start:{L1:6,L2:4,th:60,h1:true,h2:true},goal:I=>I.name==='square',near:()=>'Two rules: equal, and at 90°.',why:'Equal diagonals bisecting at 90°: a square!'},
+     {ask:'Make a kite that is not a rhombus.',start:{L1:6,L2:4,th:60,h1:true,h2:true},goal:I=>I.name==='kite',near:()=>'90°, but cut only one diagonal in half.',
+      then:{ask:'In this kite, which diagonal is cut in half?',opts:['Only one of them','Both','Neither'],a:'Only one of them',hint:'Look at the halved ✓ marks.'},why:'One diagonal is the perpendicular bisector of the other: a kite.'}
+     ],end:'Diagonal chef!'},
+    {type:'sortBins',title:'Recipe sort',how:'Drag (or tap, then tap a box) each recipe to its shape.',host:'riya',
+     bins:[{label:'Rectangle',c:P.orange},{label:'Rhombus',c:P.pink},{label:'Square',c:P.lime}],
+     items:[{t:'Diagonals equal, bisect each other',b:0},{t:'Diagonals bisect at 90°, unequal',b:1},{t:'Diagonals equal, bisect at 90°',b:2},{t:'All angles 90°, sides not all equal',b:0},{t:'All sides equal, angles not 90°',b:1},{t:'All sides equal, all angles 90°',b:2}],
+     bin:v=>v.b,hint:v=>['Equal diagonals but no 90° rule…','Perpendicular but unequal…','Equal and perpendicular…'][v.b],hello:'Pick a recipe card.',end:'All sorted! The diagonals tell the shape.'}
+    ]},
+  /* ---------- 8. Joining triangles and the kite ---------- */
+  { id:'kite', icon:'🪁', short:'Kite', title:'Joining triangles: the kite', color:P.red, sub:'Flip or turn a triangle',
+    scene:{steps:[
+    SAY(SCN([{k:'eu',x:100,y:77,s:EQT,a:'pop'},{k:'ed',x:230,y:123,r:180,s:EQT2,a:'pop',d:.3}],'Two equilateral triangles'),'Two equal equilateral triangles of side 4 cm','riya','think','How can we join them?'),
+    SAY(SCN([{k:'eu',x:160,y:73.4,s:EQT,a:'pop'},{k:'ed',x:160,y:126.6,r:180,s:EQT2,a:'pop'},PILL('r',160,186,'rhombus: 60°, 120°, 60°, 120°',P.purple,.6,14)],'Joined: a rhombus'),'Join along a side: a rhombus!','kabir','wow','All sides 4 cm.'),
+    SAY(SCN([MF(F8,0),PILL('k',160,192,'mirror a triangle on a side',P.pink,.3,14)],'Mirror image'),'Flip a triangle over a side: a kite','riya','happy','Green and orange are mirror twins.'),
+    SAY(SCN([MF(F8,1),PILL('k',265,140,'kite',P.pink,.2,16)],'Kite ABCD'),'Kite: two pairs of equal neighbouring sides','kabir','think','AB = BC and CD = DA.'),
+    SAY(SCN([MF(F8,2)],'Equal sides'),'Equal sides sit next to each other','riya','wow','Not opposite, like a parallelogram.'),
+    SAY(SCN([MF(F8,3),PILL('d',265,140,'BD ⊥ AC',P.red,.3,15)],'Diagonals of a kite'),'BD cuts AC in half at 90°','kabir','cheer','BD is the line of symmetry.'),
+    SAY(SCN([MF(F8,4),PILL('a',262,130,'∠A = ∠C',P.purple,.3,15)],'Angles of a kite'),'One pair of opposite angles is equal','riya','happy','BD also halves ∠B and ∠D.')
+    ]},
+    widgets:[
+    {type:'glue',title:'Triangle joiner',how:'Pick a side, then flip or turn the copy.',host:'riya',
+     rounds:[
+     {tri:[4,4,4],ask:'Join two equilateral triangles (4 cm). What do you get?',goal:n=>n==='rhombus',why:'All sides 4 cm, angles 60°, 120°, 60°, 120°: a rhombus.',then:{ask:'What are its angles?',opts:['60°, 120°, 60°, 120°','60° each','90° each'],a:'60°, 120°, 60°, 120°',hint:'Two 60° corners meet at the joined ends.'}},
+     {tri:[8,8,6],ask:'Triangle 8 cm, 8 cm, 6 cm. Make a kite that is not a rhombus.',goal:n=>n==='kite',hint:'Try joining on an 8 cm side.',why:'Flipping on an 8 cm side gives sides 8, 6, 6, 8: a kite.'},
+     {tri:[6,9,12],ask:'Triangle 6, 9, 12 cm. Make a parallelogram.',goal:n=>n==='parallelogram',hint:'A turn puts equal sides opposite each other.',why:'A half-turn makes opposite sides equal: a parallelogram.'}
+     ],end:'Triangle tailor!'},
+    {type:'lab',title:'Kite shaper',how:'Drag C (A copies it) or slide D on the line of symmetry.',host:'kabir',mode:'kite',show:['sides','cross','name'],o:{c:P.pink,dg:true,rO:true,tk:'auto'},
+     rounds:[
+     {ask:'Make all four sides equal.',start:[[100,80],[160,30],[220,80],[160,170]],goal:I=>I.name==='rhombus'||I.name==='square',near:I=>`BC = ${I.cm(I.L[1])} cm, CD = ${I.cm(I.L[2])} cm.`,
+      then:{ask:'So a kite with all sides equal is a…',opts:['Rhombus','Rectangle','Trapezium'],a:'Rhombus',hint:'Four equal sides.'},why:'Every rhombus is a kite, but not every kite is a rhombus.'},
+     {ask:'Push D up past AC to make a dart (a dented kite).',start:[[100,80],[160,30],[220,80],[160,170]],goal:I=>I.name==='dart',near:()=>'Slide D upwards.',why:'Still two pairs of equal neighbouring sides, but now concave.'}
+     ],end:'Kite flyer!'},
+    {type:'quiz',title:'Kite check',how:'Tap the right answer.',
+    qs:[
+    {q:'Kite ABCD has AB = AD and CB = CD. Which diagonal halves the other?',opts:['AC','BD'],a:0,why:'AC joins the corners where the equal sides meet. It is the line of symmetry.',hint:'Where do the equal sides meet?'},
+    {q:'The diagonals of a kite meet at…',opts:['90°','45°','any angle'],a:0,why:'The symmetry line is perpendicular to the other diagonal.',hint:'Look at the red right-angle mark.'},
+    {q:'Is every rhombus a kite?',opts:['Yes','No'],a:0,why:'A rhombus has neighbouring sides equal in pairs too.',hint:'Check the kite rule on a rhombus.'}
+    ]}
+    ]},
+  /* ---------- 9. Trapezium ---------- */
+  { id:'trap', icon:'⏢', short:'Trapezium', title:'The trapezium', color:P.purple, sub:'A pair of parallel sides',
+    scene:{steps:[
+    SAY(SCN([MF(F9,0)],'Trapezium ABCD, AB ∥ DC'),'A pair of parallel sides: a trapezium','riya','happy','AB ∥ DC.'),
+    SAY(SCN([MF(F9,1),PILL('s',160,188,'45° + 135° = 180°,  60° + 120° = 180°',P.purple,.3,13)],'Co-interior angles'),'Angles along each leg add to 180°','kabir','think','∠A + ∠D and ∠B + ∠C.'),
+    SAY(SCN([MF(F9,2),PILL('i',160,188,'isosceles trapezium',P.orange,.3,15)],'Isosceles trapezium'),'Equal legs: equal base angles','riya','wow','55° and 55°!'),
+    SAY(SCN([MF(F9,3),PERP,PILL('r',160,188,'two matching right triangles (RHS)',P.purple,.4,13)],'Perpendiculars from D and C'),'Drop perpendiculars: two matching triangles','kabir','cheer','That is why base angles match.'),
+    SAY(SCN([MF(F9,4),PILL('s',160,188,'leg angles still add to 180°',P.purple,.3,14)],'Another trapezium'),'Any trapezium: leg angles add to 180°','riya','happy','Parallel lines again!')
+    ]},
+    widgets:[
+    {type:'lab',title:'Trapezium tuner',how:'Drag D (and C) along the top line.',host:'kabir',mode:'trap',show:['ang','sides','name'],o:{c:P.orange,pa:'auto',ang:true,tk:'auto'},
+     rounds:[
+     {ask:'Make an isosceles trapezium: legs AD and BC equal.',start:[[40,160],[280,160],[220,70],[110,70]],goal:I=>I.name==='isosceles trapezium',near:I=>`AD = ${I.cm(I.L[3])} cm, BC = ${I.cm(I.L[1])} cm.`,
+      then:{ask:'Now its base angles ∠A and ∠B are…',opts:['Equal','Add to 90°','Always 60°'],a:'Equal',hint:'Read ∠A and ∠B.'},why:'Equal legs give equal base angles.'},
+     {ask:'Make ∠A exactly 45°.',start:[[40,160],[280,160],[220,70],[110,70]],goal:I=>I.A[0]===45&&I.P1,near:I=>`∠A = ${I.A[0]}°, ∠D = ${I.A[3]}°.`,
+      then:{ask:'Then ∠D = ?',opts:['135°','45°','90°'],a:'135°',hint:'∠A + ∠D = 180°.'},why:'AB ∥ DC, so ∠A + ∠D = 180°.'}
+     ],end:'Trapezium tamer!'},
+    {type:'quiz',title:'Trapezium angles',how:'Use: angles along a leg add to 180°.',
+    qs:[
+    {q:'Trapezium ABCD, AB ∥ DC, ∠A = 120°. Find ∠D.',opts:['60°','120°','30°'],a:0,why:'180° − 120° = 60°.',hint:'∠A and ∠D share leg AD.'},
+    {q:'Trapezium PQRS, PQ ∥ SR, ∠Q = 75°. Find ∠R.',opts:['105°','75°','15°'],a:0,why:'∠Q + ∠R = 180°, so ∠R = 105°.',hint:'Q and R share leg QR.'},
+    {q:'An isosceles trapezium has a base angle of 70°. The other two angles?',opts:['110° each','70° each','20° each'],a:0,why:'Base angles are 70° and 70°; the leg partners are 180° − 70° = 110°.',hint:'Pair each base angle along its leg.'},
+    {q:'Is an isosceles trapezium a parallelogram?',opts:['No','Yes'],a:0,why:'Its legs are equal but not parallel.',hint:'Are both pairs of sides parallel?'}
+    ]}
+    ]},
+  /* ---------- 10. The family ---------- */
+  { id:'family', icon:'👨‍👩‍👧', short:'Family', title:'The quadrilateral family', color:P.teal, sub:'Who belongs inside whom',
+    scene:{steps:[
+    SAY(SCN([BOX,MINI('1',mPa,60,70,P.teal,.1),MINI('2',mKi,110,140,P.pink,.2),MINI('3',mRe,180,60,P.orange,.3),MINI('4',mRh,240,130,P.purple,.4),MINI('5',mSq,270,70,P.lime,.5)],'All quadrilaterals'),'All these are quadrilaterals','riya','happy','One big family!'),
+    SAY(SCN([BOX,VPARA,MINI('1',mPa,70,80,P.teal),MINI('3',mRe,100,100,P.orange),MINI('4',mRh,140,60,P.purple),MINI('5',mSq,130,130,P.lime),MINI('2',mKi,265,140,P.pink)],'Parallelograms'),'Parallelograms: rectangles, rhombuses, squares','kabir','think','Both pairs of sides parallel.'),
+    SAY(SCN([BOX,VPARA,VKITE,MINI('1',mPa,70,80,P.teal),MINI('3',mRe,100,100,P.orange),MINI('4',mRh,200,88,P.purple),MINI('5',mSq,130,130,P.lime),MINI('2',mKi,265,110,P.pink)],'Kites'),'A rhombus is a parallelogram AND a kite','riya','wow','It sits in the overlap.'),
+    SAY(SCN([BOX,VPARA,VKITE,VRECT,VLAB,MINI('1',mPa,60,90,P.teal),MINI('3',mRe,122,118,P.orange),MINI('4',mRh,200,88,P.purple,.1),MINI('5',mSq,185,135,P.lime,.2),MINI('2',mKi,265,110,P.pink)],'Rectangles'),'A square is a rectangle, rhombus and kite!','kabir','cheer','The most special of all.'),
+    SAY(SCN([BOX,VPARA,VKITE,VRECT,VLAB,PILL('r',160,188,'more rules → smaller family',P.teal,.3,14)],'More rules'),'Each extra rule makes a smaller family','riya','happy','Square: all the rules at once.')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Family finder',how:'Tap every shape that belongs.',host:'kabir',pics:true,
+     rounds:[
+     {ask:'Tap every parallelogram.',shuffle:true,nums:[pic('sq',ICON.sq,'square'),pic('re',ICON.rect,'rectangle'),pic('rh',ICON.rh,'rhombus'),pic('pa',ICON.para,'parallelogram'),pic('ki',ICON.kite,'kite'),pic('tr',ICON.trap,'trapezium'),pic('qu',ICON.quad,'quadrilateral')],good:['sq','re','rh','pa'],hint:v=>`A ${v.t} does not have two pairs of parallel sides.`,why:'Square, rectangle, rhombus and parallelogram: all have two pairs of parallel sides.'},
+     {ask:'Tap every kite.',shuffle:true,nums:[pic('sq',ICON.sq,'square'),pic('re',ICON.rect,'rectangle'),pic('rh',ICON.rh,'rhombus'),pic('pa',ICON.para,'parallelogram'),pic('ki',ICON.kite,'kite'),pic('tr',ICON.trap2,'trapezium')],good:['sq','rh','ki'],hint:v=>`A ${v.t} does not have two pairs of equal neighbouring sides.`,why:'Kite, rhombus and square all have two pairs of equal neighbouring sides.'},
+     {ask:'Tap every rectangle.',shuffle:true,nums:[pic('sq',ICON.sq,'square'),pic('re',ICON.rect,'rectangle'),pic('rh',ICON.rh,'rhombus'),pic('pa',ICON.para,'parallelogram'),pic('tr',ICON.trap2,'trapezium')],good:['sq','re'],hint:v=>`A ${v.t} does not have four right angles.`,why:'Only the rectangle and the square have four right angles.'}
+     ],end:'Family expert!'},
+    {type:'quiz',title:'True or false?',how:'Tap True or False.',
+    qs:[
+    {q:'Every rectangle is a parallelogram.',opts:['True','False'],a:0,why:'Its opposite sides are parallel.',hint:'Check both pairs of sides.'},
+    {q:'Every rhombus is a square.',opts:['True','False'],a:1,why:'A rhombus need not have right angles.',hint:'Think of a squashed rhombus.'},
+    {q:'A square is both a rhombus and a rectangle.',opts:['True','False'],a:0,why:'Equal sides and right angles.',hint:'Check both rules.'},
+    {q:'Every kite is a rhombus.',opts:['True','False'],a:1,why:'A kite’s sides can be 8, 8, 6, 6. Not all equal.',hint:'Do all kite sides match?'},
+    {q:'The diagonals of every parallelogram are equal.',opts:['True','False'],a:1,why:'Only in rectangles (and squares).',hint:'Picture a slanted one.'}
+    ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Quad Arcade', intro:'60 seconds. Angles, sides and names. How many can you get?', startBtn:'Play', againBtn:'Play again', bestWord:'Best', scoreWord:'Score', overWord:'Time up!', seconds:60, genShare:1,
+    badges:[{min:150,name:'Quad Champion',c:P.sun,msg:'Lightning fast and spot on!'},{min:80,name:'Angle Ace',c:P.sky,msg:'Super work!'},{min:0,name:'Shape Spotter',c:P.lime,msg:'Play again to beat it!'}],
+    gens:[
+      ()=>{ let a,b,c,dd; do{ a=5*rnd(12,30); b=5*rnd(12,30); c=5*rnd(12,30); dd=360-a-b-c; }while(dd<40||dd>170); return {ask:`Three angles: ${a}°, ${b}°, ${c}°. Fourth?`,ans:deg(dd),wrong:[deg(dd+10),deg(dd-10),deg(dd+20)]}; },
+      ()=>{ const x=5*rnd(8,34); return x===90?{ask:'A parallelogram has a 90° angle. It is a…',ans:'Rectangle',wrong:['Kite','Trapezium']}:{ask:`Parallelogram: ∠A = ${x}°. Find ∠B.`,ans:deg(180-x),wrong:[deg(x),deg(Math.abs(90-x)||45)]}; },
+      ()=>{ const x=5*rnd(8,34); return {ask:`Parallelogram: ∠A = ${x}°. Find ∠C.`,ans:deg(x),wrong:[deg(180-x===x?x+10:180-x),deg(360-x)]}; },
+      ()=>{ const x=5*rnd(9,33); return {ask:`Trapezium, AB ∥ DC, ∠A = ${x}°. Find ∠D.`,ans:deg(180-x),wrong:[deg(x===90?100:x),deg(360-2*x>0?360-2*x:x+15)]}; },
+      ()=>{ const x=10*rnd(4,8); return {ask:`Rhombus: ∠A = ${x}°. Diagonal AC makes ∠BAC = ?`,ans:deg(x/2),wrong:[deg(x),deg(x/2+10)]}; },
+      ()=>{ const x=10*rnd(3,7); return {ask:`Rectangle, diagonals meet at O. ∠OAB = ${x}°. ∠OBA = ?`,ans:deg(x),wrong:[deg(90-x),deg(x+10)]}; },
+      ()=>{ const T=[['Diagonals bisect at 90°, sides all equal, angles not 90°','Rhombus',['Rectangle','Kite']],['All angles 90°, sides not all equal','Rectangle',['Square','Rhombus']],['Two pairs of equal neighbouring sides','Kite',['Parallelogram','Trapezium']],['Just one pair of parallel sides','Trapezium',['Parallelogram','Kite']],['Equal diagonals bisecting at 90°','Square',['Rhombus','Kite']],['Diagonals bisect each other','Parallelogram',['Kite','Trapezium']],['Four equal sides and a 90° angle','Square',['Rhombus','Kite']]]; const t=T[rnd(0,T.length-1)]; return {ask:`${t[0]}: which shape?`,ans:t[1],wrong:t[2]}; },
+      ()=>{ return {ask:`Angles x, x, 2x, 2x. Find x.`,ans:'60°',wrong:['45°','90°']}; },
+      ()=>{ const T=[['Every square is a rhombus.','True'],['Every rhombus is a rectangle.','False'],['Every rectangle is a parallelogram.','True'],['Every kite is a rhombus.','False'],['Every rhombus is a kite.','True'],['Parallelogram diagonals are always equal.','False']]; const t=T[rnd(0,T.length-1)]; return {ask:t[0],ans:t[1],wrong:[t[1]==='True'?'False':'True']}; }
+    ]},
+  remember:{ id:'remember', title:'Remember card', lines:[
+    'A quadrilateral has 4 sides, 4 angles and 2 diagonals. Name it going round: ABCD.',
+    'Angle sum of every quadrilateral = 360° (a diagonal makes two triangles).',
+    'Rectangle: all angles 90°. Opposite sides equal and parallel. Diagonals equal and bisect each other.',
+    'Square: a rectangle with all sides equal. Diagonals equal, bisect each other at 90°, and make 45° with the sides.',
+    'Parallelogram: opposite sides parallel and equal, opposite angles equal, neighbour angles add to 180°, diagonals bisect each other.',
+    'Rhombus: all sides equal. A parallelogram whose diagonals bisect each other at 90° and halve its angles.',
+    'Kite: two pairs of equal neighbouring sides. One diagonal is the perpendicular bisector of the other.',
+    'Trapezium: a pair of parallel sides; angles along a leg add to 180°. Isosceles trapezium: equal legs, equal base angles.',
+    'Diagonal recipe: bisect → parallelogram; + equal → rectangle; + at 90° → rhombus; + both → square.',
+    'Family: every square is a rectangle and a rhombus; every rhombus is a parallelogram and a kite.'
+  ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'Try first, then tap to check', qs:[
+    {marks:'2 marks',q:'In parallelogram PQRS, ∠P = 55°. Find ∠Q, ∠R and ∠S.',fig:G.fig(FIG_PARA.replace(/>A</,'>P<').replace(/>B</,'>Q<').replace(/>C</,'>R<').replace(/>D</,'>S<'),'Parallelogram PQRS with angle P 55 degrees',190,320),
+     a:`Opposite angles are equal: <b>∠R = ∠P = 55°</b>.<br>Neighbour angles add to 180°: ∠Q = 180° − 55° = <b>125°</b>, and <b>∠S = ∠Q = 125°</b>.<br>Check: 55 + 125 + 55 + 125 = 360° ✓`},
+    {marks:'2 marks',q:'The angles of a quadrilateral are x, 2x, 3x and 4x. Find each angle.',fig:G.fig(FIG_SUM,'Quadrilateral with angles x, 2x, 3x, 4x',190,320),
+     a:`Angle sum: x + 2x + 3x + 4x = 360°, so 10x = 360° and <b>x = 36°</b>.<br>The angles are <b>36°, 72°, 108° and 144°</b>. Check: 36 + 72 + 108 + 144 = 360° ✓`},
+    {marks:'3 marks',q:'The diagonals of rectangle ABCD meet at O. If ∠OAB = 35°, find ∠OBA, ∠AOB and ∠BOC. Give reasons.',
+     a:`Diagonals of a rectangle are equal and bisect each other, so <b>OA = OB</b> and △OAB is isosceles.<br>∠OBA = ∠OAB = <b>35°</b>.<br>∠AOB = 180° − 35° − 35° = <b>110°</b>.<br>A, O, C lie on a line, so ∠BOC = 180° − 110° = <b>70°</b>.`},
+    {marks:'3 marks',q:'ABCD is a rhombus with ∠A = 70°. Its diagonals meet at O. Find ∠B, ∠BAC and ∠AOB.',fig:G.fig(FIG_RH,'Rhombus ABCD with angle A 70 degrees and diagonal AC',190,320),
+     a:`A rhombus is a parallelogram, so ∠B = 180° − 70° = <b>110°</b>.<br>A diagonal of a rhombus halves its angles: ∠BAC = 70° ÷ 2 = <b>35°</b>.<br>The diagonals of a rhombus meet at right angles: <b>∠AOB = 90°</b>.`},
+    {marks:'3 marks',q:'ABCD is an isosceles trapezium with AB ∥ DC and AD = BC. If ∠A = 65°, find ∠B, ∠C and ∠D. Is ABCD a parallelogram?',fig:G.fig(FIG_TRAP,'Isosceles trapezium ABCD with angle A 65 degrees',190,320),
+     a:`Equal legs give equal base angles: <b>∠B = ∠A = 65°</b>.<br>AB ∥ DC, so angles along a leg add to 180°: ∠D = 180° − 65° = <b>115°</b> and ∠C = 180° − 65° = <b>115°</b>.<br>Check: 65 + 65 + 115 + 115 = 360° ✓<br><b>Not a parallelogram</b>: AD and BC are not parallel (∠A + ∠B = 130°, not 180°).`}
+  ]}
+};
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body></html>
