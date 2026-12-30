@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiis11-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Keeping Time with the Skies · Class 8 Science · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Science, NCERT Curiosity Chapter 11 Keeping Time with the Skies. Riya and Kabir read the sky as a clock for day, month and year, keep a Moon diary of waxing and waning (Shukla and Krishna Paksha), find where the Moon is at sunset and sunrise, drag the Moon round Earth to see why phases happen, stack 29.5-day lunar months against a 365-day year, sort leap years, watch festivals drift in lunar and lunisolar calendars with Adhik Maas, explore the Indian National (Saka) Calendar and festivals, and meet natural and artificial satellites. With quizzes, an arcade, a revision card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+/* drag and drop */
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+/* part 2 additions */
+
+.jd svg{touch-action:none;-webkit-user-select:none;user-select:none}
+.chip.pic{background:#fff;border:3px solid var(--purple);padding:2px;min-width:58px;height:58px}
+.chip.pic svg{width:48px;height:48px;display:block;pointer-events:none}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.pic{min-width:44px;height:44px;padding:1px}.bin .chip.pic svg{width:36px;height:36px}
+.bin .chip.tx{font-size:12px;height:auto;min-height:30px;padding:3px 6px}
+.apic svg{width:96px;height:96px;display:block;margin:4px auto;background:#fff;border-radius:20px}
+/* science kit (Curiosity ch 1): lab bench, magnifier, experiment replay, observe-predict-explain, story tags, jigsaw */
+.stg.hot{outline:4px dashed var(--c);outline-offset:-4px}
+/* science kit 3 (Curiosity ch 3): foods, thali builder, food tests, match-up, picture map */
+.mu13h{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;font:700 14px Fredoka,sans-serif;text-align:center;opacity:.75}
+.mu13{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
+.mu13c{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mu13b{display:flex;align-items:center;gap:6px;width:100%;min-height:48px;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:4px 7px;font:700 15px/1.15 'Baloo 2',sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation;min-width:0;overflow-wrap:anywhere}
+.mu13b.sel{outline:4px solid var(--sun);transform:scale(1.04)}
+.mu13b.ok{background:color-mix(in srgb,var(--mc) 22%,#fff);border-color:var(--mc);cursor:default;box-shadow:none;animation:pop .45s cubic-bezier(.3,1.7,.5,1)}
+.mu13n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--mc);color:#fff;display:grid;place-items:center;font:700 13px Fredoka,sans-serif}
+.mu13i{flex:0 0 30px}.mu13i svg{width:30px;height:30px;display:block}
+/* science kit 9 (Curiosity ch 9): methods of separation. Pictures are drawn at their resting place; motion starts from an offset, so still steps show the end */
+.opts.l9 .opt{font-size:16px}
+
+/* science kit 10 (Curiosity ch 10): living creatures. Every animation rests on the still picture, so reduced motion shows the meaning */
+.w10 svg{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.w10 svg [data-l]:focus{outline:none}
+.w10 svg [data-l]:focus-visible{opacity:.35!important;fill:var(--sun)}
+.tg10{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:4px 0}
+.tg10 .btn{font-size:15px;padding:7px 11px}
+.tg10 .btn.on{background:var(--lime);color:#173A0C}
+.tg10 .btn.off{background:#E6E1F2;color:var(--ink)}
+.tg10 .btn:disabled{opacity:.6;cursor:default}
+.qtext b{color:var(--purple)}
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+.pad4{display:grid;gap:2px;margin-top:6px}
+.lb4{display:flex;align-items:center;gap:4px 8px;justify-content:center;flex-wrap:wrap}
+.lb4>span{font:700 13px Fredoka,sans-serif;color:#6B5A8E}
+.lb4 .tg10{margin:2px 0}
+.rd4{font:700 15px/1.25 Fredoka,sans-serif;text-align:center;margin-top:6px;min-height:20px}
+.rd4 b{color:var(--c)}
+
+.sl6{display:flex;align-items:center;gap:8px;flex:1 1 220px;max-width:330px}
+.sl6 input{flex:1;margin:0}
+.sl6 b{min-width:64px;font:700 15px Fredoka,sans-serif;color:var(--ink);text-align:right}
+
+
+/* sky kit (Curiosity 8 ch 11): Earth spins, the Moon and Earth orbit, a satellite glides. Still pictures are complete; motion only animates them */
+.spin11{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}
+.orb11{animation:spin 9s linear infinite reverse;transform-box:fill-box;transform-origin:center}
+.orb11r{animation:spin 9s linear infinite;transform-box:fill-box;transform-origin:center}
+.orb11s{animation:spin 12s linear infinite reverse;transform-box:fill-box;transform-origin:center}
+.orb11f{animation:spin 4s linear infinite reverse;transform-box:fill-box;transform-origin:center}
+.glide11{animation:glide11 5s linear infinite}
+@keyframes glide11{0%{transform:translate(-150px,40px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translate(150px,-40px);opacity:0}}
+.drag10 svg.stage{cursor:grab}
+.drag10 .stg::after{content:"✋ drag";position:absolute;right:8px;top:6px;font:700 12px Fredoka,sans-serif;color:#6B5A8E;background:rgba(255,255,255,.85);border-radius:999px;padding:1px 8px;pointer-events:none}
+.drag10 .stg{position:relative}
+</style>
+<!--nf-seo--><meta name="description" content="Class 8 Science · Keeping Time with the Skies: Animated lesson on Curiosity Class 8 Chapter 11: day, month and year from the sky, phases of the Moon, lunar, solar and lunisolar calendars, leap years, the Saka calendar and practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Keeping Time with the Skies — Clocks in the Sky","description":"Class 8 Science · Keeping Time with the Skies: Animated lesson on Curiosity Class 8 Chapter 11: day, month and year from the sky, phases of the Moon, lunar, solar and lunisolar calendars, leap years, the Saka calendar and practice questions.","url":"https://notesflix101.com/notes/viiis11-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Keeping Time with the Skies","isPartOf":{"@type":"Course","name":"Class 8 Science notes","url":"https://notesflix101.com/learn/viii-science.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+
+/* ---------- PICTURE RENDERERS: (n, options) -> {items, aria} ----------
+   Each item {k:key, x, y, s:svg, a:anim}. Items with a new key pop in,
+   items with a known key slide to their new place, missing keys fade out. */
+const D = J.D = {};
+const fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- CHAPTER 2 WIDGETS ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* ---------- SCIENCE KIT (Curiosity ch 1): pictures, lab bench, magnifier, experiment replay, observe-predict-explain, story tags, jigsaw ---------- */
+const SC = J.SC = {};
+const K11 = PAL.ink;
+const sw11 = (c,w) => `stroke="${c||K11}" stroke-width="${w||2.5}" stroke-linejoin="round" stroke-linecap="round"`;
+SC.g = (svg,s,rot,cls) => `<g${cls?` class="${cls}"`:''} transform="${rot?`rotate(${rot}) `:''}scale(${s==null?1:s})">${svg}</g>`;
+/* Riya or Kabir standing in the picture, feet at 0,0 */
+SC.kid = (who,mood,w) => { w=w||56; const hh=w*1.14; return kid(who,mood).replace('<svg ',`<svg x="${r1(-w/2)}" y="${r1(-hh)}" width="${w}" height="${r1(hh)}" `); };
+/* a stage item from any picture: id, place, picture, how it appears, when, size */
+SC.it = (id,x,y,svg,a,d,s) => ({k:'s11'+id,x,y,s:s!=null&&s!==1?SC.g(svg,s):svg,a:a||'pop',d});
+D.sci = (n,o) => { const it=(o.items||[]).flat(Infinity).filter(Boolean); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||17,o.lc)); return {items:it,aria:o.aria||o.lbl||'Science picture',targets:o.targets}; };
+const iconSvg11 = (svg,vb) => `<svg viewBox="${vb||'-26 -26 52 52'}" aria-hidden="true">${svg}</svg>`;
+
+/* match up: tap a card on the left, then its partner on the right. cfg {rounds:[{ask, aHead, bHead, pairs:[{a,b,as,bs,why,hint}], why}]} */
+W.matchUp = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔗',c,names); let r=0, R, sa=null, sb=null, made=0;
+  const q=h('div',{class:'qtext'}), heads=h('div',{class:'mu13h'}), colA=h('div',{class:'mu13c'}), colB=h('div',{class:'mu13c'}), grid=h('div',{class:'mu13'},colA,colB), big=h('div',{class:'big'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,heads,grid,big,h('div',{class:'row'},re,nx));
+  const card=(side,i,t,svg)=>{ const b=h('button',{class:'mu13b','aria-label':t},svg?h('span',{class:'mu13i','aria-hidden':'true',html:iconSvg11(svg)}):null,h('span',{},t)); b._i=i; b._s=side; b.onclick=()=>tap(side,i); return b; };
+  const el=(side,i)=>[...(side==='a'?colA:colB).children].find(x=>x._i===i);
+  const mark=()=>[...colA.children,...colB.children].forEach(b=>b.classList.toggle('sel',(b._s==='a'&&b._i===sa)||(b._s==='b'&&b._i===sb)));
+  function load(){ R=cfg.rounds[r]; sa=sb=null; made=0; nx.style.display='none'; q.textContent=R.ask; heads.innerHTML=''; heads.append(h('span',{},R.aHead||''),h('span',{},R.bHead||''));
+    colA.innerHTML=''; colB.innerHTML=''; const oa=shuffle(R.pairs.map((p,i)=>i)); oa.forEach(i=>colA.append(card('a',i,R.pairs[i].a,R.pairs[i].as)));
+    let ob=shuffle(R.pairs.map((p,i)=>i)); if(ob.length>2&&ob.filter((v,k)=>v===oa[k]).length>1) ob=ob.slice(1).concat(ob[0]); ob.forEach(i=>colB.append(card('b',i,R.pairs[i].b,R.pairs[i].bs)));
+    big.textContent=`0 / ${R.pairs.length}`; w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(side,i){ const b=el(side,i); if(!b||b.classList.contains('ok')) return false;
+    if(side==='a') sa=sa===i?null:i; else sb=sb===i?null:i; mark();
+    if(sa==null||sb==null){ w.say(side==='a'?(cfg.pickB||'Now tap its partner on the right.'):(cfg.pickA||'Now tap its partner on the left.'),'think','kabir'); return false; }
+    const A=el('a',sa), B=el('b',sb), P=R.pairs[sa];
+    if(sa===sb){ const col=RAIN[made%8]; made++; [A,B].forEach(x=>{ x.classList.remove('sel'); x.classList.add('ok'); x.style.setProperty('--mc',col); x.prepend(h('span',{class:'mu13n','aria-hidden':'true'},String(made))); x.setAttribute('aria-label',x.getAttribute('aria-label')+', matched'); });
+      sa=sb=null; big.textContent=`${made} / ${R.pairs.length}`; bump(big);
+      if(made===R.pairs.length){ w.say(R.why||P.why,'cheer','riya'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(P.why||ui.keepGoing,'cheer',made%2?'riya':'kabir'); return true; }
+    shakeIt(A); shakeIt(B); sa=sb=null; mark(); w.say(P.hint||cfg.hint||ui.tryAgain,'oops','kabir'); return false; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.tap=tap; w.made=()=>made; w.R=()=>R; w.next=()=>nx.click(); return w; };
+
+
+
+/* a multiple-choice question inside a widget; returns pick(i) */
+function mcq9(w,q,row,Q,ui,onOk){ let over=false; q.textContent='💬 '+Q.q; row.innerHTML=''; row.classList.add('l9');
+  const pick=(i,b)=>{ if(over) return false; b=b||row.children[i]; if(!b) return false; if(i!==Q.a){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); return false; }
+    over=true; b.classList.add('ok'); [...row.children].forEach(x=>x!==b&&x.classList.add('dim')); confetti(b); q.textContent='✅ '+Q.why; w.say(Q.why,'cheer','riya'); onOk&&onOk(); return true; };
+  Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); return pick; }
+/* shared bits for the tap-to-check and lab widgets */
+const TICK10 = (ok,x,y) => `<g transform="translate(${x} ${y})"><circle r="8" fill="${ok?'#2EA84A':PAL.red}" stroke="#fff" stroke-width="2"/>${ok?'<path d="M-4 0 l3 3 l5 -6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>':'<path d="M-3.5 -3.5 L3.5 3.5 M3.5 -3.5 L-3.5 3.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'}</g>`;
+const tgRow10 = (opts,on) => { const row=h('div',{class:'tg10'}); opts.forEach((o,i)=>row.append(h('button',{class:'btn off','aria-pressed':'false',onclick:()=>on(i)},o))); return row; };
+const tgSet10 = (row,k) => [...row.children].forEach((b,i)=>{ b.classList.toggle('on',i===k); b.classList.toggle('off',i!==k); b.setAttribute('aria-pressed',String(i===k)); });
+
+
+
+const hot11 = (id,x,y,rr,label) => `<circle data-l="${id}" cx="${x}" cy="${y}" r="${rr||18}" fill="#fff" opacity="0" style="cursor:pointer" tabindex="0" role="button" aria-label="${label}"/>`;
+function hotOn11(svg,fn){ svg.addEventListener('click',e=>{ const t=e.target.closest&&e.target.closest('[data-l]'); if(t) fn(t.getAttribute('data-l')); });
+  svg.addEventListener('keydown',e=>{ if(e.key!=='Enter'&&e.key!==' ') return; const t=e.target.closest&&e.target.closest('[data-l]'); if(t){ e.preventDefault(); fn(t.getAttribute('data-l')); } }); }
+
+
+/* a run of multiple-choice questions inside a widget; done() after the last */
+function qs8(w,q,row,list,ui,done){ let i=0, pick=null;
+  const load=()=>{ pick=mcq9(w,q,row,list[i],ui,()=>{ i++; if(i<list.length){ const b=h('button',{class:'btn y',style:'flex-basis:100%;max-width:220px;margin-top:4px'},ui.next+' ➜'); b.onclick=load; row.append(b); } else done&&done(); }); };
+  load(); return { answer:k=>pick(k), next:()=>{ const b=row.querySelector('.btn.y'); if(b){ b.click(); return true; } return false; }, at:()=>i }; }
+/* lab helper: tasks one by one, then questions */
+function flowL(w,P,cfg,ui){ const TK=cfg.tasks||[]; const st={k:0,ph:TK.length?'do':'ask',Q:null};
+  const ask=()=>{ st.ph='ask'; P.sc.textContent=''; st.Q=qs8(w,P.q,P.row,cfg.qs,ui,()=>{ st.ph='won'; w.win(cfg.end); }); };
+  st.prompt=()=>{ if(st.ph!=='do') return; P.sc.textContent=`Task ${st.k+1} / ${TK.length}`; P.q.textContent='👉 '+TK[st.k].ask; };
+  st.check=ok=>{ if(st.ph!=='do'||!ok(TK[st.k])) return false; const T=TK[st.k]; st.k++; w.say(T.say||ui.keepGoing,'cheer',st.k%2?'riya':'kabir'); confetti(P.svg);
+    if(st.k===TK.length) ask(); else st.prompt(); return true; };
+  st.start=()=>{ if(st.ph==='ask') ask(); else st.prompt(); };
+  st.api=()=>{ w.answer=i=>st.Q?st.Q.answer(i):false; w.next=()=>st.Q?st.Q.next():false; w.ph=()=>st.ph; w.k=()=>st.k; w.TK=TK; w.svg=P.svg; };
+  return st; }
+
+/* =====================================================================
+   WIDGET: tap to check. Tap every spot in the picture that fits the question; wrong spots get a cross and a hint.
+   cfg {rounds:[{ask,bg:svg,spots:[{id,x,y,r,label,ok,say}],why}], hello, end}
+   ===================================================================== */
+W.tapFind = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); w.box.classList.add('w10');
+  const sc=h('div',{class:'stepno'}), q=h('div',{class:'qtext','aria-live':'polite'}); w.body.append(sc,q); const {svg}=svgBox(w.body,[320,200],cfg.title);
+  const big=h('div',{class:'big'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset); w.body.append(big,h('div',{class:'row'},re,nx));
+  let r=0, R=null, got=new Set(), bad=new Set(); const need=()=>R.spots.filter(s=>s.ok).length;
+  function draw(){ svg.innerHTML=R.bg+R.spots.map(s=>got.has(s.id)?TICK10(true,s.x,s.y-(s.r||18)+4):bad.has(s.id)?TICK10(false,s.x,s.y-(s.r||18)+4):'').join('')+R.spots.map(s=>hot11(s.id,s.x,s.y,s.r,s.label)).join(''); big.textContent=`${got.size} / ${need()}`; }
+  function load(){ R=cfg.rounds[r]; got=new Set(); bad=new Set(); nx.style.display='none'; sc.textContent=`${r+1} / ${cfg.rounds.length}`; q.textContent='👆 '+R.ask; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(id){ const s=R.spots.find(x=>x.id===id); if(!s||got.has(id)||got.size===need()) return false;
+    if(s.ok){ got.add(id); bad.delete(id); draw(); bump(big); if(got.size===need()){ w.say(R.why,'cheer','riya'); confetti(svg); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(s.say||ui.keepGoing,'cheer',got.size%2?'riya':'kabir'); return true; }
+    bad.add(id); draw(); w.say(s.say||ui.tryAgain,'oops','kabir'); return false; }
+  hotOn11(svg,tap); nx.onclick=()=>{ r++; load(); }; load();
+  w.tap=tap; w.R=()=>R; w.next=()=>nx.click(); w.rounds=cfg.rounds; return w; };
+
+/* =====================================================================
+   WIDGET: lab bench. Flip the controls, watch the picture change (keyed stage, so needles swing and parts slide),
+   do the tasks one by one, then answer questions.
+   cfg {controls:[{k,name,opts:[..]}], start:{k:i}, draw:S=>[items], read:S=>text, aria:S=>text,
+        tasks:[{ask, ok:S=>bool, say, do:[k,i]}], qs:[{q,opts,a,why,hint}], hello, end}
+   ===================================================================== */
+W.lab = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔌',c,names); w.box.classList.add('w10');
+  const sc=h('div',{class:'stepno'}), q=h('div',{class:'qtext','aria-live':'polite'}); w.body.append(sc,q);
+  const d=h('div',{class:'stg jd'}); w.body.append(d); const stage=Stage(d,{stagger:.03});
+  if(cfg.drag){ w.box.classList.add('drag10'); const sv=stage.svg; let on=false;
+    const at=e=>{ const r=sv.getBoundingClientRect(); const x=(e.clientX-r.left)/(r.width||1)*320, y=(e.clientY-r.top)/(r.height||1)*200; const i=cfg.drag.map(x,y,S); if(i!=null&&i!==S[cfg.drag.k]) set(cfg.drag.k,i); };
+    sv.addEventListener('pointerdown',e=>{ if(e.button>0) return; on=true; try{ sv.setPointerCapture(e.pointerId); }catch(_){} e.preventDefault(); at(e); });
+    sv.addEventListener('pointermove',e=>{ if(!on) return; e.preventDefault(); at(e); });
+    ['pointerup','pointercancel','lostpointercapture'].forEach(t=>sv.addEventListener(t,()=>{ on=false; })); }
+  const read=h('div',{class:'rd4','aria-live':'polite'}); w.body.append(read);
+  const S={}; cfg.controls.forEach(ct=>{ S[ct.k]=(cfg.start&&cfg.start[ct.k])||0; });
+  const rows={}; const pad=h('div',{class:'pad4'}); w.body.append(pad);
+  cfg.controls.forEach(ct=>{ let row; if(ct.slider){ const inp=h('input',{type:'range',min:0,max:ct.opts.length-1,step:1,value:0,'aria-label':ct.name}); const val=h('b',{}); inp.addEventListener('input',()=>set(ct.k,+inp.value)); row=h('div',{class:'sl6'},inp,val); row._inp=inp; row._val=val; }
+    else { row=tgRow10(ct.opts,i=>set(ct.k,i)); row.setAttribute('role','group'); row.setAttribute('aria-label',ct.name); } rows[ct.k]=row; pad.append(h('div',{class:'lb4'},h('span',{},ct.name),row)); });
+  const row=h('div',{class:'opts'}); w.body.append(row);
+  const F=flowL(w,{sc,q,svg:d,row},cfg,ui);
+  function draw(){ const it=[].concat(cfg.draw(S)).flat(Infinity).filter(Boolean); stage.set(it,cfg.aria?cfg.aria(S):cfg.title);
+    cfg.controls.forEach(ct=>{ const r=rows[ct.k]; if(ct.slider){ r._inp.value=S[ct.k]; r._val.textContent=ct.opts[S[ct.k]]; r._inp.setAttribute('aria-valuetext',ct.opts[S[ct.k]]); } else tgSet10(r,S[ct.k]); }); read.innerHTML=cfg.read?cfg.read(S):''; }
+  function set(k,i){ const ct=cfg.controls.find(x=>x.k===k); if(!ct||i<0||i>=ct.opts.length) return false; S[k]=i; draw(); if(cfg.react){ const t=cfg.react(S); if(t) w.say(t[0],t[1]||'wow',t[2]||'kabir'); } F.check(T=>T.ok(S)); return true; }
+  draw(); F.start(); w.say(cfg.hello,'happy','riya'); F.api(); w.set=set; w.S=()=>S; w.stage=stage; return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+<script>
+/* =====================================================================
+   CONTENT · Class 8 Science · Curiosity · Chapter 11 · Keeping Time with the Skies
+   (All wording is original. Only this part changes per chapter.)
+   ===================================================================== */
+const P = J.PAL, SC = J.SC, SH = J.shade;
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const SAY = (st,cap,who,mood,say,t) => Object.assign(st,{cap,who,mood,say},t?{t}:{});
+const SCN = (items,lbl,o) => ({kind:'sci',n:0,o:Object.assign({items,lbl},o||{})});
+const IT = SC.it;
+const r1 = v => Math.round(v*10)/10;
+const CL = c => J.calm?'':c;
+const KID = (who,mood,x,y,w,a) => IT('kid'+who,x,Math.min(y,190),SC.kid(who,mood,w||50),a||'fade');
+const T7 = (x,y,t,s,c,a) => `<text x="${x}" y="${y}" font-size="${s||11}" font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700" text-anchor="${a||'middle'}" fill="${c||'#2A1A4A'}">${t}</text>`;
+const TAG = (id,x,y,t,c,d) => { const hw=r1(t.length*3.4+8); x=Math.max(hw+2,Math.min(318-hw,x)); return IT('tg'+id,x,y,`<rect x="${-hw}" y="-11" width="${r1(hw*2)}" height="22" rx="11" fill="${c||P.purple}" stroke="#fff" stroke-width="2"/>`+T7(0,5,t,12,'#fff'),'pop',d); };
+const NO = (id,x,y,d) => IT('no'+id,x,y,`<circle r="13" fill="${P.red}" stroke="#fff" stroke-width="2.5"/><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>`,'pop',d);
+const YES = (id,x,y,d) => IT('ys'+id,x,y,`<circle r="13" fill="#2EA84A" stroke="#fff" stroke-width="2.5"/><path d="M-6 0 l4 5 l8 -9" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,'pop',d);
+const sz = (svg,s) => s&&s!==1?`<g transform="scale(${s})">${svg}</g>`:svg;
+const PIC = (id,x,y,svg,s,a,d) => IT('pc'+id,x,y,sz(svg,s),a||'pop',d);
+const CARD = (top,big,sub,c) => `<rect x="-76" y="-48" width="152" height="96" rx="12" fill="#fff" stroke="${c}" stroke-width="3"/><rect x="-76" y="-48" width="152" height="24" rx="12" fill="${c}"/><rect x="-76" y="-32" width="152" height="8" fill="${c}"/>`+T7(0,-31,top,Math.min(12,Math.floor(230/top.length)),'#fff')+T7(0,8,big,Math.min(22,Math.floor(250/big.length)),'#2A1A4A')+T7(0,32,sub,Math.min(10.5,Math.floor(230/sub.length)),'#6B5A8E');
+const MINI = (top,big,c) => `<rect x="-46" y="-30" width="92" height="60" rx="10" fill="#fff" stroke="${c}" stroke-width="3"/><rect x="-46" y="-30" width="92" height="20" rx="10" fill="${c}"/><rect x="-46" y="-18" width="92" height="8" fill="${c}"/>`+T7(0,-15,top,Math.min(11,Math.floor(150/top.length)),'#fff')+T7(0,15,big,Math.min(17,Math.floor(150/big.length)),'#2A1A4A');
+const INK = '#2A1A4A';
+const ICON = (svg,vb) => `<svg viewBox="${vb||'-26 -26 52 52'}" aria-hidden="true">${svg}</svg>`;
+const NOTE = (id,x,y,t,c,s,d) => IT('nt'+id,x,y,T7(0,0,t,s||11,c||'#6B5A8E'),'fade',d);
+const WNOTE = (id,x,y,t,s,d) => IT('wn'+id,x,y,T7(0,0,t,s||11,'#fff'),'fade',d);
+
+/* ---------- SKY KIT (Curiosity 8 ch 11): skies, Sun, Earth, Moon phases, orbits ---------- */
+const ML = '#FFF1B8', MD = '#454B72';
+let STARP=''; [[18,22],[52,48],[84,16],[122,36],[150,12],[196,28],[232,52],[262,18],[298,40],[36,90],[282,96],[110,70],[212,80],[176,58],[70,120],[248,128],[300,150],[14,150]].forEach(([x,y],i)=>{ STARP+=`<circle cx="${x}" cy="${y}" r="${i%3?1.1:1.7}" fill="#fff" opacity="${i%2?.9:.6}"/>`; });
+const STARS = () => `<g class="${CL('tw')}">${STARP}</g>`;
+const GROUND = c => `<path d="M0 166 Q80 158 160 164 T320 162 V200 H0Z" fill="${c||'#3D6B3A'}"/><path d="M0 172 Q90 166 170 171 T320 170" stroke="#2E5530" stroke-width="2" fill="none" opacity=".5"/>`;
+const BGS = kind => { let s='';
+  if(kind==='night') s=`<rect width="320" height="200" fill="#1C2350"/>${STARS()}`;
+  else if(kind==='space') s=`<rect width="320" height="200" fill="#12162E"/>${STARS()}`;
+  else if(kind==='dusk') s=`<defs><linearGradient id="dk11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F86"/><stop offset=".6" stop-color="#C46AA0"/><stop offset="1" stop-color="#FFB36B"/></linearGradient></defs><rect width="320" height="200" fill="url(#dk11)"/>${GROUND('#3B4A3A')}`;
+  else if(kind==='nightg') s=`<rect width="320" height="200" fill="#1C2350"/>${STARS()}${GROUND('#1F3324')}`;
+  else if(kind==='day') s=`<rect width="320" height="200" fill="#CFEFFF"/>${GROUND('#7CC25A')}`;
+  else if(kind==='paper') { let g=''; for(let x=20;x<320;x+=20) g+=`M${x} 0V200`; for(let y=20;y<200;y+=20) g+=`M0 ${y}H320`; s=`<rect width="320" height="200" fill="#FFFBF0"/><path d="${g}" stroke="#F1E6CC" stroke-width="1"/>`; }
+  return {k:'bgs'+kind,x:0,y:0,s,a:'fade'}; };
+const SUN = r => { r=r||16; return `<g class="${CL('spin')}">`+[0,45,90,135,180,225,270,315].map(a=>`<path d="M0 ${-r-5} L0 ${-r-12}" stroke="#F0A800" stroke-width="3" stroke-linecap="round" transform="rotate(${a})"/>`).join('')+`</g><circle r="${r}" fill="${P.sun}" stroke="#E0A800" stroke-width="2"/>`; };
+/* Earth seen from above: lit half faces the Sun (dir: angle in degrees from Earth to Sun, 180 = Sun on the left) */
+const LAND = r => `<path d="M${-r*.5} ${-r*.5} q${r*.3} ${-r*.2} ${r*.5} ${r*.1} q${r*.1} ${r*.4} ${-r*.3} ${r*.5} q${-r*.3} 0 ${-r*.2} ${-r*.6}Z M${r*.15} ${r*.2} q${r*.4} ${-r*.1} ${r*.45} ${r*.3} q-${r*.1} ${r*.35} ${-r*.4} ${r*.25}Z M${r*.3} ${-r*.65} q${r*.25} ${r*.05} ${r*.2} ${r*.3} q${-r*.2} ${r*.05} ${-r*.2} ${-r*.3}Z" fill="#4CAF50"/>`;
+const EARTH = (r,dir,spin) => { dir=dir==null?180:dir; return `<circle r="${r}" fill="#2F8FE0"/><g class="${spin?CL('spin11'):''}"><circle r="${r}" fill="none"/>${LAND(r)}</g><path d="M0 ${-r} A${r} ${r} 0 0 1 0 ${r}Z" fill="#0B1030" opacity=".55" transform="rotate(${dir-180})"/><circle r="${r}" fill="none" stroke="#1D5FA0" stroke-width="2"/>`; };
+/* Moon seen from Earth at elongation e (0 new, 90 first quarter, 180 full, 270 last quarter). Waxing: lit on the right. */
+const CRAT = r => `<circle cx="${r1(-r*.3)}" cy="${r1(-r*.25)}" r="${r1(r*.16)}" fill="#000" opacity=".08"/><circle cx="${r1(r*.35)}" cy="${r1(r*.2)}" r="${r1(r*.12)}" fill="#000" opacity=".08"/><circle cx="${r1(r*.05)}" cy="${r1(r*.5)}" r="${r1(r*.1)}" fill="#000" opacity=".08"/>`;
+const MOONPH = (e,r) => { r=r||20; e=((e%360)+360)%360; const c=Math.cos(e*Math.PI/180), rx=r1(Math.abs(c)*r); let lit='';
+  if(e<2||e>358) lit=''; else if(Math.abs(e-180)<2) lit=`<circle r="${r}" fill="${ML}"/>`;
+  else { const wax=e<180, gib=wax?e>90:e<270; lit=`<path d="M0 ${-r} A${r} ${r} 0 0 1 0 ${r} A${rx} ${r} 0 0 ${gib?1:0} 0 ${-r}Z" fill="${ML}"${wax?'':' transform="scale(-1 1)"'}/>`; }
+  return `<circle r="${r}" fill="${MD}" stroke="#8088B5" stroke-width="1.4"/>${lit}${CRAT(r)}`; };
+/* Moon in space, sunlit half facing the Sun on the left */
+const MOONSP = r => `<circle r="${r}" fill="${MD}" stroke="#8088B5" stroke-width="1.4"/><path d="M0 ${-r} A${r} ${r} 0 0 0 0 ${r}Z" fill="${ML}"/>${CRAT(r)}`;
+const PHN = ['New Moon','Waxing crescent','First quarter','Waxing gibbous','Full Moon','Waning gibbous','Last quarter','Waning crescent'];
+const PHE = [0,45,90,135,180,225,270,315];
+const PNAME = e => { e=((e%360)+360)%360; return e<12||e>348?PHN[0]:e<78?PHN[1]:e<102?PHN[2]:e<168?PHN[3]:e<192?PHN[4]:e<258?PHN[5]:e<282?PHN[6]:PHN[7]; };
+const RAYS = (x0,ys,len) => ys.map(y=>`<path d="M${x0} ${y} H${x0+len}" stroke="#FFD23F" stroke-width="2.4" stroke-linecap="round" opacity=".85"/><path d="M${x0+len+6} ${y} l-7 -4 v8z" fill="#FFD23F" opacity=".85"/>`).join('');
+const ORBIT = R => `<circle r="${R}" fill="none" stroke="#9AA4D6" stroke-width="1.5" stroke-dasharray="5 5"/>`;
+/* Moon going round Earth, its lit side always facing the Sun on the left (motion only; still picture shows it at angle e) */
+const MOONORB = (R,mr,e) => { const a=e==null?135:e; const x=r1(-R*Math.cos(a*Math.PI/180)), y=r1(R*Math.sin(a*Math.PI/180));
+  return `<g class="${CL('orb11')}"><circle r="${R+mr+1}" fill="none"/><g transform="translate(${x} ${y})"><g class="${CL('orb11r')}">${MOONSP(mr)}</g></g></g>`; };
+/* Earth going round the Sun (lit side faces the Sun at the centre the whole way round) */
+const EARTHORB = (R,er) => `<g class="${CL('orb11s')}"><circle r="${R+er+1}" fill="none"/><g transform="translate(${R} 0)"><circle r="${er}" fill="#2F8FE0" stroke="#1D5FA0" stroke-width="2"/>${LAND(er)}<path d="M0 ${-er} A${er} ${er} 0 0 1 0 ${er}Z" fill="#0B1030" opacity=".55"/></g></g>`;
+/* a tweened Moon: the phase grows frame by frame */
+const MTW = (id,x,y,from,to,r,ms) => ({k:'s11mt'+id,x,y,s:'mt'+to,a:'fade',tw:{from,v:to,f:e=>MOONPH(e,r),ms:ms||2600}});
+const STICK = (len) => `<rect x="-2" y="-34" width="4" height="34" fill="#7A4A1A"/><path d="M0 0 L${len} 0" stroke="#3A3A4A" stroke-width="5" stroke-linecap="round" opacity=".55"/>`;
+const SAT = () => `<rect x="-7" y="-6" width="14" height="12" rx="2" fill="#D9DEEA" stroke="${INK}" stroke-width="1.5"/><rect x="-27" y="-5" width="17" height="10" fill="#2F6FD0" stroke="${INK}" stroke-width="1.2"/><rect x="10" y="-5" width="17" height="10" fill="#2F6FD0" stroke="${INK}" stroke-width="1.2"/><path d="M-27 0 H27 M-18 -5 V5 M18 -5 V5" stroke="#9CC2FF" stroke-width=".8"/><path d="M0 -6 V-12" stroke="${INK}" stroke-width="1.5"/><circle cy="-13" r="2" fill="${P.red}"/>`;
+const ROCKET = () => `<path d="M0 -26 Q9 -14 8 8 H-8 Q-9 -14 0 -26Z" fill="#F2F4FA" stroke="${INK}" stroke-width="1.6"/><circle cy="-8" r="3.5" fill="#33BBFF" stroke="${INK}" stroke-width="1.2"/><path d="M-8 2 L-14 12 L-8 10Z M8 2 L14 12 L8 10Z" fill="${P.red}"/><path d="M-5 9 Q0 26 5 9Z" fill="${P.orange}" class="${CL('pulse')}"/>`;
+const LAMP = () => `<path d="M-10 26 H10 L6 6 H-6Z" fill="#8E6A4A"/><path d="M-16 -14 H16 L10 6 H-10Z" fill="#FFE07A" stroke="#D9A800" stroke-width="1.5"/><circle cy="2" r="5" fill="#FFF7C2"/>`;
+const BALLKID = () => `<circle r="9" fill="#F4F1E8" stroke="#9A97A8" stroke-width="1.5"/><path d="M0 -9 A9 9 0 0 0 0 9Z" fill="#FFF7C2"/><path d="M0 9 V22" stroke="#7A4A1A" stroke-width="3"/>`;
+/* a calendar page */
+const CALP = (top,big,c) => `<rect x="-30" y="-30" width="60" height="62" rx="7" fill="#fff" stroke="${c}" stroke-width="2.5"/><rect x="-30" y="-30" width="60" height="18" rx="7" fill="${c}"/><rect x="-30" y="-20" width="60" height="8" fill="${c}"/><circle cx="-15" cy="-30" r="3" fill="#fff" stroke="${INK}"/><circle cx="15" cy="-30" r="3" fill="#fff" stroke="${INK}"/>`+T7(0,-16,top,Math.min(10,Math.floor(110/top.length)),'#fff')+T7(0,14,big,Math.min(22,Math.floor(100/big.length)),INK);
+const DIYA = () => `<path d="M-14 0 Q0 12 14 0 Z" fill="#C8602A" stroke="#7A3A1A" stroke-width="1.5"/><path d="M0 -2 Q-5 -9 0 -17 Q5 -9 0 -2Z" fill="${P.orange}" class="${CL('wig')}"/><circle cy="-7" r="2.4" fill="${P.sun}"/>`;
+const KITE = () => `<path d="M0 -18 L14 0 L0 18 L-14 0Z" fill="${P.pink}" stroke="${INK}" stroke-width="1.5"/><path d="M0 -18 V18 M-14 0 H14" stroke="#fff" stroke-width="1.2"/><path d="M0 18 q6 8 0 14 q-6 6 0 12" stroke="${INK}" stroke-width="1.2" fill="none"/>`;
+const COLOUR = () => [[-10,-4,P.pink],[6,-8,P.sky],[10,6,P.lime],[-6,8,P.sun],[0,0,P.purple]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="7" fill="${c}" opacity=".85"/>`).join('');
+const POT = () => `<path d="M-14 -6 Q-16 12 0 14 Q16 12 14 -6Z" fill="#B8642E" stroke="#7A3A1A" stroke-width="1.5"/><path d="M-12 -8 Q0 -22 12 -8" fill="#fff" stroke="#DADADA"/><circle cx="-4" cy="-12" r="2" fill="#fff"/><circle cx="4" cy="-14" r="2" fill="#fff"/>`;
+
+/* ---------- helpers for this chapter's pictures ---------- */
+const EAT = (dx,dy) => Math.atan2(dy,-dx)*180/Math.PI;
+const OPOS = (cx,cy,R,e) => [r1(cx-R*Math.cos(e*Math.PI/180)), r1(cy+R*Math.sin(e*Math.PI/180))];
+const INSET = e => `<rect x="-40" y="-44" width="80" height="90" rx="12" fill="#0C1028" stroke="#9AA4D6" stroke-width="2"/>`+`<text x="0" y="-30" font-size="10" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="#fff">seen from Earth</text><g transform="translate(0 6)">${MOONPH(e,24)}</g>`;
+const SUNL = () => IT('sunl',8,100,SUN(18),'fade');
+const RAYL = () => IT('rayl',0,0,RAYS(30,[46,74,100,126,154],26),'fade');
+/* orbit picture: Earth at 140,100, Moon at angle e */
+const OV = (e,an) => [SUNL(),RAYL(),IT('orb',140,100,ORBIT(62),'fade'),PIC('earth',140,100,EARTH(18,180),1,'pop'),IT('mn',...OPOS(140,100,62,e),MOONSP(11),an?'pop':'fade'),IT('ins',270,52,INSET(e),'fade')];
+/* sky dome for "where is the Moon?" (you face south: east on the left, west on the right) */
+const SKYC = ['#5B4F9C','#141A44','#7FA6E0'], SKYB = ['#FFB070','#1C2350','#FFD7B0'];
+const DOME = (th,rx,ry) => [r1(160-(rx||135)*Math.cos(th*Math.PI/180)), r1(166-(ry||128)*Math.sin(th*Math.PI/180))];
+const SKYBG = t => IT('sky'+t,0,0,`<defs><linearGradient id="sk11${t}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SKYC[t]}"/><stop offset="1" stop-color="${SKYB[t]}"/></linearGradient></defs><rect width="320" height="200" fill="url(#sk11${t})"/>`+(t===1?STARS():''),'fade');
+const HORIZ = () => IT('hz',0,0,GROUND('#2E4A33')+`<path d="M25 166 A135 128 0 0 1 295 166" fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="4 6" opacity=".55"/>`+`<text x="16" y="186" font-size="12" font-family="Fredoka,sans-serif" font-weight="700" fill="#fff">EAST</text><text x="304" y="186" font-size="12" font-family="Fredoka,sans-serif" font-weight="700" fill="#fff" text-anchor="end">WEST</text>`,'fade');
+const PH7 = PHN.slice(1), PE7 = PHE.slice(1), TS = [180,270,360], TN = ['Sunset','Midnight','Sunrise'];
+const MPOS = (e,t) => { const th=((TS[t]-e)%360+360)%360; return th<=180?th:null; };
+const WHERE = th => th==null?'below the horizon, so we cannot see it':th<25?'low in the east, just rising':th<75?'up in the eastern sky':th<=105?'high up, near overhead':th<=155?'in the western sky':'low in the west, about to set';
+/* months ring for festival drift */
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], MD0 = [31,28,31,30,31,30,31,31,30,31,30,31];
+const SEAS = [0,0,1,1,1,2,2,2,2,3,3,0], SEASN = ['winter','summer','monsoon','autumn'], SEASC = ['#7DB7FF','#FFB547','#4CC9A6','#FF8FB1'];
+const RING = (R) => { let s=''; let d0=0; MON.forEach((m,i)=>{ const a0=(d0/365)*2*Math.PI-Math.PI/2, a1=((d0+MD0[i])/365)*2*Math.PI-Math.PI/2; d0+=MD0[i];
+    const p=(a,rr)=>`${r1(rr*Math.cos(a))} ${r1(rr*Math.sin(a))}`; s+=`<path d="M${p(a0,R)} A${R} ${R} 0 0 1 ${p(a1,R)} L${p(a1,R-18)} A${R-18} ${R-18} 0 0 0 ${p(a0,R-18)}Z" fill="${SEASC[SEAS[i]]}" stroke="#fff" stroke-width="1.5"/>`;
+    const am=(a0+a1)/2; s+=`<text x="${r1((R-9)*Math.cos(am))}" y="${r1((R-9)*Math.sin(am)+3)}" font-size="7.5" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="#2A1A4A">${m}</text>`; });
+  return s+`<circle r="${R-19}" fill="#fff"/>`; };
+const DOYP = (doy,R) => { const a=(doy/365)*2*Math.PI-Math.PI/2; return [r1(R*Math.cos(a)),r1(R*Math.sin(a))]; };
+const DATE = doy => { doy=((Math.round(doy)%365)+365)%365; let m=0; while(doy>=MD0[m]){ doy-=MD0[m]; m++; } return {t:`${doy+1} ${MON[m]}`,s:SEASN[SEAS[m]]}; };
+const FEST0 = 300, LSD = [0,-11,-22,-3,-14,4,-7], ADH = [3,5];
+const FDOY = S => FEST0+(S.c?LSD[S.y]:-11*S.y);
+const MARK = (c,t) => `<circle r="9" fill="${c}" stroke="#fff" stroke-width="2.5"/>`+(t?T7(0,3.5,t,9,'#fff'):'');
+/* small pictures */
+const PHONE = () => `<rect x="-11" y="-18" width="22" height="36" rx="4" fill="#3E3A4E"/><rect x="-8" y="-13" width="16" height="24" rx="2" fill="#9FD8FF"/><circle cy="14" r="1.8" fill="#fff"/>`;
+const CLOUDR = () => `<path d="M-16 4 Q-20 -6 -10 -8 Q-8 -18 4 -15 Q14 -16 14 -6 Q22 -4 18 4Z" fill="#fff" stroke="#8EA0C0" stroke-width="1.5"/><path d="M-8 9 l-3 6 M0 9 l-3 6 M8 9 l-3 6" stroke="#33BBFF" stroke-width="2.4" stroke-linecap="round"/>`;
+const PINI = () => `<path d="M0 18 Q-14 0 -12 -6 A12 12 0 1 1 12 -6 Q14 0 0 18Z" fill="${P.red}" stroke="${INK}" stroke-width="1.5"/><circle cy="-6" r="4.5" fill="#fff"/>`;
+const GLOBE = () => `<circle r="16" fill="#2F8FE0" stroke="#1D5FA0" stroke-width="2"/>${LAND(16)}<path d="M-16 0 H16 M0 -16 Q9 0 0 16 Q-9 0 0 -16" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/>`;
+const SNOW = () => `<g stroke="#5AA0FF" stroke-width="3" stroke-linecap="round">${[0,60,120].map(a=>`<path d="M0 -16 V16" transform="rotate(${a})"/>`).join('')}</g>`;
+const FLOWER = () => [0,72,144,216,288].map(a=>`<circle cy="-8" r="6" fill="${P.pink}" transform="rotate(${a})"/>`).join('')+`<circle r="5" fill="${P.sun}"/>`;
+const JUNK = () => [[-14,-6,8,4,20],[10,8,6,6,-30],[16,-12,4,8,45],[-6,12,10,3,10]].map(([x,y,w,hh,r])=>`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="#9AA0B5" stroke="#5A6078" transform="rotate(${r} ${x} ${y})"/>`).join('');
+const QUART = k => `<circle r="12" fill="#fff" stroke="#C9B48A" stroke-width="1.5"/>`+(k?`<path d="M0 0 V-12 A12 12 0 ${k>2?1:0} 1 ${r1(12*Math.sin(k*Math.PI/2))} ${r1(-12*Math.cos(k*Math.PI/2))}Z" fill="${P.orange}"/>`:'')+(k===4?`<circle r="12" fill="${P.orange}"/>`:'');
+const BAR = (x,w,y,hh,c) => `<rect x="${x}" y="${y}" width="${r1(w)}" height="${hh}" rx="3" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+const SAKA = ['Chaitra','Vaishakha','Jyaishtha','Ashadha','Shravana','Bhadra','Ashvina','Kartika','Agrahayana','Pausha','Magha','Phalguna'];
+const DAYS30 = Array.from({length:30},(_,i)=>'Day '+i);
+const YR = ['2024','2028','2000','2400','1900','2100','2026','2030'];
+const isLeap = y => (y%4===0&&y%100!==0)||y%400===0;
+
+window.CONTENT = {
+  meta:{
+    short:'Keeping Time with the Skies',
+    kicker:'Class 8 · Science · Chapter 11',
+    title:'Keeping Time with the Skies',
+    tag:'Watch the Moon grow and shrink, drag it round Earth, stack lunar months against a year, sort leap years, follow festivals round the seasons and meet India’s satellites.',
+    hello:'How did people tell the date before clocks?',
+    go:'Start exploring ➜',
+    foot:'Curiosity · Class 8 · Chapter 11 · Keeping Time with the Skies · day, month and year, phases of the Moon, waxing and waning, why phases happen, lunar month, solar year and leap years, lunar, solar and lunisolar calendars, Adhik Maas, Indian National Calendar, festivals, artificial satellites'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Think again!',
+      keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+      stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+      jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Sky clocks ---------- */
+  { id:'cycles', icon:'🌍', short:'Sky clocks', title:'The sky is a clock: day, month and year', color:'#2E86C9', sub:'Three motions in the sky give us three units of time.',
+    scene:{steps:[
+      SAY(SCN([BGS('dusk'),PIC('sun',270,150,SUN(18),1,'pop',.1),PIC('mo',70,48,MOONPH(40,14),1,'pop',.4),KID('riya','wow',130,190,46),KID('kabir','happy',190,190,46),TAG('a',160,22,'Sun, Moon and stars: nature’s clock',P.purple,.7)],''),'Long ago, people read time from the sky','riya','wow','No clocks? Just look up!',4800),
+      SAY(SCN([BGS('space'),PIC('sun',24,100,SUN(22),1,'pop',.1),IT('ray',0,0,RAYS(52,[60,100,140],40),'fade',.3),PIC('earth',190,100,EARTH(40,180,true),1,'pop',.3),WNOTE('d',140,52,'day side',12,.6),WNOTE('n',250,52,'night side',12,.7),TAG('a',190,180,'one spin = one day (about 24 hours)',P.sky,.9)],''),'Earth spins once on its axis: one day','kabir','wow','Day here, night over there!',5400),
+      SAY(SCN([BGS('day'),PIC('s1',22,112,SUN(10),1,'pop',.1),PIC('s2',160,28,SUN(10),1,'pop',.3),PIC('s3',298,112,SUN(10),1,'pop',.5),PIC('k1',70,166,STICK(52),1,'pop',.2),PIC('k2',160,166,STICK(8),1,'pop',.4),PIC('k3',250,166,STICK(-52),1,'pop',.6),
+        TAG('a',80,188,'morning: long',P.orange,.7),TAG('b',160,118,'noon: shortest',P.red,.8),TAG('c',245,188,'evening: long',P.purple,.9)],''),'Shortest shadow tells us it is midday','riya','think','Ancient people used this trick.',5400),
+      SAY(SCN([BGS('space'),PIC('sun',20,100,SUN(18),1,'pop',.1),IT('ray',0,0,RAYS(46,[60,100,140],40),'fade',.2),IT('orb',190,96,ORBIT(60),'fade',.3),PIC('earth',190,96,EARTH(22,180,true),1,'pop',.3),IT('mo',190,96,MOONORB(60,10,135),'fade',.5),TAG('a',190,186,'Moon goes round Earth: about a month',P.purple,.8)],''),'The Moon circles Earth: phases repeat monthly','kabir','think','Watch its lit side stay sunward.',5600),
+      SAY(SCN([BGS('space'),IT('orb',160,100,ORBIT(78),'fade',.1),PIC('sun',160,100,SUN(20),1,'pop',.1),IT('eo',160,100,EARTHORB(78,11),'fade',.4),TAG('a',160,14,'one trip round the Sun = one year',P.orange,.7)],''),'Earth circles the Sun: one year','riya','cheer','And that brings back the seasons.',5600),
+      SAY(SCN([BGS('paper'),PIC('c1',58,72,MINI('DAY','24 hours',P.sky),1,'pop',.1),PIC('c2',160,72,MINI('MONTH','29.5 days',P.purple),1,'pop',.3),PIC('c3',262,72,MINI('YEAR','365¼ days',P.orange),1,'pop',.5),
+        NOTE('a',58,118,'Earth spins',P.sky,11,.6),NOTE('b',160,118,'Moon circles Earth',P.purple,11,.7),NOTE('c',262,118,'Earth circles Sun',P.orange,11,.8),KID('riya','cheer',160,192,40)],''),'Day, month, year: three clocks in the sky','riya','cheer','Calendars are built on these.',5200)
+    ]},
+    widgets:[
+      {type:'matchUp',title:'What makes each unit?',how:'Tap a card on the left, then its partner on the right.',icon:'🔗',hello:'Which motion gives which unit?',
+       rounds:[{ask:'Match each unit of time with the motion behind it.',aHead:'Unit',bHead:'Motion in the sky',
+         pairs:[{a:'Day',b:'Earth spins on its axis',why:'One full spin gives one day and night.',hint:'A day is the shortest of the three.'},{a:'Month',b:'Moon goes round Earth',why:'Each trip of the Moon brings the phases back.',hint:'Months follow the Moon.'},{a:'Year',b:'Earth goes round the Sun',why:'One trip round the Sun brings the seasons back.',hint:'The year is the longest trip.'}],why:'Spin, Moon trip, Sun trip: day, month, year.'},
+        {ask:'Now match each with about how long it takes.',aHead:'Cycle',bHead:'About how long',
+         pairs:[{a:'Day',b:'24 hours'},{a:'Lunar month',b:'29.5 days'},{a:'Solar year',b:'365¼ days'},{a:'12 lunar months',b:'354 days'}],why:'Notice: 354 is not 365. That gap causes calendar puzzles!'}],end:'Sky clock expert!'},
+      {type:'quiz',title:'Quick sky check',how:'Tap the right answer.',icon:'⚡',hello:'Think about the sky!',
+       qs:[{q:'Why do we get day and night?',opts:['Earth spins on its axis','The Sun goes round Earth once a day','Clouds cover the Sun at night'],a:0,why:'Earth spins once in about 24 hours; the side facing the Sun has day.',hint:'What does Earth do on its axis?'},
+           {q:'A stick’s shadow is shortest at…',opts:['about midday','sunrise','sunset'],a:0,why:'The Sun is highest around midday, so the shadow is shortest.',hint:'When is the Sun highest?'},
+           {q:'Which takes the longest?',opts:['Earth going round the Sun','The Moon going round Earth','Earth spinning once'],a:0,why:'Year (365¼ days) > month (29.5 days) > day (24 hours).',hint:'Think year, month, day.'}],end:'Sky checker!'}
+    ]},
+  /* ---------- 2. Phases ---------- */
+  { id:'phases', icon:'🌙', short:'Phases', title:'Watching the Moon: waxing and waning', color:'#6A4CC9', sub:'Look at the Moon every night for a month.',
+    scene:{steps:[
+      SAY(SCN([BGS('nightg'),MTW('m',160,78,0,45,36,1800),KID('kabir','think',50,190,42),TAG('a1',160,140,'a few days after new Moon: a thin crescent',P.purple,.6)],''),'Look at the Moon at the same time nightly','kabir','think','It is just a thin smile!',5000),
+      SAY(SCN([BGS('nightg'),MTW('m',160,78,45,90,36,2200),KID('kabir','wow',50,190,42),TAG('a2',160,140,'about 7 days: half lit (first quarter)',P.purple,.6)],''),'Each night it grows: this is waxing','kabir','wow','It is getting bigger!',5000),
+      SAY(SCN([BGS('nightg'),MTW('m',160,78,90,180,36,2600),KID('riya','cheer',270,190,42),TAG('a3',160,140,'about 15 days: full Moon (Purnima)',P.orange,.6)],''),'About 15 days on: a full Moon','riya','cheer','A full round Moon!',5200),
+      SAY(SCN([BGS('nightg'),MTW('m',160,78,180,270,36,2600),KID('riya','think',270,190,42),TAG('a4',160,140,'about 22 days: last quarter',P.purple,.6)],''),'Then it shrinks each night: waning','riya','think','Now the left side shines.',5200),
+      SAY(SCN([BGS('nightg'),MTW('m',160,78,270,360,36,2600),KID('kabir','oops',50,190,42),TAG('a5',160,140,'about 29–30 days: new Moon (Amavasya)',P.sky,.6)],''),'New Moon: we cannot see it at all','kabir','oops','Where did it go?',5200),
+      SAY(SCN([BGS('night'),...PHE.map((e,i)=>PIC('s'+i,22+i*39.4,74,MOONPH(e,15),1,'pop',.1+i*.1)),...PHN.map((n,i)=>WNOTE('n'+i,22+i*39.4,102,n.split(' ')[0],8.5,.2+i*.1)),
+        IT('br1',0,0,`<path d="M18 114 V120 H176 V114" stroke="${P.sun}" stroke-width="2.5" fill="none"/>`,'fade',.9),IT('br2',0,0,`<path d="M184 114 V120 H302 V114" stroke="#9AA4D6" stroke-width="2.5" fill="none"/>`,'fade',1.1),
+        TAG('b',97,140,'Shukla Paksha: waxing',P.orange,1),TAG('c',243,168,'Krishna Paksha: waning',P.purple,1.2)],''),'Shukla Paksha waxes; Krishna Paksha wanes','riya','happy','Two halves of every month.',6000),
+      SAY(SCN([BGS('paper'),PIC('a',62,56,MOONPH(0,22),1,'pop',.1),PIC('b',258,56,MOONPH(0,22),1,'pop',.3),IT('ar',0,0,`<path d="M92 56 H222" stroke="${P.purple}" stroke-width="3" stroke-dasharray="6 5"/><path d="M230 56 l-10 -6 v12z" fill="${P.purple}"/>`,'fade',.4),
+        PIC('cd',160,136,CARD('ONE LUNAR MONTH','≈ 29.5 days','new Moon to new Moon',P.purple),1,'pop',.6),NOTE('x',160,28,'new Moon → next new Moon',P.purple,11,.5)],''),'One full cycle takes about 29.5 days','kabir','happy','That gives us a month!',5000)
+    ]},
+    widgets:[
+      {type:'lab',title:'Moon diary',how:'Drag along the strip, or use the slider, to move through one month.',icon:'📔',hello:'Slide day by day and watch the Moon.',start:{d:3},
+       controls:[{k:'d',name:'Day',slider:true,opts:DAYS30}],
+       drag:{k:'d',map:(x,y)=>y>150?Math.max(0,Math.min(29,Math.round((x-20)/280*29))):null},
+       draw:S=>{ const e=S.d*360/29.5, xm=r1(20+S.d*280/29); return [BGS('night'),IT('mbig',90,78,MOONPH(e,44),'fade'),TAG('nm',232,40,PNAME(e),e>0&&e<180?P.orange:P.purple),
+         IT('pk',232,72,`<text x="0" y="0" font-size="11" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="#fff">${e<12||e>348?'Amavasya':Math.abs(e-180)<12?'Purnima':e<180?'Shukla Paksha (waxing)':'Krishna Paksha (waning)'}</text>`,'fade'),
+         IT('pc',232,100,`<text x="0" y="0" font-size="13" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${P.sun}">${Math.round((1-Math.cos(e*Math.PI/180))/2*100)}% lit</text>`,'fade'),
+         IT('strip',0,0,`<rect x="16" y="166" width="288" height="18" rx="9" fill="#2E3768"/><rect x="20" y="170" width="140" height="10" rx="5" fill="${P.orange}" opacity=".7"/><rect x="160" y="170" width="140" height="10" rx="5" fill="#9AA4D6" opacity=".7"/>`+[0,7,15,22,29].map(d=>`<g transform="translate(${r1(20+d*280/29)} 150)">${MOONPH(d*360/29.5,7)}</g>`).join(''),'fade'),
+         IT('mk',xm,175,`<circle r="9" fill="#fff" stroke="${P.pink}" stroke-width="3"/>`,'fade')]; },
+       aria:S=>`Day ${S.d}: ${PNAME(S.d*360/29.5)}`,
+       read:S=>{ const e=S.d*360/29.5; return `Day <b>${S.d}</b> after new Moon: <b>${PNAME(e)}</b>. About <b>${Math.round((1-Math.cos(e*Math.PI/180))/2*100)}%</b> of the face we see is lit.`; },
+       tasks:[{ask:'Slide to the night of the full Moon.',ok:S=>PNAME(S.d*360/29.5)==='Full Moon',say:'Purnima! The whole face is lit.',do:['d',15]},
+              {ask:'Now find the first quarter: right half lit.',ok:S=>PNAME(S.d*360/29.5)==='First quarter',say:'About a week after new Moon: half lit, still growing.',do:['d',7]},
+              {ask:'Find a waning crescent, just before Amavasya.',ok:S=>PNAME(S.d*360/29.5)==='Waning crescent',say:'A thin left-side crescent, seen before sunrise.',do:['d',26]}],
+       qs:[{q:'About how long from one full Moon to the next?',opts:['29.5 days','7 days','365 days'],a:0,why:'The phases repeat about every 29.5 days: one lunar month.',hint:'Count along the strip.'},
+           {q:'The days when the bright part grows are called…',opts:['Shukla Paksha','Krishna Paksha','Amavasya'],a:0,why:'Shukla Paksha is the bright, waxing half of the month.',hint:'Shukla means bright.'}],end:'Moon diarist!'},
+      {type:'tapFind',title:'Waxing or waning?',how:'Tap every Moon that fits. Bright on the right means waxing.',icon:'👆',hello:'Which side is bright?',
+       rounds:[{ask:'Tap every waxing Moon (bright part growing).',bg:BGS('night').s+[[50,64,45],[123,64,270],[197,64,135],[270,64,315],[50,144,225],[123,144,90],[197,144,300],[270,144,120]].map(([x,y,e])=>`<g transform="translate(${x} ${y})">${MOONPH(e,24)}</g>`).join(''),
+         why:'Waxing Moons are lit on the right and grow towards full.',
+         spots:[{id:'a',x:50,y:64,r:28,label:'Moon 1',ok:true,say:'Yes! A waxing crescent.'},{id:'b',x:123,y:64,r:28,label:'Moon 2',ok:false,say:'Left half lit: last quarter, waning.'},{id:'c',x:197,y:64,r:28,label:'Moon 3',ok:true,say:'Yes! Waxing gibbous.'},{id:'d',x:270,y:64,r:28,label:'Moon 4',ok:false,say:'Bright on the left: waning.'},
+           {id:'e',x:50,y:144,r:28,label:'Moon 5',ok:false,say:'Bright on the left: waning gibbous.'},{id:'f',x:123,y:144,r:28,label:'Moon 6',ok:true,say:'Yes! First quarter, waxing.'},{id:'g',x:197,y:144,r:28,label:'Moon 7',ok:false,say:'Left side lit: waning.'},{id:'h',x:270,y:144,r:28,label:'Moon 8',ok:true,say:'Yes! Growing towards full.'}]},
+        {ask:'Now tap every Moon of Krishna Paksha (waning).',bg:BGS('night').s+[[50,64,60],[123,64,200],[197,64,100],[270,64,250],[50,144,300],[123,144,150],[197,144,330],[270,144,30]].map(([x,y,e])=>`<g transform="translate(${x} ${y})">${MOONPH(e,24)}</g>`).join(''),
+         why:'In Krishna Paksha the bright part shrinks from the right, so the left side shines.',
+         spots:[{id:'a',x:50,y:64,r:28,label:'Moon 1',ok:false,say:'Right side lit: waxing.'},{id:'b',x:123,y:64,r:28,label:'Moon 2',ok:true,say:'Yes! Just past full, shrinking.'},{id:'c',x:197,y:64,r:28,label:'Moon 3',ok:false,say:'Right half lit: waxing.'},{id:'d',x:270,y:64,r:28,label:'Moon 4',ok:true,say:'Yes! Waning gibbous.'},
+           {id:'e',x:50,y:144,r:28,label:'Moon 5',ok:true,say:'Yes! Waning crescent.'},{id:'f',x:123,y:144,r:28,label:'Moon 6',ok:false,say:'Bright on the right: waxing.'},{id:'g',x:197,y:144,r:28,label:'Moon 7',ok:true,say:'Yes! Thin and waning.'},{id:'h',x:270,y:144,r:28,label:'Moon 8',ok:false,say:'A waxing crescent.'}]}],end:'Phase spotter!'}
+    ]},
+  /* ---------- 3. Where and when ---------- */
+  { id:'sky', icon:'🔭', short:'Where to look', title:'Where and when can we see the Moon?', color:'#C9567A', sub:'Face south: east is on your left, west on your right.',
+    scene:{steps:[
+      SAY(SCN([SKYBG(0),HORIZ(),PIC('sun',296,160,SUN(14),1,'pop',.1),PIC('mo',30,156,MOONPH(180,14),1,'pop',.5),KID('riya','wow',150,190,40),TAG('a',160,26,'full Moon rises as the Sun sets',P.orange,.8)],''),'Full Moon rises in the east at sunset','riya','wow','They are opposite each other!',5400),
+      SAY(SCN([SKYBG(1),HORIZ(),PIC('mo',160,42,MOONPH(180,14),1,'pop',.2),KID('riya','happy',150,190,40),TAG('a',160,84,'up all night, sets at sunrise',P.orange,.6)],''),'It shines all night, sets at sunrise','riya','happy','A full night of moonlight.',5000),
+      SAY(SCN([SKYBG(0),HORIZ(),PIC('sun',296,160,SUN(14),1,'pop',.1),PIC('mo',252,118,MOONPH(45,12),1,'pop',.4),KID('kabir','think',120,190,40),TAG('a',150,40,'waxing crescent: low in the west',P.purple,.7)],''),'A thin waxing Moon: evening, western sky','kabir','think','It sets soon after the Sun.',5400),
+      SAY(SCN([SKYBG(2),HORIZ(),PIC('sun',24,160,SUN(14),1,'pop',.1),PIC('mo',160,44,MOONPH(270,14),1,'pop',.4),KID('kabir','wow',220,190,40),TAG('a',160,84,'waning Moon in the morning sky',P.sky,.7)],''),'Waning Moons are seen in the morning','kabir','wow','The Moon in daytime? Yes!',5400),
+      SAY(SCN([SKYBG(1),HORIZ(),PIC('c1',62,86,MINI('Day 1','7:00 pm',P.pink),1,'pop',.1),PIC('c2',160,86,MINI('Day 2','7:50 pm',P.pink),1,'pop',.4),PIC('c3',258,86,MINI('Day 3','8:40 pm',P.pink),1,'pop',.7),
+        TAG('a',160,30,'moonrise: about 50 minutes later each day',P.purple,.9)],''),'The Moon rises about 50 minutes later daily','riya','think','So it is late every night.',5600)
+    ]},
+    widgets:[
+      {type:'lab',title:'Moon in the sky',how:'Pick a Moon and a time. Where is it?',icon:'🔭',hello:'Choose a phase and a time.',start:{p:0,t:0},
+       controls:[{k:'p',name:'Moon',slider:true,opts:PH7},{k:'t',name:'Time',opts:TN}],
+       draw:S=>{ const e=PE7[S.p], th=MPOS(e,S.t); const out=[SKYBG(S.t),HORIZ()];
+         if(S.t===0) out.push(IT('sun',...DOME(180,140,6),SUN(13),'fade')); else if(S.t===2) out.push(IT('sun',...DOME(0,140,6),SUN(13),'fade')); else out.push(WNOTE('sb',160,196,'the Sun is below the ground',10));
+         if(th!=null) out.push(IT('mn',...DOME(th),MOONPH(e,13),'fade')); else out.push(TAG('nm',160,60,'the Moon is below the horizon',P.purple));
+         out.push(IT('kid',160,190,SC.kid('kabir','think',28),'fade')); return out; },
+       aria:S=>`${PH7[S.p]} at ${TN[S.t].toLowerCase()}`,
+       read:S=>`<b>${PH7[S.p]}</b> at <b>${TN[S.t].toLowerCase()}</b>: ${WHERE(MPOS(PE7[S.p],S.t))}.`,
+       tasks:[{ask:'Which Moon rises in the east just as the Sun sets? Show it.',ok:S=>S.p===3&&S.t===0,say:'The full Moon is opposite the Sun, so it rises at sunset.',do:['p',3]},
+              {ask:'Keep the full Moon. Jump to sunrise.',ok:S=>S.p===3&&S.t===2,say:'It sets in the west as the Sun rises.',do:['t',2]},
+              {ask:'At sunrise, show the half Moon high in the sky.',ok:S=>S.p===5&&S.t===2,say:'The last quarter is overhead at sunrise: a morning Moon.',do:['p',5]}],
+       qs:[{q:'Malini sees a half Moon high overhead at sunset. Which phase is it?',opts:['First quarter (waxing)','Last quarter (waning)','Full Moon'],a:0,why:'At sunset the first-quarter Moon is high up, and it is still growing.',hint:'Try the half Moons at sunset.'},
+           {q:'Which Moon is up from sunset to sunrise?',opts:['The full Moon','A thin crescent','The new Moon'],a:0,why:'The full Moon is opposite the Sun: it rises at sunset and sets at sunrise.',hint:'Try each time with the full Moon.'}],end:'Moon finder!'},
+      {type:'quiz',title:'Moon-watch puzzles',how:'Tap the right answer.',icon:'⚡',hello:'Think like a sky-watcher!',
+       qs:[{q:'Each day, the Moon rises about…',opts:['50 minutes later','50 minutes earlier','at exactly the same time'],a:0,why:'On average, moonrise comes about 50 minutes later each day.',hint:'Remember the three cards.'},
+           {q:'Can we see the Moon in the daytime?',opts:['Yes, quite often','Never','Only on Amavasya'],a:0,why:'A waning Moon is often seen in the morning sky, and a waxing Moon in the afternoon.',hint:'Kabir saw one at sunrise.'},
+           {q:'Ravi sees a thin crescent just after sunset. Where is it?',opts:['Low in the western sky','High in the eastern sky','Right overhead'],a:0,why:'An evening crescent is waxing; it is close to the setting Sun in the west.',hint:'It stays near the Sun.'}],end:'Sky-watcher!'}
+    ]},
+  /* ---------- 4. Why phases ---------- */
+  { id:'why', icon:'💡', short:'Why phases', title:'Why does the Moon change shape?', color:'#1F9E8F', sub:'The Moon stays round. What changes is how much of its lit half we see.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),SUNL(),RAYL(),PIC('mb',200,100,MOONSP(42),1,'pop',.3),WNOTE('l',140,40,'lit half',12,.6),WNOTE('d',262,40,'dark half',12,.7),TAG('a',190,176,'the Sun always lights half the Moon',P.teal,.9)],''),'Sunlight always lights half of the Moon','riya','think','The Moon has no light of its own!',5600),
+      SAY(SCN([BGS('space'),SUNL(),RAYL(),IT('orb',140,100,ORBIT(62),'fade'),PIC('earth',140,100,EARTH(18,180),1,'pop'),IT('mo',140,100,MOONORB(62,11,90),'fade',.2),TAG('a',150,186,'as it goes round, we see different parts',P.teal,.6)],''),'We see more or less of the lit half','kabir','think','Our view keeps changing.',5600),
+      SAY(SCN([BGS('space'),...OV(0,true),TAG('a',150,186,'between Sun and Earth: new Moon',P.sky,.4)],''),'Moon between Sun and Earth: new Moon','kabir','oops','We face its dark half.',5200),
+      SAY(SCN([BGS('space'),...OV(90),TAG('a',150,186,'a quarter of the way round: half lit',P.purple,.4)],''),'A quarter turn later: half lit','riya','happy','First quarter!',5000),
+      SAY(SCN([BGS('space'),...OV(180),TAG('a',150,186,'Earth in the middle: full Moon',P.orange,.4)],''),'Earth in the middle: full Moon','riya','cheer','We see the whole lit half!',5000),
+      SAY(SCN([BGS('space'),...OV(270),TAG('a',150,186,'three quarters round: last quarter',P.purple,.4)],''),'Three quarters round: the last quarter','kabir','happy','Left half lit now.',5000),
+      SAY(SCN([BGS('paper'),PIC('e',90,90,`<circle r="30" fill="#2F8FE0"/>${LAND(30)}<path d="M30 -30 L150 -14 L150 14 L30 30Z" fill="#2A1A4A" opacity=".25"/>`,1,'pop',.1),PIC('m',230,90,`<circle r="14" fill="#B5543A"/>`,1,'pop',.3),NO('x',160,40,.6),
+        TAG('a',160,150,'phases are NOT Earth’s shadow',P.red,.7),NOTE('b',160,176,'Earth’s shadow on the Moon makes a lunar eclipse',P.red,11,.9)],''),'Earth’s shadow on the Moon? That is an eclipse','riya','think','Phases are not shadows.',5800),
+      SAY(SCN([BGS('paper'),PIC('l',50,112,LAMP(),1.5,'pop',.1),IT('ray',0,0,RAYS(80,[90,112,134],40),'fade',.3),KID('kabir','wow',210,192,74),PIC('b',258,94,BALLKID(),1,'pop',.6),TAG('a',150,20,'try it: a lamp, a ball and your head',P.teal,.8)],''),'Activity: a ball round your head shows phases','kabir','wow','Turn slowly and watch the ball.',5800)
+    ]},
+    widgets:[
+      {type:'lab',title:'Drag the Moon round Earth',how:'Drag the Moon round its orbit, or use the slider.',icon:'🌍',hello:'Grab the Moon and move it round.',start:{m:2},
+       controls:[{k:'m',name:'Moon position',slider:true,opts:PHN}],
+       drag:{k:'m',map:(x,y)=>{ const dx=x-140, dy=y-100, d=Math.hypot(dx,dy); if(d<26||d>98) return null; return ((Math.round(EAT(dx,dy)/45)%8)+8)%8; }},
+       draw:S=>[BGS('space'),SUNL(),RAYL(),IT('orb',140,100,ORBIT(62)+PHE.map(e=>{ const [x,y]=OPOS(0,0,62,e); return `<circle cx="${x}" cy="${y}" r="3" fill="#9AA4D6" opacity=".6"/>`; }).join(''),'fade'),
+         PIC('earth',140,100,EARTH(18,180),1,'pop'),IT('mn',...OPOS(140,100,62,PHE[S.m]),MOONSP(11),'fade'),IT('ins',272,52,INSET(PHE[S.m]),'fade'),TAG('nm',140,188,PHN[S.m],[P.sky,P.purple,P.purple,P.purple,P.orange,P.purple,P.purple,P.purple][S.m])],
+       aria:S=>`Moon at the ${PHN[S.m]} position`,
+       read:S=>`<b>${PHN[S.m]}</b>: ${['the lit half faces away from us','we see a thin sliver of the lit half','we see half of the lit half','we see most of the lit half','we face the whole lit half','we see most of the lit half','we see half of the lit half','we see a thin sliver of the lit half'][S.m]}.`,
+       tasks:[{ask:'Drag the Moon between the Sun and Earth.',ok:S=>S.m===0,say:'New Moon: the lit side faces away from Earth.',do:['m',0]},
+              {ask:'Now put Earth between the Sun and the Moon.',ok:S=>S.m===4,say:'Full Moon: we see the whole lit half.',do:['m',4]},
+              {ask:'Make the half Moon of the morning sky (last quarter).',ok:S=>S.m===6,say:'Last quarter: three quarters of the way round.',do:['m',6]}],
+       qs:[{q:'How much of the Moon does the Sun light at any time?',opts:['Always half','All of it at full Moon','None at new Moon'],a:0,why:'The Sun always lights half the Moon; we just see different amounts of that half.',hint:'Look at the Moon in the orbit, not the inset.'},
+           {q:'Phases happen because…',opts:['we see different parts of the lit half','Earth’s shadow covers the Moon','the Moon changes its shape'],a:0,why:'As the Moon goes round Earth, our view of its lit half changes.',hint:'What did the inset show?'}],end:'Phase explainer!'},
+      {type:'quiz',title:'True or false?',how:'Tap True or False.',icon:'⚖️',hello:'Careful, some are tricky!',
+       qs:[{q:'The Moon makes its own light.',opts:['False','True'],a:0,why:'False. It reflects sunlight; we see the lit part facing us.',hint:'Where does moonlight come from?'},
+           {q:'Phases are caused by Earth’s shadow falling on the Moon.',opts:['False','True'],a:0,why:'False. Earth’s shadow causes a lunar eclipse, which is much rarer.',hint:'Remember the red Moon picture.'},
+           {q:'In the lamp-and-ball activity, the lamp stands for…',opts:['the Sun','the Moon','Earth'],a:0,why:'The lamp is the Sun, the ball is the Moon and your head is Earth.',hint:'What gives the light?'},
+           {q:'At new Moon, the Moon is between the Sun and Earth.',opts:['True','False'],a:0,why:'True. Its lit side faces away, so we cannot see it.',hint:'Try it in the lab above.'}],end:'Myth buster!'}
+    ]},
+  /* ---------- 5. The lunar month ---------- */
+  { id:'month', icon:'📆', short:'Lunar month', title:'Months from the Moon', color:'#8A4FD6', sub:'Twelve lunar months do not quite make a year.',
+    scene:{steps:[
+      SAY(SCN([BGS('paper'),PIC('cd',160,92,CARD('ONE LUNAR MONTH','29.5 days','new Moon to new Moon',P.purple),1,'pop',.1),PIC('a',40,92,MOONPH(0,16),1,'pop',.3),PIC('b',280,92,MOONPH(0,16),1,'pop',.4),KID('kabir','happy',160,196,34)],''),'A lunar month is about 29.5 days','kabir','happy','Not 30, not 31.',4800),
+      SAY(SCN([BGS('paper'),...Array.from({length:12},(_,i)=>PIC('f'+i,38+(i%6)*49,52+Math.floor(i/6)*50,MOONPH(180,15)+T7(0,4,i+1,11,INK),1,'pop',.05+i*.08)),TAG('a',160,150,'12 × 29.5 = 354 days',P.purple,1.1)],''),'Twelve lunar months make about 354 days','riya','think','Is that a whole year?',5400),
+      SAY(SCN([BGS('paper'),IT('b1',0,0,BAR(20,240,60,26,P.purple)+T7(140,78,'12 lunar months: 354 days',11,'#fff'),'pop',.1),IT('b2',0,0,BAR(20,248,110,26,P.orange)+T7(144,128,'solar year: 365 days',11,'#fff'),'pop',.4),
+        IT('gap',0,0,`<rect x="260" y="56" width="8" height="34" fill="none" stroke="${P.red}" stroke-width="2" stroke-dasharray="3 2"/>`,'fade',.8),TAG('a',250,30,'11 days short!',P.red,.9)],''),'That is 11 days short of a year','riya','oops','Months and years do not fit!',5400),
+      SAY(SCN([BGS('paper'),IT('l1',0,0,T7(20,46,'Purnimant month: ends on a full Moon',12,P.orange,'start'),'fade',.1),...[180,225,270,315,0,45,90,135,180].map((e,i)=>PIC('p'+i,30+i*32,70,MOONPH(e,11),1,'pop',.2+i*.05)),
+        IT('l2',0,0,T7(20,118,'Amant month: ends on a new Moon',12,P.purple,'start'),'fade',.7),...[0,45,90,135,180,225,270,315,0].map((e,i)=>PIC('q'+i,30+i*32,142,MOONPH(e,11),1,'pop',.8+i*.05)),IT('hl',0,0,`<rect x="270" y="54" width="32" height="32" rx="8" fill="none" stroke="${P.orange}" stroke-width="2.5"/><rect x="270" y="126" width="32" height="32" rx="8" fill="none" stroke="${P.purple}" stroke-width="2.5"/>`,'fade',1.3)],''),'Months may end at full Moon or new Moon','kabir','think','Both are used in India.',5800),
+      SAY(SCN([BGS('paper'),PIC('c1',58,80,CALP('3 YEARS','36',P.sky),1,'pop',.1),NOTE('a',58,128,'months',P.sky,12,.2),PIC('c2',190,80,CALP('FULL MOONS','37',P.orange),1,'pop',.4),NOTE('b',190,128,'counted',P.orange,12,.5),
+        IT('q',124,84,T7(0,0,'but',14,P.red),'fade',.3),TAG('t',160,170,'so one month had two full Moons',P.purple,.8),KID('riya','wow',282,150,40)],''),'Sometimes one month holds two full Moons','riya','wow','29.5 days fits twice in 31!',5600)
+    ]},
+    widgets:[
+      {type:'lab',title:'Stack the months',how:'Drag across the chart, or use the slider, to add lunar months.',icon:'📏',hello:'Stack months and compare with a year.',start:{n:0},
+       controls:[{k:'n',name:'Lunar months',slider:true,opts:Array.from({length:13},(_,i)=>String(i+1))}],
+       drag:{k:'n',map:(x,y)=>y>30&&y<160?Math.max(0,Math.min(12,Math.round((x-24)/(272/13)-.5))):null},
+       draw:S=>{ const n=S.n+1, k=272/400, tot=n*29.5; const out=[BGS('paper'),IT('ax',0,0,`<path d="M24 130 H296" stroke="${INK}" stroke-width="1.5"/>`+[0,100,200,300,400].map(d=>`<path d="M${r1(24+d*k)} 130 v5" stroke="${INK}"/>`+T7(r1(24+d*k),146,d,9,'#6B5A8E')).join('')+T7(160,160,'days',9,'#6B5A8E'),'fade'),
+           IT('yl',0,0,`<path d="M${r1(24+365*k)} 30 V130" stroke="${P.orange}" stroke-width="2.5" stroke-dasharray="5 4"/>`+T7(r1(24+365*k),24,'1 year = 365 days',10,P.orange,'end'),'fade')];
+         for(let i=0;i<n;i++) out.push(IT('b'+i,0,0,BAR(r1(24+i*29.5*k),29.5*k,78,40,i%2?P.purple:'#B79BFF')+T7(r1(24+(i+.5)*29.5*k),102,i+1,9,'#fff'),'pop'));
+         out.push(IT('tot',160,58,T7(0,0,`${n} × 29.5 = ${tot} days`,15,INK),'fade'));
+         if(n===12) out.push(TAG('gap',220,170,'11 days short of a year',P.red)); if(n===13) out.push(TAG('gap',220,170,'18.5 days too many',P.red));
+         return out; },
+       aria:S=>`${S.n+1} lunar months`,
+       read:S=>{ const n=S.n+1, tot=n*29.5; return `${n} lunar month${n>1?'s':''} = <b>${tot} days</b>. ${tot<365?`Still <b>${365-tot}</b> days short of a 365-day year.`:`That is <b>${tot-365}</b> days more than a year.`}`; },
+       tasks:[{ask:'Stack 12 lunar months.',ok:S=>S.n===11,say:'354 days: 11 days short of a solar year.',do:['n',11]},
+              {ask:'Add one more: 13 months.',ok:S=>S.n===12,say:'Now it overshoots by 18.5 days. Neither fits exactly!',do:['n',12]},
+              {ask:'Go back to 6 months.',ok:S=>S.n===5,say:'6 × 29.5 = 177 days: about half a year.',do:['n',5]}],
+       qs:[{q:'Twelve lunar months fall short of a solar year by about…',opts:['11 days','1 day','30 days'],a:0,why:'365 − 354 = 11 days.',hint:'Compare 354 with 365.'},
+           {q:'Three years had 37 full Moons. This means…',opts:['one month had two full Moons','one full Moon was missed','the Moon sped up'],a:0,why:'3 years have 36 months, so one month must have held two full Moons.',hint:'How many months in 3 years?'}],end:'Month stacker!'},
+      {type:'matchUp',title:'Moon words',how:'Tap a word, then its meaning.',icon:'📖',hello:'Match the Moon words.',
+       rounds:[{ask:'Match each word with its meaning.',aHead:'Word',bHead:'Meaning',
+         pairs:[{a:'Amavasya',b:'new Moon night',why:'Amavasya: no Moon seen.'},{a:'Purnima',b:'full Moon night',why:'Purnima: the full Moon.'},{a:'Shukla Paksha',b:'bright half: Moon waxing',why:'Shukla means bright.'},{a:'Krishna Paksha',b:'dark half: Moon waning',why:'Krishna means dark.'}],why:'You know the Moon’s calendar words!'},
+        {ask:'Now match the kinds of month.',aHead:'Month',bHead:'It ends…',
+         pairs:[{a:'Amant month',b:'on a new Moon'},{a:'Purnimant month',b:'on a full Moon'},{a:'Lunar month',b:'after about 29.5 days'}],why:'Both kinds still last about 29.5 days.'}],end:'Word wizard!'}
+    ]},
+  /* ---------- 6. The solar year ---------- */
+  { id:'year', icon:'☀️', short:'Year & leap year', title:'The solar year and leap years', color:'#E07A1F', sub:'Why does February sometimes have 29 days?',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),IT('orb',160,100,ORBIT(78),'fade',.1),PIC('sun',160,100,SUN(20),1,'pop',.1),IT('eo',160,100,EARTHORB(78,11),'fade',.3),TAG('a',160,14,'one trip round the Sun ≈ 365¼ days',P.orange,.6)],''),'Earth takes about 365¼ days per trip','kabir','wow','Not exactly 365!',5400),
+      SAY(SCN([BGS('paper'),PIC('s1',50,80,SUN(14),1,'pop',.1),PIC('s2',123,80,CLOUDR(),1.2,'pop',.3),PIC('s3',197,80,SNOW(),1.1,'pop',.5),PIC('s4',270,80,FLOWER(),1.2,'pop',.7),
+        NOTE('a',50,122,'summer',P.orange,12,.2),NOTE('b',123,122,'monsoon',P.teal,12,.4),NOTE('c',197,122,'winter',P.sky,12,.6),NOTE('d',270,122,'spring',P.pink,12,.8),TAG('t',160,164,'seasons repeat every solar year',P.orange,.9)],''),'The year brings the seasons back in order','riya','happy','Farmers plan by the year.',5400),
+      SAY(SCN([BGS('paper'),PIC('c',80,84,CALP('DEC','31',P.orange),1.3,'pop',.1),PIC('q',230,84,QUART(1),2,'pop',.4),NOTE('a',80,148,'calendar year: 365 days',P.orange,12,.3),NOTE('b',230,132,'¼ day left over',P.red,12,.6),NOTE('c',230,148,'each year',P.red,12,.7)],''),'The extra quarter day keeps adding up','kabir','think','Where does it go?',5400),
+      SAY(SCN([BGS('paper'),...[1,2,3,4].map(k=>PIC('q'+k,40+(k-1)*62,70,QUART(k),1.5,'pop',.1+k*.25)),...['Year 1','Year 2','Year 3','Year 4'].map((t,i)=>NOTE('y'+i,40+i*62,106,t,'#6B5A8E',11,.2+i*.25)),PIC('c',282,80,CALP('FEB','29',P.red),1.1,'pop',1.3),TAG('a',160,160,'4 quarters = 1 extra day: 29 February',P.red,1.5)],''),'Every 4 years: one extra day, 29 February','riya','cheer','That is a leap year!',6000),
+      SAY(SCN([BGS('paper'),PIC('a',80,84,MINI('1900','not leap',P.sky),1.1,'pop',.1),PIC('b',240,84,MINI('2000','leap',P.orange),1.1,'pop',.3),NO('n',80,128,.5),YES('y',240,128,.6),TAG('t',160,170,'century years: leap only if divisible by 400',P.purple,.8)],''),'Century years must divide by 400','kabir','think','A finer correction!',5600),
+      SAY(SCN([BGS('paper'),PIC('c',60,90,CALP('AUG','15',P.orange),1.1,'pop',.1),IT('ar',0,0,`<path d="M100 90 H210" stroke="${P.sky}" stroke-width="3" stroke-dasharray="6 5"/><path d="M218 90 l-10 -6 v12z" fill="${P.sky}"/>`,'fade',.4),PIC('s',258,90,SNOW(),1.4,'pop',.8),
+        TAG('t',160,150,'no leap days: winter in ~500 years',P.red,1),NOTE('u',160,178,'15 August would drift from monsoon to winter',P.red,11,1.2)],''),'Without leap years, seasons would slowly slip','riya','oops','Independence Day in winter?',5800)
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Leap year or not?',how:'Drag or tap each year into a box.',hello:'Divisible by 4? Century year? Then 400!',
+       bins:[{label:'🐸 Leap year (366 days)',c:P.red},{label:'📅 Ordinary year (365 days)',c:P.sky}],
+       items:YR.map(y=>({t:y,k:isLeap(+y)?0:1})),
+       bin:v=>v.k,right:v=>v.k?(+v.t%100===0?`Yes. ${v.t} is a century year not divisible by 400.`:`Yes. ${v.t} is not divisible by 4.`):(+v.t%100===0?`Yes. ${v.t} is divisible by 400.`:`Yes. ${v.t} is divisible by 4.`),
+       hint:v=>+v.t%100===0?'Century year: check 400.':'Check: divisible by 4?',end:'Leap-year judge!'},
+      {type:'quiz',title:'Year puzzles',how:'Tap the right answer.',icon:'⚡',hello:'Use the quarter day!',
+       qs:[{q:'Why do we add a leap day?',opts:['Earth’s trip takes about 365¼ days','The Moon slows down every 4 years','To make February equal to March'],a:0,why:'Four quarter days add up to one extra day.',hint:'Remember the quarters.'},
+           {q:'Someone born on 29 February has that date in the calendar…',opts:['about once in 4 years','every year','once in 100 years'],a:0,why:'29 February comes only in leap years.',hint:'When does February get 29 days?'},
+           {q:'With no leap years, the calendar would slip about 30 days in…',opts:['about 120 years','4 years','1000 years'],a:0,why:'¼ day a year × 120 years = 30 days.',hint:'How many years make 30 days of quarters?'}],end:'Year expert!'}
+    ]},
+  /* ---------- 7. Kinds of calendars ---------- */
+  { id:'calendars', icon:'🗓️', short:'Calendar types', title:'Lunar, solar and lunisolar calendars', color:'#1C9A5E', sub:'How do calendars handle the 11-day gap?',
+    scene:{steps:[
+      SAY(SCN([BGS('paper'),PIC('a',58,80,CALP('LUNAR','',P.purple)+`<g transform="translate(0 12)">${MOONPH(60,12)}</g>`,1.2,'pop',.1),PIC('b',160,80,CALP('SOLAR','',P.orange)+`<g transform="translate(0 12)">${SUN(9)}</g>`,1.2,'pop',.4),PIC('c',262,80,CALP('LUNISOLAR','',P.teal)+`<g transform="translate(-9 12)">${MOONPH(60,8)}</g><g transform="translate(10 12)">${SUN(5)}</g>`,1.2,'pop',.7),
+        NOTE('x',58,134,'follows the Moon',P.purple,11,.3),NOTE('y',160,134,'follows the Sun',P.orange,11,.6),NOTE('z',262,134,'Moon + Sun',P.teal,11,.9)],''),'Three kinds of calendars: Moon, Sun or both','kabir','think','Which one keeps seasons?',5400),
+      SAY(SCN([BGS('paper'),IT('rg',110,100,RING(66),'fade',.1),IT('f',110,100,`<g transform="translate(${DOYP(300,57).join(' ')})">${MARK(P.purple)}</g>`,'pop',.4),IT('g',110,100,`<g transform="translate(${DOYP(289,57).join(' ')})">${MARK(P.pink)}</g>`,'pop',.8),IT('h',110,100,`<g transform="translate(${DOYP(278,57).join(' ')})">${MARK(P.red)}</g>`,'pop',1.2),
+        TAG('t',248,60,'Hijri: lunar',P.purple,.5),NOTE('a',248,92,'354 days a year',P.purple,12,.7),NOTE('b',248,116,'festivals 11 days',P.red,12,.9),NOTE('c',248,132,'earlier each year',P.red,12,1)],''),'Lunar calendar: festivals slide 11 days earlier','riya','wow','Eid moves every year!',5800),
+      SAY(SCN([BGS('paper'),IT('rg',110,100,RING(66),'fade'),...[0,3,6,9,12,15,18,21,24,27,30].map((y,i)=>IT('d'+i,110,100,`<g transform="translate(${DOYP(300-y*11,57).join(' ')})">${MARK(P.purple)}</g>`,'pop',.1+i*.12)),TAG('t',248,80,'in about 33 years',P.purple,.4),NOTE('a',248,110,'through every season',P.purple,12,1.4)],''),'In about 33 years it visits every season','kabir','wow','Summer, monsoon, winter, all!',5800),
+      SAY(SCN([BGS('paper'),IT('rg',110,100,RING(66),'fade'),IT('f',110,100,`<g transform="translate(${DOYP(227,57).join(' ')})">${MARK(P.orange,'15')}</g>`,'pop',.3),TAG('t',248,64,'solar calendar',P.orange,.4),NOTE('a',250,92,'Gregorian and',P.orange,12,.6),NOTE('b',250,108,'Indian National',P.orange,12,.7),NOTE('b2',250,124,'Calendar',P.orange,12,.75),NOTE('c',250,146,'dates stay in',P.teal,12,.9),NOTE('c2',250,162,'their season',P.teal,12,.95)],''),'Solar calendars: dates stay with the seasons','riya','happy','15 August is always monsoon.',5600),
+      SAY(SCN([BGS('paper'),IT('rg',110,100,RING(66),'fade'),...[0,1,2,3].map(y=>IT('l'+y,110,100,`<g transform="translate(${DOYP(FEST0+LSD[y],57).join(' ')})">${MARK(y===3?P.teal:'#9A8FC2',String(y))}</g>`,'pop',.2+y*.4)),TAG('t',248,64,'lunisolar calendar',P.teal,.4),NOTE('a',248,94,'Adhik Maas every',P.teal,12,1.4),NOTE('b',248,110,'2 to 3 years',P.teal,12,1.5),NOTE('c',248,134,'pulls festivals back',P.purple,12,1.7)],''),'Lunisolar: add an extra month every 2–3 years','kabir','cheer','The Adhik Maas fixes it!',6000),
+      SAY(SCN([BGS('night'),PIC('d1',100,120,DIYA(),1.6,'pop',.1),PIC('d2',160,124,DIYA(),1.6,'pop',.3),PIC('d3',220,120,DIYA(),1.6,'pop',.5),PIC('m',250,44,MOONPH(0,14),1,'pop',.7),WNOTE('n',250,72,'new Moon',10,.8),TAG('t',150,170,'Diwali stays in October or November',P.orange,.9)],''),'So Diwali always comes in October or November','riya','cheer','Lights in autumn every year!',5400)
+    ]},
+    widgets:[
+      {type:'lab',title:'Festival drift',how:'Choose a calendar and move the years forward.',icon:'🎡',hello:'Watch the festival dot move round the year.',start:{c:0,y:0},
+       controls:[{k:'c',name:'Calendar',opts:['Lunar','Lunisolar']},{k:'y',name:'Years later',slider:true,opts:['0','1','2','3','4','5','6']}],
+       drag:{k:'y',map:(x,y)=>x>200&&y>150?Math.max(0,Math.min(6,Math.round((x-210)/15))):null},
+       draw:S=>{ const d=FDOY(S), D=DATE(d); const out=[BGS('paper'),IT('rg',110,100,RING(66),'fade'),IT('g0',110,100,`<g transform="translate(${DOYP(FEST0,57).join(' ')})"><circle r="9" fill="none" stroke="${INK}" stroke-width="1.5" stroke-dasharray="3 2"/></g>`,'fade'),
+           IT('fd',...DOYP(d,57).map((v,i)=>r1(v+(i?100:110))),MARK(S.c?P.teal:P.purple,String(S.y)),'fade'),TAG('cal',252,30,S.c?'Lunisolar calendar':'Lunar calendar',S.c?P.teal:P.purple),
+           IT('dt',252,72,T7(0,0,D.t,22,INK),'fade'),IT('ss',252,96,T7(0,0,D.s,14,SEASC[SEASN.indexOf(D.s)]),'fade'),
+           IT('yb',0,0,`<rect x="204" y="164" width="104" height="22" rx="11" fill="#EFE7D2"/>`+[0,1,2,3,4,5,6].map(i=>`<circle cx="${210+i*15}" cy="175" r="${i===S.y?7:4}" fill="${i===S.y?(S.c?P.teal:P.purple):'#C9B48A'}"/>`).join('')+T7(256,158,'years later',9,'#6B5A8E'),'fade')];
+         if(S.c&&ADH.includes(S.y)) out.push(TAG('ad',252,128,'+ Adhik Maas!',P.orange)); return out; },
+       aria:S=>`${S.c?'Lunisolar':'Lunar'} calendar, ${S.y} years later`,
+       read:S=>{ const D=DATE(FDOY(S)); return `After <b>${S.y}</b> year${S.y===1?'':'s'}: the festival falls on <b>${D.t}</b>, in <b>${D.s}</b>. `+(S.c?`Extra months added so far: <b>${ADH.filter(a=>a<=S.y).length}</b>.`:`It has moved <b>${11*S.y}</b> days earlier.`); },
+       tasks:[{ask:'Using the lunar calendar, go 3 years ahead.',ok:S=>S.c===0&&S.y===3,say:'33 days earlier already!',do:['y',3]},
+              {ask:'Keep going to 6 years.',ok:S=>S.c===0&&S.y===6,say:'66 days earlier: it has left autumn for the monsoon.',do:['y',6]},
+              {ask:'Now switch to the lunisolar calendar.',ok:S=>S.c===1&&S.y===6,say:'Two extra months pulled it back to autumn.',do:['c',1]}],
+       qs:[{q:'In a purely lunar calendar like the Hijri calendar, Eid comes…',opts:['about 11 days earlier each year','on the same date every year','a month later every year'],a:0,why:'A lunar year is about 354 days, so the date slides about 11 days earlier each year.',hint:'Watch the purple dot.'},
+           {q:'Why is an Adhik Maas added?',opts:['to keep months in step with the seasons','to make February longer','to mark every new Moon'],a:0,why:'The extra month makes up the 11-day yearly gap, so festivals stay in their season.',hint:'What happened to the teal dot?'}],end:'Calendar keeper!'},
+      {type:'sortBins',title:'Which kind of calendar?',how:'Drag or tap each card into a box.',hello:'Moon, Sun, or both?',
+       bins:[{label:'🌙 Lunar',c:P.purple},{label:'☀️ Solar',c:P.orange},{label:'🌗 Lunisolar',c:P.teal}],
+       items:[{t:'Hijri (Islamic) calendar',k:0},{t:'About 354 days a year',k:0},{t:'Festivals pass through all seasons',k:0},{t:'Gregorian calendar',k:1},{t:'Indian National Calendar',k:1},{t:'Leap day every 4 years',k:1},{t:'Adhik Maas every 2–3 years',k:2},{t:'Moon months kept in step with seasons',k:2}],
+       bin:v=>v.k,right:v=>['Yes. It follows the Moon only.','Yes. It follows the Sun.','Yes. Moon months, adjusted to the Sun.'][v.k],hint:v=>'Does it follow the Moon, the Sun, or both?',end:'Calendar sorter!'}
+    ]},
+  /* ---------- 8. Indian calendars and festivals ---------- */
+  { id:'india', icon:'🪔', short:'Indian calendars', title:'Indian calendars and festivals', color:'#D64F2E', sub:'Many festivals are set by the Moon; some by the Sun.',
+    scene:{steps:[
+      SAY(SCN([BGS('paper'),PIC('cd',160,84,CARD('INDIAN NATIONAL CALENDAR','Saka calendar','a solar calendar',P.orange),1,'pop',.1),NOTE('o',160,150,'official since 1957',P.orange,13,.4),KID('kabir','wow',60,196,40),KID('riya','happy',260,196,40)],''),'India’s national calendar is the solar Saka calendar','kabir','wow','Used along with the Gregorian one.',5600),
+      SAY(SCN([BGS('paper'),PIC('a',90,84,CALP('CHAITRA','1',P.orange),1.5,'pop',.1),IT('eq',160,90,T7(0,0,'=',30,INK),'fade',.4),PIC('b',230,84,CALP('MARCH','22',P.sky),1.5,'pop',.6),TAG('t',160,170,'21 March in a leap year',P.purple,.9)],''),'Its year begins on 1 Chaitra: 22 March','riya','think','Months have 30 or 31 days.',5400),
+      SAY(SCN([BGS('paper'),...SAKA.map((m,i)=>IT('m'+i,50+(i%4)*73.3,46+Math.floor(i/4)*44,`<rect x="-34" y="-12" width="68" height="24" rx="12" fill="${SEASC[[1,1,1,2,2,2,3,3,0,0,0,1][i]]}"/>`+T7(0,4,m,10,INK)+T7(-27,-15,i+1,8,'#6B5A8E','start'),'pop',.05+i*.08)),TAG('t',160,184,'Chaitra (March–April) comes first',P.orange,1.1)],''),'Twelve months, from Chaitra to Phalguna','kabir','happy','Chaitra begins in March.',5800),
+      SAY(SCN([BGS('night'),PIC('d',80,118,DIYA(),1.8,'pop',.1),PIC('m1',80,48,MOONPH(0,16),1,'pop',.3),WNOTE('a',80,160,'Diwali: Amavasya',12,.5),PIC('h',240,116,COLOUR(),1.6,'pop',.6),PIC('m2',240,48,MOONPH(180,16),1,'pop',.8),WNOTE('b',240,160,'Holi: Purnima',12,1)],''),'Diwali on Amavasya, Holi on Purnima','riya','cheer','Moon phases set the dates!',5600),
+      SAY(SCN([BGS('dusk'),PIC('m',200,96,MOONPH(25,16),1,'pop',.3),KID('kabir','wow',110,190,46),TAG('t',160,30,'Eid-ul-Fitr: when the new crescent is seen',P.teal,.6)],''),'Eid-ul-Fitr starts when the crescent is sighted','kabir','wow','There it is, a thin crescent!',5400),
+      SAY(SCN([BGS('day'),PIC('k',80,70,KITE(),1.6,'pop',.1),PIC('p',220,130,POT(),1.8,'pop',.4),PIC('s',280,36,SUN(14),1,'pop',.6),TAG('t',160,170,'Makar Sankranti and Pongal: about 14 January',P.orange,.8),NOTE('n',160,193,'Vaisakhi and Bihu: mid-April, set by the Sun',INK,10.5,1)],''),'Makar Sankranti and Pongal follow the Sun','riya','happy','Nearly the same date yearly.',5800)
+    ]},
+    widgets:[
+      {type:'sortBins',title:'Moon or Sun?',how:'Drag or tap each festival into a box.',hello:'Is the date set by the Moon or the Sun?',
+       bins:[{label:'🌙 Set by the Moon',c:P.purple},{label:'☀️ Set by the Sun (nearly fixed date)',c:P.orange}],
+       items:[{t:'Diwali',k:0},{t:'Holi',k:0},{t:'Eid-ul-Fitr',k:0},{t:'Buddha Purnima',k:0},{t:'Raksha Bandhan',k:0},{t:'Makar Sankranti',k:1},{t:'Pongal',k:1},{t:'Vaisakhi',k:1},{t:'Bohag Bihu',k:1}],
+       bin:v=>v.k,right:v=>v.k?'Yes. It follows the Sun, so its date hardly moves.':'Yes. A Moon phase sets its date.',hint:v=>v.k?'Its date is nearly fixed each year.':'Its date changes with the Moon.',end:'Festival sorter!'},
+      {type:'matchUp',title:'Festival and sky sign',how:'Tap a festival, then its sky sign.',icon:'🪔',hello:'Which sky sign sets each one?',
+       rounds:[{ask:'Match each festival with what sets its date.',aHead:'Festival',bHead:'Sky sign',
+         pairs:[{a:'Diwali',b:'new Moon of Kartika'},{a:'Holi',b:'full Moon of Phalguna'},{a:'Buddha Purnima',b:'full Moon of Vaishakha'},{a:'Eid-ul-Fitr',b:'first crescent after Ramzan'},{a:'Makar Sankranti',b:'the Sun, about 14 January'}],why:'Moon phases for most; the Sun for Makar Sankranti.'},
+        {ask:'Match these Indian calendar facts.',aHead:'Fact',bHead:'Meaning',
+         pairs:[{a:'Saka calendar',b:'India’s official solar calendar'},{a:'1 Chaitra',b:'22 March (21 in a leap year)'},{a:'Adhik Maas',b:'extra month in lunisolar calendars'},{a:'1957',b:'national calendar came into use'}],why:'India keeps the Saka and Gregorian calendars side by side.'}],end:'Festival expert!'}
+    ]},
+  /* ---------- 9. Satellites ---------- */
+  { id:'satellites', icon:'🛰️', short:'Satellites', title:'Satellites: natural and artificial', color:'#3B5CC4', sub:'The Moon goes round Earth. So do machines we launch.',
+    scene:{steps:[
+      SAY(SCN([BGS('space'),PIC('earth',150,100,EARTH(34,180,true),1,'pop',.1),IT('orb',150,100,ORBIT(74),'fade',.2),IT('mo',150,100,MOONORB(74,10,60),'fade',.3),TAG('a',160,186,'the Moon: Earth’s natural satellite',P.purple,.6)],''),'The Moon is Earth’s natural satellite','riya','think','Satellite means it orbits a planet.',5400),
+      SAY(SCN([BGS('space'),PIC('earth',150,100,EARTH(34,180,true),1,'pop',.1),IT('orb',150,100,ORBIT(52),'fade',.2),IT('st',150,100,`<g class="${CL('orb11f')}"><circle r="64" fill="none"/><g transform="translate(52 0) rotate(90) scale(.6)">${SAT()}</g></g>`,'fade',.3),PIC('r',280,150,ROCKET(),1.2,'pop',.5),TAG('a',160,18,'many circle Earth in about 100 minutes',P.sky,.8)],''),'People launch artificial satellites into orbit','kabir','wow','Up on a rocket!',5600),
+      SAY(SCN([BGS('nightg'),IT('dot',0,0,`<g class="${CL('glide11')}"><circle cx="160" cy="70" r="3" fill="#fff"/><circle cx="160" cy="70" r="7" fill="#fff" opacity=".25"/></g>`,'fade',.2),KID('riya','wow',70,190,44),TAG('a',190,130,'a steady dot gliding: no blinking',P.sky,.6),NOTE('b',190,150,'best just after sunset or before sunrise',P.sun,10.5,.8)],''),'Spot one: a steady dot gliding across','riya','wow','Look, it is moving!',5600),
+      SAY(SCN([BGS('paper'),PIC('a',46,78,PHONE(),1.2,'pop',.1),PIC('b',122,78,CLOUDR(),1.3,'pop',.3),PIC('c',198,78,PINI(),1.1,'pop',.5),PIC('d',274,78,GLOBE(),1.2,'pop',.7),
+        NOTE('w',46,126,'phones, TV',P.purple,11,.2),NOTE('x',122,126,'weather',P.sky,11,.4),NOTE('y',198,126,'directions',P.red,11,.6),NOTE('z',274,126,'maps',P.teal,11,.8),TAG('t',160,164,'satellites help us every day',P.sky,1)],''),'They help with phones, weather, maps and more','kabir','happy','Even cyclone warnings!',5600),
+      SAY(SCN([BGS('space'),PIC('mo',60,60,MOONPH(180,20),1,'pop',.1),PIC('sun',270,56,SUN(18),1,'pop',.2),PIC('sat',160,110,SAT(),1.3,'pop',.3),TAG('a',70,104,'Chandrayaan-3: Moon',P.purple,.5),TAG('b',258,104,'Aditya-L1: Sun',P.orange,.6),TAG('c',90,160,'AstroSat: stars',P.teal,.7),TAG('d',236,160,'Cartosat: maps',P.sky,.8)],''),'India’s missions study the Moon, Sun and stars','riya','cheer','Our own space scientists!',5800),
+      SAY(SCN([BGS('space'),PIC('earth',160,100,EARTH(34,180),1,'pop',.1),...[[60,40,0],[260,50,40],[250,150,80],[70,160,120],[160,30,160]].map(([x,y,r],i)=>PIC('j'+i,x,y,`<g transform="rotate(${r})">${JUNK()}</g>`,1,'pop',.3+i*.15)),TAG('a',160,186,'old satellites and pieces: space junk',P.red,1)],''),'Old satellites become space junk: a danger','kabir','oops','Countries must clean up together.',5600)
+    ]},
+    widgets:[
+      {type:'matchUp',title:'Mission control',how:'Tap a mission, then its job.',icon:'🚀',hello:'What does each mission do?',
+       rounds:[{ask:'Match each Indian mission with its job.',aHead:'Mission',bHead:'Job',
+         pairs:[{a:'Chandrayaan-3',b:'landed near the Moon’s south pole'},{a:'Aditya-L1',b:'studies the Sun'},{a:'AstroSat',b:'a telescope in space, studies stars'},{a:'Cartosat',b:'takes pictures to map Earth'},{a:'Mangalyaan',b:'went round Mars'}],why:'India explores the Moon, Sun, Mars and the stars!'}],end:'Mission expert!'},
+      {type:'quiz',title:'Satellite check',how:'Tap the right answer.',icon:'⚡',hello:'Think about satellites!',
+       qs:[{q:'Which of these is a natural satellite?',opts:['The Moon','Chandrayaan-3','AstroSat'],a:0,why:'The Moon goes round Earth on its own; the others were built by people.',hint:'Nobody built it.'},
+           {q:'A satellite in the sky looks like…',opts:['a steady dot that glides','a twinkling star that stays put','a flash that lasts a second'],a:0,why:'A satellite shines by reflected sunlight and moves smoothly across the sky.',hint:'Remember Riya’s dot.'},
+           {q:'Why is space junk a problem?',opts:['It can crash into working satellites','It makes the Moon dim','It changes the seasons'],a:0,why:'Fast-moving debris can damage satellites, so countries must work together to reduce it.',hint:'Think about crashes.'}],end:'Satellite spotter!'}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Sky Clock Arcade', intro:'60 seconds on the clock: Moon phases, months, leap years, calendars, festivals and satellites. How many can you get?', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:[
+      ()=>{ const i=Math.floor(Math.random()*8); return {ask:'Which phase is this?',pic:ICON(`<rect x="-26" y="-26" width="52" height="52" rx="10" fill="#1C2350"/>`+MOONPH(PHE[i],20)),ans:PHN[i],wrong:shuffleA(PHN.filter((_,j)=>j!==i)).slice(0,2)}; },
+      ()=>{ const n=pick1([2,4,6,8,10,12]); return {ask:`${n} lunar months ≈ how many days?`,ans:(n*29.5)+' days',wrong:[(n*30)+' days',(n*28)+' days',(n*29.5+11)+' days']}; },
+      ()=>{ const y=pick1([2024,2028,2032,2000,2400,1900,2100,2200,2025,2026,2027,2030,2031]); const L=isLeap(y); return {ask:`How many days in the year ${y}?`,ans:L?'366':'365',wrong:L?['365','354']:['366','354']}; },
+      ()=>{ const L=pick1([['Diwali','new Moon'],['Holi','full Moon'],['Buddha Purnima','full Moon'],['Eid-ul-Fitr','first crescent'],['Makar Sankranti','the Sun'],['Pongal','the Sun'],['Vaisakhi','the Sun']]); return {ask:`${L[0]}: what sets its date?`,ans:L[1],wrong:['new Moon','full Moon','first crescent','the Sun'].filter(x=>x!==L[1])}; },
+      ()=>{ const L=pick1([['Hijri calendar','lunar'],['Gregorian calendar','solar'],['Indian National Calendar','solar'],['Calendar with an Adhik Maas','lunisolar'],['Calendar of 354 days','lunar'],['Calendar with 29 February','solar']]); return {ask:`${L[0]}: which kind?`,ans:L[1],wrong:['lunar','solar','lunisolar'].filter(x=>x!==L[1])}; },
+      ()=>{ const L=pick1([['Earth spins once','one day'],['Moon goes round Earth once','one month'],['Earth goes round the Sun once','one year'],['Full Moon to full Moon','29.5 days'],['Solar year','365¼ days'],['12 lunar months','354 days']]); return {ask:`${L[0]}?`,ans:L[1],wrong:shuffleA(['one day','one month','one year','29.5 days','365¼ days','354 days','24 days'].filter(x=>x!==L[1])).slice(0,2)}; },
+      ()=>{ const L=pick1([['Amavasya','new Moon'],['Purnima','full Moon'],['Shukla Paksha','waxing half'],['Krishna Paksha','waning half'],['Adhik Maas','extra month']]); return {ask:`What is ${L[0]}?`,ans:L[1],wrong:shuffleA(['new Moon','full Moon','waxing half','waning half','extra month'].filter(x=>x!==L[1])).slice(0,2)}; },
+      ()=>{ const L=pick1([['Chandrayaan-3','the Moon'],['Aditya-L1','the Sun'],['Mangalyaan','Mars'],['Cartosat','maps of Earth'],['AstroSat','stars']]); return {ask:`${L[0]} studies…`,ans:L[1],wrong:shuffleA(['the Moon','the Sun','Mars','maps of Earth','stars'].filter(x=>x!==L[1])).slice(0,2)}; },
+      ()=>{ const T=['The Sun always lights half the Moon','Full Moon rises around sunset','Moonrise is about 50 minutes later each day','A lunar year is about 11 days shorter','2000 was a leap year','The Moon is a natural satellite'], F=['Phases are Earth’s shadow','The Moon makes its own light','The new Moon is seen all night','1900 was a leap year','Eid comes on the same date yearly','A solar year is 354 days'];
+        return {ask:'Which one is true?',ans:pick1(T),wrong:shuffleA(F).slice(0,2)}; }
+    ],
+    badges:[
+      {min:150,name:'Sky Timekeeper',c:P.sun,msg:'Gold! You read the sky like a calendar.'},
+      {min:80,name:'Moon Watcher',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+      {min:0,name:'Star Gazer',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+      'Regular motions in the sky give us units of time: a day (Earth spins once on its axis, about 24 hours), a month (the Moon goes round Earth; phases repeat about every 29.5 days) and a year (Earth goes round the Sun in about 365¼ days).',
+      'Long ago people also used shadows: a stick’s shadow is shortest around midday.',
+      'The Moon has no light of its own; it reflects sunlight. The Sun always lights half of it.',
+      'Phases: new Moon (Amavasya), waxing crescent, first quarter, waxing gibbous, full Moon (Purnima), waning gibbous, last quarter, waning crescent, and back to new Moon.',
+      'Waxing (bright part growing) is Shukla Paksha; waning (bright part shrinking) is Krishna Paksha. Each lasts about 15 days.',
+      'Phases happen because, as the Moon goes round Earth, we see different amounts of its lit half. They are NOT caused by Earth’s shadow; Earth’s shadow on the Moon causes a lunar eclipse.',
+      'The full Moon rises around sunset and sets around sunrise. A waxing crescent is seen low in the west after sunset; waning Moons are seen in the morning sky. The Moon rises about 50 minutes later each day and is often visible in daytime.',
+      'Twelve lunar months make about 354 days, about 11 days short of a solar year. Amant months end on a new Moon; Purnimant months end on a full Moon. A month can sometimes have two full Moons.',
+      'A solar calendar (like the Gregorian calendar) has 365 days, plus a leap day (29 February) every 4 years. Century years are leap years only if divisible by 400 (2000 yes, 1900 no). Without leap years, dates would slip against the seasons by about 30 days in 120 years.',
+      'A lunar calendar (like the Hijri calendar) has about 354 days, so its festivals, such as Eid, come about 11 days earlier each year and pass through all seasons.',
+      'A lunisolar calendar uses Moon months but adds an extra month (Adhik Maas) every 2 to 3 years, so festivals stay in their seasons. Many traditional Indian calendars are lunisolar.',
+      'The Indian National Calendar (Saka calendar) is a solar calendar, in official use since 1957. Its year begins on 1 Chaitra, which is 22 March (21 March in a leap year).',
+      'Diwali falls on the new Moon of Kartika, Holi on the full Moon of Phalguna, and Eid-ul-Fitr when the new crescent is seen. Makar Sankranti, Pongal, Vaisakhi and Bihu follow the Sun, so their dates hardly change.',
+      'The Moon is Earth’s natural satellite. Artificial satellites help with communication, weather, navigation, mapping, disaster warnings and research. Indian missions include Chandrayaan-3, Aditya-L1, AstroSat, Cartosat and Mangalyaan. Old satellites and debris form space junk.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+      {marks:'1 mark',q:'Fill in the blanks: (a) The period when the bright part of the Moon grows is called ______ Paksha. (b) Twelve lunar months make about ______ days.',a:'(a) <b>Shukla</b> Paksha. (b) about <b>354</b> days (12 × 29.5).'},
+      {marks:'2 marks',q:'A girl was born on a full-Moon night on 6 May. Will there be a full Moon on every one of her birthdays? Give a reason.',a:'<b>No.</b> Her birthday is fixed in the solar (Gregorian) calendar, which follows Earth’s 365¼-day trip round the Sun. Full Moons come about every <b>29.5 days</b>, and 12 lunar months (about 354 days) are about <b>11 days shorter</b> than a year, so the full Moon falls on a different date each May.'},
+      {marks:'3 marks',q:'“The phases of the Moon are caused by Earth’s shadow.” Is this correct? Explain how phases really happen, and what Earth’s shadow does cause.',a:'<b>Not correct.</b> The Sun always lights <b>half</b> of the Moon. As the Moon goes round Earth, we see different amounts of this lit half: none at new Moon (Moon between Sun and Earth), all of it at full Moon (Earth between Sun and Moon), and half at the quarters.<br>When Earth’s shadow falls on the Moon we get a <b>lunar eclipse</b>, which happens only now and then.'},
+      {marks:'3 marks',q:'Why do festivals like Eid move through the seasons, while Diwali always comes in autumn? What is an Adhik Maas?',a:'Eid follows the <b>lunar</b> Hijri calendar of about 354 days, so it comes about <b>11 days earlier</b> each year and passes through all seasons in about 33 years.<br>Diwali follows a <b>lunisolar</b> calendar. Its months follow the Moon, but an extra month, the <b>Adhik Maas</b>, is added every 2 to 3 years to make up the 11-day yearly gap, so Diwali stays in October or November.'},
+      {marks:'5 marks',q:'(a) Name the natural cycle behind a day, a month and a year. (b) Why do we have leap years? Is 2100 a leap year? (c) If we stopped having leap years, about how long would it take for the calendar to slip by 30 days? About how long before 15 August falls in winter?',a:'(a) Day: <b>Earth spinning</b> on its axis. Month: the <b>Moon going round Earth</b> (phases repeat about every 29.5 days). Year: <b>Earth going round the Sun</b> (about 365¼ days).<br>(b) A calendar year has 365 days, so about <b>¼ day</b> is left over each year. Every 4 years these add up to one day, so 29 February is added. Century years are leap years only if divisible by 400, so <b>2100 is not</b> a leap year.<br>(c) The calendar slips ¼ day a year, so 30 days takes 30 ÷ ¼ = <b>120 years</b>. Moving 15 August from the monsoon into winter needs about 4 months of slip: 4 × 120 ≈ <b>480 years</b>, roughly 500 years.'}
+    ]}
+};
+function shuffleA(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+/* spread the right answers around: move each correct option to a varied place */
+(function(){ let n=0; const mix=Q=>{ if(!Q||!Q.opts||Q.a!==0) return; const k=(n++*2+1)%Q.opts.length; const o=Q.opts.slice(); const right=o.shift(); o.splice(k,0,right); Q.opts=o; Q.a=k; };
+  window.CONTENT.ideas.forEach(s=>s.widgets.forEach(w=>(w.qs||[]).forEach(mix))); })();
+J.mount(window.CONTENT, document.getElementById('app'));
+
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
