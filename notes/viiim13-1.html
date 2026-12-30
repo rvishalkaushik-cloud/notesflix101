@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiim13-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Algebra Play · Class 8 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Maths, Ganita Prakash Part 2 Chapter 6 Algebra Play, with Riya and Kabir. It explains think-of-a-number tricks with algebra (double, add 4, halve, take away x always gives 2; changing what you add changes the answer), the birthday guessing trick (month × 5 + 6, × 4 + 9, × 5 + date = 100M + D + 165, so 1269 means 4 November), number pyramids (top = a + 2b + c, and a + 3b + 3c + d for four rows), Virahanka–Fibonacci pyramids (the top is the (2n − 1)th number), calendar grids (a 3 × 3 box adds to 9 × the centre, a plus shape to 5 × the centre), shape grid puzzles solved with two equations, the largest product of a two-digit and a one-digit number (53 × 9 = 477, 31 × 7 = 217), divisibility tricks (a number and its reverse: difference 9(a − b), sum 11(a + b); abc + bca + cab = 111(a + b + c); abcabc = abc × 7 × 11 × 13), making and balancing linear equations (mother and daughter ages, Gauri and Naina’s cows, 55 heads and 150 legs, the dosa cart) and Karim and the genie (8n − 7c), through a trick maker, birthday decoder, missing-brick slider, Fibonacci pyramid, calendar box mover, shape solver, product ordering, reverse lab, balance scale, genie game, quizzes, an Arcade, a Remember card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* shared read-outs, tool buttons and number taps */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+/* shared additions: wide taps, rows, slider row */
+.tg.wide{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.tg.wide .tn{font-size:17px;padding:4px 6px;min-height:46px}
+.trk{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.trow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:14px;padding:4px 12px;font:700 17px Fredoka,sans-serif}
+.trow b{font-size:20px;color:var(--purple);white-space:nowrap}
+.trow.pop{animation:pop .4s cubic-bezier(.3,1.7,.5,1)}
+.sl{display:flex;align-items:center;gap:8px;margin-top:4px}
+.sl input{flex:1;min-width:0;margin:0}
+.sl .btn{flex:0 0 auto;padding:6px 12px;font-size:18px}
+.rd.big{font-size:21px}
+@media (max-width:380px){ .rd{font-size:15px} .rd.big{font-size:18px} .tools .btn{font-size:15px;padding:6px 10px} .tn{font-size:16px} .ch{min-width:38px;height:40px;font-size:17px} .trow{font-size:15px} .tg.wide{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))} }
+/* class 8 additions: slider labels, figures */
+.sln{flex:0 0 auto;min-width:62px;font:700 16px Fredoka,sans-serif;white-space:nowrap}
+.apic{background:#fff;border-radius:16px;margin:6px auto 0;max-width:340px}
+.exfig{background:#fff;border-radius:14px;margin-top:6px}
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+
+<!--nf-seo--><meta name="description" content="Class 8 Mathematics · Algebra Play: Animated lesson on Ganita Prakash Class 8 Chapter 13: number tricks, pyramids, calendar grids, puzzles, divisibility and balance-scale equations explained with algebra, plus practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Algebra Play — The Algebra Magic Show","description":"Class 8 Mathematics · Algebra Play: Animated lesson on Ganita Prakash Class 8 Chapter 13: number tricks, pyramids, calendar grids, puzzles, divisibility and balance-scale equations explained with algebra, plus practice questions.","url":"https://notesflix101.com/notes/viiim13-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Algebra Play","isPartOf":{"@type":"Course","name":"Class 8 Mathematics notes","url":"https://notesflix101.com/learn/viii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:'',q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    shuffle(Q.opts.map((o,i)=>i)).forEach(i=>{ const b=h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},Q.opts[i]); b._i=i; row.append(b); }); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>{ const b=[...row.children].find(x=>x._i===i); b&&b.click(); }; w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'+(cfg.wide?' wide':'')}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    R.nums.forEach(v=>{ const b=h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* ---------- shared round helpers and the one-value slider ---------- */
+function thenQ(w,q2,opts,T,done){ q2.textContent=T.ask; opts.innerHTML=''; shuffle(T.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>w._pick(o,e.currentTarget)},String(o))));
+  w._pick=(o,b)=>{ if(w._ph!=='then') return false; if(o!==T.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(T.hint||'Not quite. Look again!','oops','kabir'); return false; } if(b) b.classList.add('ok'); w._ph='done'; done(); return true; }; }
+const pickBy = (w,opts) => o => w._pick?w._pick(o,[...opts.children].find(x=>x.textContent===String(o))):false;
+function ending(w,R,cfg,r,nx,el){ w.say(R.why,'cheer'); confetti(el); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+
+/* slider: move to the value that fits, then press Check. rounds {lo,hi,v0,goal,pic(v),read(v),ask,up,down,then,why} */
+W.slide = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎚️',c,names); let r=0, R, v; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), inp=h('input',{type:'range','aria-label':cfg.title}),
+    bm=h('button',{class:'btn ghost','aria-label':'minus 1',onclick:()=>set(v-1)},'−'), bp=h('button',{class:'btn ghost','aria-label':'plus 1',onclick:()=>set(v+1)},'+'),
+    ck=h('button',{class:'btn y',onclick:()=>check()},cfg.checkBtn||'Check ✓'), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  inp.addEventListener('input',()=>set(+inp.value));
+  w.body.append(q,d,rd,h('div',{class:'sl'},bm,inp,bp),h('div',{class:'row'},ck),q2,opts,h('div',{class:'row'},re,nx));
+  function draw(){ st.set(R.pic(v).flat(Infinity),R.read(v)); rd.textContent=R.read(v); }
+  function load(){ R=cfg.rounds[r]; v=R.v0; w._ph='move'; inp.min=R.lo; inp.max=R.hi; inp.step=1; inp.value=v; inp.disabled=bm.disabled=bp.disabled=false; ck.style.display=''; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function set(x){ if(w._ph!=='move') return false; x=Math.max(R.lo,Math.min(R.hi,Math.round(x))); inp.value=x; if(x===v) return true; v=x; draw(); return true; }
+  function check(){ if(w._ph!=='move') return false;
+    if(R.okf?!R.okf(v):v!==R.goal){ w.say(sayF(v<R.goal?(R.up||cfg.up||'Not yet. Go higher!'):(R.down||cfg.down||'Too far. Come back a little!'),v),'oops','kabir'); shakeIt(rd); return false; }
+    inp.disabled=bm.disabled=bp.disabled=true; ck.style.display='none';
+    if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>ending(w,R,cfg,r,nx,d)); w.say(cfg.thenHello||'Spot on! One more question.','wow','riya'); } else { w._ph='done'; ending(w,R,cfg,r,nx,d); } return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.check=check; w.R=()=>R; w.v=()=>v; w.pick=pickBy(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=st.svg;
+  w.solve=()=>{ set(R.goal); check(); if(w._ph==='then') w.pick(R.then.a); return w._ph==='done'; };
+  return w; };
+
+
+/* ---------- CLASS 8 · KIT: pieces, labels, pills and side measures ---------- */
+const K = J.K = {};
+const SUPS='⁰¹²³⁴⁵⁶⁷⁸⁹', SUPX={'⁻':'−','⁺':'+','ⁿ':'n','ᵃ':'a','ᵇ':'b','ᵐ':'m','ᵖ':'p'};
+K.up = v => String(v).split('').map(ch=>{ const i='0123456789'.indexOf(ch); return i>=0?SUPS[i]:(ch==='-'||ch==='−')?'⁻':ch==='+'?'⁺':ch==='n'?'ⁿ':ch; }).join('');
+K.dn = s => String(s).split('').map(ch=>{ const i=SUPS.indexOf(ch); return i>=0?String(i):(SUPX[ch]||ch); }).join('');
+/* SVG text: ¹ ² ³ stay as they are (every font has them); rarer superscripts become small raised tspans */
+K.sv = (t,size) => { t=String(t); size=size||18; if(!/[⁰⁴-⁹⁻⁺ⁿᵃᵇᵐᵖ]/.test(t)) return t; const up=r1(size*.4), fs=r1(size*.64); let out='', raised=false;
+  t.split(/([⁰⁴-⁹⁻⁺ⁿᵃᵇᵐᵖ]+)/).forEach((seg,i)=>{ if(!seg) return; if(i%2){ out+=`<tspan dy="-${up}" font-size="${fs}">${K.dn(seg)}</tspan>`; raised=true; } else { out+=`<tspan${raised?` dy="${up}"`:''}>${seg}</tspan>`; raised=false; } });
+  return out; };
+K.T = (id,x,y,t,size,c,d,anc) => ({k:'tx'+id+':'+t,x,y,s:S.text(0,0,K.sv(t,size||16),size||16,c||PAL.ink,anc),a:'pop',d});
+K.PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=Math.round(K.dn(t).length*fz*.55+22); return {k:'pl'+id+':'+t,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${Math.round(fz*.36)}" font-size="${fz}" ${FONT} text-anchor="middle" fill="#fff">${K.sv(t,fz)}</text>`,a:'pop',d}; };
+/* bottom label that shrinks to fit */
+K.LB = (t,y,c) => { const n=K.dn(t).length; const fz=Math.min(18,Math.floor(500/Math.max(1,n))); return K.T('lb',160,y||190,t,fz,c||PAL.ink,.15); };
+/* light piece colours */
+const LT = K.LT = {y:'#FFE680',b:'#A8E4FF',p:'#FFC2E0',g:'#C3F0A8',v:'#DCCBFF',o:'#FFCC99',r:'#FF9A9A',w:'#FFFFFF'};
+/* a rectangle piece: top-left (x,y), size w × h, colour c, label t. Same id on the next step = it slides (and turns with o.r) */
+K.R = (id,x,y,w,h,c,t,o) => { o=o||{}; w=Math.max(0,w); h=Math.max(0,h); let lab='';
+  if(t){ const n=Math.max(1,K.dn(t).length); const fz=o.fz||Math.min(18,h*.5,(w-4)/(n*.62)); if(fz>=8) lab=`<text x="${r1(w/2)}" y="${r1(h/2+fz*.36)}" font-size="${r1(fz)}" ${FONT} text-anchor="middle" fill="${o.tc||PAL.ink}">${K.sv(t,fz)}</text>`; }
+  return {k:'R'+id,x,y,r:o.r,s:`<rect width="${r1(w)}" height="${r1(h)}" rx="${o.rx!=null?o.rx:3}" fill="${c}" fill-opacity="${o.op||1}" stroke="${o.sc||shade(c,-.4)}" stroke-width="${o.sw||2}"${o.dash?' stroke-dasharray="5 4"':''}/>`+lab,a:o.a||'pop',d:o.d}; };
+/* a side measure: a line with end ticks and a label (above a horizontal line, left of a vertical one) */
+K.side = (id,x1,y1,x2,y2,t,c,o) => { o=o||{}; c=c||PAL.purple; const hz=Math.abs(y1-y2)<.5, fz=o.fz||14;
+  let s=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2"/>`+(hz?`<path d="M${x1} ${y1-4}V${y1+4}M${x2} ${y2-4}V${y2+4}" stroke="${c}" stroke-width="2"/>`:`<path d="M${x1-4} ${y1}H${x1+4}M${x2-4} ${y2}H${x2+4}" stroke="${c}" stroke-width="2"/>`);
+  const tx=hz?(x1+x2)/2:(o.right?x1+6:x1-6), ty=hz?(o.below?y1+fz+3:y1-6):(y1+y2)/2+fz*.36;
+  s+=S.text(tx,ty,K.sv(t,fz),fz,c,hz?'middle':(o.right?'start':'end')); return {k:'sd'+id+':'+t,s,a:'fade',d:o.d}; };
+/* a grid of small square tiles: cells [[row,col,colour]], cell size z, top-left (x,y). Each tile keeps its key so it can move */
+K.tile = (id,x,y,z,c,t) => ({k:'tl'+id,x,y,s:`<rect width="${z-2}" height="${z-2}" rx="${r1(z*.18)}" fill="${c}" stroke="${shade(c,-.4)}" stroke-width="1.5"/>`+(t?`<text x="${r1(z/2-1)}" y="${r1(z/2+4)}" font-size="${r1(z*.42)}" ${FONT} text-anchor="middle" fill="${PAL.ink}">${t}</text>`:''),a:'pop'});
+/* a static picture (exam figures) */
+K.svg = (items,lab,vh) => `<svg viewBox="0 0 320 ${vh||200}" role="img" aria-label="${lab||''}" style="width:100%;max-width:420px;display:block;margin:6px auto">`+items.flat(Infinity).map(it=>`<g transform="translate(${it.x||0} ${it.y||0})${it.r?` rotate(${it.r})`:''}">${it.s}</g>`).join('')+'</svg>';
+
+/* ---------- CLASS 8 · WIDGET: two sliders ---------- */
+/* two sliders (a and b): rounds {a:{lo,hi,st,v0}, b:{…}, la, lb, pic(a,b), read(a,b), ok(a,b), hint(a,b), sol:[a,b], ask, then, why} */
+W.ab = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎚️',c,names); let r=0, R, va, vb; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'});
+  const mk=k=>{ const lab=h('b',{class:'sln'}), inp=h('input',{type:'range','aria-label':k}), m=h('button',{class:'btn ghost','aria-label':k+' minus'},'−'), p=h('button',{class:'btn ghost','aria-label':k+' plus'},'+'); return {lab,inp,m,p,row:h('div',{class:'sl'},lab,m,inp,p)}; };
+  const A=mk('a'), B=mk('b'), ck=h('button',{class:'btn y',onclick:()=>check()},cfg.checkBtn||'Check ✓'), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  A.inp.addEventListener('input',()=>set(+A.inp.value,vb)); B.inp.addEventListener('input',()=>set(va,+B.inp.value));
+  A.m.onclick=()=>set(va-(R.a.st||1),vb); A.p.onclick=()=>set(va+(R.a.st||1),vb); B.m.onclick=()=>set(va,vb-(R.b.st||1)); B.p.onclick=()=>set(va,vb+(R.b.st||1));
+  w.body.append(q,d,rd,A.row,B.row,h('div',{class:'row'},ck),q2,opts,h('div',{class:'row'},re,nx));
+  const cl=(v,S)=>{ const s=S.st||1; return Math.max(S.lo,Math.min(S.hi,S.lo+Math.round((v-S.lo)/s)*s)); };
+  function draw(){ A.lab.textContent=`${R.la||'a'} = ${va}`; B.lab.textContent=`${R.lb||'b'} = ${vb}`; const t=R.read(va,vb); st.set(R.pic(va,vb).flat(Infinity).filter(Boolean),t); rd.textContent=t; }
+  function lock(on){ [A.inp,A.m,A.p,B.inp,B.m,B.p].forEach(e=>e.disabled=on); ck.style.display=on?'none':''; }
+  function load(){ R=cfg.rounds[r]; va=R.a.v0; vb=R.b.v0; w._ph='move'; [[A,R.a],[B,R.b]].forEach(([X,S])=>{ X.inp.min=S.lo; X.inp.max=S.hi; X.inp.step=S.st||1; }); A.inp.value=va; B.inp.value=vb;
+    lock(false); q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function set(x,y){ if(w._ph!=='move') return false; x=cl(x,R.a); y=cl(y,R.b); A.inp.value=x; B.inp.value=y; if(x===va&&y===vb) return true; va=x; vb=y; draw(); return true; }
+  function check(){ if(w._ph!=='move') return false;
+    if(!R.ok(va,vb)){ w.say(R.hint?R.hint(va,vb):ui.tryAgain,'oops','kabir'); shakeIt(rd); return false; }
+    lock(true); if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>ending(w,R,cfg,r,nx,d)); w.say(cfg.thenHello||'Spot on! One more question.','wow','riya'); } else { w._ph='done'; ending(w,R,cfg,r,nx,d); } return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.check=check; w.R=()=>R; w.v=()=>[va,vb]; w.pick=pickBy(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=st.svg;
+  w.solve=()=>{ set(R.sol[0],R.sol[1]); check(); if(w._ph==='then') w.pick(R.then.a); return w._ph==='done'; };
+  return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):'',h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):'',b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 8 Maths · Ganita Prakash Part 2 · Chapter 6 · Algebra Play
+    (All wording is original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, K = J.K, L = K.LT;
+const shuffle = J.shuffle;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lb,o) => ({kind:'sc',n:0,o:Object.assign({items:[items,lb?K.LB(lb):null].flat(Infinity).filter(Boolean)},o||{})});
+const R = K.R, T = K.T, PILL = K.PILL;
+const fm = v => Number.isInteger(v)?String(v):String(Math.round(v*10)/10);
+const FT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+
+/* idea 1: a bag that hides x, and counters */
+const BAG = (id,x,y,o) => { o=o||{}; const c=o.c||P.purple; return {k:'bag'+id,x,y,s:`<g opacity="${o.op||1}"><path d="M-9 -15 L9 -15 L13 -9 Q24 6 18 16 Q10 22 0 22 Q-10 22 -18 16 Q-24 6 -13 -9 Z" fill="${c}" stroke="${J.shade(c,-.35)}" stroke-width="2.5"/><path d="M-11 -9 Q0 -4 11 -9" fill="none" stroke="${P.sun}" stroke-width="3"/><text y="12" font-size="18" ${FT} text-anchor="middle" fill="#fff">x</text></g>`,a:o.a||'pop',d:o.d}; };
+const BD = (id,x,y,o) => { o=o||{}; return {k:'bd'+id,x,y,s:`<g opacity="${o.op||1}">${S.bead(0,0,9,o.c||P.sun)}</g>`,a:'drop',d:o.d}; };
+
+/* ideas 3 & 4: a brick pyramid. rows bottom → top; hl = ["r_i"] bricks to light up */
+const ROWC = [L.o,L.y,L.b,L.p];
+const PYR = (rows,o) => { o=o||{}; const n=rows[0].length, W=Math.min(84,290/n), H=30, y0=o.y0||130; const it=[];
+  rows.forEach((row,r)=>row.forEach((t,i)=>{ const x=160-(n-r)*W/2+i*W, y=y0-r*(H+4), key=r+'_'+i; const hl=(o.hl||[]).includes(key);
+    it.push(R('p'+key,x+2,y,W-4,H,hl?P.sun:ROWC[r%4],String(t),{d:o.stag?r*.25:undefined,dash:t==='?'})); }));
+  return it; };
+const PYRS = (bot) => { const rows=[bot.slice()]; while(rows[rows.length-1].length>1){ const p=rows[rows.length-1]; rows.push(p.slice(1).map((v,i)=>p[i]+v)); } return rows; };
+
+/* idea 5: a calendar month (date 1 sits in the 2nd column), with a 3 × 3 box or a plus shape */
+const CW=38, CH=26, CX=160-3.5*CW, CY=24;
+const cpos = d => [CX+(d%7)*CW, CY+Math.floor(d/7)*CH];
+const okBox = m => m-8>=1 && m+8<=31 && m%7>=1 && m%7<=5;
+const okPlus = m => m-7>=1 && m+7<=31 && m%7>=1 && m%7<=5;
+const CAL = (o) => { o=o||{}; const on=new Set(o.on||[]); let s='';
+  for(let d=1; d<=31; d++){ const [x,y]=cpos(d); const hot=on.has(d);
+    s+=`<rect x="${x+1}" y="${y+1}" width="${CW-2}" height="${CH-2}" rx="5" fill="${hot?P.sun:'#fff'}" stroke="${hot?P.orange:'#D8D0EE'}" stroke-width="${hot?2:1.2}"/><text x="${x+CW/2}" y="${y+CH/2+5}" font-size="14" ${FT} text-anchor="middle" fill="${P.ink}">${d}</text>`; }
+  ['M','T','W','T','F','S','S'].forEach((t,i)=>{ s+=`<text x="${CX+i*CW+CW/2}" y="${CY-6}" font-size="11" ${FT} text-anchor="middle" fill="${P.purple}">${t}</text>`; });
+  const it=[{k:'cal',s,a:'fade'}];
+  if(o.box!=null){ const [x,y]=cpos(o.box-8); it.push({k:'hbox',x,y,s:`<rect width="${3*CW}" height="${3*CH}" rx="7" fill="none" stroke="${P.pink}" stroke-width="4"/>`,a:'fade'}); }
+  return it; };
+const boxSet = m => [m-8,m-7,m-6,m-1,m,m+1,m+6,m+7,m+8];
+const plusSet = m => [m-7,m-1,m,m+1,m+7];
+const sum = a => a.reduce((x,y)=>x+y,0);
+
+/* idea 6: shapes that hide numbers */
+const SHP = (kind,x,y,val,c) => { const t=val==null?'?':String(val); let g;
+  if(kind==='s') g=`<rect x="-17" y="-17" width="34" height="34" rx="5" fill="${c||P.sky}" stroke="${J.shade(c||P.sky,-.35)}" stroke-width="2.5"/>`;
+  else if(kind==='c') g=`<circle r="18" fill="${c||P.red}" stroke="${J.shade(c||P.red,-.35)}" stroke-width="2.5"/>`;
+  else if(kind==='d') g=`<path d="M0 -21 L21 0 L0 21 L-21 0Z" fill="${c||P.purple}" stroke="${J.shade(c||P.purple,-.35)}" stroke-width="2.5"/>`;
+  else g=`<path d="M0 -20 L21 16 L-21 16Z" fill="${c||P.lime}" stroke="${J.shade(c||P.lime,-.35)}" stroke-width="2.5"/>`;
+  return `<g transform="translate(${x} ${y})">${g}<text y="${kind==='t'?11:6}" font-size="${t.length>1?14:17}" ${FT} text-anchor="middle" fill="#fff">${t}</text></g>`; };
+/* rows [{sh:['s','s','c'], sum:27}], vals {s:11,c:5} or null */
+const SG = (rows,vals,o) => { o=o||{}; const it=[];
+  rows.forEach((rw,i)=>{ const y=42+i*58; let s=''; rw.sh.forEach((k,j)=>{ s+=SHP(k,44+j*56,0,vals?vals[k]:null); if(j<rw.sh.length-1) s+=`<text x="${72+j*56}" y="7" font-size="20" ${FT} text-anchor="middle" fill="${P.ink}">+</text>`; });
+    s+=`<text x="${44+rw.sh.length*56-20}" y="7" font-size="20" ${FT} fill="${P.ink}">= ${rw.sum}</text>`; it.push({k:'row'+i+':'+rw.sh.join(''),x:0,y,s,a:'pop',d:i*.2});
+    if(vals){ const got=sum(rw.sh.map(k=>vals[k])); it.push(PILL('chk'+i,272,y,got===rw.sum?`${got} ✓`:`${got} ✗`,got===rw.sum?P.lime:P.red,0,15)); } });
+  return it; };
+
+/* idea 9: a balance with two pans. heavier pan goes down */
+const BAL = (lt,lv,rt,rv,o) => { o=o||{}; const d=rv-lv, th=d===0?0:Math.sign(d)*Math.min(10,3+9*Math.abs(d)/Math.max(1,Math.abs(lv),Math.abs(rv))), a=th*Math.PI/180, px=160, py=50, arm=104;
+  const pan=(id,x,y,t,v,c)=>({k:'pan'+id,x,y,s:`<path d="M0 0 L-38 40 M0 0 L38 40" stroke="${P.ink}" stroke-width="1.6" opacity=".6"/><path d="M-44 40 L44 40 Q36 56 0 56 Q-36 56 -44 40Z" fill="${c}" stroke="${J.shade(c,-.35)}" stroke-width="2"/>`+S.text(0,76,K.sv(t,t.length>12?12:15),t.length>12?12:15,P.ink)+(v!=null?S.text(0,94,String(v),17,J.shade(c,-.45)):''),a:'fade'});
+  return [{k:'stand',s:`<path d="M${px} ${py} L${px-22} 156 L${px+22} 156Z" fill="${L.v}" stroke="${P.purple}" stroke-width="2"/><rect x="${px-44}" y="153" width="88" height="9" rx="4.5" fill="${P.purple}"/>`,a:'fade'},
+    {k:'beam',x:px,y:py,r:th,s:`<rect x="${-arm-6}" y="-5" width="${2*arm+12}" height="10" rx="5" fill="${P.orange}" stroke="${J.shade(P.orange,-.35)}" stroke-width="2"/><circle r="8" fill="${P.sun}" stroke="${P.ink}" stroke-width="2"/>`,a:'fade'},
+    pan('L',px-arm*Math.cos(a),py-arm*Math.sin(a),lt,o.hide?null:lv,o.lc||L.b), pan('R',px+arm*Math.cos(a),py+arm*Math.sin(a),rt,o.hide?null:rv,o.rc||L.p),
+    o.lb!==false?K.LB(o.lb||(d===0?'Balanced!':lv>rv?'Left side is heavier':'Right side is heavier'),192,d===0?P.lime:P.red):null].filter(Boolean); };
+
+const LAMP = (id,x,y,z) => ({k:'lp'+id,x,y,s:`<g transform="scale(${z||1})"><path d="M-2 -6 Q-9 -16 0 -30 Q9 -16 2 -6Z" fill="${P.sun}" stroke="${P.orange}" stroke-width="2"/><path d="M-26 -4 Q0 26 26 -4 Q0 4 -26 -4Z" fill="${P.orange}" stroke="${J.shade(P.orange,-.35)}" stroke-width="2"/><path d="M22 -4 L34 -12 L28 0Z" fill="${P.orange}" stroke="${J.shade(P.orange,-.35)}" stroke-width="2"/></g>`,a:'pop'});
+/* idea 10: the genie game, n coins, charge c, three rounds */
+const GROUNDS = (n,c) => { const out=[]; let v=n; for(let i=0;i<3;i++){ const dbl=2*v, after=dbl-c; out.push({v,dbl,after}); v=after; } return out; };
+const GEN = (n,c) => { const rs=GROUNDS(n,c); let bad=false; const it=[LAMP('lamp',296,176,.8)];
+  rs.forEach((r,i)=>{ if(bad) return; const ok=r.after>=0; it.push(PILL('g'+i,170,36+i*46,`Round ${i+1}: ${r.v} × 2 = ${r.dbl}, pay ${c} → ${ok?r.after:'✗'}`,ok?[P.sky,P.purple,P.orange][i]:P.red,i*.15,14)); if(!ok) bad=true; });
+  const end=rs[2].after; it.push(K.LB(bad?'Not enough coins to pay!':`Karim ends with ${end} coins`,186,bad?P.red:P.ink)); return it; };
+const COINS = (id,n,y,c) => { const it=[], per=Math.min(n,16), gap=16, x0=160-(per-1)*gap/2; for(let i=0;i<n;i++){ it.push({k:'cn'+id+i,x:x0+(i%16)*gap,y:y+Math.floor(i/16)*16,s:S.bead(0,0,6.5,c||P.sun),a:'drop',d:i*.02}); } return it; };
+
+/* idea 2: a calendar page */
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const PAGE = (id,x,y,m,d) => ({k:'pg'+id+':'+m+'_'+d,x,y,s:`<rect x="-44" y="-40" width="88" height="80" rx="10" fill="#fff" stroke="${P.ink}" stroke-width="2.5"/><path d="M-44 -30 Q-44 -40 -34 -40 L34 -40 Q44 -40 44 -30 L44 -16 L-44 -16Z" fill="${P.red}"/><text y="-23" font-size="${MONTHS[m-1].length>7?11:13}" ${FT} text-anchor="middle" fill="#fff">${MONTHS[m-1]}</text><text y="26" font-size="34" ${FT} text-anchor="middle" fill="${P.ink}">${d}</text>`,a:'pop'});
+
+/* idea 8: digit chips */
+const DIG = (id,x,y,t,c,d) => ({k:'dg'+id+':'+t,x,y,s:String(t).split('').map((ch,i,arr)=>S.chip((i-(arr.length-1)/2)*36,0,ch,c,32)).join(''),a:'pop',d});
+
+window.CONTENT = {
+  meta:{
+    short:'Algebra Play',
+    kicker:'Class 8 · Maths · Part 2 · Chapter 6',
+    title:'Algebra Play',
+    tag:'Number tricks, pyramids, calendar magic and puzzles, all cracked with letters!',
+    hello:'Every number trick has a secret. Algebra tells it!',
+    go:'Start playing ➜',
+    foot:'Ganita Prakash · Class 8 · Part 2 · Chapter 6 · Algebra Play · think-of-a-number tricks, the birthday trick, number pyramids, Virahanka–Fibonacci pyramids, calendar grids, shape puzzles, the largest product, divisibility tricks, balancing equations and the genie puzzle'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes!',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Think of a number ---------- */
+  { id:'trick', icon:'🎩', short:'Number tricks', title:'Think of a number!', color:P.purple, sub:'Why the answer is always the same',
+    scene:{steps:[
+    SAY(SCN([BAG('1',160,80)],'your secret number = x'),'Think of a number. Hide it: x','riya','happy','Any number at all!'),
+    SAY(SCN([BAG('1',120,80),BAG('2',190,80)],'double it: 2x'),'Double it: now two bags','kabir','think','Two bags, same number inside.'),
+    SAY(SCN([BAG('1',60,80),BAG('2',110,80),[0,1,2,3].map(i=>BD(i,165+i*30,82,{d:.2+i*.12}))],'add 4: 2x + 4'),'Add 4: two bags, four counters','riya','happy','Four counters join in.'),
+    SAY(SCN([BAG('1',60,60),BAG('2',60,130,{op:.35}),BD(0,110,62),BD(1,140,62),BD(2,110,132,{op:.35}),BD(3,140,132,{op:.35}),{k:'cut',s:`<path d="M30 96 H200" stroke="${P.pink}" stroke-width="3" stroke-dasharray="7 5"/>`,a:'fade'}],'halve it: x + 2'),'Halve it: keep one bag, two counters','kabir','wow','Half of 2x + 4 is x + 2.'),
+    SAY(SCN([BD(0,140,80),BD(1,180,80),PILL('two',160,130,'x + 2 − x = 2',P.purple,.2)],'take away x: always 2'),'Take away x: always 2!','riya','cheer','The bag is gone. 2 is left!'),
+    SAY(SCN([PILL('a',160,34,'Try 23',P.sky,0),PILL('b',160,74,'× 2 = 46,  + 4 = 50',P.orange,.3),PILL('c',160,114,'÷ 2 = 25,  − 23 = 2',P.pink,.6)],'any number gives 2'),'Try 23: 46, 50, 25, then 2','kabir','cheer','It works every time!'),
+    SAY(SCN([BAG('1',70,70),BD(0,120,72),BD(1,150,72),BD(2,180,72,{c:P.lime}),PILL('g',160,135,'(2x + 6) ÷ 2 − x = 3',P.lime,.3,15)],'add 6 → answer 3'),'Add 6 instead: the answer is 3','riya','think','Half of what you add!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Trick maker',how:'Change the number you add. Then press Check.',host:'riya',icon:'🎩',hello:'Your friend’s number is x. Pick what to add.',
+    rounds:[
+    {lo:2,hi:12,v0:4,goal:6,pic:v=>[PILL('t1',160,36,`x = 7: 14 → ${14+v} → ${fm((14+v)/2)} → ${fm(v/2)}`,P.sky,0,15),PILL('t2',160,82,`x = 20: 40 → ${40+v} → ${fm((40+v)/2)} → ${fm(v/2)}`,P.orange,.1,15),PILL('t3',160,128,`answer = ${fm(v/2)}`,v===6?P.lime:P.purple,.2,16),K.LB(`(2x + ${v}) ÷ 2 − x = ${fm(v/2)}`,182)],
+      read:v=>`Double, add ${v}, halve, take away x → ${fm(v/2)}`,ask:'Double, add ?, halve, take away x. Make the answer 3.',up:'The answer is too small. Add more!',down:'Too big. Add less!',
+      then:{ask:'The answer is always half of the number you…',opts:['add','think of','double'],a:'add',hint:'(2x + k) ÷ 2 − x = k ÷ 2'},why:'Add 6: (2x + 6) ÷ 2 − x = 3.'},
+    {lo:2,hi:12,v0:4,goal:10,pic:v=>[PILL('t1',160,36,`x = 7: 14 → ${14+v} → ${fm((14+v)/2)} → ${fm(v/2)}`,P.sky,0,15),PILL('t2',160,82,`x = 20: 40 → ${40+v} → ${fm((40+v)/2)} → ${fm(v/2)}`,P.orange,.1,15),PILL('t3',160,128,`answer = ${fm(v/2)}`,v===10?P.lime:P.purple,.2,16),K.LB(`(2x + ${v}) ÷ 2 − x = ${fm(v/2)}`,182)],
+      read:v=>`Double, add ${v}, halve, take away x → ${fm(v/2)}`,ask:'Now make the answer 5.',up:'Too small. Add more!',down:'Too big. Add less!',why:'Add 10: (2x + 10) ÷ 2 − x = 5.'},
+    {lo:5,hi:40,v0:10,goal:25,pic:v=>[PILL('t1',160,36,`x = 4: 20 → ${20+v} → ${fm((20+v)/5)} → ${fm(v/5)}`,P.sky,0,15),PILL('t2',160,82,`x = 18: 90 → ${90+v} → ${fm((90+v)/5)} → ${fm(v/5)}`,P.orange,.1,15),PILL('t3',160,128,`answer = ${fm(v/5)}`,v===25?P.lime:P.purple,.2,16),K.LB(`(5x + ${v}) ÷ 5 − x = ${fm(v/5)}`,182)],
+      read:v=>`× 5, add ${v}, ÷ 5, take away x → ${fm(v/5)}`,ask:'New trick: × 5, add ?, ÷ 5, take away x. Make the answer 5.',up:'Too small. Add more!',down:'Too big. Add less!',
+      then:{ask:'(5x + 25) ÷ 5 = ?',opts:['x + 5','x + 25','5x + 5'],a:'x + 5',hint:'Divide each part by 5.'},why:'(5x + 25) ÷ 5 − x = x + 5 − x = 5.'}],end:'Trick maker!'},
+    {type:'quiz',title:'Why does it work?',how:'Tap the right answer.',
+    qs:[
+    {q:'Think of x. Double it, add 4, halve it. You now have…',opts:['x + 2','2x + 2','x + 4'],a:0,why:'(2x + 4) ÷ 2 = x + 2.',hint:'Halve both parts: 2x and 4.'},
+    {q:'Riya picks 23. Double, add 4, halve, take away 23. She gets…',opts:['25','2','23'],a:1,why:'46 → 50 → 25 → 2.',hint:'Do it step by step.'},
+    {q:'Which step makes everyone get the same answer?',opts:['Adding 4','Picking a big number','Taking away x'],a:2,why:'Once x is taken away, the starting number does not matter.',hint:'Which step removes the bag?'},
+    {q:'Think of x. × 3, add 9, ÷ 3, take away x. Answer?',opts:['9','3','x'],a:1,why:'(3x + 9) ÷ 3 − x = x + 3 − x = 3.',hint:'Divide 9 by 3.'}
+    ]}
+    ]},
+  /* ---------- 2. Birthday trick ---------- */
+  { id:'birthday', icon:'🎂', short:'Birthday trick', title:'The birthday guessing trick', color:P.pink, sub:'Month × 5, + 6, × 4, + 9, × 5, + date',
+    scene:{steps:[
+    SAY(SCN([PAGE('a',70,90,11,4),PILL('r1',220,50,'month × 5, + 6',P.sky,.2,14),PILL('r2',220,90,'× 4, + 9, × 5',P.orange,.4,14),PILL('r3',220,130,'+ date',P.pink,.6,14)],'tell me only the final answer'),'Kabir has a birthday trick','kabir','happy','Tell me your answer. I’ll guess!'),
+    SAY(SCN([PAGE('a',70,90,11,4),PILL('s1',220,60,'11 × 5 = 55',P.sky,0,15),PILL('s2',220,105,'55 + 6 = 61',P.sky,.3,15)],'birthday: 4 November, month 11'),'Month 11: × 5, then + 6 = 61','riya','think','I was born on 4 November.'),
+    SAY(SCN([PAGE('a',70,90,11,4),PILL('s3',220,60,'61 × 4 = 244',P.orange,0,15),PILL('s4',220,105,'244 + 9 = 253',P.orange,.3,15)],'keep going'),'× 4 is 244, + 9 is 253','riya','happy','Numbers are getting big!'),
+    SAY(SCN([PAGE('a',70,90,11,4),PILL('s5',220,60,'253 × 5 = 1265',P.pink,0,15),PILL('s6',220,105,'1265 + 4 = 1269',P.pink,.3,15)],'Riya says: 1269'),'× 5 is 1265, add date: 1269','riya','wow','My answer is 1269.'),
+    SAY(SCN([PILL('m1',160,34,'5M → 5M + 6 → 20M + 24',P.sky,0,14),PILL('m2',160,78,'→ 20M + 33 → 100M + 165',P.orange,.3,14),PILL('m3',160,122,'+ D → 100M + D + 165',P.pink,.6,15)],'M = month, D = date'),'Algebra: 100M + D + 165','kabir','think','So I just take away 165.'),
+    SAY(SCN([PILL('k1',160,40,'1269 − 165 = 1104',P.purple,0,16),{k:'mm',x:120,y:100,s:S.chip(-18,0,'1',P.sky,32)+S.chip(18,0,'1',P.sky,32),a:'pop',d:.3},{k:'dd',x:200,y:100,s:S.chip(-18,0,'0',P.pink,32)+S.chip(18,0,'4',P.pink,32),a:'pop',d:.5},T('ml',120,140,'month',14,P.sky,.4),T('dl',200,140,'date',14,P.pink,.6)],'11 | 04 → 4 November'),'1269 − 165 = 1104: 4 November!','kabir','cheer','Hundreds = month, the rest = date.')
+    ]},
+    widgets:[
+    {type:'ab',title:'Birthday decoder',how:'Set the month and the date that give this answer. Then press Check.',host:'kabir',icon:'🎂',la:'month',lb:'date',hello:'Answer = 100 × month + date + 165',
+    rounds:[
+    {a:{lo:1,hi:12,v0:6},b:{lo:1,hi:31,v0:15},pic:(m,d)=>[PAGE('p',80,90,m,d),PILL('ans',220,70,`answer ${100*m+d+165}`,100*m+d+165===1269?P.lime:P.purple,0,16),PILL('tg',220,112,'target 1269',P.orange,0,14)],read:(m,d)=>`100 × ${m} + ${d} + 165 = ${100*m+d+165}`,ok:(m,d)=>100*m+d+165===1269,sol:[11,4],
+      ask:'Riya’s answer was 1269. Find her birthday.',hint:(m,d)=>`You get ${100*m+d+165}. Try 1269 − 165 first.`,then:{ask:'So Riya’s birthday is…',opts:['4 November','11 April','12 June'],a:'4 November',hint:'1104: month 11, date 04.'},why:'1269 − 165 = 1104 → 4 November.'},
+    {a:{lo:1,hi:12,v0:6},b:{lo:1,hi:31,v0:15},pic:(m,d)=>[PAGE('p',80,90,m,d),PILL('ans',220,70,`answer ${100*m+d+165}`,100*m+d+165===394?P.lime:P.purple,0,16),PILL('tg',220,112,'target 394',P.orange,0,14)],read:(m,d)=>`100 × ${m} + ${d} + 165 = ${100*m+d+165}`,ok:(m,d)=>100*m+d+165===394,sol:[2,29],
+      ask:'Kabir’s friend says 394. Find the birthday.',hint:(m,d)=>`You get ${100*m+d+165}. Try 394 − 165 first.`,then:{ask:'29 February comes only in…',opts:['a leap year','every year','odd years'],a:'a leap year',hint:'February has 29 days once in 4 years.'},why:'394 − 165 = 229 → 29 February.'},
+    {a:{lo:1,hi:12,v0:6},b:{lo:1,hi:31,v0:15},pic:(m,d)=>[PAGE('p',80,90,m,d),PILL('ans',220,70,`answer ${100*m+d+165}`,100*m+d+165===296?P.lime:P.purple,0,16),PILL('tg',220,112,'target 296',P.orange,0,14)],read:(m,d)=>`100 × ${m} + ${d} + 165 = ${100*m+d+165}`,ok:(m,d)=>100*m+d+165===296,sol:[1,31],
+      ask:'Now decode 296.',hint:(m,d)=>`You get ${100*m+d+165}. Try 296 − 165 first.`,why:'296 − 165 = 131 → 31 January.'}],end:'Birthday decoder!'},
+    {type:'order',title:'Build the secret',how:'Tap the lines from first to last.',hello:'Which line comes first?',
+    rounds:[
+    {ask:'Follow month M through the trick.',items:[{t:'M × 5 = 5M'},{t:'+ 6 → 5M + 6'},{t:'× 4 → 20M + 24'},{t:'+ 9 → 20M + 33'},{t:'× 5 → 100M + 165'}],why:'So the answer is 100M + 165 + date.'},
+    {ask:'Decode the answer 394.',items:[{t:'394 − 165 = 229'},{t:'229 = 2 hundreds + 29'},{t:'month 2, date 29'},{t:'29 February'}],why:'Take away 165, then read hundreds and the rest.'}],end:'Secret builder!'}
+    ]},
+  /* ---------- 3. Number pyramids ---------- */
+  { id:'pyramid', icon:'🧱', short:'Pyramids', title:'Number pyramids', color:P.orange, sub:'Each brick is the sum of the two below',
+    scene:{steps:[
+    SAY(SCN([PYR([[4,13,8],['?','?'],['?']])],'add the two bricks below'),'Each brick = the two below, added','kabir','think','Bottom row: 4, 13 and 8.'),
+    SAY(SCN([PYR([[4,13,8],[17,21],['?']],{hl:['1_0','1_1']})],'4 + 13 = 17, 13 + 8 = 21'),'Middle row: 17 and 21','riya','happy','4 + 13 and 13 + 8.'),
+    SAY(SCN([PYR([[4,13,8],[17,21],[38]],{hl:['2_0']})],'17 + 21 = 38'),'Top brick: 17 + 21 = 38','kabir','wow','The top is 38!'),
+    SAY(SCN([PYR([['a','b','c'],['a + b','b + c'],['a + 2b + c']],{hl:['2_0']})],'top = a + 2b + c'),'In letters: top = a + 2b + c','riya','think','Why does b come twice?'),
+    SAY(SCN([PYR([['a','b','c'],['a + b','b + c'],['a + 2b + c']],{hl:['0_1','1_0','1_1']}),PILL('b2',250,30,'b is in both!',P.pink,.3,14)],'4 + 2 × 13 + 8 = 38 ✓'),'The middle brick counts twice','kabir','cheer','4 + 26 + 8 = 38. Same!'),
+    SAY(SCN([PYR([[7,'?',3],['?','?'],[32]],{hl:['0_1']}),PILL('eq',160,30,'7 + 2b + 3 = 32',P.purple,.3,15)],'2b = 22, so b = 11'),'Missing brick? Make an equation','riya','cheer','b = 11. Algebra finds it!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Missing brick',how:'Slide to fill the empty bottom brick. Then press Check.',host:'kabir',icon:'🧱',hello:'Top = a + 2b + c',
+    rounds:[
+    {lo:0,hi:20,v0:5,goal:11,pic:v=>[PYR(PYRS([7,v,3]),{hl:['0_1']}),K.LB('target top: 32',186)],read:v=>`top = 7 + 2 × ${v} + 3 = ${10+2*v}`,ask:'Bottom 7, ?, 3. The top must be 32.',up:'Top too small. Go higher!',down:'Top too big. Come back!',
+      then:{ask:'Which equation did you solve?',opts:['7 + 2b + 3 = 32','7 + b + 3 = 32','2(7 + b + 3) = 32'],a:'7 + 2b + 3 = 32',hint:'The middle counts twice.'},why:'7 + 22 + 3 = 32.'},
+    {lo:0,hi:40,v0:10,goal:25,pic:v=>[PYR(PYRS([10,14,v]),{hl:['0_2']}),K.LB('target top: 63',186)],read:v=>`top = 10 + 28 + ${v} = ${38+v}`,ask:'Bottom 10, 14, ?. The top must be 63.',up:'Top too small. Go higher!',down:'Top too big. Come back!',why:'10 + 2 × 14 + 25 = 63.'},
+    {lo:0,hi:20,v0:2,goal:11,pic:v=>[PYR(PYRS([v,5,9]),{hl:['0_0']}),K.LB('target top: 30',186)],read:v=>`top = ${v} + 10 + 9 = ${v+19}`,ask:'Bottom ?, 5, 9. The top must be 30.',up:'Top too small. Go higher!',down:'Top too big. Come back!',
+      then:{ask:'Bottom a, b, c. Top = ?',opts:['a + 2b + c','a + b + c','2a + b + 2c'],a:'a + 2b + c',hint:'Which brick is used twice?'},why:'11 + 10 + 9 = 30.'}],end:'Brick layer!'},
+    {type:'quiz',title:'Pyramid check',how:'Tap the right answer.',
+    qs:[
+    {q:'Bottom 4, 13, 8. Top = ?',opts:['25','38','34'],a:1,why:'4 + 26 + 8 = 38.',hint:'a + 2b + c'},
+    {q:'Bottom 10, 14, 25. Top = ?',opts:['63','49','77'],a:0,why:'10 + 28 + 25 = 63.',hint:'Double the middle one.'},
+    {q:'Top 20. Bottom 3, b, 5. b = ?',opts:['12','6','8'],a:1,why:'3 + 2b + 5 = 20, so 2b = 12, b = 6.',hint:'Make an equation.'},
+    {q:'Why is b counted twice?',opts:['b is the biggest','b sits under both middle bricks','b is at the top'],a:1,why:'b goes into a + b and into b + c.',hint:'Look at the middle row.'}
+    ]}
+    ]},
+  /* ---------- 4. Bigger pyramids and Fibonacci ---------- */
+  { id:'fib', icon:'🌻', short:'4-row pyramids', title:'Taller pyramids and Virahanka numbers', color:P.teal, sub:'a + 3b + 3c + d and Virahanka–Fibonacci numbers',
+    scene:{steps:[
+    SAY(SCN([PYR([['a','b','c','d'],['?','?','?'],['?','?'],['?']])],'four bricks at the bottom'),'A taller pyramid: four bottom bricks','kabir','think','Now the top is trickier.'),
+    SAY(SCN([PYR([['a','b','c','d'],['a+b','b+c','c+d'],['?','?'],['?']])],'second row: a + b, b + c, c + d'),'Row 2: add neighbours','riya','happy','Same rule as before.'),
+    SAY(SCN([PYR([['a','b','c','d'],['a+b','b+c','c+d'],['a+2b+c','b+2c+d'],['?']])],'row 3: a + 2b + c, b + 2c + d'),'Row 3: middle ones double up','kabir','wow','Just like the small pyramid!'),
+    SAY(SCN([PYR([['a','b','c','d'],['a+b','b+c','c+d'],['a+2b+c','b+2c+d'],['a+3b+3c+d']],{hl:['3_0']})],'top = a + 3b + 3c + d'),'Top: a + 3b + 3c + d','riya','cheer','Counts 1, 3, 3, 1!'),
+    SAY(SCN([PYR(PYRS([1,2,3,5]),{stag:1,hl:['3_0']})],'1, 2, 3, 5, 8, 13, 21 …'),'Bottom 1, 2, 3, 5: all Fibonacci!','kabir','wow','Every brick is a Virahanka number!'),
+    SAY(SCN([PYR(PYRS([1,2,3,5]),{hl:['3_0']})],'4 at the bottom → 21 is the 7th'),'Top is the (2n − 1)th number','riya','think','21 is the 7th: 1, 2, 3, 5, 8, 13, 21.')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Fibonacci pyramid',how:'Tap every number that appears above the bottom row.',icon:'🌻',host:'riya',hello:'Add neighbours, row by row.',foundWord:'Found',
+    hint:v=>`${v} is not in this pyramid. Add the neighbours.`,say:'Yes, it is in the pyramid!',
+    rounds:[
+    {ask:'Bottom row 1, 2, 3. Tap the numbers above it.',nums:[3,4,5,6,7,8,9,10],good:[3,5,8],then:{ask:'3 bricks at the bottom. The top is the…',opts:['5th number','3rd number','6th number'],a:'5th number',hint:'2 × 3 − 1'},why:'Rows: 3, 5, then 8. 8 is the 5th: 1, 2, 3, 5, 8.'},
+    {ask:'Bottom row 1, 2, 3, 5. Tap the numbers above it.',nums:[3,4,5,6,8,10,11,13,16,21],good:[3,5,8,13,21],then:{ask:'29 Fibonacci numbers at the bottom. The top is the…',opts:['57th number','58th number','29th number'],a:'57th number',hint:'2 × 29 − 1'},why:'Rows: 3, 5, 8; 8, 13; 21.'}],end:'Fibonacci finder!'},
+    {type:'quiz',title:'Taller pyramid check',how:'Tap the right answer.',
+    qs:[
+    {q:'Bottom 8, 19, 21, 13. Top = a + 3b + 3c + d = ?',opts:['61','122','141'],a:2,why:'8 + 57 + 63 + 13 = 141.',hint:'3 × 19 = 57, 3 × 21 = 63.'},
+    {q:'Bottom 7, 18, 19, 6. Top = ?',opts:['124','50','118'],a:0,why:'7 + 54 + 57 + 6 = 124.',hint:'a + 3b + 3c + d'},
+    {q:'Bottom 1, 2, 3, 5. Top = ?',opts:['11','21','13'],a:1,why:'1 + 6 + 9 + 5 = 21.',hint:'Use 1, 3, 3, 1.'},
+    {q:'3 rows give 1, 2, 1. 4 rows give 1, 3, 3, 1. What do 5 rows give?',opts:['1, 4, 4, 1','1, 5, 5, 1','1, 4, 6, 4, 1'],a:2,why:'Add neighbours: 1, 1 + 3, 3 + 3, 3 + 1, 1.',hint:'Add the counts like bricks.'}
+    ]}
+    ]},
+  /* ---------- 5. Calendar grids ---------- */
+  { id:'calendar', icon:'📅', short:'Calendar grids', title:'Fun with calendar grids', color:P.sky, sub:'3 × 3 boxes, plus shapes and rows',
+    scene:{steps:[
+    SAY(SCN([CAL({on:[10,11,17]}),PILL('r',62,180,'right: +1',P.orange,.3,13),PILL('dn',258,180,'down: +7',P.pink,.5,13)]),'Calendar rule: right +1, down +7','kabir','think','A week has 7 days.'),
+    SAY(SCN([CAL({on:boxSet(18),box:18})],'10 to 26 in a 3 × 3 box'),'Pick any 3 × 3 box','riya','happy','I chose 10, 11, 12 and below.'),
+    SAY(SCN([CAL({on:boxSet(18),box:18}),PILL('s',160,180,'sum 162 = 9 × 18',P.purple,.3,15)]),'Its sum: 162 = 9 × 18','kabir','wow','18 is the centre!'),
+    SAY(SCN([PILL('a1',160,34,'a,  a + 1,  a + 2',P.sky,0,15),PILL('a2',160,74,'a + 7,  a + 8,  a + 9',P.orange,.2,15),PILL('a3',160,114,'a + 14,  a + 15,  a + 16',P.pink,.4,15)],'sum = 9a + 72 = 9(a + 8)'),'Letters: 9a + 72 = 9 × centre','riya','think','a + 8 is the centre!'),
+    SAY(SCN([CAL({on:plusSet(8)}),PILL('s',160,180,'1 + 7 + 8 + 9 + 15 = 40 = 5 × 8',P.lime,.3,14)]),'Plus shape: 5 × the middle','kabir','cheer','5a + 35 = 5(a + 7).'),
+    SAY(SCN([CAL({on:[28,29,30]}),PILL('s',160,180,'28 + 29 + 30 = 87 = 3 × 29',P.orange,.3,14)]),'Three in a row: 3 × middle','riya','cheer','Every shape has a secret!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Box mover',how:'Slide to move the shape on the calendar. Then press Check.',host:'riya',icon:'📅',hello:'The slider sets the centre date.',
+    rounds:[
+    {lo:8,hi:23,v0:9,goal:18,okf:v=>okBox(v)&&9*v===162,pic:v=>okBox(v)?CAL({on:boxSet(v),box:v}):CAL({}),read:v=>okBox(v)?`centre ${v}: sum = 9 × ${v} = ${9*v}`:`centre ${v}: the box falls off the calendar!`,ask:'Move the 3 × 3 box so its dates add up to 162.',
+      up:v=>okBox(v)?`Sum ${9*v}. Too small: move on!`:'The box falls off the edge. Keep moving!',down:v=>okBox(v)?`Sum ${9*v}. Too big: come back!`:'The box falls off the edge. Come back!',
+      then:{ask:'Sum of a 3 × 3 box = 9 × …',opts:['the centre date','the first date','the last date'],a:'the centre date',hint:'9a + 72 = 9(a + 8)'},why:'Centre 18: 9 × 18 = 162.'},
+    {lo:8,hi:23,v0:16,goal:8,okf:v=>okPlus(v)&&5*v===40,pic:v=>CAL({on:okPlus(v)?plusSet(v):[]}),read:v=>okPlus(v)?`centre ${v}: sum = 5 × ${v} = ${5*v}`:`centre ${v}: the plus falls off the calendar!`,ask:'Move the plus shape so its five dates add up to 40.',
+      up:v=>okPlus(v)?`Sum ${5*v}. Too small!`:'Off the edge. Keep moving!',down:v=>okPlus(v)?`Sum ${5*v}. Too big: come back!`:'Off the edge. Come back!',why:'1 + 7 + 8 + 9 + 15 = 40 = 5 × 8.'},
+    {lo:8,hi:23,v0:20,goal:11,okf:v=>okBox(v)&&9*v===99,pic:v=>okBox(v)?CAL({on:boxSet(v),box:v}):CAL({}),read:v=>okBox(v)?`centre ${v}: sum = 9 × ${v} = ${9*v}`:`centre ${v}: the box falls off the calendar!`,ask:'Move the 3 × 3 box so its dates add up to 99.',
+      up:v=>okBox(v)?`Sum ${9*v}. Too small: move on!`:'Off the edge. Keep moving!',down:v=>okBox(v)?`Sum ${9*v}. Too big: come back!`:'Off the edge. Come back!',
+      then:{ask:'The top-left date of that box is…',opts:['3','2','11'],a:'3',hint:'Centre − 8'},why:'99 ÷ 9 = 11, and 11 − 8 = 3.'}],end:'Calendar wizard!'},
+    {type:'quiz',title:'Calendar secrets',how:'Tap the right answer.',
+    qs:[
+    {q:'A 3 × 3 calendar box has centre 20. Its sum is…',opts:['180','200','160'],a:0,why:'9 × 20 = 180.',hint:'9 × centre'},
+    {q:'A plus shape has centre m. Its sum is…',opts:['4m','5m','5m + 7'],a:1,why:'(m − 7) + (m − 1) + m + (m + 1) + (m + 7) = 5m.',hint:'The ± parts cancel.'},
+    {q:'Three dates in a row add up to 87. The middle date is…',opts:['28','30','29'],a:2,why:'3 × 29 = 87.',hint:'Sum = 3 × middle'},
+    {q:'A 2 × 2 box has top-left date a. Its sum is…',opts:['4a + 16','4a + 8','4a + 24'],a:0,why:'a + (a + 1) + (a + 7) + (a + 8) = 4a + 16.',hint:'Right +1, down +7.'}
+    ]}
+    ]},
+  /* ---------- 6. Shape puzzles ---------- */
+  { id:'shapes', icon:'🔷', short:'Shape puzzles', title:'Grid puzzles: shapes hide numbers', color:P.lime, sub:'Two clues, two unknowns',
+    scene:{steps:[
+    SAY(SCN([SG([{sh:['s','s','c'],sum:27},{sh:['c','c','s'],sum:21}],null)],'each shape hides a number'),'Each shape hides a secret number','kabir','think','Two clues. Can we crack it?'),
+    SAY(SCN([SG([{sh:['s','s','c'],sum:27},{sh:['c','c','s'],sum:21}],null),PILL('e1',160,150,'2s + c = 27 and s + 2c = 21',P.purple,.3,15)],'square = s, circle = c'),'Name them: square s, circle c','riya','happy','Now we have equations.'),
+    SAY(SCN([PILL('a',160,40,'add: 3s + 3c = 48',P.sky,0,16),PILL('b',160,90,'so s + c = 16',P.sky,.3,16)],'add the two clues'),'Add both clues: s + c = 16','kabir','wow','3s + 3c = 48.'),
+    SAY(SCN([PILL('a',160,40,'subtract: s − c = 6',P.orange,0,16),PILL('b',160,90,'s = 11,  c = 5',P.lime,.4,17)],'16 + 6 = 22, so 2s = 22'),'Subtract: s − c = 6','riya','think','So s = 11 and c = 5.'),
+    SAY(SCN([SG([{sh:['s','s','c'],sum:27},{sh:['c','c','s'],sum:21}],{s:11,c:5})],'22 + 5 = 27 ✓ · 10 + 11 = 21 ✓'),'Check both rows: it works!','kabir','cheer','Always check your answer.')
+    ]},
+    widgets:[
+    {type:'ab',title:'Shape solver',how:'Set the hidden numbers so every row adds up. Then press Check.',host:'kabir',icon:'🔷',hello:'Change one shape, both rows change.',
+    rounds:[
+    {la:'square',lb:'circle',a:{lo:1,hi:15,v0:5},b:{lo:1,hi:15,v0:5},pic:(a,b)=>SG([{sh:['s','s','c'],sum:27},{sh:['c','c','s'],sum:21}],{s:a,c:b}),read:(a,b)=>`rows: ${2*a+b} and ${a+2*b}`,ok:(a,b)=>2*a+b===27&&a+2*b===21,sol:[11,5],
+      ask:'Square + square + circle = 27. Circle + circle + square = 21.',hint:(a,b)=>`Rows give ${2*a+b} and ${a+2*b}. Need 27 and 21.`,then:{ask:'Square + circle = ?',opts:['16','11','27'],a:'16',hint:'(27 + 21) ÷ 3'},why:'Square 11, circle 5.'},
+    {la:'diamond',lb:'circle',a:{lo:1,hi:12,v0:3},b:{lo:1,hi:12,v0:3},pic:(a,b)=>SG([{sh:['c','d','d'],sum:18},{sh:['d','c','c'],sum:15}],{d:a,c:b}),read:(a,b)=>`rows: ${b+2*a} and ${a+2*b}`,ok:(a,b)=>b+2*a===18&&a+2*b===15,sol:[7,4],
+      ask:'Circle + 2 diamonds = 18. Diamond + 2 circles = 15.',hint:(a,b)=>`Rows give ${b+2*a} and ${a+2*b}. Need 18 and 15.`,why:'Diamond 7, circle 4: 4 + 14 = 18 and 7 + 8 = 15.'},
+    {la:'triangle',lb:'square',a:{lo:1,hi:12,v0:2},b:{lo:1,hi:12,v0:2},pic:(a,b)=>SG([{sh:['t','s'],sum:13},{sh:['t','t','s'],sum:21}],{t:a,s:b}),read:(a,b)=>`rows: ${a+b} and ${2*a+b}`,ok:(a,b)=>a+b===13&&2*a+b===21,sol:[8,5],
+      ask:'Triangle + square = 13. Two triangles + square = 21.',hint:(a,b)=>`Rows give ${a+b} and ${2*a+b}. Need 13 and 21.`,then:{ask:'Row 2 − row 1 gives the triangle. Triangle = ?',opts:['8','5','13'],a:'8',hint:'21 − 13'},why:'Triangle 8, square 5.'}],end:'Puzzle cracker!'},
+    {type:'quiz',title:'Crack the code',how:'Tap the right answer.',
+    qs:[
+    {q:'Square + square + circle = 27, and square = 11. Circle = ?',opts:['5','16','6'],a:0,why:'22 + c = 27, so c = 5.',hint:'27 − 22'},
+    {q:'2 apples + 1 banana = ₹40. 1 apple + 2 bananas = ₹35. Apple + banana = ?',opts:['₹75','₹25','₹20'],a:1,why:'Add: 3 apples + 3 bananas = ₹75, so one of each = ₹25.',hint:'Add both clues, then divide by 3.'},
+    {q:'Circle + circle = 10 and circle + triangle = 12. Triangle = ?',opts:['2','7','5'],a:1,why:'Circle = 5, so triangle = 12 − 5 = 7.',hint:'Find the circle first.'}
+    ]}
+    ]},
+  /* ---------- 7. The largest product ---------- */
+  { id:'largest', icon:'🏆', short:'Largest product', title:'The largest product', color:P.red, sub:'Two-digit × one-digit with three digits',
+    scene:{steps:[
+    SAY(SCN([DIG('d',160,50,'359',P.purple),PILL('f',160,120,'▢▢ × ▢',P.orange,.3,22)],'use 3, 5 and 9 once each'),'Digits 3, 5, 9: biggest product?','kabir','think','Two-digit times one-digit.'),
+    SAY(SCN([PILL('p1',90,50,'35 × 9 = 315',P.sky,0,15),PILL('p2',230,50,'53 × 9 = 477',P.sky,.2,15),PILL('p3',90,100,'39 × 5 = 195',P.orange,.4,15),PILL('p4',230,100,'93 × 5 = 465',P.orange,.6,15),PILL('p5',90,150,'59 × 3 = 177',P.pink,.8,15),PILL('p6',230,150,'95 × 3 = 285',P.pink,1,15)],'six ways to arrange them'),'Try all six arrangements','riya','happy','Six products to compare.'),
+    SAY(SCN([PILL('p2',160,60,'53 × 9 = 477',P.lime,0,20),PILL('p4',160,120,'93 × 5 = 465',P.orange,.2,16)],'477 is the biggest'),'Winner: 53 × 9 = 477','kabir','wow','Close race with 93 × 5!'),
+    SAY(SCN([PILL('g1',160,44,'(10a + b) × c = 10ac + bc',P.purple,0,15),PILL('g2',160,92,'swap a and c: 10ac + ab',P.sky,.3,15),PILL('g3',160,140,'difference = b(c − a)',P.pink,.6,15)],'a = tens, b = ones, c = multiplier'),'Algebra: why the order matters','riya','think','Swap tens and multiplier…'),
+    SAY(SCN([PILL('r1',160,50,'biggest digit → multiplier',P.lime,0,15),PILL('r2',160,95,'next digit → tens',P.sky,.3,15),PILL('r3',160,140,'smallest → ones',P.orange,.6,15)],'3 × (9 − 5) = 12 = 477 − 465'),'The rule for the largest product','kabir','cheer','Biggest digit multiplies!'),
+    SAY(SCN([DIG('e',160,50,'137',P.teal),PILL('w',160,120,'31 × 7 = 217',P.lime,.3,20)],'beats 71 × 3 = 213'),'Digits 1, 3, 7: 31 × 7 = 217','riya','cheer','The rule works again!')
+    ]},
+    widgets:[
+    {type:'order',title:'Small to big',how:'Tap the products from smallest to biggest.',hello:'Which product is the smallest?',
+    rounds:[
+    {ask:'Digits 1, 3, 7. Order the six products.',items:[{t:'37 × 1 = 37'},{t:'17 × 3 = 51'},{t:'73 × 1 = 73'},{t:'13 × 7 = 91'},{t:'71 × 3 = 213'},{t:'31 × 7 = 217'}],why:'Biggest: 31 × 7 = 217.'},
+    {ask:'Digits 3, 5, 9. Order the six products.',items:[{t:'59 × 3 = 177'},{t:'39 × 5 = 195'},{t:'95 × 3 = 285'},{t:'35 × 9 = 315'},{t:'93 × 5 = 465'},{t:'53 × 9 = 477'}],why:'Biggest: 53 × 9 = 477.'}],end:'Product judge!'},
+    {type:'quiz',title:'Use the rule',how:'Tap the right answer.',
+    qs:[
+    {q:'Digits 2, 4, 8. The largest product is…',opts:['82 × 4 = 328','42 × 8 = 336','84 × 2 = 168'],a:1,why:'Multiplier 8, tens 4, ones 2: 42 × 8 = 336.',hint:'Biggest digit multiplies.'},
+    {q:'Digits 1, 3, 7. The largest product is…',opts:['71 × 3 = 213','73 × 1 = 73','31 × 7 = 217'],a:2,why:'31 × 7 = 217 is 4 more than 71 × 3.',hint:'Put 7 as the multiplier.'},
+    {q:'In (10a + b) × c, swap the tens a and the multiplier c. The product changes by…',opts:['b(c − a)','10(c − a)','c − a'],a:0,why:'10ac + bc − (10ac + ab) = b(c − a).',hint:'10ac stays the same.'},
+    {q:'Digits 3, 5, 9. The smallest product is…',opts:['35 × 9 = 315','59 × 3 = 177','39 × 5 = 195'],a:1,why:'Smallest digit multiplies: 59 × 3 = 177.',hint:'Do the opposite of the rule.'}
+    ]}
+    ]},
+  /* ---------- 8. Divisibility tricks ---------- */
+  { id:'divide', icon:'🔍', short:'Divisibility', title:'Decoding divisibility tricks', color:P.purple, sub:'Reverse, add, subtract and repeat',
+    scene:{steps:[
+    SAY(SCN([DIG('a',80,50,'72',P.sky),DIG('b',240,50,'27',P.pink,.3),PILL('d',160,120,'72 − 27 = 45',P.purple,.5,18)],'reverse the digits and subtract'),'Reverse and subtract: 72 − 27','kabir','think','45. Is that special?'),
+    SAY(SCN([PILL('d',160,60,'45 = 9 × 5',P.purple,0,18),PILL('e',160,115,'and 7 − 2 = 5!',P.orange,.3,18)],'always a multiple of 9'),'45 = 9 × 5. And 7 − 2 = 5!','riya','wow','The digits tell the answer!'),
+    SAY(SCN([PILL('a',160,44,'(10a + b) − (10b + a)',P.sky,0,16),PILL('b',160,94,'= 9a − 9b = 9(a − b)',P.purple,.3,16)],'ab means 10a + b'),'Algebra: 9(a − b)','kabir','cheer','Always a multiple of 9.'),
+    SAY(SCN([DIG('c',80,50,'31',P.sky),DIG('d',240,50,'13',P.pink,.3),PILL('s',160,110,'31 + 13 = 44 = 11 × 4',P.lime,.5,16),PILL('t',160,155,'(10a + b) + (10b + a) = 11(a + b)',P.purple,.8,13)]),'Reverse and add: always × 11','riya','happy','44, 110, 33… all × 11!'),
+    SAY(SCN([PILL('a',160,40,'153 + 531 + 315 = 999',P.sky,0,16),PILL('b',160,88,'abc + bca + cab = 111(a + b + c)',P.orange,.3,13),PILL('c',160,136,'111 = 3 × 37',P.pink,.6,16)],'always divisible by 37'),'Rotate three digits: × 37','kabir','wow','999 = 37 × 27.'),
+    SAY(SCN([DIG('r',160,50,'836836',P.teal),PILL('b',160,110,'836 × 1001',P.orange,.3,17),PILL('c',160,155,'1001 = 7 × 11 × 13',P.pink,.6,16)],'abcabc ÷ 7 ÷ 11 ÷ 13 = abc'),'Repeat a 3-digit number: × 1001','riya','cheer','Divide by 7, 11, 13: back to 836!')
+    ]},
+    widgets:[
+    {type:'ab',title:'Reverse lab',how:'Pick the two digits. Then press Check.',host:'riya',icon:'🔍',la:'tens',lb:'ones',hello:'ab and its reverse ba',
+    rounds:[
+    {a:{lo:1,hi:9,v0:1},b:{lo:1,hi:9,v0:2},pic:(a,b)=>[DIG('n',80,50,String(10*a+b),P.sky),DIG('m',240,50,String(10*b+a),P.pink),PILL('s',160,110,`${10*a+b} + ${10*b+a} = ${11*(a+b)}`,a+b===10?P.lime:P.purple,0,16),PILL('d',160,155,`11 × ${a+b} = ${11*(a+b)}`,P.orange,0,15)],read:(a,b)=>`sum ${11*(a+b)}`,ok:(a,b)=>a+b===10,sol:[2,8],
+      ask:'Make a number that adds with its reverse to 110.',hint:(a,b)=>`Sum is ${11*(a+b)}. Need 110.`,then:{ask:'110 = 11 × ?',opts:['10','11','9'],a:'10',hint:'a + b'},why:'Any digits that add up to 10 work: 28 + 82 = 110.'},
+    {a:{lo:1,hi:9,v0:5},b:{lo:1,hi:9,v0:4},pic:(a,b)=>[DIG('n',80,50,String(10*a+b),P.sky),DIG('m',240,50,String(10*b+a),P.pink),PILL('s',160,110,`difference = ${Math.abs(9*(a-b))}`,Math.abs(a-b)===6?P.lime:P.purple,0,16),PILL('d',160,155,`9 × ${Math.abs(a-b)} = ${Math.abs(9*(a-b))}`,P.orange,0,15)],read:(a,b)=>`difference ${Math.abs(9*(a-b))}`,ok:(a,b)=>Math.abs(a-b)===6,sol:[7,1],
+      ask:'Make the difference with its reverse 54.',hint:(a,b)=>`Difference is ${Math.abs(9*(a-b))}. Need 54.`,then:{ask:'54 ÷ 9 = ?',opts:['6','7','9'],a:'6',hint:'It is the gap between the digits.'},why:'71 − 17 = 54 = 9 × 6.'},
+    {a:{lo:1,hi:9,v0:4},b:{lo:1,hi:9,v0:4},pic:(a,b)=>[DIG('n',80,50,String(10*a+b),P.sky),DIG('m',240,50,String(10*b+a),P.pink),PILL('s',160,110,`${10*a+b} + ${10*b+a} = ${11*(a+b)}`,a+b===6?P.lime:P.purple,0,16)],read:(a,b)=>`sum ${11*(a+b)}`,ok:(a,b)=>a+b===6,sol:[1,5],
+      ask:'Make the sum with its reverse 66.',hint:(a,b)=>`Sum is ${11*(a+b)}. Need 66.`,then:{ask:'Is the sum always a multiple of 11?',opts:['Yes: 11(a + b)','Only for even digits','No'],a:'Yes: 11(a + b)',hint:'Look at the algebra.'},why:'15 + 51 = 66 = 11 × 6.'}],end:'Code breaker!'},
+    {type:'quiz',title:'Divisibility check',how:'Tap the right answer.',
+    qs:[
+    {q:'abc + bca + cab is always divisible by…',opts:['7','37','10'],a:1,why:'It is 111(a + b + c) and 111 = 3 × 37.',hint:'111 = 3 × ?'},
+    {q:'352352 ÷ 7 ÷ 11 ÷ 13 = ?',opts:['352','1001','3523'],a:0,why:'352352 = 352 × 1001 and 1001 = 7 × 11 × 13.',hint:'Repeat means × 1001.'},
+    {q:'83 − 38 = 45. 45 ÷ 9 = ?',opts:['4','5','3'],a:1,why:'It equals 8 − 3 = 5.',hint:'Subtract the digits.'},
+    {q:'Which is always a multiple of 9?',opts:['A number minus its reverse','A number plus its reverse','A number times 2'],a:0,why:'(10a + b) − (10b + a) = 9(a − b).',hint:'Look at 9(a − b).'}
+    ]}
+    ]},
+  /* ---------- 9. Balancing equations ---------- */
+  { id:'balance', icon:'⚖️', short:'Equations', title:'Make an equation, balance it', color:P.orange, sub:'Ages, cows, horses and dosas',
+    scene:{steps:[
+    SAY(SCN([PILL('a',160,50,'daughter: x years',P.pink,0,16),PILL('b',160,100,'mother: 5x years',P.purple,.3,16)],'mother is 5 times as old'),'Mother is 5 times her daughter’s age','kabir','think','Call the daughter’s age x.'),
+    SAY(SCN([PILL('a',160,50,'in 6 years: 5x + 6 and x + 6',P.sky,0,15),PILL('b',160,100,'5x + 6 = 3(x + 6)',P.orange,.3,17)],'then she will be 3 times as old'),'In 6 years: 3 times as old','riya','happy','That gives an equation!'),
+    SAY(SCN([BAL('5x + 6',null,'3x + 18',null,{hide:1,lb:'5x + 6 = 3x + 18'})]),'Put both sides on a balance','kabir','wow','The pans must stay level.'),
+    SAY(SCN([BAL('2x + 6',null,'18',null,{hide:1,lb:'take 3x off both pans'})]),'Take 3x off both pans','riya','think','Still balanced: 2x + 6 = 18.'),
+    SAY(SCN([BAL('2x',null,'12',null,{hide:1,lb:'take 6 off both: x = 6'})]),'Take 6 off both: 2x = 12','kabir','cheer','So x = 6.'),
+    SAY(SCN([BAL('5 × 6 + 6',36,'3 × 12',36,{lb:'daughter 6, mother 30 ✓'})]),'Check: 36 = 36. Balanced!','riya','cheer','Daughter 6, mother 30.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Balance it',how:'Slide x until the pans are level. Then press Check.',host:'kabir',icon:'⚖️',hello:'Heavier side goes down.',
+    rounds:[
+    {lo:1,hi:12,v0:2,goal:6,pic:v=>BAL('5x + 6',5*v+6,'3(x + 6)',3*(v+6)),read:v=>`x = ${v}: ${5*v+6} and ${3*(v+6)}`,ask:'Mother 5x, daughter x. In 6 years: 5x + 6 = 3(x + 6).',up:'Right pan is heavier. Make x bigger!',down:'Left pan is heavier. Make x smaller!',
+      then:{ask:'So the mother’s age now is…',opts:['30','36','18'],a:'30',hint:'5 × 6'},why:'Daughter 6, mother 30.'},
+    {lo:1,hi:12,v0:3,goal:6,pic:v=>BAL('Gauri: x + 3',v+3,'Naina: 2x − 3',2*v-3),read:v=>`x = ${v}: ${v+3} and ${2*v-3}`,ask:'Naina has twice Gauri’s x cows. If Naina gives 3, both are equal.',up:'Left pan is heavier. Make x bigger!',down:'Right pan is heavier. Make x smaller!',
+      then:{ask:'So Naina has…',opts:['12 cows','6 cows','9 cows'],a:'12 cows',hint:'2 × 6'},why:'Gauri 6, Naina 12. After giving 3: 9 and 9.'},
+    {lo:0,hi:40,v0:10,goal:20,pic:v=>BAL('4x + 2(55 − x)',4*v+2*(55-v),'150',150),read:v=>`${v} horses, ${55-v} hens: ${4*v+2*(55-v)} legs`,ask:'55 heads, 150 legs. x horses, the rest hens.',up:'Too few legs. More horses!',down:'Too many legs. Fewer horses!',
+      then:{ask:'How many hens?',opts:['35','20','25'],a:'35',hint:'55 − 20'},why:'20 horses (80 legs) + 35 hens (70 legs) = 150.'},
+    {lo:100,hi:250,v0:120,goal:175,pic:v=>BAL('50n',50*v,'5000 + 10n + 2000',7000+10*v),read:v=>`n = ${v}: ₹${50*v} and ₹${7000+10*v}`,ask:'Dosa cart: rent ₹5000, cost ₹10 a dosa, sells at ₹50. Profit ₹2000 needs n dosas.',up:'Not enough sales. Sell more!',down:'Too many. Come back!',
+      then:{ask:'At 100 dosas, which price gives ₹2000 profit?',opts:['₹80','₹70','₹50'],a:'₹80',hint:'100p = 5000 + 1000 + 2000'},why:'50n = 7000 + 10n, so 40n = 7000, n = 175.'}],end:'Balance master!'},
+    {type:'quiz',title:'Equation check',how:'Tap the right answer.',
+    qs:[
+    {q:'2x + 6 = 18. x = ?',opts:['12','6','9'],a:1,why:'2x = 12, so x = 6.',hint:'Take 6 off both sides first.'},
+    {q:'55 animals are all hens. How many legs?',opts:['110','150','55'],a:0,why:'55 × 2 = 110.',hint:'A hen has 2 legs.'},
+    {q:'150 legs, but only 110 if all were hens. Each horse adds 2 legs. Horses?',opts:['40','20','35'],a:1,why:'40 extra legs ÷ 2 = 20 horses.',hint:'150 − 110 = 40'},
+    {q:'Gauri x cows, Naina 2x. Naina gives 3 to Gauri; now equal. Equation?',opts:['x − 3 = 2x + 3','2x + 3 = x','x + 3 = 2x − 3'],a:2,why:'Gauri gains 3, Naina loses 3.',hint:'Who gets more, who gets less?'}
+    ]}
+    ]},
+  /* ---------- 10. The genie puzzle ---------- */
+  { id:'genie', icon:'🧞', short:'Genie puzzle', title:'Karim and the genie', color:P.pink, sub:'Doubling puzzles worked backwards',
+    scene:{steps:[
+    SAY(SCN([LAMP('lamp',160,62,1.6),PILL('a',160,120,'walk round the tree: coins double',P.purple,.3,14)],'then pay the genie 8 coins'),'The genie doubles Karim’s coins','kabir','wow','Then Karim pays 8 coins.'),
+    SAY(SCN([COINS('a',7,60),PILL('s',160,120,'start: 7 coins',P.sky,.3,16)],'three rounds of this'),'Karim starts with 7 coins','riya','happy','Let’s follow the coins.'),
+    SAY(SCN([COINS('a',14,60),PILL('s',160,120,'7 × 2 = 14, pay 8 → 6',P.orange,.3,16)],'round 1'),'Round 1: 14, pay 8, 6 left','kabir','think','Fewer coins than before!'),
+    SAY(SCN([COINS('a',6,60),PILL('s',160,110,'6 → 12 → 4',P.orange,0,16),PILL('t',160,150,'4 → 8 → 0',P.red,.3,16)],'rounds 2 and 3'),'Two more rounds: all gone!','riya','oops','The genie took everything!'),
+    SAY(SCN([PILL('a',160,36,'2n − 8',P.sky,0,15),PILL('b',160,78,'2(2n − 8) − 8 = 4n − 24',P.orange,.3,15),PILL('c',160,120,'2(4n − 24) − 8 = 8n − 56',P.pink,.6,15)],'8n − 56 = 0, so n = 7'),'Algebra: 8n − 56 = 0','kabir','cheer','So n = 7.'),
+    SAY(SCN([PILL('a',160,50,'flowers double at each pond',P.lime,0,15),PILL('b',160,96,'8 at each of 3 shrines',P.purple,.3,15),PILL('c',160,142,'8x = 7 × 8, x = 7',P.orange,.6,16)],'same puzzle, new story'),'The flower puzzle works the same','riya','cheer','Start with 7 flowers!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Genie game',how:'Slide, watch the three rounds, then press Check.',host:'kabir',icon:'🧞',hello:'Double, then pay. Three times.',
+    rounds:[
+    {lo:1,hi:15,v0:3,goal:7,okf:v=>8*v-56===0,pic:v=>GEN(v,8),read:v=>`start ${v}, charge 8`,ask:'The genie charges 8. Find Karim’s start so he ends with 0.',up:'Not enough coins. Start with more!',down:'Coins left over. Start with fewer!',
+      then:{ask:'Which equation did you solve?',opts:['8n − 56 = 0','2n − 8 = 0','n − 24 = 0'],a:'8n − 56 = 0',hint:'Three doublings make 8n.'},why:'8 × 7 − 56 = 0.'},
+    {lo:1,hi:8,v0:8,goal:6,okf:v=>56-7*v===14,pic:v=>GEN(7,v),read:v=>`start 7, charge ${v}`,ask:'Karim starts with 7. Pick a charge so he ends with 14.',up:'Too many coins left. Charge more!',down:'Too few coins. Charge less!',
+      then:{ask:'For Karim to end with more than 7, the charge must be less than…',opts:['7 coins','8 coins','14 coins'],a:'7 coins',hint:'56 − 7c > 7'},why:'56 − 7 × 6 = 14.'},
+    {lo:1,hi:20,v0:10,goal:14,okf:v=>8*v-112===0,pic:v=>GEN(v,16),read:v=>`start ${v}, charge 16`,ask:'Now the genie charges 16. Find a start that ends at 0.',up:'Not enough coins. Start with more!',down:'Coins left over. Start with fewer!',
+      then:{ask:'Start n, charge c, ends at 0 when…',opts:['8n = 7c','2n = c','n = 7c'],a:'8n = 7c',hint:'Ends with 8n − 7c.'},why:'8 × 14 = 112 = 7 × 16.'}],end:'Genie tamer!'},
+    {type:'quiz',title:'Puzzle check',how:'Tap the right answer.',
+    qs:[
+    {q:'Flowers double at each of 3 ponds. 8 go to each of 3 shrines. None left. Start?',opts:['8','14','7'],a:2,why:'7 → 14 → 6 → 12 → 4 → 8 → 0.',hint:'Same as the genie with charge 8.'},
+    {q:'Karim starts with 10, the genie charges 8. Coins at the end?',opts:['24','16','32'],a:0,why:'8 × 10 − 56 = 24. (10 → 12 → 16 → 24)',hint:'8n − 56'},
+    {q:'1/3, (1 + 3)/(5 + 7), (1 + 3 + 5)/(7 + 9 + 11)… Each fraction equals…',opts:['1/2','1/3','1/4'],a:1,why:'4/12 = 1/3, 9/27 = 1/3. Top n², bottom 3n².',hint:'Work out 4/12 and 9/27.'},
+    {q:'Karim starts with 14 and ends at 0. The charge c is…',opts:['16','14','8'],a:0,why:'8 × 14 = 7c, so c = 16.',hint:'8n = 7c'}
+    ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Algebra Arcade', intro:'60 seconds of tricks, pyramids, calendars and equations. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const W3=(ans,c)=>[...new Set(c.map(String).filter(x=>x!==ans))].slice(0,3);
+    return [
+    ()=>{ const k=2*rnd(1,10); return {ask:`Double x, add ${k}, halve it, take away x. Answer?`,ans:String(k/2),wrong:W3(String(k/2),[k,k/2+1,2*k])}; },
+    ()=>{ const a=rnd(1,20), b=rnd(1,20), c=rnd(1,20), v=a+2*b+c; return {ask:`Pyramid bottom ${a}, ${b}, ${c}. Top = ?`,ans:String(v),wrong:W3(String(v),[a+b+c,2*a+b+2*c,v+2])}; },
+    ()=>{ const m=pick1([9,10,11,12,16,17,18,19,23]), v=9*m; return {ask:`3 × 3 calendar box, centre ${m}. Sum = ?`,ans:String(v),wrong:W3(String(v),[v+9,8*m,v-9])}; },
+    ()=>{ const a=rnd(1,9), b=rnd(1,9); return {ask:`${10*a+b} + ${10*b+a} = 11 × ?`,ans:String(a+b),wrong:W3(String(a+b),[a+b+1,a*b,a+b-1,Math.abs(a-b)])}; },
+    ()=>{ const b=rnd(1,7), a=rnd(b+1,9); return {ask:`${10*a+b} − ${10*b+a} = 9 × ?`,ans:String(a-b),wrong:W3(String(a-b),[a+b,a-b+1,a-b+2])}; },
+    ()=>{ const x=rnd(2,12), a=rnd(2,6), b=rnd(1,20); return {ask:`${a}x + ${b} = ${a*x+b}. x = ?`,ans:String(x),wrong:W3(String(x),[x+1,x-1,x+2])}; },
+    ()=>{ const n=rnd(7,15), v=8*n-56; return {ask:`Start ${n} coins. Double, pay 8, three times. Coins left?`,ans:String(v),wrong:W3(String(v),[v+8,2*n-8,v-8,v+16])}; },
+    ()=>{ const d=shuffle([1,2,3,4,5,6,7,8,9]).slice(0,3).sort((x,y)=>x-y); const [s,m,l]=d, v=(10*m+s)*l; return {ask:`Digits ${shuffle(d).join(', ')}. Largest 2-digit × 1-digit product?`,ans:String(v),wrong:W3(String(v),[(10*l+m)*s,(10*l+s)*m,(10*m+l)*s])}; },
+    ()=>{ const M=rnd(1,12), D=rnd(1,28); return {ask:`Birthday trick answer ${100*M+D+165}. Which month?`,ans:String(M),wrong:W3(String(M),[M%12+1,D,(M+5)%12+1])}; },
+    ()=>{ const a=rnd(1,9), b=rnd(1,9), c=rnd(1,9), dd=rnd(1,9), v=a+3*b+3*c+dd; return {ask:`4-row pyramid, bottom ${a}, ${b}, ${c}, ${dd}. Top = ?`,ans:String(v),wrong:W3(String(v),[a+2*b+2*c+dd,a+b+c+dd,v+3])}; }
+    ]; })(),
+    badges:[
+    {min:150,name:'Algebra Champion',c:P.sun,msg:'Gold! No trick can fool you now.'},
+    {min:80,name:'Pattern Expert',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+    {min:0,name:'Trick Explorer',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+    'Think-of-a-number tricks: call the number x. When the steps take x away, everyone gets the same answer. Double, add 4, halve, take away x → (2x + 4) ÷ 2 − x = 2.',
+    'To change the answer, change what you add: double, add 6, halve, take away x gives 3.',
+    'Birthday trick: month × 5, + 6, × 4, + 9, × 5, + date = 100M + D + 165. Take away 165: hundreds = month, the rest = date. 1269 → 1104 → 4 November.',
+    'Number pyramid: each brick is the sum of the two below. Bottom a, b, c → top a + 2b + c. Bottom a, b, c, d → top a + 3b + 3c + d.',
+    'Virahanka–Fibonacci bottom row (1, 2, 3, 5 …): every brick is in the sequence, and with n bottom bricks the top is the (2n − 1)th number.',
+    'Calendar: right +1, down +7. A 3 × 3 box adds to 9 × centre; a plus shape to 5 × centre; three in a row to 3 × middle.',
+    'Shape puzzles: give each shape a letter, write each row as an equation, then add or subtract the equations.',
+    'Largest product (two-digit × one-digit): biggest digit is the multiplier, next is tens, smallest is ones. 53 × 9 = 477, 31 × 7 = 217.',
+    'A number ab is 10a + b. ab − ba = 9(a − b); ab + ba = 11(a + b); abc + bca + cab = 111(a + b + c) = 3 × 37 × (a + b + c); abcabc = abc × 1001 = abc × 7 × 11 × 13.',
+    'Word problems: name the unknown, make an equation, keep it balanced (do the same to both sides), then check. 5x + 6 = 3(x + 6) → x = 6.',
+    'Genie puzzle: double then pay c, three times, starting with n: you end with 8n − 7c. Ends at 0 when 8n = 7c (n = 7, c = 8).'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+    {marks:'1 mark',q:'Think of a number, multiply it by 4, add 12, divide by 4 and subtract the number you thought of. Show that the answer is always 3.',a:`Let the number be x.<br>× 4 → 4x; + 12 → 4x + 12; ÷ 4 → x + 3; − x → x + 3 − x = <b>3</b>.<br>x cancels, so the answer is always 3.`},
+    {marks:'2 marks',q:'In the number pyramid shown, each brick is the sum of the two bricks just below it. Find the missing number b.',
+     fig:K.svg([PYR([[5,'b',9],['?','?'],[40]],{hl:['0_1']})],'Number pyramid with bottom 5, b, 9 and top 40',190),
+     a:`Middle row: 5 + b and b + 9. Top = (5 + b) + (b + 9) = 14 + 2b.<br>14 + 2b = 40 → 2b = 26 → <b>b = 13</b>.<br>Check: 18 + 22 = 40 ✓`},
+    {marks:'2 marks',q:'Show that the sum of any two-digit number and the number formed by reversing its digits is divisible by 11. Verify with 47.',a:`Let the number be 10a + b. Its reverse is 10b + a.<br>Sum = 11a + 11b = <b>11(a + b)</b>, a multiple of 11.<br>47 + 74 = 121 = 11 × 11 ✓ (a + b = 4 + 7 = 11).`},
+    {marks:'3 marks',q:'A farm has some horses and some hens. Together they have 55 heads and 150 legs. Make an equation and find the number of each.',a:`Let horses = x, so hens = 55 − x.<br>Legs: 4x + 2(55 − x) = 150 → 4x + 110 − 2x = 150 → 2x = 40 → <b>x = 20</b>.<br>Horses = <b>20</b>, hens = <b>35</b>. Check: 80 + 70 = 150 ✓`},
+    {marks:'3 marks',q:'Each time Karim walks round a tree, a genie doubles his coins and then takes c coins. Karim walks round three times. (a) If he starts with n coins, write how many he has at the end. (b) If c = 8 and he ends with nothing, how many did he start with? (c) If he starts with 14 coins and ends with nothing, find c.',
+     a:`(a) 2n − c → 2(2n − c) − c = 4n − 3c → 2(4n − 3c) − c = <b>8n − 7c</b>.<br>(b) 8n − 56 = 0 → <b>n = 7</b>. (7 → 14 → 6 → 12 → 4 → 8 → 0 ✓)<br>(c) 8 × 14 − 7c = 0 → 7c = 112 → <b>c = 16</b>.`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
