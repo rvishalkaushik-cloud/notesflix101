@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiim3-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>A Story of Numbers · Class 8 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Maths, Ganita Prakash Part 1 Chapter 3 A Story of Numbers, with Riya and Kabir. It tells the story of how number systems grew: Stone Age herders matching one stick to each cow (one-to-one mapping), tally marks on bones such as the Ishango bone, counting with a fixed list of sounds or letters, the Gumulgal number names urapon and ukasar (counting in twos), Roman numerals with the adding and subtracting rules (XV, MCC, IV, IX, MMCMXCIX), Egyptian hieroglyphic numerals (stroke, heel bone, coil of rope, lotus, finger, tadpole, god Heh) and landmark numbers, the idea of a base and base-5 numbers such as 137 = 1022, adding and multiplying Egyptian numerals by swapping ten for one, multiplying by 10, the distributive law and the abacus, the Mesopotamian base-60 place-value system and the empty-place problem, the Mayan base-20 system with dots, bars, a shell for zero and the 360 level, Chinese rod numerals with zong and heng rods, and the Hindu number system with ten digits, place value and zero, Aryabhata, Brahmagupta's rules for zero, and the journey of the digits through the Arab world (al-Khwarizmi) to Europe (Fibonacci), through a cows-come-home matcher, Gumulgal, Roman and Egyptian numeral builders, a base-5 builder, a landmark hunt, a swap shop, a clay tablet builder, a Mayan stacker, a rod board, sorting and ordering games, quizzes, an Arcade, a Remember card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* shared read-outs, tool buttons and number taps */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+/* class 8 chapter 3 additions: symbol buttons, place rows, arcade pictures */
+.rd.big{font-size:20px}
+.btn.sym{display:inline-flex;align-items:center;gap:3px;background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);padding:4px 10px;font-size:16px}
+.btn.sym svg{width:24px;height:26px;display:block}
+.prow{display:flex;align-items:center;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.prow .pl{font:700 15px Fredoka,sans-serif;min-width:54px;text-align:right}
+.prow .btn{padding:6px 12px;font-size:16px}
+.apic{background:#fff;border-radius:16px;margin:6px auto 0;max-width:340px}
+.apic svg{margin:0 auto!important}
+.exfig{background:#fff;border-radius:14px;margin-top:6px}
+@media (max-width:380px){ .rd{font-size:15px} .rd.big{font-size:19px} .tools .btn{font-size:15px;padding:6px 10px} .tn{font-size:16px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+<!--nf-seo--><meta name="description" content="Class 8 Mathematics · A Story of Numbers: Animated lesson on Ganita Prakash Class 8 Chapter 3: early counting, number systems through history, bases, place value, the Hindu numerals and zero, games and practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"A Story of Numbers — The Story of Numbers","description":"Class 8 Mathematics · A Story of Numbers: Animated lesson on Ganita Prakash Class 8 Chapter 3: early counting, number systems through history, bases, place value, the Hindu numerals and zero, games and practice questions.","url":"https://notesflix101.com/notes/viiim3-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"A Story of Numbers","isPartOf":{"@type":"Course","name":"Class 8 Mathematics notes","url":"https://notesflix101.com/learn/viii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${String(t).replace(/</g,'&lt;')}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'+(cfg.wide?' wide':'')}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    R.nums.forEach(v=>{ const b=h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+
+/* ---------- CLASS 8 · CHAPTER 3 KIT: cows and sticks, Egyptian, Mesopotamian, Mayan and Chinese rod numerals ---------- */
+const K = J.K = {};
+/* a static picture (for exam figures and arcade questions) */
+K.svg = (items,lab,vh) => `<svg viewBox="0 0 320 ${vh||200}" role="img" aria-label="${lab||''}" style="width:100%;max-width:420px;display:block;margin:6px auto">`+items.map(it=>`<g transform="translate(${it.x||0} ${it.y||0})">${it.s}</g>`).join('')+'</svg>';
+K.cow = () => `<ellipse rx="12" ry="8" fill="#fff" stroke="${PAL.ink}" stroke-width="2"/><ellipse cx="-4" cy="-2" rx="3.5" ry="2.5" fill="${PAL.ink}"/><ellipse cx="5" cy="2" rx="3" ry="2" fill="${PAL.ink}"/><path d="M-8 7 v6 M-3 7 v6 M4 7 v6 M9 7 v6" stroke="${PAL.ink}" stroke-width="2.4" stroke-linecap="round"/><circle cx="13" cy="-6" r="5.5" fill="#fff" stroke="${PAL.ink}" stroke-width="2"/><path d="M10 -11 l-2 -3 M16 -11 l2 -3" stroke="${PAL.ink}" stroke-width="2" stroke-linecap="round"/><circle cx="14.5" cy="-6.5" r="1.2" fill="${PAL.ink}"/>`;
+K.stick = () => `<rect x="-2" y="-12" width="4" height="24" rx="2" fill="#C0782F" stroke="#8A5220" stroke-width="1"/>`;
+/* Egyptian symbols, drawn about 24 tall around 0,0 */
+K.EGV = [1000000,100000,10000,1000,100,10,1];
+const EGC = {1:PAL.ink,10:'#B5651D',100:'#159A84',1000:'#E0457B',10000:'#7A4FD8',100000:'#2B8AD8',1000000:'#D98A00'};
+K.eg = v => { const c=EGC[v], st=w=>`fill="none" stroke="${c}" stroke-width="${w||3.6}" stroke-linecap="round" stroke-linejoin="round"`;
+  if(v===1) return `<path d="M0 -11 V11" ${st()}/>`;
+  if(v===10) return `<path d="M-7 11 V-1 Q-7 -11 0 -11 Q7 -11 7 -1 V11" ${st()}/>`;
+  if(v===100) return `<path d="M-1 -4 a2 2 0 1 1 4 0 a4 4 0 1 1 -8 0 a6 6 0 1 1 12 0 Q7 6 2 11" ${st(2.8)}/>`;
+  if(v===1000) return `<path d="M0 11 V-3 M0 5 Q5 2 7 4" ${st(2.6)}/><path d="M0 -2 Q-9 -4 -8 -12 Q-3 -8 0 -11 Q3 -8 8 -12 Q9 -4 0 -2Z" fill="${c}" stroke="${shade(c,-.3)}" stroke-width="1.5"/>`;
+  if(v===10000) return `<path d="M-2 11 V-6 Q-2 -11 2.5 -11 Q7 -11 7 -7 L6 -3" ${st(4.4)}/>`;
+  if(v===100000) return `<ellipse cx="0" cy="-6" rx="6" ry="5" fill="${c}"/><circle cx="-2" cy="-7" r="1.4" fill="#fff"/><path d="M0 -1 Q-5 4 0 7 Q4 10 0 12" ${st(2.8)}/>`;
+  return `<circle cx="0" cy="-5" r="3.4" fill="${c}"/><path d="M-10 -13 Q-9 -2 -1 0 M10 -13 Q9 -2 1 0 M0 0 V7 L7 11 M0 7 L-6 11" ${st(3)}/>`; };
+K.egName = {1:'stroke',10:'heel bone',100:'coil of rope',1000:'lotus',10000:'finger',100000:'tadpole',1000000:'god Heh'};
+K.egCount = n => { const c={}; K.EGV.forEach(v=>{ c[v]=Math.floor(n/v)%10; }); c[1000000]=Math.floor(n/1000000); return c; };
+/* lay out Egyptian symbols, biggest group first. cnt = number or {value:count}. o {y, lab, size} */
+K.egN = (id,cnt,o) => { o=o||{}; const c=typeof cnt==='number'?K.egCount(cnt):cnt, cy=o.y||100, it=[];
+  const gs=K.EGV.filter(v=>c[v]>0).map(v=>{ const n=c[v], rows=n<=5?1:n<=10?2:3, cols=Math.ceil(n/rows); return {v,n,rows,cols,w:Math.max(cols*16,o.lab?(String(n).length+String(v).length+3)*6.4:0)}; });
+  const W=gs.reduce((a,g)=>a+g.w,0)+Math.max(0,gs.length-1)*14; const s=Math.min(o.size||1.3,300/Math.max(1,W)); let x=160-W*s/2;
+  gs.forEach(g=>{ for(let j=0;j<g.n;j++){ const col=j%g.cols, row=Math.floor(j/g.cols);
+      it.push({k:id+g.v+'_'+j,x:r1(x+(g.w-g.cols*16)*s/2+(col+.5)*16*s),y:r1(cy+(row-(g.rows-1)/2)*27*s),s:`<g transform="scale(${r1(s)})">${K.eg(g.v)}</g>`,a:'drop'}); }
+    if(o.lab) it.push({k:id+'l'+g.v+':'+g.n,x:r1(x+g.w*s/2),y:r1(cy+g.rows*27*s/2+16),s:S.text(0,0,`${g.n} × ${g.v}`,11,PAL.ink),a:'fade'});
+    x+=(g.w+14)*s; });
+  return it; };
+/* Mesopotamian wedges: 1 (upright) and 10 (corner) */
+const MC='#3A6EA5';
+K.w1 = `<path d="M-4.5 -10 L4.5 -10 L0 -3 Z" fill="${MC}"/><path d="M0 -5 V10" stroke="${MC}" stroke-width="2.6" stroke-linecap="round"/>`;
+K.w10 = `<path d="M-8 0 L-1 -5 L-1 5 Z" fill="${PAL.red}"/><path d="M-3 -2 L7 -9 M-3 2 L7 9" stroke="${PAL.red}" stroke-width="2.6" stroke-linecap="round"/>`;
+K.mesoDigit = (id,d,cx,cy,s) => { s=s||1; const it=[], t=Math.floor(d/10), u=d%10;
+  const tr=t>3?2:1, tc=Math.ceil(t/tr), ur=Math.ceil(u/3), uc=Math.min(3,u), tw=tc*15, uw=uc*10, W=tw+uw+(t&&u?4:0); let x=cx-W*s/2;
+  for(let j=0;j<t;j++){ const col=j%tc, row=Math.floor(j/tc); it.push({k:id+'t'+j,x:r1(x+(col*15+8)*s),y:r1(cy+(row-(tr-1)/2)*20*s),s:`<g transform="scale(${s})">${K.w10}</g>`,a:'drop'}); }
+  x+=(tw+(t&&u?4:0))*s;
+  for(let j=0;j<u;j++){ const col=j%3, row=Math.floor(j/3); it.push({k:id+'u'+j,x:r1(x+(col*10+5)*s),y:r1(cy+(row-(ur-1)/2)*21*s),s:`<g transform="scale(${s})">${K.w1}</g>`,a:'drop'}); }
+  return it; };
+/* digits, highest place first, in columns. o {y, s, gap(px between columns), labs:[...], guides} */
+K.mesoN = (id,ds,o) => { o=o||{}; const n=ds.length, gap=o.gap||96, cy=o.y||95, it=[];
+  ds.forEach((d,i)=>{ const cx=160+(i-(n-1)/2)*gap; it.push(...K.mesoDigit(id+'p'+i,d,cx,cy,o.s||1));
+    if(o.labs) it.push({k:id+'lb'+i+o.labs[i],s:S.text(cx,cy+52,o.labs[i],13,PAL.ink),a:'fade'});
+    if(o.guides&&i>0) it.push({k:id+'gd'+i,s:`<path d="M${r1(cx-gap/2)} ${cy-40} V${cy+40}" stroke="#C9BFE6" stroke-width="2" stroke-dasharray="5 5"/>`,a:'fade'}); });
+  return it; };
+/* Mayan: dot = 1, bar = 5, shell = 0 */
+K.shell = `<ellipse rx="14" ry="7.5" fill="#F6E7C6" stroke="#9A6B2F" stroke-width="2"/><path d="M-9 -2 Q0 -7 9 -2 M-10 2.5 Q0 -2 10 2.5" stroke="#9A6B2F" stroke-width="1.6" fill="none"/>`;
+K.mayaDigit = (id,d,cx,cy,sc) => { sc=sc||1; const Z=t=>sc===1?t:`<g transform="scale(${sc})">${t}</g>`; if(d===0) return [{k:id+'z',x:cx,y:cy,s:Z(K.shell),a:'pop'}];
+  const b=Math.floor(d/5), u=d%5, H=(b*9+(u?10:0))*sc, it=[]; let y=cy+H/2;
+  for(let j=0;j<b;j++){ it.push({k:id+'b'+j,x:cx,y:r1(y-3.5*sc),s:Z(`<rect x="-19" y="-3.5" width="38" height="7" rx="3.5" fill="${PAL.purple}" stroke="${shade(PAL.purple,-.3)}" stroke-width="1.4"/>`),a:'drop'}); y-=9*sc; }
+  for(let j=0;j<u;j++) it.push({k:id+'d'+j,x:r1(cx+(j-(u-1)/2)*10*sc),y:r1(y-5*sc),s:Z(`<circle r="3.8" fill="${PAL.orange}" stroke="${shade(PAL.orange,-.3)}" stroke-width="1.2"/>`),a:'drop'});
+  return it; };
+/* levels, highest first, drawn top to bottom. Zeros below the top level show a shell. o {x, top, step, labs} */
+K.mayaN = (id,ds,o) => { o=o||{}; const n=ds.length, x=o.x||160, step=o.step||50, top=o.top||(100-(n-1)*step/2), it=[]; const first=ds.findIndex(d=>d>0);
+  ds.forEach((d,i)=>{ const cy=top+i*step; if(o.box!==false) it.push({k:id+'bx'+i,s:`<rect x="${x-34}" y="${r1(cy-step/2+3)}" width="68" height="${step-6}" rx="10" fill="#fff" stroke="#E2D6F7" stroke-width="2"/>`,a:'fade'});
+    if(first>=0&&i>=first) it.push(...K.mayaDigit(id+'v'+i,d,x,cy));
+    if(o.labs) it.push({k:id+'lb'+i+o.labs[i],s:S.text(x+44,cy+5,o.labs[i],13,PAL.ink,'start'),a:'fade'}); });
+  return it; };
+/* Chinese counting rods. zong = upright, heng = lying. 6 to 9 put one rod (worth 5) across the top. */
+const ROD='#C0782F';
+const rodL = (x1,y1,x2,y2) => `<path d="M${r1(x1)} ${r1(y1)} L${r1(x2)} ${r1(y2)}" stroke="${ROD}" stroke-width="3.6" stroke-linecap="round"/>`;
+K.rod = (d,zong) => { let s=''; if(!d) return s; const m=d>5?d-5:d, five=d>5;
+  if(zong){ const y0=five?-4:-11; for(let j=0;j<m;j++){ const x=(j-(m-1)/2)*6; s+=rodL(x,y0,x,11); } if(five) s+=rodL(-11,-11,11,-11); }
+  else { for(let j=0;j<m;j++){ const y=five?-1+j*5.5:(j-(m-1)/2)*6; s+=rodL(-11,y,11,y); } if(five) s+=rodL(0,-15,0,-7); }
+  return s; };
+/* digits, highest place first. The units place is zong, then they take turns. o {y, gap, labs, guides} */
+K.rodN = (id,ds,o) => { o=o||{}; const n=ds.length, gap=o.gap||56, cy=o.y||95, it=[];
+  ds.forEach((d,i)=>{ const cx=160+(i-(n-1)/2)*gap, zong=(n-1-i)%2===0;
+    if(d) it.push({k:id+'r'+i+':'+d+(zong?'z':'h'),x:r1(cx),y:cy,s:`<g transform="scale(1.3)">${K.rod(d,zong)}</g>`,a:'pop'});
+    if(o.labs) it.push({k:id+'lb'+i+o.labs[i],s:S.text(cx,cy+40,o.labs[i],12,PAL.ink),a:'fade'});
+    if(o.guides&&i>0) it.push({k:id+'gd'+i,s:`<path d="M${r1(cx-gap/2)} ${cy-30} V${cy+30}" stroke="#C9BFE6" stroke-width="2" stroke-dasharray="5 5"/>`,a:'fade'}); });
+  return it; };
+/* plain digit chips for a base-n numeral, highest place first */
+K.chipN = (id,ds,o) => { o=o||{}; const n=ds.length, gap=o.gap||66, cy=o.y||90, it=[];
+  ds.forEach((d,i)=>{ const cx=160+(i-(n-1)/2)*gap; it.push({k:id+'c'+i+':'+d,s:S.chip(cx,cy,d,RAIN[i%8],44),a:'pop'}); if(o.labs) it.push({k:id+'lb'+i+o.labs[i],s:S.text(cx,cy+44,o.labs[i],13,PAL.ink),a:'fade'}); });
+  return it; };
+K.roman = n => { const T=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]; let s=''; T.forEach(([v,t])=>{ while(n>=v){ s+=t; n-=v; } }); return s; };
+K.romanVal = s => { const V={I:1,V:5,X:10,L:50,C:100,D:500,M:1000}; let t=0; for(let i=0;i<s.length;i++){ const a=V[s[i]], b=V[s[i+1]]||0; t+=a<b?-a:a; } return t; };
+K.digits = (n,base,len) => { const d=[]; do{ d.unshift(n%base); n=Math.floor(n/base); }while(n>0); while(len&&d.length<len) d.unshift(0); return d; };
+
+function thenQ(w,q2,opts,T,done){ q2.textContent=T.ask; opts.innerHTML=''; shuffle(T.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>w._pick(o,e.currentTarget)},String(o))));
+  w._pick=(o,b)=>{ if(w._ph!=='then') return false; if(o!==T.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(T.hint||'Not quite. Look again!','oops','kabir'); return false; } if(b) b.classList.add('ok'); w._ph='done'; done(); return true; }; }
+const pickT = (w,opts) => o => w._pick?w._pick(o,[...opts.children].find(x=>x.textContent===String(o))):false;
+
+/* ---------- CLASS 8 · CHAPTER 3 WIDGETS ---------- */
+/* cows come home: one stick for each cow. rounds {sticks, cows, ask, then:{ask,opts,a,hint}, why} */
+W.match = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🐄',c,names); let r=0, R, m=0; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  const bC=h('button',{class:'btn',onclick:()=>come()},cfg.btn||'🐄 A cow comes home'); tools.append(bC); w.body.append(q,d,rd,tools,q2,opts,h('div',{class:'row'},re,nx));
+  function draw(){ const it=[], n=Math.max(R.sticks,R.cows), dx=Math.min(28,290/n), x0=160-(n-1)*dx/2;
+    it.push({k:'pen',s:`<rect x="12" y="92" width="296" height="98" rx="16" fill="#E8F7DD" stroke="${PAL.lime}" stroke-width="2.5" stroke-dasharray="7 6"/>`,a:'fade'},{k:'penT',s:S.text(160,86,cfg.penWord||'cow pen',13,'#3C9A2A'),a:'fade'});
+    for(let j=0;j<R.sticks;j++) it.push({k:'s'+j,x:r1(j<m?x0+j*dx:160+(j-(R.sticks-1)/2)*Math.min(14,280/R.sticks)),y:j<m?165:40,s:K.stick(),a:'drop'});
+    for(let j=0;j<m;j++) it.push({k:'c'+j,x:r1(x0+j*dx-3),y:126,s:`<g transform="scale(${r1(Math.min(1,dx/30))})">${K.cow()}</g>`,a:'pop'});
+    st.set(it,`${m} cows home, ${R.sticks-m} sticks still in the pile`); rd.textContent=`${cfg.homeWord||'Cows home'}: ${m} · ${cfg.leftWord||'sticks left'}: ${R.sticks-m}`; }
+  function load(){ R=cfg.rounds[r]; m=0; w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; bC.disabled=false; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function come(){ if(w._ph!=='move') return false; m++; draw(); if(m===R.cows){ bC.disabled=true; w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(cfg.allTxt||'No more cows are coming. Look at the pile!','wow','riya'); } else w.say(cfg.moveTxt||'One stick moves to the cow. Next!','happy','riya'); return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.come=come; w.pick=pickT(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.R=()=>R; w.svg=st.svg; return w; };
+
+/* build a numeral by tapping symbols in order. cfg {syms:[{t,v,svg}], val(seq), norm(seq), canon(n) -> seq, draw(seq) -> items, bad(seq) -> hint or '', rounds:[{target,ask,then,why}]} */
+W.seq = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'✍️',c,names); let r=0, R, seq=[]; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  cfg.syms.forEach(S_=>tools.append(h('button',{class:'btn sym','aria-label':S_.label||S_.t,onclick:()=>add(S_.t),html:S_.svg?`<svg viewBox="-14 -15 28 30" aria-hidden="true">${S_.svg}</svg>`+(S_.cap?`<span>${S_.cap}</span>`:''):null},S_.svg?null:S_.t)));
+  const del=h('button',{class:'btn ghost','aria-label':cfg.delWord||'Remove last',onclick:()=>undo()},'⌫'); tools.append(del);
+  w.body.append(q,d,rd,tools,q2,opts,h('div',{class:'row'},re,nx));
+  const max=cfg.maxLen||24;
+  function draw(){ st.set(cfg.draw(seq).flat(Infinity),`${seq.join(' ')} = ${cfg.val(seq)}`); rd.textContent=`${cfg.valWord||'Value'}: ${cfg.val(seq)}  ·  ${cfg.goalWord||'Target'}: ${R.target}`; }
+  function load(){ R=cfg.rounds[r]; seq=[]; w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function check(){ const v=cfg.val(seq); if(v!==R.target){ w.say(v>R.target?(cfg.overTxt||'Too big! Remove a symbol.'):(cfg.underTxt||'Keep adding symbols.'),v>R.target?'oops':'happy',v>R.target?'kabir':'riya'); return; }
+    if(cfg.norm(seq)!==cfg.norm(cfg.canon(R.target))){ w.say((cfg.bad&&cfg.bad(seq))||cfg.nonTxt||'Right value, but not the usual way to write it.','think','kabir'); return; }
+    if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(cfg.thenHello||'Built it! One more question.','wow','riya'); } else { w._ph='done'; finish(); } }
+  function add(t){ if(w._ph!=='move') return false; if(seq.length>=max){ w.say(cfg.longTxt||'That is a lot of symbols! Use ⌫.','oops','kabir'); return false; } seq.push(t); draw(); check(); return true; }
+  function undo(){ if(w._ph!=='move'||!seq.length) return false; seq.pop(); draw(); check(); return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.add=add; w.undo=undo; w.seq=()=>seq.slice(); w.pick=pickT(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.R=()=>R; w.svg=st.svg;
+  w.solve=()=>{ while(seq.length) undo(); cfg.canon(R.target).forEach(t=>add(t)); return w._ph!=='move'; };
+  return w; };
+
+/* place-value builder. cfg {glyph:'meso'|'maya'|'rod'|'chip', places:[{v,lab,max}] highest first, btns:[{t,d}], rounds:[{target,ask,then,why}]} */
+const GLY = { meso:(ds,labs)=>K.mesoN('g',ds,{labs,guides:true,gap:Math.min(96,300/ds.length)}), maya:(ds,labs)=>K.mayaN('g',ds,{labs,step:Math.min(56,180/ds.length)}), rod:(ds,labs)=>K.rodN('g',ds,{labs,guides:true,gap:Math.min(64,300/ds.length)}), chip:(ds,labs)=>K.chipN('g',ds,{labs,gap:Math.min(70,300/ds.length)}) };
+W.place = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🧱',c,names); let r=0, R, ds=[]; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), pad=h('div',{}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  cfg.places.forEach((P_,i)=>{ const row=h('div',{class:'prow'},h('span',{class:'pl'},P_.lab)); (cfg.btns).forEach(B=>row.append(h('button',{class:'btn','aria-label':`${B.t} in the ${P_.lab} place`,onclick:()=>add(i,B.d)},B.t))); row.append(h('button',{class:'btn ghost','aria-label':`clear the ${P_.lab} place`,onclick:()=>clr(i)},'0')); pad.append(row); });
+  w.body.append(q,d,rd,pad,q2,opts,h('div',{class:'row'},re,nx));
+  const val=()=>ds.reduce((a,v,i)=>a+v*cfg.places[i].v,0);
+  function draw(){ st.set(GLY[cfg.glyph](ds,cfg.places.map(p=>p.lab)),`${ds.join(', ')} = ${val()}`); rd.textContent=`${cfg.valWord||'Value'}: ${ds.map((v,i)=>v+' × '+cfg.places[i].v).join(' + ')} = ${val()}  ·  ${cfg.goalWord||'Target'}: ${R.target}`; }
+  function load(){ R=cfg.rounds[r]; ds=cfg.places.map(()=>0); w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function add(i,dd){ if(w._ph!=='move') return false; const mx=cfg.places[i].max; if(ds[i]+dd>mx){ shakeIt(rd); w.say(sayF(cfg.overTxt,mx)||`Only up to ${mx} fits in one place. Use the next place!`,'oops','kabir'); return false; } ds[i]+=dd; draw(); check(); return true; }
+  function clr(i){ if(w._ph!=='move'||!ds[i]) return false; ds[i]=0; draw(); check(); return true; }
+  function check(){ const v=val(); if(v===R.target){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(cfg.thenHello||'Built it! One more question.','wow','riya'); } else { w._ph='done'; finish(); } }
+    else w.say(v>R.target?(cfg.bigTxt||'Too big! Clear a place and try again.'):(cfg.smallTxt||'Keep building.'),v>R.target?'oops':'happy',v>R.target?'kabir':'riya'); }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.add=add; w.clr=clr; w.ds=()=>ds.slice(); w.val=val; w.pick=pickT(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.R=()=>R; w.svg=st.svg;
+  /* solver for the test: greedy from the highest place, using the buttons */
+  w.solve=()=>{ ds.forEach((v,i)=>clr(i)); let left=R.target; cfg.places.forEach((P_,i)=>{ let need=Math.min(P_.max,Math.floor(left/P_.v)); left-=need*P_.v; const bs=cfg.btns.map(b=>b.d).sort((a,b)=>b-a); bs.forEach(b=>{ while(need>=b&&w._ph==='move'){ add(i,b); need-=b; } }); }); return w._ph!=='move'; };
+  return w; };
+
+/* swap ten of a symbol for one of the next landmark. rounds {c:[ones,tens,hundreds,thousands], ask, then, why} */
+W.trade = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔁',c,names); let r=0, R, cn=[]; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd','aria-live':'polite'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  const V=[1,10,100,1000]; [0,1,2].forEach(k=>tools.append(h('button',{class:'btn sym','aria-label':`swap 10 ${K.egName[V[k]]}s for 1 ${K.egName[V[k+1]]}`,onclick:()=>swap(k),html:`<span>10</span><svg viewBox="-14 -15 28 30" aria-hidden="true">${K.eg(V[k])}</svg><span>→ 1</span><svg viewBox="-14 -15 28 30" aria-hidden="true">${K.eg(V[k+1])}</svg>`})));
+  w.body.append(q,d,rd,tools,q2,opts,h('div',{class:'row'},re,nx));
+  const obj=()=>({1:cn[0],10:cn[1],100:cn[2],1000:cn[3]});
+  function draw(){ st.set(K.egN('t',obj(),{lab:true,size:1.1}),cn.map((n,k)=>n+' × '+V[k]).join(', ')); rd.textContent=cn.map((n,k)=>n?`${n} ${K.egName[V[k]]}${n===1?'':'s'}`:'').filter(Boolean).reverse().join(' · '); }
+  function load(){ R=cfg.rounds[r]; cn=R.c.concat([0,0,0,0]).slice(0,4); w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function swap(k){ if(w._ph!=='move') return false; if(cn[k]<10){ w.say(sayF(cfg.fewTxt,K.egName[V[k]])||`Fewer than 10 ${K.egName[V[k]]}s. Nothing to swap!`,'oops','kabir'); return false; }
+    cn[k]-=10; cn[k+1]++; draw(); if(cn.every(n=>n<10)){ w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(cfg.doneTxt||'No symbol is used 10 times now. Read the number!','wow','riya'); } else w.say(cfg.moreTxt||'Swapped! Any group of 10 left?','happy','riya'); return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.swap=swap; w.cn=()=>cn.slice(); w.pick=pickT(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.R=()=>R; w.svg=st.svg;
+  w.solve=()=>{ let g=0; while(w._ph==='move'&&g++<20){ const k=cn.findIndex(n=>n>=10); if(k<0||k>2) break; swap(k); } return w._ph!=='move'; };
+  return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 8 Maths · Ganita Prakash Part 1 · Chapter 3 · A Story of Numbers
+    (All wording and examples are original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, K = J.K;
+const shuffle = J.shuffle;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const FF = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=Math.round(t.length*fz*.62+20); return {k:'pl'+id,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${Math.round(fz*.36)}" font-size="${fz}" ${FF} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop',d}; };
+const G = (id,x,y,svg,sc,a,d) => ({k:id,x,y,s:`<g transform="scale(${sc||1})">${svg}</g>`,a:a||'pop',d});
+const COW = (id,x,y,d) => G('cow'+id,x,y,K.cow(),1,'pop',d);
+const STICK = (id,x,y,d) => G('st'+id,x,y,K.stick(),1,'drop',d);
+const GRASS = {k:'grass',s:`<path d="M0 150 Q80 135 160 148 T320 145 V200 H0Z" fill="#C9EFB4"/>`,a:'fade'};
+const EGS = (id,v,x,y,sc,lab,d) => { const [a,b]=lab.split(' · '); return [G('eg'+id,x,y,K.eg(v),sc||1.6,'pop',d),TX('egl'+id,x,y+(sc||1.6)*13+16,a,14,P.ink,d),TX('egm'+id,x,y+(sc||1.6)*13+33,b,12,P.ink,d)]; };
+const MESO = (id,ds,o) => K.mesoN(id,ds,o);
+const MAYA = (id,ds,o) => K.mayaN(id,ds,o);
+const RODS = (id,ds,o) => K.rodN(id,ds,o);
+const RODG = (id,d,zong,x,y,sc,lab,dl) => [G('rg'+id,x,y,K.rod(d,zong),sc||1.3,'pop',dl),lab!=null?TX('rgl'+id,x,y+30,lab,13,P.ink,dl):null].filter(Boolean);
+const ABA = (id,ds,labs) => { const n=ds.length, it=[{k:id+'f',s:`<rect x="60" y="12" width="200" height="140" rx="12" fill="none" stroke="#8A5220" stroke-width="6"/><path d="M60 132 H260" stroke="#8A5220" stroke-width="5"/>`,a:'fade'}];
+  ds.forEach((v,i)=>{ const x=160+(i-(n-1)/2)*60; it.push({k:id+'rod'+i,s:`<path d="M${x} 16 V132" stroke="#B9A27A" stroke-width="3"/>`,a:'fade'}); for(let j=0;j<v;j++) it.push({k:id+'b'+i+'_'+j,x,y:123-j*11.5,s:`<ellipse rx="15" ry="5.6" fill="${J.RAIN[i]}" stroke="${SH(J.RAIN[i],-.3)}" stroke-width="1.4"/>`,a:'drop'}); it.push(TX(id+'lb'+i,x,168,labs[i],13,P.ink)); });
+  return it; };
+const ROW = (id,list,y,c,fz,gap) => list.map((t,i)=>PILL(id+i,160+(i-(list.length-1)/2)*(gap||44),y,t,J.RAIN[(i+(c||0))%8],i*.08,fz||15));
+const GUM = n => Array(Math.floor(n/2)).fill('ukasar').concat(n%2?['urapon']:[]);
+const GUMD = (id,n,x,y) => { const it=[]; for(let j=0;j<n;j++){ const pr=Math.floor(j/2); it.push({k:id+'d'+j,x:r2(x+(pr-(Math.ceil(n/2)-1)/2)*26+(j%2?6:-6)),y,s:`<circle r="5.5" fill="${j%2?P.pink:P.purple}" stroke="#fff" stroke-width="1.5"/>`,a:'pop',d:j*.06}); } return it; };
+const VALS = (id,list,y,gap,d) => list.map((t,i)=>TX(id+i,160+(i-(list.length-1)/2)*gap,y,t,15,P.ink,d));
+const MIDS = (id,n,gap,y,t,d) => Array.from({length:n-1},(_,i)=>TX(id+i,160+(i+.5-(n-1)/2)*gap,y,t,14,P.pink,d));
+const r2 = v => Math.round(v*10)/10;
+const W3 = (ans,c) => [...new Set(c.map(String).filter(x=>x!==ans&&x!=='NaN'&&!/^[-0]/.test(x)))].slice(0,3);
+
+window.CONTENT = {
+  meta:{
+    short:'A Story of Numbers',
+    kicker:'Class 8 · Maths · Chapter 3',
+    title:'A Story of Numbers',
+    tag:'From sticks and cows to Roman, Egyptian, Mesopotamian, Mayan and Chinese numbers, and the Indian digits with zero!',
+    hello:'How did people count before 1, 2, 3? Let us travel back in time and find out!',
+    go:'Start the journey ➜',
+    foot:'Ganita Prakash · Class 8 · Part 1 · Chapter 3 · A Story of Numbers · one-to-one counting, sounds and names, Roman numerals, Egyptian numerals and landmark numbers, base, adding and multiplying with landmarks, Mesopotamian base 60, Mayan base 20, Chinese rod numerals, and the Hindu number system with zero'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Counting with sticks ---------- */
+  { id:'sticks', icon:'🐄', short:'Sticks', title:'Counting before numbers', color:P.sky, sub:'One stick for each cow',
+    scene:{steps:[
+    SAY(SCN([GRASS,[0,1,2,3,4].map(i=>COW(i,50+i*55,125,i*.1))],'About 10,000 years ago'),'Stone Age herders had no number names','riya','think','Did all my cows come back?'),
+    SAY(SCN([GRASS,[0,1,2,3,4].map(i=>COW(i,50+i*55,125)),[0,1,2,3,4].map(i=>STICK(i,47+i*55,170,.2+i*.12))],'Method 1: one-to-one mapping'),'Morning: one stick for each cow going out','kabir','happy','One cow, one stick. A match!'),
+    SAY(SCN([GRASS,[0,1,2,3].map(i=>COW(i,50+i*55,125)),[0,1,2,3].map(i=>STICK(i,47+i*55,170)),STICK(4,282,60),PILL('lf',282,26,'no cow!',P.red,.3,13)],'Evening: 4 cows came home'),'Evening: match each returning cow to a stick','riya','wow','One stick has no cow!'),
+    SAY(SCN([PILL('a',160,70,'1 stick left over = 1 cow missing',P.sky,0,15),PILL('b',160,124,'one-to-one mapping',P.purple,.3,17)],'No counting words needed!'),'A leftover stick means a missing cow','kabir','oops','Off to search the hills!'),
+    SAY(SCN([TX('u',40,62,'Ours',14,P.ink,0,'start'),TX('t',40,132,'Theirs',14,P.ink,0,'start'),[0,1,2,3,4].map(i=>STICK('u'+i,110+i*26,62,i*.06)),[0,1,2,3,4,5,6].map(i=>STICK('t'+i,110+i*26,132,.3+i*.06)),PILL('ex',254,96,'2 extra',P.red,.9,14)],'Match the piles stick by stick'),'Compare two herds by matching their sticks','riya','think','They have 2 more cows than us.'),
+    SAY(SCN([G('bone',160,95,`<path d="M-110 -10 Q-128 -26 -138 -10 Q-150 0 -138 10 Q-128 26 -110 10 L110 10 Q128 26 138 10 Q150 0 138 -10 Q128 -26 110 -10 Z" fill="#F4E6C8" stroke="#A88B57" stroke-width="3"/>`+Array.from({length:16},(_,i)=>`<path d="M${-95+i*12} -8 V8" stroke="#6B4E2A" stroke-width="2.5" stroke-linecap="round"/>`).join('')),TX('l',160,150,'tally marks on a bone',16,P.ink,.3)],'Like the Ishango bone from Africa'),'People also cut tally marks on bones','kabir','wow','Some bones are over 20,000 years old!')
+    ]},
+    widgets:[
+    {type:'match',title:'Cows come home',how:'Press the button each time a cow comes back.',host:'kabir',hello:'Each cow takes one stick from the pile.',
+    rounds:[{sticks:8,cows:6,ask:'8 cows went out this morning. Bring them home!',then:{ask:'How many cows are missing?',opts:[2,6,8],a:2,hint:'Count the sticks still in the pile.'},why:'6 cows matched 6 sticks. 2 sticks are left, so 2 cows are missing.'},
+    {sticks:5,cows:5,ask:'Another day: 5 sticks in the pile.',then:{ask:'Are any cows missing?',opts:['No, all are home','Yes, one is missing'],a:'No, all are home',hint:'Is any stick left in the pile?'},why:'Every stick found a cow. All 5 are home!'}],end:'Herder hero!'},
+    {type:'quiz',title:'Match and compare',how:'No number words allowed. Think in sticks!',
+    qs:[
+    {q:'Our pile has 9 sticks. The neighbour’s pile has 12. Who has more cows?',opts:['The neighbour','Us','Same'],a:0,why:'Match stick by stick: their pile has 3 sticks left over.',hint:'Which pile runs out first?'},
+    {q:'How many more cows do we need to match the neighbour?',opts:['3','12','21'],a:0,why:'The 3 unmatched sticks show we need 3 more cows.',hint:'Count only the unmatched sticks.'},
+    {q:'One stick for each cow is called…',opts:['one-to-one mapping','place value','a base'],a:0,why:'Each cow is matched with exactly one stick.',hint:'One cow, one stick.'}
+    ]}
+    ]},
+  /* ---------- 2. Sounds and names ---------- */
+  { id:'names', icon:'🔤', short:'Names', title:'Sounds and names for numbers', color:P.purple, sub:'Each object gets the next sound',
+    scene:{steps:[
+    SAY(SCN([[0,1,2,3,4].map(i=>COW(i,50+i*55,70)),ROW('l',['a','b','c','d','e'],130,0,18,55)],'Method 2: a fixed order of sounds'),'Give each cow the next sound in order','riya','happy','a, b, c, d, e: one per cow.'),
+    SAY(SCN([[0,1,2,3,4].map(i=>COW(i,50+i*55,70)),ROW('l',['a','b','c','d','e'],130,0,18,55),PILL('e5',160,176,'last sound “e” = 5 cows',P.purple,.2,15)]),'The last sound tells us how many','kabir','wow','No sticks to carry around!'),
+    SAY(SCN([TX('az',160,70,'a b c d e … x y z',26,P.purple),PILL('q',160,130,'27th object = ?',P.red,.3,18)],'English has 26 letters'),'Only 26 letters: then what comes next?','riya','think','We run out of sounds fast.'),
+    SAY(SCN([TX('n1',30,50,'1  urapon',17,P.ink,0,'start'),GUMD('g1',1,250,45),TX('n2',30,95,'2  ukasar',17,P.ink,.2,'start'),GUMD('g2',2,250,90),TX('n3',30,140,'3  ukasar-urapon',17,P.ink,.4,'start'),GUMD('g3',3,250,135)],'Gumulgal number names'),'The Gumulgal people of Australia counted in twos','kabir','happy','urapon = 1, ukasar = 2.'),
+    SAY(SCN([TX('n4',20,50,'4  ukasar-ukasar',16,P.ink,0,'start'),GUMD('g4',4,262,45),TX('n5',20,95,'5  ukasar-ukasar-urapon',16,P.ink,.2,'start'),GUMD('g5',5,262,90),TX('n6',20,140,'6  ukasar-ukasar-ukasar',16,P.ink,.4,'start'),GUMD('g6',6,262,135)],'Pairs, plus one if needed'),'Bigger numbers join the two names','riya','wow','Six is ukasar-ukasar-ukasar!'),
+    SAY(SCN([PILL('a',160,66,'counting one by one',P.sky,0,16),TX('ar',160,104,'↓',26,P.ink,.2),PILL('b',160,142,'counting in groups',P.pink,.4,16)],'Names for big numbers get very long'),'Grouping makes big numbers easier to name','kabir','cheer','Groups are the next big idea!')
+    ]},
+    widgets:[
+    {type:'seq',title:'Speak Gumulgal',how:'Tap the names in order to say the number.',host:'riya',hello:'ukasar means 2, urapon means 1.',icon:'🗣️',
+    syms:[{t:'ukasar',v:2},{t:'urapon',v:1}],val:s=>s.reduce((a,t)=>a+(t==='ukasar'?2:1),0),norm:s=>s.join('-'),canon:GUM,maxLen:6,valWord:'Value',
+    draw:s=>[TX('w:'+s.join('-'),160,60,s.length?s.join('-'):'…',s.length>3?15:19,P.purple),GUMD('d',s.reduce((a,t)=>a+(t==='ukasar'?2:1),0),160,120)],
+    nonTxt:'Right value! But the Gumulgal said all the ukasars first, then urapon.',overTxt:'Too big! Tap ⌫ to remove a name.',
+    rounds:[{target:3,ask:'Say 3 in Gumulgal.',why:'3 = ukasar-urapon (2 + 1).'},{target:5,ask:'Say 5 in Gumulgal.',why:'5 = ukasar-ukasar-urapon (2 + 2 + 1).'},{target:6,ask:'Say 6 in Gumulgal.',why:'6 = ukasar-ukasar-ukasar (2 + 2 + 2).'}],end:'Gumulgal speaker!'},
+    {type:'quiz',title:'Names quiz',how:'Tap the right answer.',
+    qs:[
+    {q:'Which number is ukasar-ukasar-urapon?',opts:['5','3','4'],a:0,why:'2 + 2 + 1 = 5.',hint:'ukasar = 2, urapon = 1.'},
+    {q:'How do you say 4 in Gumulgal?',opts:['ukasar-ukasar','urapon-urapon-urapon-urapon','ukasar-urapon'],a:0,why:'Two pairs: ukasar-ukasar.',hint:'4 is two 2s.'},
+    {q:'Using only the letters a to z as counting sounds, how many objects can we count?',opts:['26','10','100'],a:0,why:'There are 26 letters, so only 26 objects.',hint:'How many letters in English?'}
+    ]}
+    ]},
+  /* ---------- 3. Roman numerals ---------- */
+  { id:'roman', icon:'🏛️', short:'Roman', title:'Roman numerals', color:P.orange, sub:'Method 3: written symbols for groups',
+    scene:{steps:[
+    SAY(SCN([ROW('r',['I','V','X','L'],40,0,22,62),ROW('s',['C','D','M'],112,4,22,70),VALS('v1',['1','5','10','50'],74,62,.4),VALS('v2',['100','500','1000'],146,70,.6)],'Roman symbols'),'Method 3: special symbols stand for groups','kabir','happy','Seven symbols, and no zero!'),
+    SAY(SCN([TX('a',160,80,'XV',48,P.orange),TX('b',160,140,'10 + 5 = 15',24,P.ink,.3)],'Bigger symbol first: add'),'Big before small? Just add them up','riya','happy','X and V make 15.'),
+    SAY(SCN([TX('a',160,80,'MCC',48,P.orange),TX('b',160,140,'1000 + 100 + 100 = 1200',21,P.ink,.3)],'Adding again'),'MCC means 1000 + 100 + 100','kabir','think','That is 1200.'),
+    SAY(SCN([TX('a',90,80,'IV',44,P.red),TX('b',90,135,'5 − 1 = 4',20,P.ink,.2),TX('c',230,80,'IX',44,P.red,.3),TX('d',230,135,'10 − 1 = 9',20,P.ink,.5)],'Smaller symbol first: subtract'),'Small before big? Subtract the small one','riya','wow','So XL is 50 − 10 = 40.'),
+    SAY(SCN([PILL('a',160,70,'1222 = MCCXXII',P.orange,0,20),PILL('b',160,126,'2999 = MMCMXCIX',P.red,.3,18)],'Long strings for big numbers'),'Big numbers need long strings of symbols','kabir','think','MMCMXCIX is just 2999!'),
+    SAY(SCN([TX('a',160,56,'LXXXVII + LXXVIII = ?',20,P.ink),TX('b',160,104,'87 + 78 = 165',20,P.purple,.3),PILL('c',160,150,'= CLXV',P.orange,.6,20)],'No place value, no zero'),'Sums are hard without place value','riya','oops','We keep regrouping symbols!')
+    ]},
+    widgets:[
+    {type:'seq',title:'Roman builder',how:'Tap symbols left to right. ⌫ removes the last one.',host:'kabir',hello:'Biggest groups first. Use the subtract rule for 4s and 9s.',icon:'🏛️',
+    syms:['I','V','X','L','C','D','M'].map(t=>({t})),val:s=>K.romanVal(s.join('')),norm:s=>s.join(''),canon:n=>K.roman(n).split(''),maxLen:12,
+    draw:s=>[TX('rm:'+s.join(''),160,90,s.length?s.join(''):'?',s.length>7?30:40,P.orange)],
+    bad:s=>/IIII|XXXX|CCCC|VV|LL|DD/.test(s.join(''))?'Romans did not write it that way. Use the subtract rule or a bigger symbol!':'Same value, but not the standard Roman way. Try again!',
+    rounds:[{target:49,ask:'Write 49 in Roman numerals.',why:'49 = 40 + 9 = XL + IX = XLIX.'},{target:302,ask:'Write 302 in Roman numerals.',why:'302 = 300 + 2 = CCC + II = CCCII.'},{target:1999,ask:'Write 1999 in Roman numerals.',why:'1999 = 1000 + 900 + 90 + 9 = M + CM + XC + IX = MCMXCIX.'}],end:'Roman scribe!'},
+    {type:'quiz',title:'Read the Romans',how:'Tap the right answer.',
+    qs:[
+    {q:'What is DCCXV?',opts:['715','1215','515'],a:0,why:'D + CC + X + V = 500 + 200 + 10 + 5 = 715.',hint:'D = 500, C = 100.'},
+    {q:'Which one means 9?',opts:['IX','XI','VX'],a:0,why:'I before X: 10 − 1 = 9. (XI is 11.)',hint:'Small before big subtracts.'},
+    {q:'V × L = ?',opts:['CCL','LV','DL'],a:0,why:'5 × 50 = 250 = CC + L = CCL.',hint:'5 × 50 = 250.'}
+    ]}
+    ]},
+  /* ---------- 4. Egyptian numerals ---------- */
+  { id:'egypt', icon:'🔺', short:'Egyptian', title:'Egyptian numerals', color:P.teal, sub:'A picture symbol for each landmark',
+    scene:{steps:[
+    SAY(SCN([EGS('a',1,70,80,1.8,'1 · stroke'),EGS('b',10,160,80,1.8,'10 · heel bone',.2),EGS('c',100,250,80,1.8,'100 · coil of rope',.4)],'Egypt, about 5000 years ago'),'Egyptians drew a picture for each group','riya','happy','A stroke, a heel bone, a rope coil.'),
+    SAY(SCN([EGS('d',1000,45,75,1.6,'1000 · lotus'),EGS('e',10000,125,75,1.6,'10,000 · finger',.15),EGS('f',100000,205,75,1.6,'1,00,000 · tadpole',.3),EGS('g',1000000,282,75,1.6,'10,00,000 · Heh',.45)],'Bigger and bigger symbols'),'Each new symbol is ten times bigger','kabir','wow','A lotus is 1000!'),
+    SAY(SCN([ROW('lm',['1','10','100','1000','…'],80,4,16,62),PILL('t',160,140,'landmark numbers',P.teal,.5,18)],'Each landmark is 10 × the one before'),'These special values are landmark numbers','riya','think','Each one is 10 times the last.'),
+    SAY(SCN([K.egN('n',324,{y:85,lab:true,size:1.6})],'3 × 100 + 2 × 10 + 4 × 1 = 324'),'324: 3 coils, 2 heel bones, 4 strokes','kabir','happy','Just add up the symbols.'),
+    SAY(SCN([K.egN('s',{1:10},{y:90,size:1.6}),PILL('q',160,160,'10 strokes?',P.red,.4,16)],'Too many of one symbol'),'Ten strokes in a row? Too many!','riya','think','Swap them for one heel bone.'),
+    SAY(SCN([K.egN('s',{10:1},{y:90,size:1.8}),PILL('q',160,160,'10 strokes = 1 heel bone',P.teal,.3,16)],'So no symbol is needed 10 times'),'Ten of a symbol make one of the next','kabir','cheer','Order does not matter: just add!')
+    ]},
+    widgets:[
+    {type:'seq',title:'Egyptian builder',how:'Tap symbols to build the number. ⌫ removes the last one.',host:'riya',hello:'Use as few symbols as you can.',icon:'🔺',
+    syms:[1,10,100,1000,10000].map(v=>({t:String(v),svg:K.eg(v),label:`${K.egName[v]} (${v})`})),val:s=>s.reduce((a,t)=>a+(+t),0),norm:s=>s.slice().sort((a,b)=>b-a).join(','),
+    canon:n=>{ const c=K.egCount(n), out=[]; [10000,1000,100,10,1].forEach(v=>{ for(let j=0;j<c[v];j++) out.push(String(v)); }); return out; },maxLen:30,
+    draw:s=>{ const c={}; s.forEach(t=>c[t]=(c[t]||0)+1); return K.egN('b',c,{y:88,lab:true,size:1.3}); },
+    bad:s=>'Right value! But ten of one symbol should be swapped for one bigger symbol.',
+    rounds:[{target:1023,ask:'Build 1023.',why:'1023 = 1 lotus + 2 heel bones + 3 strokes.'},{target:2660,ask:'Build 2660.',why:'2660 = 2 lotuses + 6 coils of rope + 6 heel bones.'}],end:'Pyramid scribe!'},
+    {type:'quiz',title:'Read the Egyptian numbers',how:'Look at the symbols. Tap the value.',
+    qs:[
+    {q:'What number is this?',pic:SCN([K.egN('q',1111,{y:100,size:1.6})]),opts:['1111','4','1000'],a:0,why:'1000 + 100 + 10 + 1 = 1111.',hint:'Lotus, coil, heel bone, stroke.'},
+    {q:'What number is this?',pic:SCN([K.egN('q',784,{y:100,size:1.4})]),opts:['784','19','487'],a:0,why:'7 coils = 700, 8 heel bones = 80, 4 strokes = 4.',hint:'Count each kind of symbol.'},
+    {q:'Why does no Egyptian number use the same symbol 10 times?',opts:['Ten of them make the next symbol','They could not count to 10','It was not allowed in temples'],a:0,why:'10 strokes = 1 heel bone, 10 heel bones = 1 coil, and so on.',hint:'Think about swapping.'}
+    ]}
+    ]},
+  /* ---------- 5. Base and landmarks ---------- */
+  { id:'base', icon:'🧮', short:'Base', title:'Landmark numbers and base', color:P.pink, sub:'Landmarks are powers of the base',
+    scene:{steps:[
+    SAY(SCN([ROW('a',['1','10','100','1000'],80,0,18,70),MIDS('x',4,70,130,'× 10',.4)],'Base 10: powers of 10'),'Egyptian landmarks grow ten times each time','kabir','happy','So it is a base-10 system.'),
+    SAY(SCN([ROW('b',['1','5','25','125','625'],80,2,18,62),MIDS('x',5,62,130,'× 5',.4)],'Base 5: powers of 5'),'Base 5 landmarks: 1, 5, 25, 125, 625','riya','wow','Each is 5 times the last.'),
+    SAY(SCN([TX('a',160,70,'137 = 125 + 5 + 5 + 1 + 1',22,P.ink),TX('b',160,124,'one 125, no 25, two 5s, two 1s',16,P.purple,.3)],'Use the biggest landmark first'),'Break 137 into base-5 landmarks','kabir','think','One 125, two 5s, two 1s.'),
+    SAY(SCN([K.chipN('c',[1,0,2,2],{y:80,labs:['125s','25s','5s','1s']}),TX('t',160,160,'137 = 1022 in base 5',20,P.pink,.4)],'Count of each landmark'),'So 137 is written 1022 in base 5','riya','happy','The 0 says: no 25s.'),
+    SAY(SCN([ROW('d',['1','7','49','343'],80,5,18,70),TX('x',160,130,'base 7: × 7 each time',17,P.pink,.4)],'Base n landmarks: powers of n'),'Base 7 landmarks are 1, 7, 49, 343','kabir','think','Base n: 1, n, n², n³ …'),
+    SAY(SCN([PILL('a',160,70,'never 5 of one landmark in base 5',P.pink,0,15),PILL('b',160,124,'every whole number fits any base',P.purple,.3,15)],'Any base works'),'Any base can write every whole number','riya','cheer','We just pick the landmarks!')
+    ]},
+    widgets:[
+    {type:'place',glyph:'chip',title:'Base-5 builder',how:'Add landmarks with +1. Each place holds 0 to 4.',host:'kabir',hello:'Start with the biggest landmark that fits.',icon:'🧮',
+    places:[{v:125,lab:'125s',max:4},{v:25,lab:'25s',max:4},{v:5,lab:'5s',max:4},{v:1,lab:'1s',max:4}],btns:[{t:'+1',d:1}],
+    overTxt:()=>'Only 0 to 4 in one place! Five of a landmark make the next one.',
+    rounds:[{target:137,ask:'Make 137 in base 5.',why:'137 = 1 × 125 + 0 × 25 + 2 × 5 + 2 = 1022 in base 5.'},{target:50,ask:'Make 50 in base 5.',why:'50 = 2 × 25, so it is 200 in base 5 (or 0200).'},
+    {target:293,ask:'Make 293 in base 5.',then:{ask:'So 293 in base 5 is…',opts:['2133','293','3312'],a:'2133',hint:'Read the places left to right.'},why:'293 = 2 × 125 + 1 × 25 + 3 × 5 + 3 = 2133 in base 5.'}],end:'Base boss!'},
+    {type:'tapall',title:'Landmark hunt',how:'Tap every landmark number of the base.',hello:'Landmarks are 1, then multiply by the base again and again.',icon:'🎯',
+    hint:v=>`${v} is not a landmark of this base.`,
+    rounds:[{ask:'Tap all landmark numbers of base 4.',nums:[1,2,4,8,12,16,20,32,48,64],good:[1,4,16,64],why:'1, 4, 16, 64: each is 4 times the one before.'},
+    {ask:'Tap all landmark numbers of base 7.',nums:[1,7,14,21,49,70,98,343,700],good:[1,7,49,343],then:{ask:'What is the next landmark of base 7?',opts:[2401,350,686],a:2401,hint:'343 × 7.'},why:'1, 7, 49, 343, and next 343 × 7 = 2401.'}],end:'Landmark spotter!'}
+    ]},
+  /* ---------- 6. Adding and multiplying ---------- */
+  { id:'adding', icon:'➕', short:'Adding', title:'Adding and multiplying with landmarks', color:P.lime, sub:'Swap ten for one; × 10 moves up',
+    scene:{steps:[
+    SAY(SCN([K.egN('a',47,{y:36,size:.9,lab:true}),TX('p',160,86,'+',24,P.ink,.2),K.egN('b',38,{y:120,size:.9,lab:true})],'47 + 38'),'Let us add 47 and 38, Egyptian style','riya','happy','Heel bones and strokes!'),
+    SAY(SCN([K.egN('c',{10:7,1:15},{y:84,size:1.15,lab:true})],'7 heel bones and 15 strokes'),'Put all the symbols together','kabir','think','Fifteen strokes is too many!'),
+    SAY(SCN([K.egN('c',{10:8,1:5},{y:104,size:1.3,lab:true}),PILL('r',160,30,'47 + 38 = 85',P.lime,.3,17)],'10 strokes → 1 heel bone'),'Swap ten strokes for one heel bone','riya','cheer','8 heel bones, 5 strokes: 85!'),
+    SAY(SCN([K.egN('m',324,{y:45,size:1}),TX('x',160,98,'× 10 ↓',18,P.ink,.2),K.egN('n',3240,{y:146,size:1})],'324 × 10 = 3240'),'× 10: each symbol moves up one landmark','kabir','wow','Coils turn into lotuses!'),
+    SAY(SCN([TX('t',160,28,'3 × 324 = 3 × 300 + 3 × 20 + 3 × 4',14,P.ink),K.egN('k',{100:9,10:6,1:12},{y:100,size:1,lab:true})],'Multiply each group'),'Multiply each group, then tidy up','riya','think','9 coils, 6 bones, 12 strokes.'),
+    SAY(SCN([TX('t',160,24,'12 strokes = 1 heel bone + 2 strokes',14,P.ink),PILL('r',160,54,'3 × 324 = 972',P.lime,.3,15),K.egN('k',{100:9,10:7,1:2},{y:118,size:1.05,lab:true})],'The distributive law at work'),'Swap ten strokes again to finish','kabir','cheer','3 × 324 = 972!'),
+    SAY(SCN([ABA('ab',[9,7,2],['100s','10s','1s'])],'An abacus shows 972'),'An abacus does the same swaps with beads','riya','happy','Ten beads? Swap for one!')
+    ]},
+    widgets:[
+    {type:'trade',title:'Swap shop',how:'Swap 10 of a symbol for 1 of the next. Then read the total.',host:'riya',hello:'Find a group of 10 or more symbols.',
+    rounds:[{c:[15,7],ask:'47 + 38 gives 15 strokes and 7 heel bones. Tidy it up!',then:{ask:'So 47 + 38 = ?',opts:[85,75,715],a:85,hint:'Count heel bones (10s) and strokes (1s).'},why:'8 heel bones and 5 strokes: 47 + 38 = 85.'},
+    {c:[14,12,5],ask:'256 + 378 gives 14 strokes, 12 heel bones, 5 coils.',then:{ask:'So 256 + 378 = ?',opts:[634,524,6314],a:634,hint:'6 coils, 3 heel bones, 4 strokes.'},why:'6 coils, 3 heel bones, 4 strokes: 634.'},
+    {c:[10,9,9],ask:'999 + 1 gives 10 strokes, 9 heel bones, 9 coils.',then:{ask:'So 999 + 1 = ?',opts:[1000,9910,100],a:1000,hint:'Only one lotus is left.'},why:'Swap, swap, swap: one lotus = 1000.'}],end:'Swap master!'},
+    {type:'quiz',title:'Landmark sums',how:'Tap the right answer.',
+    qs:[
+    {q:'2 coils of rope and 3 heel bones (230) are multiplied by 10. What do you get?',opts:['2 lotuses, 3 coils','2 coils, 3 strokes','20 coils, 30 heel bones'],a:0,why:'Each symbol moves up one landmark: 230 × 10 = 2300.',hint:'× 10 moves each symbol up.'},
+    {q:'4 × 213 gives 8 coils, 4 heel bones and 12 strokes. What is the value?',opts:['852','8412','842'],a:0,why:'800 + 40 + 12 = 852. (Check: 4 × 213 = 852.)',hint:'Swap 10 strokes for 1 heel bone.'},
+    {q:'On an abacus, what happens when a rod gets 10 beads?',opts:['Swap them for 1 bead on the next rod','Add a new rod worth 10','Nothing at all'],a:0,why:'Just like Egyptian symbols: ten make one of the next.',hint:'Same swap as the symbols.'}
+    ]}
+    ]},
+  /* ---------- 7. Mesopotamia ---------- */
+  { id:'meso', icon:'📐', short:'Base 60', title:'Mesopotamia: place value in base 60', color:P.red, sub:'Where a symbol sits changes its value',
+    scene:{steps:[
+    SAY(SCN([{k:'tab',s:`<rect x="40" y="25" width="240" height="140" rx="26" fill="#E9D3B0" stroke="#B48A55" stroke-width="3"/>`,a:'fade'},G('w1',110,85,K.w1,2.4),TX('a',110,140,'= 1',18,P.ink,.2),G('w10',210,85,K.w10,2.4,'pop',.3),TX('b',210,140,'= 10',18,P.ink,.5)],'Wedges pressed into clay'),'Mesopotamia, about 4000 years ago: clay tablets','kabir','happy','Just two wedge shapes!'),
+    SAY(SCN([K.mesoDigit('d',23,95,85,1.3),TX('a',95,150,'23',20,P.ink,.3),K.mesoDigit('e',59,225,85,1.1),TX('b',225,150,'59',20,P.ink,.5)],'Tens wedges and ones wedges'),'Wedges add up to 59 in one place','riya','happy','59 = five 10s and nine 1s.'),
+    SAY(SCN([MESO('m',[1,3],{labs:['60s','1s'],guides:true,s:1.3}),TX('t',160,168,'63 = 1 × 60 + 3',18,P.red,.3)],'After 59, a new place: 60s'),'After 59, start a new place: the 60s','kabir','wow','The same wedge now means 60!'),
+    SAY(SCN([MESO('m',[2,12],{labs:['60s','1s'],guides:true,s:1.3}),TX('t',160,168,'132 = 2 × 60 + 12',18,P.red,.3)],'Base 60 place value'),'132 is two 60s and 12 ones','riya','think','Position decides the value.'),
+    SAY(SCN([MESO('z',[1,0,5],{s:1.2,gap:70}),TX('t',160,160,'3605 or 65?',22,P.red,.3)],'An empty place was just a gap'),'An empty place is a gap: confusing!','kabir','oops','Is it 3605 or 65?'),
+    SAY(SCN([PILL('a',160,66,'later: a mark for empty places',P.red,0,15),PILL('b',160,122,'60 seconds · 60 minutes',P.purple,.3,17)],'Base 60 lives on in clocks and angles'),'Our clocks still count in 60s','riya','cheer','Thank you, Mesopotamia!')
+    ]},
+    widgets:[
+    {type:'place',glyph:'meso',title:'Clay tablet builder',how:'Press +1 and +10 in each place. Each place holds up to 59.',host:'kabir',hello:'Fill the 60s place first, then the 1s.',icon:'📐',
+    places:[{v:3600,lab:'3600s',max:59},{v:60,lab:'60s',max:59},{v:1,lab:'1s',max:59}],btns:[{t:'+1',d:1},{t:'+10',d:10}],
+    overTxt:()=>'A place holds at most 59! Sixty of them make one in the next place.',
+    rounds:[{target:63,ask:'Write 63 on the tablet.',why:'63 = 1 × 60 + 3.'},{target:200,ask:'Write 200 on the tablet.',why:'200 = 3 × 60 + 20: three wedges, then two corner wedges.'},
+    {target:3605,ask:'Write 3605 on the tablet.',then:{ask:'What is in the 60s place?',opts:['Nothing, just a gap','Five wedges','One wedge'],a:'Nothing, just a gap',hint:'3605 = 1 × 3600 + 5.'},why:'3605 = 1 × 3600 + 0 × 60 + 5. The empty middle place could be missed!'}],end:'Tablet master!'},
+    {type:'quiz',title:'Read the tablet',how:'Left place = 60s, right place = 1s.',
+    qs:[
+    {q:'What is the value?',pic:SCN([MESO('q',[1,1],{labs:['60s','1s'],guides:true,s:1.4})]),opts:['61','2','11'],a:0,why:'1 × 60 + 1 = 61.',hint:'The left wedge is worth 60.'},
+    {q:'What is the value?',pic:SCN([MESO('q',[2,30],{labs:['60s','1s'],guides:true,s:1.2})]),opts:['150','32','230'],a:0,why:'2 × 60 + 30 = 150.',hint:'2 sixties and 3 tens.'},
+    {q:'Where do we still use base 60 today?',opts:['Minutes and seconds','Counting money','Page numbers'],a:0,why:'60 seconds make a minute, 60 minutes make an hour.',hint:'Look at a clock.'}
+    ]}
+    ]},
+  /* ---------- 8. The Maya ---------- */
+  { id:'maya', icon:'🌽', short:'Maya', title:'The Maya: base 20 and a zero', color:'#D99000', sub:'Dots, bars and a shell',
+    scene:{steps:[
+    SAY(SCN([K.mayaDigit('a',1,70,80,2.2),TX('a1',70,130,'dot = 1',16,P.ink,.1),K.mayaDigit('b',5,160,80,1.8),TX('b1',160,130,'bar = 5',16,P.ink,.3),K.mayaDigit('c',0,250,80,1.8),TX('c1',250,130,'shell = 0',16,P.ink,.5)],'Mayan symbols'),'The Maya of Central America used dots and bars','riya','happy','A dot is 1, a bar is 5.'),
+    SAY(SCN([K.mayaDigit('s',17,160,76,1.8),TX('t',160,150,'17 = 5 + 5 + 5 + 1 + 1',19,P.ink,.4)],'Three bars and two dots'),'17 is three bars and two dots','kabir','think','Up to 19 in one level.'),
+    SAY(SCN([MAYA('m',[2,7],{labs:['× 20','× 1'],step:56,top:46}),TX('t',160,164,'47 = 2 × 20 + 7',17,P.ink,.3)],'Levels go upward'),'Ones at the bottom, twenties above','riya','wow','A base-20 system!'),
+    SAY(SCN([MAYA('m',[1,0],{labs:['× 20','× 1'],step:56,top:46}),TX('t',160,164,'20 = 1 × 20 + 0',17,P.ink,.3)],'A shell fills the empty level'),'A shell shows an empty place: zero!','kabir','cheer','No gaps, no confusion.'),
+    SAY(SCN([PILL('a',160,60,'1 → 20 → 360 → 7200',P.purple,0,18),TX('b',160,112,'360 = 18 × 20, not 20 × 20',17,P.ink,.3),TX('c',160,150,'linked to their calendar',15,P.ink,.5)],'The third level is special'),'The third level is 360, not 400','riya','think','Close to the days in a year!'),
+    SAY(SCN([MAYA('m',[1,0,5],{labs:['× 360','× 20','× 1'],step:46,top:28}),TX('t',160,170,'365 = 360 + 0 + 5',16,P.ink,.3)],'Three levels'),'365 is one 360, no 20s, five 1s','kabir','happy','The shell holds the 20s level.')
+    ]},
+    widgets:[
+    {type:'place',glyph:'maya',title:'Mayan stacker',how:'Add dots (1) and bars (5) on each level.',host:'riya',hello:'Top level 360s, middle 20s, bottom 1s.',icon:'🌽',
+    places:[{v:360,lab:'360s',max:19},{v:20,lab:'20s',max:17},{v:1,lab:'1s',max:19}],btns:[{t:'+ •',d:1},{t:'+ ▬',d:5}],
+    overTxt:mx=>`Only up to ${mx} fits on this level. Use the level above!`,
+    rounds:[{target:47,ask:'Make 47.',why:'47 = 2 × 20 + 7: two dots above, a bar and two dots below.'},{target:365,ask:'Make 365.',then:{ask:'What shows the empty 20s level?',opts:['a shell','a dot','a bar'],a:'a shell',hint:'The Mayan zero.'},why:'365 = 1 × 360 + 0 × 20 + 5.'},
+    {target:400,ask:'Make 400.',why:'400 = 1 × 360 + 2 × 20 + 0. Not 1, 0, 0, because the third level is 360!'}],end:'Maya mathematician!'},
+    {type:'quiz',title:'Read the Mayan numbers',how:'Levels: bottom × 1, next × 20, next × 360.',
+    qs:[
+    {q:'What is the value?',pic:SCN([MAYA('q',[3,4],{labs:['× 20','× 1'],step:56})]),opts:['64','34','7'],a:0,why:'3 × 20 + 4 = 64.',hint:'The top level counts 20s.'},
+    {q:'What is the value?',pic:SCN([MAYA('q',[1,0,0],{labs:['× 360','× 20','× 1'],step:50})]),opts:['360','400','100'],a:0,why:'1 × 360 + 0 + 0 = 360.',hint:'The third level is worth 360.'},
+    {q:'What is the value?',pic:SCN([K.mayaDigit('q',13,160,90,2)]),opts:['13','5','8'],a:0,why:'Two bars and three dots: 5 + 5 + 3 = 13.',hint:'Each bar is 5.'}
+    ]}
+    ]},
+  /* ---------- 9. Chinese rods ---------- */
+  { id:'china', icon:'🥢', short:'Rods', title:'Chinese rod numerals', color:'#4C6FFF', sub:'Upright and lying rods take turns',
+    scene:{steps:[
+    SAY(SCN([[1,2,3,4,5].map(d=>RODG('z'+d,d,true,40+(d-1)*60,80,1.5,String(d),d*.08))],'Zong (upright) rods: 1 to 5'),'Ancient China: numbers made with counting rods','riya','happy','Upright rods are called zong.'),
+    SAY(SCN([[6,7,8,9].map(d=>RODG('z'+d,d,true,55+(d-6)*70,80,1.5,String(d),(d-6)*.1))],'A rod across the top is 5'),'For 6 to 9, a top rod means 5','kabir','wow','So ⊤ is 5 + 1 = 6!'),
+    SAY(SCN([[1,2,3,4,5].map(d=>RODG('h'+d,d,false,40+(d-1)*60,40,1.2,String(d),d*.05)),[6,7,8,9].map(d=>RODG('h'+d,d,false,55+(d-6)*70,118,1.2,String(d),d*.05))],'Heng (lying) rods: 1 to 9'),'Heng rods lie the other way','riya','think','Same idea, turned sideways.'),
+    SAY(SCN([RODS('n',[2,6,3,4],{labs:['1000s','100s','10s','1s'],guides:true,gap:62}),TX('t',160,170,'2634',22,'#4C6FFF',.4)],'heng · zong · heng · zong'),'Places take turns: units zong, tens heng','kabir','think','Read it: 2634!'),
+    SAY(SCN([RODG('a',1,true,70,70,1.3),RODG('b',1,true,90,70,1.3),TX('c',80,125,'2 or 11?',18,P.red,.2),RODG('d',1,false,225,70,1.3,null,.4),RODG('e',1,true,255,70,1.3,null,.4),TX('f',240,125,'11 for sure',18,'#4C6FFF',.5)],'Why take turns?'),'Two upright rods side by side confuse','riya','oops','Turning one rod fixes it!'),
+    SAY(SCN([RODS('n',[4,0,5],{labs:['100s','10s','1s'],guides:true,gap:70}),TX('t',160,170,'405: no tens',20,'#4C6FFF',.4)],'An empty place was a gap'),'An empty place was left as a gap','kabir','happy','Place value, but no zero yet.')
+    ]},
+    widgets:[
+    {type:'place',glyph:'rod',title:'Rod board',how:'Add rods with +1 or +5. The board turns them for you.',host:'kabir',hello:'Units are zong, tens are heng, and so on.',icon:'🥢',
+    places:[{v:1000,lab:'1000s',max:9},{v:100,lab:'100s',max:9},{v:10,lab:'10s',max:9},{v:1,lab:'1s',max:9}],btns:[{t:'+1',d:1},{t:'+5',d:5}],
+    overTxt:()=>'Only up to 9 in one place! Ten make one in the next place.',
+    rounds:[{target:41,ask:'Lay out 41.',why:'41: 4 heng rods in the tens place, 1 zong rod in the units place.'},{target:2634,ask:'Lay out 2634.',why:'2634 = heng 2, zong 6, heng 3, zong 4.'},
+    {target:405,ask:'Lay out 405.',then:{ask:'How is the empty tens place shown?',opts:['A gap','A zong rod','A heng rod'],a:'A gap',hint:'There are no tens.'},why:'405: zong 4, a gap, zong 5.'}],end:'Rod reader!'},
+    {type:'quiz',title:'Read the rods',how:'The units place is on the right.',
+    qs:[
+    {q:'What number is this?',pic:SCN([RODS('q',[7],{labs:['1s']})]),opts:['7','3','12'],a:0,why:'A top rod (5) and two upright rods: 5 + 2 = 7.',hint:'The top rod is worth 5.'},
+    {q:'What number is this?',pic:SCN([RODS('q',[1,8],{labs:['10s','1s'],guides:true,gap:70})]),opts:['18','81','9'],a:0,why:'1 heng in the tens and 8 zong in the units: 18.',hint:'Tens on the left.'},
+    {q:'What number is this?',pic:SCN([RODS('q',[3,0,2],{labs:['100s','10s','1s'],guides:true,gap:70})]),opts:['302','32','320'],a:0,why:'3 hundreds, a gap for no tens, 2 units: 302.',hint:'The gap is an empty place.'}
+    ]}
+    ]},
+  /* ---------- 10. Hindu number system ---------- */
+  { id:'hindu', icon:'🪔', short:'Zero', title:'The Hindu number system and zero', color:'#D94F9B', sub:'Ten digits, place value and zero',
+    scene:{steps:[
+    SAY(SCN([ROW('d',['0','1','2','3','4'],70,0,20,54),ROW('e',['5','6','7','8','9'],130,5,20,54)],'Only ten digits'),'India: just ten digits, 0 to 9','riya','happy','Ten symbols for every number!'),
+    SAY(SCN([TX('a',160,66,'375',48,'#D94F9B'),TX('b',160,124,'3 × 100 + 7 × 10 + 5 × 1',19,P.ink,.3)],'Each place is ten times the next'),'Place value: where a digit sits matters','kabir','think','3 here means 300.'),
+    SAY(SCN([PILL('a',160,70,'Aryabhata · 499 CE',P.orange,0,18),TX('b',160,124,'“from place to place, ten times”',16,P.ink,.3)],'Aryabhata’s place-value rule'),'Aryabhata described ten-times places','riya','wow','Each place is ten times more.'),
+    SAY(SCN([TX('a',95,80,'305',40,'#D94F9B'),TX('b',225,80,'35',40,P.ink,.2),TX('c',160,140,'0 holds the empty tens place',17,P.ink,.4)],'Zero as a placeholder'),'Zero fills the empty place: no gaps','kabir','cheer','305 can never look like 35!'),
+    SAY(SCN([PILL('a',160,34,'Brahmagupta · 628 CE',P.purple,0,17),TX('b',160,80,'a + 0 = a',20,P.ink,.2),TX('c',160,116,'a − 0 = a',20,P.ink,.35),TX('d',160,152,'a × 0 = 0',20,P.ink,.5)],'Zero becomes a number'),'Brahmagupta gave rules for zero as a number','riya','wow','Zero is a number too!'),
+    SAY(SCN([PILL('a',160,22,'India',P.orange,0,15),TX('a1',160,49,'↓',18,P.ink,.15),PILL('b',160,74,'Arab world',P.teal,.3,15),TX('b2',160,101,'al-Khwarizmi, c. 825 CE',13,P.ink,.4),TX('b1',160,121,'↓',18,P.ink,.45),PILL('c',160,144,'Europe',P.sky,.6,15),TX('c2',160,171,'Fibonacci, 1202 CE',13,P.ink,.7)],'Hindu numerals travel west'),'The digits travelled to Arab lands, then Europe','kabir','happy','Now the whole world uses them!'),
+    SAY(SCN([ROW('i',['count','group','base','place','zero'],100,0,13,63)],'Count, group, base, place value, zero'),'Five big ideas built our number system','riya','cheer','Each idea fixed a problem!')
+    ]},
+    widgets:[
+    {type:'order',title:'Put them in order',how:'Tap the cards in the right order.',host:'kabir',hello:'Tap the first one first.',
+    rounds:[{ask:'Order the big ideas as the chapter builds them.',items:[{t:'Counting one by one (sticks, names)'},{t:'Symbols for groups (Roman)'},{t:'Landmarks and base (Egyptian)'},{t:'Place value (Mesopotamian, Chinese)'},{t:'Zero as a digit and a number (Indian)'}],why:'Each idea fixed a problem of the one before.'},
+    {ask:'Order these, earliest first.',items:[{t:'Aryabhata, 499 CE'},{t:'Brahmagupta, 628 CE'},{t:'al-Khwarizmi, c. 825 CE'},{t:'Fibonacci, 1202 CE'}],why:'From India to the Arab world to Europe.'}],end:'Time traveller!'},
+    {type:'sortBins',title:'Place value or not?',how:'Drag (or tap) each system into a box.',hello:'Does the position of a symbol change its value?',
+    bins:[{label:'Uses place value',c:'#D94F9B'},{label:'No place value',c:P.sky}],
+    items:[{t:'Hindu numerals',v:0},{t:'Mesopotamian',v:0},{t:'Mayan',v:0},{t:'Chinese rods',v:0},{t:'Roman',v:1},{t:'Egyptian',v:1},{t:'Gumulgal',v:1}],
+    bin:v=>v.v, hint:v=>v.v?'Here symbols just add up, wherever they sit.':'Here the position changes the value.', right:v=>v.v?'Right: just adding symbols.':'Right: position matters!', end:'System sorter!'},
+    {type:'quiz',title:'Why zero matters',how:'Tap the right answer.',
+    qs:[
+    {q:'Why can 305 never be mixed up with 35?',opts:['Zero fills the empty place','The 3 is written bigger','We read it slowly'],a:0,why:'The 0 holds the tens place, so the 3 stays in the hundreds.',hint:'What sits in the tens place?'},
+    {q:'Who gave rules for using zero as a number, in 628 CE?',opts:['Brahmagupta','Fibonacci','al-Khwarizmi'],a:0,why:'Brahmagupta gave rules like a + 0 = a and a × 0 = 0.',hint:'An Indian mathematician.'},
+    {q:'Which system writes every whole number with only ten symbols?',opts:['Hindu numerals','Roman numerals','Egyptian numerals'],a:0,why:'Ten digits plus place value plus zero: enough for any number.',hint:'The digits we use today.'}
+    ]}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Number Systems Arcade', intro:'60 seconds of Roman, Egyptian, Mayan, base-60 and base-5 puzzles. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const naive=n=>{ const T=[[1000,'M'],[500,'D'],[100,'C'],[50,'L'],[10,'X'],[5,'V'],[1,'I']]; let s=''; T.forEach(([v,t])=>{ while(n>=v){ s+=t; n-=v; } }); return s; };
+    return [
+    ()=>{ const n=rnd(4,1999); return {ask:`${K.roman(n)} = ?`,ans:String(n),wrong:W3(String(n),[n+1,n-1,n+10,n-10,n+100])}; },
+    ()=>{ const n=pick1([4,9,14,19,24,29,34,39,40,44,49,59,64,69,74,79,84,89,90,94,99,140,190,400,490,900,940,990]); const R=K.roman(n); return {ask:`Write ${n} in Roman numerals.`,ans:R,wrong:W3(R,[naive(n),K.roman(n+1),K.roman(n-1)])}; },
+    ()=>{ const n=rnd(12,999); return {ask:'Egyptian numeral. What number is it?',pic:K.svg(K.egN('a',n,{y:50,size:1.2}),'Egyptian numeral',100),ans:String(n),wrong:W3(String(n),[String(n).split('').reverse().join(''),n+10,n-1,n+100])}; },
+    ()=>{ const n=rnd(6,124), A=K.digits(n,5).join(''); return {ask:`Write ${n} in base 5.`,ans:A,wrong:W3(A,[K.digits(n+1,5).join(''),K.digits(n-1,5).join(''),String(n)])}; },
+    ()=>{ const b=rnd(2,9), p=rnd(2,3), A=Math.pow(b,p); return {ask:`Which is a landmark number of base ${b}?`,ans:String(A),wrong:W3(String(A),[A-1,b*p+1,A+b])}; },
+    ()=>{ const a=rnd(1,4), b=rnd(1,59), A=a*60+b; return {ask:'Mesopotamian (base 60). Value?',pic:K.svg(K.mesoN('m',[a,b],{y:50,s:.9,gap:110}),'Mesopotamian numeral',100),ans:String(A),wrong:W3(String(A),[a*10+b,a+b,A+10,A-1])}; },
+    ()=>{ const a=rnd(1,9), b=rnd(0,19), A=a*20+b; return {ask:'Mayan (top × 20, bottom × 1). Value?',pic:K.svg(K.mayaN('y',[a,b],{top:28,step:44,box:false}),'Mayan numeral',100),ans:String(A),wrong:W3(String(A),[a+b,a*10+b,A+5,A-1])}; },
+    ()=>{ let n, i, d; do{ n=rnd(1000,9999); i=rnd(0,3); d=Math.floor(n/Math.pow(10,i))%10; }while(d<2); const nm=['ones','tens','hundreds','thousands'][i], A=String(d*Math.pow(10,i)); return {ask:`In ${n}, what is the ${d} in the ${nm} place worth?`,ans:A,wrong:W3(A,[d,d*Math.pow(10,i+1),i?d*Math.pow(10,i-1):d*100])}; },
+    ()=>{ const t=rnd(1,9), u=rnd(1,9), A=10*t+u; return {ask:'Chinese rods (heng tens, zong units). Value?',pic:K.svg(K.rodN('r',[t,u],{y:50,gap:80}),'Rod numeral',100),ans:String(A),wrong:W3(String(A),[10*u+t,t+u,A+5])}; }
+    ]; })(),
+    badges:[
+    {min:150,name:'Number Historian',c:P.sun,msg:'Gold! You can read numbers from five civilisations.'},
+    {min:80,name:'Symbol Scholar',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+    {min:0,name:'Time Traveller',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+    'Before number names, people used one-to-one mapping: one stick (or pebble) for each cow.',
+    'Method 2 gives each object the next sound in a fixed list. With a to z we can count only 26 objects.',
+    'The Gumulgal counted in twos: urapon = 1, ukasar = 2, ukasar-urapon = 3, ukasar-ukasar = 4.',
+    'Roman numerals: I 1, V 5, X 10, L 50, C 100, D 500, M 1000. Big before small adds (XV = 15); small before big subtracts (IV = 4, IX = 9).',
+    'Egyptian numerals have a symbol for each power of 10: stroke 1, heel bone 10, coil of rope 100, lotus 1000, finger 10,000, tadpole 1,00,000, god Heh 10,00,000.',
+    'Landmark numbers are powers of the base. Base 10: 1, 10, 100 … Base 5: 1, 5, 25, 125 … So 137 = 1022 in base 5.',
+    'Ten of one Egyptian symbol make one of the next. Multiplying by 10 moves every symbol up one landmark. An abacus swaps beads the same way.',
+    'Mesopotamia used base 60 with place value, but an empty place was only a gap at first. We still use 60 seconds and 60 minutes.',
+    'The Maya used base 20 with dots (1), bars (5) and a shell for zero. Their third level was 360, not 400.',
+    'Chinese rod numerals take turns: zong (upright) for units, hundreds …; heng (lying) for tens, thousands …; a gap for an empty place.',
+    'The Hindu number system uses ten digits, place value and zero. Brahmagupta (628 CE) gave rules for zero as a number. The digits spread through the Arab world to Europe.',
+    'Five big ideas: count one by one, group, base, place value, zero.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+    {marks:'1 mark',q:'Write 2999 and 715 in Roman numerals.',a:`2999 = 2000 + 900 + 90 + 9 = MM + CM + XC + IX = <b>MMCMXCIX</b>.<br>715 = 500 + 200 + 10 + 5 = D + CC + X + V = <b>DCCXV</b>.`},
+    {marks:'2 marks',q:'Show 10458 using Egyptian symbols. How many symbols are needed in all?',a:`10458 = 1 × 10,000 + 0 × 1000 + 4 × 100 + 5 × 10 + 8 × 1.<br>So: <b>1 finger, 4 coils of rope, 5 heel bones, 8 strokes</b> (no lotus).`+K.svg(K.egN('ex',10458,{y:50,size:1.2,lab:true}),'10458 in Egyptian symbols',110)+`Total symbols = 1 + 4 + 5 + 8 = <b>18</b>.`},
+    {marks:'2 marks',q:'(a) Write the first four landmark numbers of base 7. (b) Write 293 in base 5.',a:`(a) Powers of 7: <b>1, 7, 49, 343</b>.<br>(b) Base-5 landmarks: 1, 5, 25, 125. 293 = 2 × 125 + 1 × 25 + 3 × 5 + 3 × 1 (250 + 25 + 15 + 3 = 293).<br>So 293 = <b>2133</b> in base 5.`},
+    {marks:'3 marks',q:'How did the Mesopotamians write 3605 in base 60? What problem does this show, and how does the Hindu system solve it?',fig:K.svg(K.mesoN('ex',[1,0,5],{y:60,s:1.2,gap:80}),'Mesopotamian 3605: one wedge, a gap, five wedges',120),
+     a:`3605 = 1 × 3600 + 0 × 60 + 5 × 1: one wedge in the 3600s place, <b>nothing</b> in the 60s place, five wedges in the 1s place.<br>Problem: the empty place is only a gap. If the gap is missed, it looks like 1 × 60 + 5 = <b>65</b>.<br>The Hindu system writes <b>0</b> in an empty place, so 3605 and 365 or 65 can never be confused.`},
+    {marks:'3 marks',q:'Find the value of this Mayan number. Why is its top level worth 360 and not 400?',fig:K.svg(K.mayaN('ex',[1,3,12],{labs:['× 360','× 20','× 1'],step:46,top:30}),'Mayan number: one dot, then three dots, then two bars and two dots',150),
+     a:`Top level: 1 dot = 1, worth × 360. Middle: 3 dots = 3, worth × 20. Bottom: 2 bars and 2 dots = 12, worth × 1.<br>Value = 1 × 360 + 3 × 20 + 12 = 360 + 60 + 12 = <b>432</b>.<br>The Maya made the third level 18 × 20 = <b>360</b> (not 20 × 20 = 400) because it was linked to their calendar, close to the days in a year.`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>

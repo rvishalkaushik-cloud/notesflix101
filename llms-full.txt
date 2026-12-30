@@ -1,6 +1,6 @@
 # Notesflix 101: every chapter and part
 
-> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-27. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
+> Interactive CBSE notes for Classes 9 to 12 from Notesflix 101 (founder: Vishal Kaushik). Updated 2026-12-30. Parts marked (free) open with no sign-up; the others open with the Notesflix Pass.
 
 ## Class 6 English
 
@@ -1011,6 +1011,32 @@ Chapter page: https://notesflix101.com/learn/vii-sst/banks-and-the-magic-of-fina
 Saving, interest, loans and safe banking
 
 - Money Grows (free): https://notesflix101.com/notes/viisst20-1.html — Animated lesson: why we save, banks and savings accounts, interest, how banks lend, the Reserve Bank of India, digital payments and banking safely.
+
+## Class 8 Mathematics
+
+Page: https://notesflix101.com/learn/viii-maths.html
+Syllabus: the new NCERT textbook Ganita Prakash (Class 8)
+
+### A Square and a Cube
+
+Chapter page: https://notesflix101.com/learn/viii-maths/a-square-and-a-cube.html
+Square numbers, cubes and their roots
+
+- Squares and Cubes (free): https://notesflix101.com/notes/viiim1-1.html — Animated lesson on Ganita Prakash Class 8 Chapter 1: square numbers and patterns, square roots, perfect cubes, cube roots, games and practice questions.
+
+### Power Play
+
+Chapter page: https://notesflix101.com/learn/viii-maths/power-play.html
+Exponents, power rules and very big numbers
+
+- The Power of Powers (free): https://notesflix101.com/notes/viiim2-1.html — Animated lesson on Ganita Prakash Class 8 Chapter 2: exponents, laws of exponents, zero and negative powers, scientific notation, games and practice questions.
+
+### A Story of Numbers
+
+Chapter page: https://notesflix101.com/learn/viii-maths/a-story-of-numbers.html
+How people learned to count and write numbers
+
+- The Story of Numbers (free): https://notesflix101.com/notes/viiim3-1.html — Animated lesson on Ganita Prakash Class 8 Chapter 3: early counting, number systems through history, bases, place value, the Hindu numerals and zero, games and practice questions.
 
 ## Class 9 English (Kaveri)
 

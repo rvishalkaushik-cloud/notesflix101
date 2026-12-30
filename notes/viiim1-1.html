@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiim1-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>A Square and a Cube · Class 8 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Maths, Ganita Prakash Part 1 Chapter 1 A Square and a Cube, with Riya and Kabir. It covers the locker puzzle (only square-numbered lockers stay open because squares have an odd number of factors), square numbers and perfect squares, last digits of squares and zeros at the end, sums of odd numbers as squares, numbers between consecutive squares, triangular numbers that add up to squares, square roots by repeated subtraction of odd numbers, by pairing prime factors and by estimation, perfect cubes built from unit cubes, the Hardy-Ramanujan taxicab number 1729, cubes as sums of consecutive odd numbers, successive differences and last digits of cubes, cube roots by prime factor triplets and by the last-digit method, and making a number a perfect square or cube, through a locker game, a square maker, odd layers, triangle pairs, a cube builder, prime pairing and triplet games, a root hunter, sorting and tapping games, quizzes, a Maths Arcade, a Remember card and exam questions with worked answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* shared read-outs, tool buttons and number taps */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+/* class 7 chapter 15 additions: wide number taps, trick rows, machine chain */
+.tg.wide{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.tg.wide .tn{font-size:16px;padding:4px 6px;min-height:46px}
+.seqrow{align-items:center}
+.rd.big{font-size:22px}
+@media (max-width:380px){ .rd{font-size:15px} .rd.big{font-size:19px} .tools .btn{font-size:15px;padding:6px 10px} .tn{font-size:16px} .ch{min-width:38px;height:40px;font-size:17px} }
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+/* class 8 ch 1 widgets: lockers, slider, prime groups */
+.lk{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin-top:8px}
+.lkc{aspect-ratio:3/4;min-width:0;padding:0;border:2px solid #1d8fcc;border-radius:6px;background:var(--sky);color:#fff;font:700 12px Fredoka,sans-serif;cursor:pointer;touch-action:manipulation;transition:background .25s}
+.lkc.op{background:var(--sun);border-color:#d9a400;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.lkc.fl{animation:pop .35s}
+.sl{display:flex;align-items:center;gap:8px;margin-top:6px}.sl input[type=range]{flex:1;margin:0}
+.sl .btn{padding:6px 14px;font-size:20px}
+.ch.pf{border:0;cursor:pointer;touch-action:manipulation;transition:transform .15s,opacity .25s}
+.ch.pf.sel{background:var(--sun);color:var(--ink);transform:translateY(-4px)}
+.ch.pf.gone{opacity:.18;pointer-events:none;box-shadow:none}
+.ch.pf.odd{background:var(--red);animation:pulseb 1.1s infinite}
+.pg{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px;min-height:8px}
+.pgb{background:var(--lime);color:#fff;border-radius:12px;padding:4px 10px;font:700 17px Fredoka,sans-serif}
+@media (max-width:380px){ .lkc{font-size:10px} .lk{gap:2px} }
+
+<!--nf-seo--><meta name="description" content="Class 8 Mathematics · A Square and a Cube: Animated lesson on Ganita Prakash Class 8 Chapter 1: square numbers and patterns, square roots, perfect cubes, cube roots, games and practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"A Square and a Cube — Squares and Cubes","description":"Class 8 Mathematics · A Square and a Cube: Animated lesson on Ganita Prakash Class 8 Chapter 1: square numbers and patterns, square roots, perfect cubes, cube roots, games and practice questions.","url":"https://notesflix101.com/notes/viiim1-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"A Square and a Cube","isPartOf":{"@type":"Course","name":"Class 8 Mathematics notes","url":"https://notesflix101.com/learn/viii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'+(cfg.wide?' wide':'')}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    R.nums.forEach(v=>{ const b=h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+/* ---------- CLASS 8 · CHAPTER 1 KIT: tiles, dot staircases, unit cubes, lockers, chip rows ---------- */
+const K = J.K = {};
+/* n x n tiles. o: cx, cy, box (max width), max (layout size, so tiles stay put as n grows), layers (colour each L-shaped layer), c, wmax */
+K.grid = (id,n,o) => { o=o||{}; const M=Math.max(n,o.max||n), w=Math.min(o.wmax||30,(o.box||150)/M), cx=o.cx||160, cy=o.cy||92, x0=cx-(M-1)*w/2, y0=cy-(M-1)*w/2, it=[];
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++){ const col=o.layers?RAIN[Math.max(r,c)%8]:(o.c||PAL.pink); it.push({k:id+r+'_'+c,x:r1(x0+c*w),y:r1(y0+r*w),s:S.tile(0,0,w*.9,col),a:'pop'}); }
+  return it; };
+/* triangular staircase of n rows (dots on and below the diagonal); o.both adds the n-1 staircase on top in a second colour, making an n x n square */
+K.tri = (id,n,o) => { o=o||{}; const M=Math.max(n,o.max||n), w=Math.min(o.wmax||28,(o.box||150)/M), cx=o.cx||160, cy=o.cy||92, x0=cx-(M-1)*w/2, y0=cy-(M-1)*w/2, rr=w*.38, it=[];
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++){ const lo=c<=r; if(!lo&&!o.both) continue; it.push({k:id+r+'_'+c,x:r1(x0+c*w),y:r1(y0+r*w),s:S.bead(0,0,rr,lo?(o.c1||PAL.purple):(o.c2||PAL.orange)),a:'pop'}); }
+  return it; };
+/* an n x n x n block of unit cubes, drawn layer by layer (o.layers = how many layers so far) */
+K.cube = (id,n,o) => { o=o||{}; const M=Math.max(n,o.max||n), s=o.s||Math.min(24,150/(2*M)), cx=o.cx||160, cy=o.cy||96, c=o.c||PAL.orange, tp=shade(c,.4), lf=shade(c,-.18), sw=s>14?1.4:1;
+  const P=(X,Y,Z)=>r1(cx+(X-Y)*s*.866)+','+r1(cy+(X+Y)*s*.5-Z*s);
+  const poly=(pts,f)=>`<polygon points="${pts.join(' ')}" fill="${f}" stroke="${PAL.ink}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+  const one=(x,y,z)=>poly([P(x,y,z+1),P(x+1,y,z+1),P(x+1,y+1,z+1),P(x,y+1,z+1)],tp)+poly([P(x+1,y,z),P(x+1,y+1,z),P(x+1,y+1,z+1),P(x+1,y,z+1)],c)+poly([P(x,y+1,z),P(x+1,y+1,z),P(x+1,y+1,z+1),P(x,y+1,z+1)],lf);
+  const cells=[]; for(let x=0;x<n;x++) for(let y=0;y<n;y++) cells.push([x,y]); cells.sort((a,b)=>(a[0]+a[1])-(b[0]+b[1]));
+  const L=o.layers==null?n:Math.min(n,o.layers), it=[];
+  for(let z=0;z<L;z++) it.push({k:id+n+'z'+z,s:cells.map(([x,y])=>one(x,y,z)).join(''),a:'drop',d:o.dz!=null?z*o.dz:undefined});
+  return it; };
+/* how many of persons 1..p toggle locker L; it ends open when that count is odd */
+K.toggles = (L,p) => { let t=0; for(let d=1;d<=Math.min(p,L);d++) if(L%d===0) t++; return t; };
+K.factors = L => { const f=[]; for(let d=1;d<=L;d++) if(L%d===0) f.push(d); return f; };
+K.lock = (num,open,w,hh) => { const hw=w/2, hhh=hh/2, fs=r1(w*.45);
+  return open?`<rect x="${-hw}" y="${-hhh}" width="${w}" height="${hh}" rx="3" fill="${PAL.ink}"/><path d="M${-hw} ${-hhh} l${r1(-w*.38)} ${r1(hh*.1)} v${r1(hh*.8)} l${r1(w*.38)} ${r1(hh*.1)}Z" fill="${PAL.sun}" stroke="${shade(PAL.sun,-.35)}" stroke-width="1.5" stroke-linejoin="round"/><text y="${r1(fs*.36)}" font-size="${fs}" ${FONT} text-anchor="middle" fill="${PAL.sun}">${num}</text>`
+    :`<rect x="${-hw}" y="${-hhh}" width="${w}" height="${hh}" rx="3" fill="${PAL.sky}" stroke="${shade(PAL.sky,-.35)}" stroke-width="2"/><path d="M${r1(-hw+4)} ${r1(-hhh+6)} h${w-8} M${r1(-hw+4)} ${r1(-hhh+10)} h${w-8}" stroke="#fff" stroke-width="1.5" opacity=".6"/><circle cx="${r1(hw-5)}" cy="${r1(hh*.12)}" r="2" fill="#fff"/><text y="${r1(fs*.36+hh*.18)}" font-size="${fs}" ${FONT} text-anchor="middle" fill="#fff">${num}</text>`; };
+/* lockers 1..N in rows, as they stand after persons 1..p */
+K.lockers = (id,N,p,o) => { o=o||{}; const per=o.per||8, w=o.w||28, hh=o.h||42, gap=o.gap||36, it=[];
+  for(let i=1;i<=N;i++){ const c=(i-1)%per, r=Math.floor((i-1)/per), op=K.toggles(i,p)%2===1; it.push({k:id+i,x:r1(160+(c-(per-1)/2)*gap),y:(o.y||52)+r*(hh+14),s:K.lock(i,op,w,hh),a:'pop'}); }
+  return it; };
+/* a row of number chips. o: y, w, col(v,i), x0 */
+K.row = (id,vals,o) => { o=o||{}; const w=o.w||Math.min(34,300/vals.length), gp=o.gap||w*1.08, cx=o.cx||160, it=[];
+  vals.forEach((v,i)=>it.push({k:id+i,x:r1(cx+(i-(vals.length-1)/2)*gp),y:o.y||100,s:S.chip(0,0,v,o.col?o.col(v,i):PAL.sky,w),a:'pop'})); return it; };
+/* a static picture (for exam figures) */
+K.svg = (items,lab,vh) => `<svg viewBox="0 0 320 ${vh||200}" role="img" aria-label="${lab||''}" style="width:100%;max-width:420px;display:block;margin:6px auto">`+items.map(it=>`<g transform="translate(${it.x||0} ${it.y||0})${it.r?` rotate(${it.r})`:''}">${it.s}</g>`).join('')+'</svg>';
+
+/* ---------- CLASS 8 · CHAPTER 1 WIDGETS: guess and check, locker game, slider builder, prime groups ---------- */
+function thenQ(w,q2,opts,T,done){ q2.textContent=T.ask; opts.innerHTML=''; shuffle(T.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>w._pick(o,e.currentTarget)},String(o))));
+  w._pick=(o,b)=>{ if(w._ph!=='then') return false; if(o!==T.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(T.hint||'Not quite. Look again!','oops','kabir'); return false; } if(b) b.classList.add('ok'); w._ph='done'; done(); return true; }; }
+const pickOpt = (w,opts) => o => w._pick?w._pick(o,[...opts.children].find(x=>x.textContent===String(o))):false;
+
+/* guess and check: step n up and down until f(n) hits the target. rounds {f, show(n), target, n0, lo, hi, steps, ask, then, why} */
+W.guess = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎯',c,names); let r=0, R, n, tries=0; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), tc=h('div',{class:'stepno'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,d,rd,tc,tools,q2,opts,h('div',{class:'row'},re,nx));
+  function draw(){ const v=R.f(n); const it=[{k:'gn:'+n,s:S.text(160,44,`${R.lab||'n'} = ${n}`,26,PAL.purple),a:'pop'},{k:'gv:'+v,s:S.text(160,92,`${R.show(n)} = ${v}`,22,PAL.ink),a:'fade'}];
+    const cmp=v===R.target?['bang on! ✓',PAL.lime]:v<R.target?['too small ↑',PAL.sky]:['too big ↓',PAL.red]; it.push(PILL0('cm',160,140,cmp[0],cmp[1]));
+    st.set(it,`${R.show(n)} = ${v}`); rd.textContent=`${R.show(n)} = ${v} (${cfg.targetWord||'target'} ${R.target})`; tc.textContent=`${cfg.triesWord||'Tries'}: ${tries}`; }
+  function load(){ R=cfg.rounds[r]; n=R.n0; tries=0; w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; tools.innerHTML='';
+    (R.steps||[1]).slice().reverse().forEach(s=>tools.append(h('button',{class:'btn ghost','aria-label':'minus '+s,onclick:()=>step(-s)},'−'+s))); (R.steps||[1]).forEach(s=>tools.append(h('button',{class:'btn','aria-label':'plus '+s,onclick:()=>step(s)},'+'+s)));
+    draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function step(s){ if(w._ph!=='move') return false; const m=Math.max(R.lo,Math.min(R.hi,n+s)); if(m===n) return false; n=m; tries++; draw(); const v=R.f(n);
+    if(v===R.target){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(cfg.thenHello||'Found it! One more question.','wow','riya'); } else { w._ph='done'; finish(); } return true; }
+    w.say(v<R.target?(cfg.upTxt||'Too small. Go up!'):(cfg.downTxt||'Too big. Come down!'),'think',v<R.target?'riya':'kabir'); return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.step=step; w.n=()=>n; w.R=()=>R; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=st.svg;
+  w.solve=()=>{ let g=0; while(R.f(n)!==R.target&&g++<400){ step(R.f(n)<R.target?1:-1); } return R.f(n)===R.target; };
+  return w; };
+const PILL0 = (id,x,y,t,c) => { const fz=17, wd=Math.round(t.length*fz*.56+22); return {k:'pl'+id+':'+t,x,y,s:`<rect x="${-wd/2}" y="-16" width="${wd}" height="32" rx="16" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="6" font-size="${fz}" ${FONT} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop'}; };
+
+/* locker game: persons toggle multiples of their number. cfg {n, then:{ask,opts,a,hint}, why} */
+W.lockers = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🔐',c,names); const N=cfg.n||100; let p=0; w._ph='move';
+  const q=h('div',{class:'qtext'},cfg.ask||''), grid=h('div',{class:'lk'}), rd=h('div',{class:'rd big','aria-live':'polite'}), tools=h('div',{class:'tools'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), re=h('button',{class:'btn ghost',onclick:()=>reset()},'↺ '+ui.reset);
+  const bN=h('button',{class:'btn',onclick:()=>next()},cfg.nextTxt||'Next person ➜'), bA=h('button',{class:'btn y',onclick:()=>all()},cfg.allTxt||'Everyone ⏩');
+  tools.append(bN,bA); w.body.append(q,grid,rd,tools,q2,opts,h('div',{class:'row'},re));
+  const cells=[]; for(let i=1;i<=N;i++){ const b=h('button',{class:'lkc','aria-label':(cfg.lockWord||'Locker')+' '+i,onclick:()=>look(i)},String(i)); cells.push(b); grid.append(b); }
+  const open=()=>cells.map((b,i)=>i+1).filter(L=>K.toggles(L,p)%2===1);
+  function paint(fl){ cells.forEach((b,i)=>{ const L=i+1; b.classList.toggle('op',K.toggles(L,p)%2===1); b.setAttribute('aria-label',`${cfg.lockWord||'Locker'} ${L} ${K.toggles(L,p)%2?'open':'shut'}`); if(fl&&!J.calm&&L%p===0){ b.classList.remove('fl'); void b.offsetWidth; b.classList.add('fl'); } });
+    rd.textContent=p===0?(cfg.startTxt||'All lockers shut'):`${cfg.personWord||'Person'} ${p} · ${open().length} ${cfg.openWord||'open'}`; }
+  function next(){ if(w._ph!=='move'||p>=N) return false; p++; paint(true); if(p===N) done(); else w.say(p===1?(cfg.firstTxt||'Person 1 opens them all!'):(2*p>N?`${cfg.personWord||'Person'} ${p} ${cfg.onlyTxt||'toggles only locker'} ${p}.`:`${cfg.personWord||'Person'} ${p} ${cfg.togTxt||'toggles'} ${p}, ${2*p}${3*p<=N?', '+3*p+' …':''}`),'happy','riya'); return true; }
+  function all(){ if(w._ph!=='move') return false; p=N; paint(false); done(); return true; }
+  function done(){ w._ph='then'; bN.disabled=bA.disabled=true; thenQ(w,q2,opts,cfg.then,finish); w.say(cfg.doneTxt||'Everyone is done! Which lockers are open?','wow','kabir'); }
+  function look(L){ const f=K.factors(L); w.say(`${L}: ${f.join(', ')} → ${f.length} ${cfg.togWord||'toggles'} → ${f.length%2?(cfg.openEnd||'open at the end'):(cfg.shutEnd||'shut at the end')}`,f.length%2?'wow':'think',f.length%2?'riya':'kabir'); return f.length; }
+  function finish(){ w.say(cfg.why,'cheer'); w.win(cfg.end); }
+  function reset(){ p=0; w._ph='move'; bN.disabled=bA.disabled=false; q2.textContent=''; opts.innerHTML=''; paint(false); w.say(cfg.hello,'think','kabir'); }
+  reset(); w.next=next; w.all=all; w.look=look; w.open=open; w.p=()=>p; w.pick=pickOpt(w,opts); w.ph=()=>w._ph; w.grid=grid; return w; };
+
+/* slider builder: slide n until a goal is met. rounds {ask, lo, hi, n0, draw(n)->items, read(n), ok(n), then, why} */
+W.slide = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎚️',c,names); let r=0, R, n; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), sl=h('input',{type:'range',min:1,max:10,step:1,'aria-label':cfg.slLabel||'Size'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  const mi=h('button',{class:'btn ghost','aria-label':'minus 1',onclick:()=>set(n-1)},'−'), pl=h('button',{class:'btn','aria-label':'plus 1',onclick:()=>set(n+1)},'+');
+  w.body.append(q,d,rd,h('div',{class:'sl'},mi,sl,pl),q2,opts,h('div',{class:'row'},re,nx));
+  sl.addEventListener('input',()=>set(+sl.value));
+  function draw(){ const t=R.read(n); st.set([R.draw(n)].flat(Infinity),t); rd.textContent=t; sl.value=String(n); sl.setAttribute('aria-valuetext',t); }
+  function load(){ R=cfg.rounds[r]; n=R.n0; w._ph='move'; sl.min=String(R.lo); sl.max=String(R.hi); q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function set(m){ if(w._ph!=='move'){ sl.value=String(n); return false; } m=Math.max(R.lo,Math.min(R.hi,Math.round(m))); if(m===n) return false; n=m; draw();
+    if(R.ok(n)){ if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,finish); w.say(R.thenHello||cfg.thenHello||'There it is! One question.','wow','riya'); } else { w._ph='done'; finish(); } }
+    else w.say(sayF(R.say||cfg.say,n)||ui.keepGoing,'happy','riya'); return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(d); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.n=()=>n; w.R=()=>R; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=st.svg; w.sl=sl;
+  w.solve=()=>{ for(let m=R.lo;m<=R.hi&&w._ph==='move';m++) if(R.ok(m)) set(m); return w._ph!=='move'; };
+  return w; };
+
+/* prime groups: tap equal primes to make pairs (g = 2) or triplets (g = 3); leftovers show what is missing. rounds {n, f:[primes], ask, then, why} */
+W.pairs = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🧩',c,names); let r=0, R, sel=[]; w._ph='move'; const g=()=>(R&&R.g)||cfg.g||2;
+  const q=h('div',{class:'qtext'}), big=h('div',{class:'rd big'}), pool=h('div',{class:'seqrow'}), grp=h('div',{class:'pg'}), rd=h('div',{class:'stepno'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,big,pool,grp,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const free=()=>[...pool.children].filter(b=>!b.classList.contains('gone'));
+  const canMore=()=>{ const ct={}; free().forEach(b=>ct[b._v]=(ct[b._v]||0)+1); return Object.values(ct).some(k=>k>=g()); };
+  const count=()=>{ rd.textContent=`${cfg.groupWord||'Groups made'}: ${grp.children.length}`; };
+  function load(){ R=cfg.rounds[r]; sel=[]; w._ph='move'; q.textContent=R.ask; big.textContent=`${R.n} = ${R.f.join(' × ')}`; pool.innerHTML=''; grp.innerHTML=''; q2.textContent=''; opts.innerHTML=''; nx.style.display='none';
+    R.f.forEach(v=>{ const b=h('button',{class:'ch pf','aria-label':(cfg.primeWord||'prime')+' '+v,onclick:()=>tap(b)},String(v)); b._v=v; pool.append(b); }); count(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(w._ph!=='move'||b.classList.contains('gone')) return false;
+    if(b.classList.contains('sel')){ b.classList.remove('sel'); sel=sel.filter(x=>x!==b); return true; }
+    if(sel.length&&sel[0]._v!==b._v){ shakeIt(b); w.say(cfg.diffTxt||'A group needs the SAME prime.','oops','kabir'); return false; }
+    b.classList.add('sel'); sel.push(b);
+    if(sel.length===g()){ const v=b._v; sel.forEach(x=>{ x.classList.remove('sel'); x.classList.add('gone'); }); sel=[]; grp.append(h('span',{class:'pgb'},'('+Array(g()).fill(v).join(' × ')+')')); count();
+      if(!canMore()){ w._ph='then'; const lf=free(); lf.forEach(x=>x.classList.add('odd')); thenQ(w,q2,opts,R.then,finish); w.say(lf.length?(cfg.leftTxt||'Some primes are left over!'):(cfg.allTxt||'Every prime is in a group!'),'wow','riya'); }
+      else w.say(cfg.groupTxt||'A group! Find the next one.','happy','riya'); }
+    else w.say(cfg.moreTxt||'Now tap a matching prime.','happy','riya');
+    return true; }
+  function finish(){ w.say(R.why,'cheer'); confetti(grp); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.tap=tap; w.pool=pool; w.pick=pickOpt(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.R=()=>R; w.groups=()=>grp.children.length;
+  w.wrong=()=>{ const f=free(); const a=f[0], b=f.find(x=>x._v!==a._v); if(!b) return true; tap(a); const res=tap(b); tap(a); return res===false; };
+  w.solve=()=>{ let k=0; while(w._ph==='move'&&k++<50){ const f=free(); const ct={}; f.forEach(b=>ct[b._v]=(ct[b._v]||0)+1); const v=Object.keys(ct).find(x=>ct[x]>=g()); if(v==null) break; f.filter(b=>String(b._v)===v).slice(0,g()).forEach(b=>tap(b)); } return w._ph==='then'; };
+  return w; };
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 8 Maths · Ganita Prakash Part 1 · Chapter 1 · A Square and a Cube
+    (All wording and examples are original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, SH = J.shade, K = J.K;
+const shuffle = J.shuffle;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const FF = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => ({k:'tx'+id,x,y,s:S.text(0,0,t,size||15,c||P.ink,anc),a:'pop',d:del});
+const PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=Math.round(t.length*fz*.56+20); return {k:'pl'+id,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${Math.round(fz*.36)}" font-size="${fz}" ${FF} text-anchor="middle" fill="#fff">${t}</text>`,a:'pop',d}; };
+const T = n => n*(n+1)/2;
+const LK = p => K.lockers('L',16,p,{y:50});
+const SQ = (n,o) => K.grid('q',n,Object.assign({max:4,box:116,cy:76},o||{}));
+const TRI = (n,both) => K.tri('d',n,{max:5,box:120,cy:78,both});
+const CUBE = (n,o) => K.cube('c',n,Object.assign({max:4,cx:112,cy:94},o||{}));
+const odds = n => Array.from({length:n},(_,i)=>n*(n-1)+1+2*i);
+const ODDROW = (n,y) => [K.row('o'+n,odds(n),{y,w:30,gap:34,cx:120,col:()=>RAINC[n%RAINC.length]}),TX('oe'+n,270,y+6,`= ${n**3}`,17,P.ink,.2)];
+const RAINC = [P.purple,P.pink,P.orange,P.teal,P.sky,P.lime];
+const isSq = v => Number.isInteger(Math.sqrt(v));
+
+window.CONTENT = {
+  meta:{
+    short:'A Square and a Cube',
+    kicker:'Class 8 · Maths · Chapter 1',
+    title:'A Square and a Cube',
+    tag:'Lockers, tiles, stacks of cubes and a famous taxi number!',
+    hello:'Squares hide in lockers, odd numbers and dot triangles. Cubes stack up too. Let’s find them!',
+    go:'Start exploring ➜',
+    foot:'Ganita Prakash · Class 8 · Part 1 · A Square and a Cube · the locker puzzle, square numbers, patterns of squares, odd numbers and numbers between squares, triangular numbers, square roots, perfect cubes, patterns of cubes, the taxicab number 1729, cube roots and a pinch of history'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. The locker puzzle ---------- */
+  { id:'lockers', icon:'🔐', short:'Lockers', title:'The locker puzzle', color:P.sky, sub:'Queen Ratnamanjuri’s game',
+    scene:{steps:[
+    SAY(SCN([LK(0),PILL('p',160,170,'100 lockers · 100 people',P.purple,.3,15)],'Lockers 1 to 16, all shut'),'Queen Ratnamanjuri’s locker game begins','riya','happy','100 lockers and 100 players!'),
+    SAY(SCN([LK(1),PILL('p',160,170,'Person 1: every locker',P.purple,0,15)],'Person 1 opens all lockers'),'Person 1 opens every single locker','kabir','wow','All open now!'),
+    SAY(SCN([LK(2),PILL('p',160,170,'Person 2: 2, 4, 6, 8 …',P.purple,0,15)],'Person 2 toggles every second locker'),'Person 2 toggles every 2nd locker','riya','think','Open ones shut, shut ones open.'),
+    SAY(SCN([LK(3),PILL('p',160,170,'Person 3: 3, 6, 9, 12 …',P.purple,0,15)],'Person 3 toggles every third locker'),'Person 3 toggles every 3rd locker','kabir','wow','Locker 6 opens again!'),
+    SAY(SCN([LK(100),PILL('p',160,170,'open: 1, 4, 9, 16',P.lime,0,16)],'After all 100 people, lockers 1, 4, 9 and 16 are open'),'In the end, only squares stay open','riya','cheer','1, 4, 9 and 16 are open!'),
+    SAY(SCN([PILL('a',160,46,'12: 1×12, 2×6, 3×4',P.sky,0,16),TX('a2',160,80,'6 factors → even toggles → shut',15,P.ink,.2),PILL('b',160,120,'16: 1×16, 2×8, 4×4',P.pink,.4,16),TX('b2',160,154,'5 factors → odd toggles → open',15,P.ink,.6)],'Squares have an odd number of factors'),'Squares have an odd number of factors','kabir','think','4 × 4 counts only once!')
+    ]},
+    widgets:[
+    {type:'lockers',title:'Play the locker game',how:'Send people one by one, or all at once. Tap a locker to see its factors.',host:'kabir',n:100,ask:'100 lockers. Person k toggles every k-th locker.',hello:'Press Next person, or tap any locker.',
+     then:{ask:'How many lockers are open at the end?',opts:[10,50,0],a:10,hint:'Count the open (yellow) lockers.'},why:'10 open lockers: 1, 4, 9, …, 100. Only squares have an odd number of factors.',end:'Locker legend!'},
+    {type:'quiz',title:'Locker logic',how:'Think about factors. Tap the right answer.',
+    qs:[
+    {q:'How many people toggle locker 36?',opts:['9','6','36'],a:0,why:'1, 2, 3, 4, 6, 9, 12, 18, 36: nine people. Odd, so it ends open.',hint:'List every factor of 36.'},
+    {q:'Which lockers are toggled exactly twice?',opts:['Prime numbers','Square numbers','Even numbers'],a:0,why:'A prime has just 2 factors: 1 and itself.',hint:'Which numbers have exactly 2 factors?'},
+    {q:'Is locker 50 open or shut at the end?',opts:['Shut','Open'],a:0,why:'50 has 6 factors: 1, 2, 5, 10, 25, 50. Even, so shut.',hint:'Is 50 a square number?'},
+    {q:'With 200 lockers and 200 people, how many stay open?',opts:['14','20','100'],a:0,why:'Squares up to 200: 1², 2², …, 14² = 196. That is 14.',hint:'Which is the biggest square up to 200?'}
+    ]}
+    ]},
+  /* ---------- 2. Square numbers ---------- */
+  { id:'squares', icon:'🟪', short:'Squares', title:'Square numbers', color:P.pink, sub:'Tiles that make a perfect square',
+    scene:{steps:[
+    SAY(SCN([SQ(1,{c:P.pink}),TX('t',160,168,'1 × 1 = 1',22,P.pink)],'One tile'),'One tile makes the smallest square','riya','happy','Side 1, area 1.'),
+    SAY(SCN([SQ(2,{c:P.pink}),TX('t',160,168,'2 × 2 = 4',22,P.pink)],'A 2 by 2 square of 4 tiles'),'Side 2: four tiles make a square','kabir','wow','2 rows of 2.'),
+    SAY(SCN([SQ(3,{c:P.pink}),TX('t',160,168,'3 × 3 = 9',22,P.pink)],'A 3 by 3 square of 9 tiles'),'Side 3 needs 9 tiles','riya','think','3 rows of 3 = 9.'),
+    SAY(SCN([SQ(4,{c:P.pink}),TX('t',160,168,'4 × 4 = 4² = 16',22,P.pink)],'A 4 by 4 square of 16 tiles'),'4 × 4 = 16 tiles','kabir','happy','We write it as 4² = 16.'),
+    SAY(SCN([K.row('r',[1,4,9,16,25,36],{y:70,w:40,gap:46,col:(v,i)=>J.RAIN[i]}),TX('t',160,128,'1², 2², 3², 4², 5², 6²',20,P.ink,.3)],'Square numbers'),'These are square numbers, or perfect squares','riya','cheer','n² means n × n.'),
+    SAY(SCN([PILL('a',160,60,'(3/5)² = 9/25',P.orange,0,20),PILL('b',160,116,'(2.5)² = 6.25',P.sky,.3,20)],'Squaring fractions and decimals'),'Fractions and decimals can be squared too','kabir','think','Perfect squares come from whole numbers.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Square maker',how:'Slide (or press − and +) to change the side.',host:'riya',hello:'Make the side longer or shorter.',slLabel:'Side of the square',
+     rounds:[{ask:'Make a square from exactly 36 tiles.',lo:1,hi:10,n0:2,draw:n=>K.grid('g',n,{box:150,cy:92,wmax:30,c:P.pink}),read:n=>`${n} × ${n} = ${n*n} tiles`,ok:n=>n===6,say:n=>n*n<36?'Too few tiles. Go bigger!':'Too many tiles. Go smaller!',why:'6 × 6 = 36, so 36 = 6².'},
+     {ask:'Now make a square from 81 tiles.',lo:1,hi:10,n0:3,draw:n=>K.grid('g',n,{box:150,cy:92,wmax:30,c:P.pink}),read:n=>`${n} × ${n} = ${n*n} tiles`,ok:n=>n===9,say:n=>n*n<81?'Too few tiles. Go bigger!':'Too many tiles. Go smaller!',then:{ask:'So 81 is the square of…',opts:[9,8,27],a:9,hint:'Count the tiles along one side.'},why:'9 × 9 = 81, so 81 = 9².'}],end:'Square builder!'},
+    {type:'tapall',title:'Spot the squares',how:'Tap every perfect square.',host:'kabir',foundWord:'Squares found',hello:'Is it some number times itself?',
+     hint:v=>{ const s=Math.floor(Math.sqrt(v)); return `${v} sits between ${s}² = ${s*s} and ${s+1}² = ${(s+1)*(s+1)}.`; },say:v=>`${v} = ${Math.sqrt(v)} × ${Math.sqrt(v)}. Yes!`,
+     rounds:[{ask:'Tap every perfect square from 1 to 50.',nums:Array.from({length:50},(_,i)=>i+1),good:[1,4,9,16,25,36,49],then:{ask:'How many perfect squares are there from 1 to 50?',opts:[7,5,10],a:7,hint:'1², 2², … up to which one?'},why:'1, 4, 9, 16, 25, 36, 49: that is 1² to 7².'},
+     {ask:'Bigger numbers now. Tap the perfect squares.',nums:[60,64,70,72,81,90,99,100,108,120,121,125,128,144,150],good:[64,81,100,121,144],why:'64 = 8², 81 = 9², 100 = 10², 121 = 11², 144 = 12².'}],end:'Square spotter!'}
+    ]},
+  /* ---------- 3. Last digits and zeros ---------- */
+  { id:'digits', icon:'🔚', short:'Last digits', title:'Patterns: last digits and zeros', color:P.orange, sub:'Catch a non-square at a glance',
+    scene:{steps:[
+    SAY(SCN([K.row('n',[1,2,3,4,5,6,7,8,9],{y:46,w:30,gap:33,col:()=>P.sky}),K.row('s',['1','4','9','16','25','36','49','64','81'],{y:104,w:30,gap:33,col:()=>P.orange}),TX('a',160,150,'last digits: 1 4 9 6 5 6 9 4 1',16,P.ink,.5)],'Numbers 1 to 9 and their squares'),'Look at the last digit of each square','riya','think','1, 4, 9, 6, 5, 6, 9, 4, 1 …'),
+    SAY(SCN([PILL('a',160,62,'squares end in 0, 1, 4, 5, 6, 9',P.lime,0,16),PILL('b',160,118,'never in 2, 3, 7, 8',P.red,.3,17)],'Allowed and banned last digits'),'No square ends in 2, 3, 7 or 8','kabir','wow','So 2048 can’t be a square.'),
+    SAY(SCN([TX('a',160,36,'ends in 1 or 9 → square ends in 1',15),TX('b',160,64,'ends in 2 or 8 → square ends in 4',15,P.ink,.15),TX('c',160,92,'ends in 3 or 7 → square ends in 9',15,P.ink,.3),TX('d',160,120,'ends in 4 or 6 → square ends in 6',15,P.ink,.45),TX('e',160,148,'5 → 5     0 → 0',15,P.ink,.6)],'Last digit of a number and of its square'),'The last digit decides the square’s last digit','riya','happy','47² must end in 9.'),
+    SAY(SCN([PILL('a',160,60,'26 ends in 6 …',P.orange,0,18),TX('b',160,112,'but 5² = 25 < 26 < 36 = 6²',17,P.ink,.3),TX('c',160,146,'so 26 is NOT a square',17,P.red,.5)],'An allowed ending is not enough'),'A good ending does not prove a square','kabir','oops','26 is stuck between 25 and 36.'),
+    SAY(SCN([TX('a',160,48,'10² = 100',20,P.purple),TX('b',160,84,'30² = 900',20,P.purple,.2),TX('c',160,120,'100² = 10000',20,P.purple,.4),TX('d',160,158,'1000 has 3 zeros → not a square',15,P.red,.6)],'Squares end in an even number of zeros'),'Squares end in an even number of zeros','riya','wow','So 1000 is not a square!'),
+    SAY(SCN([PILL('a',160,62,'even² is even: 4² = 16',P.sky,0,17),PILL('b',160,118,'odd² is odd: 7² = 49',P.pink,.3,17)],'Even and odd squares'),'Even squared is even, odd squared is odd','kabir','cheer','Odd × odd is always odd.')
+    ]},
+    widgets:[
+    {type:'sortBins',title:'Could it be a square?',how:'Look at the last digit and the zeros. Drag (or tap) each number into a box.',hello:'Check the ending first!',
+    bins:[{label:'Can’t be a square',c:P.red},{label:'Might be a square',c:P.lime}],
+    items:[{t:'2032',v:0,w:'Ends in 2: never a square.'},{t:'1089',v:1,w:'Allowed ending. In fact 33² = 1089.'},{t:'2048',v:0,w:'Ends in 8: never a square.'},{t:'1027',v:0,w:'Ends in 7: never a square.'},{t:'5625',v:1,w:'Allowed ending. In fact 75² = 5625.'},{t:'4000',v:0,w:'Three zeros: an odd number of zeros.'},{t:'7921',v:1,w:'Allowed ending. In fact 89² = 7921.'},{t:'3698',v:0,w:'Ends in 8: never a square.'},{t:'1296',v:1,w:'Allowed ending. In fact 36² = 1296.'}],
+    bin:v=>v.v, hint:v=>v.v?'Its ending is allowed. It might be a square!':'Check its last digit, or count its zeros.', right:v=>v.w, end:'Ending expert!'},
+    {type:'quiz',title:'Last digit detective',how:'Use only the last digit. Tap the answer.',
+    qs:[
+    {q:'What is the last digit of 47²?',opts:['9','7','4'],a:0,why:'7 × 7 = 49 ends in 9. (47² = 2209.)',hint:'Square just the last digit, 7.'},
+    {q:'What is the last digit of 58²?',opts:['4','8','6'],a:0,why:'8 × 8 = 64 ends in 4. (58² = 3364.)',hint:'Square just the last digit, 8.'},
+    {q:'Which number can never be a perfect square?',opts:['4007','4096','4225'],a:0,why:'4007 ends in 7. (4096 = 64² and 4225 = 65².)',hint:'Which one ends in 2, 3, 7 or 8?'},
+    {q:'How many zeros are at the end of 7000²?',opts:['6','3','4'],a:0,why:'7000² = 49000000: twice as many zeros, so 6.',hint:'Each zero of 7000 is doubled.'},
+    {q:'Is 257² odd or even?',opts:['Odd','Even'],a:0,why:'257 is odd, and odd × odd is odd.',hint:'Is 257 odd or even?'}
+    ]}
+    ]},
+  /* ---------- 4. Odd numbers and squares ---------- */
+  { id:'odd', icon:'🧱', short:'Odd steps', title:'Odd numbers build squares', color:P.lime, sub:'1 + 3 + 5 + … and the gaps between squares',
+    scene:{steps:[
+    SAY(SCN([SQ(1,{layers:true}),TX('t',160,168,'1 = 1²',22,P.ink)],'One tile'),'Start with one tile','riya','happy','1 = 1².'),
+    SAY(SCN([SQ(2,{layers:true}),TX('t',160,168,'1 + 3 = 4 = 2²',22,P.ink)],'Add an L of 3 tiles'),'Add an L-shape of 3 tiles','kabir','wow','Now a 2 × 2 square!'),
+    SAY(SCN([SQ(3,{layers:true}),TX('t',160,168,'1 + 3 + 5 = 9 = 3²',22,P.ink)],'Add an L of 5 tiles'),'Add 5 more: a 3 × 3 square','riya','think','Each L is the next odd number.'),
+    SAY(SCN([SQ(4,{layers:true}),TX('t',160,168,'1 + 3 + 5 + 7 = 16 = 4²',20,P.ink)],'Add an L of 7 tiles'),'The first n odd numbers make n²','kabir','cheer','4 odd numbers make 4².'),
+    SAY(SCN([K.row('b',[16,17,18,19,20,21,22,23,24,25],{y:70,w:27,gap:29.5,col:v=>isSq(v)?P.pink:P.sky}),TX('a',160,124,'8 numbers between 4² and 5²',18,P.ink,.4),TX('c',160,154,'8 = 2 × 4',18,P.purple,.6)],'Numbers between 16 and 25'),'Between n² and (n+1)² sit 2n numbers','riya','wow','Between 16 and 25: 17 to 24.'),
+    SAY(SCN([TX('a',160,46,'125² = 15625',19,P.purple),TX('b',160,88,'126² = 15625 + 125 + 126',17,P.ink,.3),TX('c',160,130,'= 15876',22,P.lime,.6)],'From one square to the next'),'Next square = square + n + (n + 1)','kabir','happy','Because 2n + 1 = n + (n + 1).')
+    ]},
+    widgets:[
+    {type:'slide',title:'Odd layers',how:'Slide (or press − and +) to add or remove L-shaped layers.',host:'riya',hello:'Every layer is the next odd number.',slLabel:'Number of layers',
+     rounds:[{ask:'Slide to 8 layers.',lo:1,hi:10,n0:3,draw:n=>K.grid('o',n,{layers:true,box:150,cy:92,wmax:30}),read:n=>n===1?'1 = 1²':`1 + 3 + … + ${2*n-1} = ${n}² = ${n*n}`,ok:n=>n===8,then:{ask:'1 + 3 + 5 + … + 15 = ?',opts:[64,49,81],a:64,hint:'8 odd numbers make 8².'},why:'1 + 3 + … + 15 = 8² = 64.'},
+     {ask:'How many odd numbers add up to 100?',lo:1,hi:10,n0:4,draw:n=>K.grid('o',n,{layers:true,box:150,cy:92,wmax:30}),read:n=>n===1?'1 = 1²':`1 + 3 + … + ${2*n-1} = ${n}² = ${n*n}`,ok:n=>n===10,then:{ask:'The last odd number added is…',opts:[19,21,10],a:19,hint:'The 10th odd number is 2 × 10 − 1.'},why:'1 + 3 + … + 19 = 10² = 100.'}],end:'Layer master!'},
+    {type:'quiz',title:'Odd steps',how:'Use the odd-number patterns. Tap the answer.',
+    qs:[
+    {q:'How many non-square numbers lie between 9² and 10²?',opts:['18','19','9'],a:0,why:'81 and 100: the numbers 82 to 99 are 18 = 2 × 9.',hint:'Between n² and (n+1)² there are 2n.'},
+    {q:'35² = 1225. So 36² = ?',opts:['1296','1261','1236'],a:0,why:'1225 + 35 + 36 = 1296.',hint:'Add 35 and 36.'},
+    {q:'1 + 3 + 5 + … + 21 = ?',opts:['121','100','441'],a:0,why:'21 is the 11th odd number, so the sum is 11² = 121.',hint:'Which odd number is 21: the 10th? 11th?'},
+    {q:'Which odd number turns 7² into 8²?',opts:['15','13','17'],a:0,why:'64 − 49 = 15 = 2 × 7 + 1.',hint:'8² − 7² = ?'}
+    ]}
+    ]},
+  /* ---------- 5. Triangular numbers ---------- */
+  { id:'triangles', icon:'🔺', short:'Triangles', title:'Triangular numbers', color:P.purple, sub:'Two neighbours make a square',
+    scene:{steps:[
+    SAY(SCN([TRI(2),TX('t',160,170,'1 + 2 = 3',20,P.purple)],'A staircase of 3 dots'),'Dots in a staircase: triangular numbers','riya','happy','1, 3, 6, 10, 15 …'),
+    SAY(SCN([TRI(3),TX('t',160,170,'1 + 2 + 3 = 6',20,P.purple)],'A staircase of 6 dots'),'Each new row adds one more dot','kabir','think','6 = 1 + 2 + 3.'),
+    SAY(SCN([TRI(3,true),TX('t',160,170,'3 + 6 = 9 = 3²',20,P.ink)],'Staircases of 6 and 3 dots make a 3 by 3 square'),'Two neighbours fit together into a square','riya','wow','3 + 6 = 9 = 3²!'),
+    SAY(SCN([TRI(4,true),TX('t',160,170,'6 + 10 = 16 = 4²',20,P.ink)],'Staircases of 10 and 6 dots make a 4 by 4 square'),'6 and 10 make a 4 × 4 square','kabir','cheer','6 + 10 = 16 = 4².'),
+    SAY(SCN([TX('a',160,40,'1 + 3 = 4',18,P.purple),TX('b',160,74,'3 + 6 = 9',18,P.purple,.15),TX('c',160,108,'6 + 10 = 16',18,P.purple,.3),TX('d',160,142,'10 + 15 = 25',18,P.purple,.45),TX('e',160,176,'15 + 21 = 36 …',18,P.orange,.6)],'Pairs of neighbouring triangular numbers'),'Any two neighbours always add to a square','riya','cheer','Next pair: 21 + 28 = 49.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Triangle pairs',how:'Slide (or press − and +). Purple and orange staircases fill a square.',host:'kabir',hello:'Grow the two staircases.',slLabel:'Size of the square',
+     rounds:[{ask:'Find the two staircases that make 36.',lo:2,hi:9,n0:3,draw:n=>K.tri('p',n,{both:true,box:150,cy:92,wmax:24}),read:n=>`${T(n-1)} + ${T(n)} = ${n*n}`,ok:n=>n===6,then:{ask:'15 + ? = 36',opts:[21,15,28],a:21,hint:'36 − 15 = ?'},why:'15 and 21 are neighbours: 15 + 21 = 36 = 6².'},
+     {ask:'Now find the pair that makes 64.',lo:2,hi:9,n0:4,draw:n=>K.tri('p',n,{both:true,box:150,cy:92,wmax:24}),read:n=>`${T(n-1)} + ${T(n)} = ${n*n}`,ok:n=>n===8,why:'28 + 36 = 64 = 8².'}],end:'Staircase star!'},
+    {type:'quiz',title:'Triangle talk',how:'Tap the right answer.',
+    qs:[
+    {q:'Next triangular number: 10, 15, 21, …?',opts:['28','27','26'],a:0,why:'The gaps grow by 1: 21 + 7 = 28.',hint:'15 − 10 = 5, 21 − 15 = 6, next gap 7.'},
+    {q:'21 + 28 = ?',opts:['49','48','64'],a:0,why:'49 = 7². Neighbours make a square!',hint:'Neighbours always make a square.'},
+    {q:'Which two neighbouring triangular numbers add up to 100?',opts:['45 + 55','50 + 50','36 + 64'],a:0,why:'45 and 55 are neighbours (1 + … + 9 and 1 + … + 10).',hint:'100 = 10², so think of 1 + … + 9 and 1 + … + 10.'}
+    ]}
+    ]},
+  /* ---------- 6. Square roots ---------- */
+  { id:'roots', icon:'🌱', short:'Square roots', title:'Square roots', color:P.teal, sub:'Undo the square: subtract, pair up, estimate',
+    scene:{steps:[
+    SAY(SCN([PILL('a',160,60,'9² = 81',P.teal,0,24),TX('ar',160,104,'⇅',28,P.ink,.2),PILL('b',160,146,'√81 = 9',P.purple,.4,24)],'Squaring and square root'),'The square root undoes squaring','riya','happy','√81 = 9 because 9 × 9 = 81.'),
+    SAY(SCN([TX('a',160,40,'81 − 1 − 3 − 5 − 7 − 9',17),TX('b',160,70,'− 11 − 13 − 15 − 17 = 0',17,P.ink,.2),K.row('k',[1,2,3,4,5,6,7,8,9],{y:116,w:28,gap:31,col:()=>P.teal}),TX('c',160,160,'9 subtractions, so √81 = 9',17,P.purple,.6)],'Subtracting odd numbers from 81'),'Subtract odd numbers until you reach 0','kabir','think','9 steps, so √81 = 9.'),
+    SAY(SCN([TX('a',160,46,'324 = 2×2×3×3×3×3',20,P.ink),PILL('p1',90,104,'2×2',P.lime,.2,18),PILL('p2',160,104,'3×3',P.lime,.35,18),PILL('p3',230,104,'3×3',P.lime,.5,18),TX('c',160,156,'every prime has a partner',16,P.ink,.6)],'Prime factors of 324 in pairs'),'Split into primes, then make pairs','riya','think','324 = (2×2)(3×3)(3×3).'),
+    SAY(SCN([PILL('p1',90,60,'2',P.lime,0,20),PILL('p2',160,60,'3',P.lime,.15,20),PILL('p3',230,60,'3',P.lime,.3,20),TX('c',160,118,'√324 = 2 × 3 × 3 = 18',21,P.purple,.4),TX('d',160,158,'check: 18 × 18 = 324 ✓',16,P.ink,.6)],'One from each pair'),'Take one prime from each pair','kabir','cheer','√324 = 18.'),
+    SAY(SCN([TX('a',160,46,'156 = 2×2×3×13',20,P.ink),PILL('p1',100,104,'2×2',P.lime,.2,18),PILL('p2',176,104,'3',P.red,.35,18),PILL('p3',230,104,'13',P.red,.5,18),TX('c',160,156,'3 and 13 have no partners',16,P.red,.6)],'156 has unpaired primes'),'Unpaired primes: not a perfect square','riya','oops','156 is not a perfect square.'),
+    SAY(SCN([TX('a',160,50,'40² = 1600',18,P.ink),TX('b',160,88,'1936',26,P.purple,.2),TX('c',160,126,'50² = 2500',18,P.ink,.4),TX('d',160,164,'so √1936 is between 40 and 50',15,P.teal,.6)],'Estimating the square root of 1936'),'Estimate: 1936 lies between 40² and 50²','kabir','think','So √1936 is in the 40s.'),
+    SAY(SCN([TX('a',160,46,'1936 ends in 6 → 44 or 46',17,P.ink),TX('b',160,86,'45² = 2025 > 1936',17,P.red,.2),TX('c',160,126,'so it is 44',19,P.ink,.4),PILL('d',160,164,'44² = 1936 ✓',P.lime,.6,18)],'Using the last digit and 45 squared'),'Last digit 6 means 4 or 6','riya','cheer','45² is too big, so it is 44!')
+    ]},
+    widgets:[
+    {type:'pairs',title:'Pair the primes',how:'Tap two equal primes to make a pair. Leftovers stay red.',host:'riya',g:2,hello:'Tap a prime, then its twin.',groupWord:'Pairs made',
+     rounds:[{n:324,f:[2,2,3,3,3,3],ask:'Is 324 a perfect square?',then:{ask:'√324 = ?',opts:[18,9,36],a:18,hint:'Multiply one prime from each pair.'},why:'2 × 3 × 3 = 18, and 18² = 324.'},
+     {n:156,f:[2,2,3,13],ask:'Is 156 a perfect square?',then:{ask:'Is 156 a perfect square?',opts:['No','Yes'],a:'No',hint:'Look at the red leftovers.'},why:'3 and 13 have no partners, so 156 is not a square.'},
+     {n:9408,f:[2,2,2,2,2,2,3,7,7],ask:'Make 9408 a perfect square.',then:{ask:'Multiply 9408 by what to get a perfect square?',opts:[3,2,7],a:3,hint:'Which prime is left alone?'},why:'9408 × 3 = 28224 = 168². Or divide by 3: 9408 ÷ 3 = 3136 = 56².'}],end:'Pair pro!'},
+    {type:'guess',title:'Root hunter',how:'Press + and − until n × n hits the target.',host:'kabir',hello:'Big jumps first, then small ones.',triesWord:'Moves',
+     rounds:[{ask:'Find √1936.',f:n=>n*n,show:n=>`${n} × ${n}`,target:1936,n0:40,lo:1,hi:99,steps:[1,5],why:'44 × 44 = 1936, so √1936 = 44.'},
+     {ask:'Find √2025.',f:n=>n*n,show:n=>`${n} × ${n}`,target:2025,n0:30,lo:1,hi:99,steps:[1,5],why:'45 × 45 = 2025. It ends in 5, so the root ends in 5.'},
+     {ask:'Find √5329.',f:n=>n*n,show:n=>`${n} × ${n}`,target:5329,n0:60,lo:1,hi:99,steps:[1,10],why:'73 × 73 = 5329. It ends in 9, so the root ends in 3 or 7.'}],end:'Root hunter!'}
+    ]},
+  /* ---------- 7. Perfect cubes ---------- */
+  { id:'cubes', icon:'🧊', short:'Cubes', title:'Perfect cubes', color:P.orange, sub:'Stack unit cubes into bigger cubes',
+    scene:{steps:[
+    SAY(SCN([CUBE(1),TX('t',258,100,'1³ = 1',22,P.orange)],'One unit cube'),'One small cube: a unit cube','riya','happy','1 × 1 × 1 = 1.'),
+    SAY(SCN([CUBE(2),TX('t',258,100,'2³ = 8',22,P.orange)],'A cube of side 2 has 8 unit cubes'),'Side 2: 8 unit cubes','kabir','wow','2 × 2 × 2 = 8.'),
+    SAY(SCN([CUBE(3,{layers:1}),TX('t',258,100,'9 in a layer',18,P.orange)],'One layer of 9 cubes'),'Side 3: one layer has 9 cubes','riya','think','3 × 3 = 9 in each layer.'),
+    SAY(SCN([CUBE(3,{dz:.35}),TX('t',258,100,'3³ = 27',22,P.orange,.8)],'Three layers of 9 make 27'),'Three layers of 9 make 27','kabir','happy','So 3³ = 27.'),
+    SAY(SCN([CUBE(4,{dz:.3}),TX('t',258,100,'4³ = 64',22,P.orange,.8)],'A cube of side 4 has 64 unit cubes'),'Cube numbers: 1, 8, 27, 64, 125 …','riya','cheer','n³ = n × n × n.'),
+    SAY(SCN([PILL('a',160,44,'1729',P.purple,0,26),TX('b',160,94,'= 1³ + 12³ = 1 + 1728',17,P.ink,.3),TX('c',160,130,'= 9³ + 10³ = 729 + 1000',17,P.ink,.5),TX('d',160,168,'Hardy’s taxi number!',16,P.orange,.7)],'1729 is a sum of two cubes in two ways'),'Ramanujan’s taxi number is 1729','kabir','wow','Two ways as a sum of two cubes!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Cube builder',how:'Slide (or press − and +) to change the side.',host:'kabir',hello:'Change the side and watch it stack.',slLabel:'Side of the cube',
+     rounds:[{ask:'Build a cube from exactly 125 unit cubes.',lo:1,hi:6,n0:2,draw:n=>K.cube('k',n,{max:6,c:P.orange}),read:n=>`${n} × ${n} × ${n} = ${n**3}`,ok:n=>n===5,say:n=>n**3<125?'Too few. Go bigger!':'Too many. Go smaller!',then:{ask:'So 125 = ?³',opts:['5','25','15'],a:'5',hint:'Count the cubes along one edge.'},why:'5 × 5 × 5 = 125, so 125 = 5³.'},
+     {ask:'Now build a cube from 216 unit cubes.',lo:1,hi:6,n0:3,draw:n=>K.cube('k',n,{max:6,c:P.teal}),read:n=>`${n} × ${n} × ${n} = ${n**3}`,ok:n=>n===6,say:n=>n**3<216?'Too few. Go bigger!':'Too many. Go smaller!',why:'6 × 6 × 6 = 216, so 216 = 6³.'}],end:'Cube builder!'},
+    {type:'tapall',title:'Cube hunt',how:'Tap every perfect cube.',host:'riya',foundWord:'Cubes found',hello:'Is it n × n × n?',
+     hint:v=>{ const c=Math.round(Math.cbrt(v)); return `${v} is not a cube. Nearest: ${c}³ = ${c**3}.`; },say:v=>`${v} = ${Math.round(Math.cbrt(v))}³. Yes!`,
+     rounds:[{ask:'Tap every perfect cube.',nums:[4,8,9,16,27,32,64,81,100,125,200,216,343,400,512,1000,1728,1729],good:[8,27,64,125,216,343,512,1000,1728],
+      then:{ask:'1729 is not a cube, but 1729 = 1³ + 12³ = ? + 10³',opts:['9³','8³','11³'],a:'9³',hint:'1729 − 1000 = ?'},why:'729 + 1000 = 1729: Ramanujan’s taxi number!'}],end:'Cube hunter!'}
+    ]},
+  /* ---------- 8. Patterns of cubes ---------- */
+  { id:'cubepat', icon:'🧮', short:'Cube patterns', title:'Patterns of cubes', color:P.teal, sub:'Odd numbers, differences and last digits',
+    scene:{steps:[
+    SAY(SCN([ODDROW(1,40)],'1 is 1 cubed'),'Odd numbers hide inside cubes too','riya','happy','1 = 1³.'),
+    SAY(SCN([ODDROW(1,40),ODDROW(2,80)],'3 plus 5 is 8'),'The next two odd numbers make 2³','kabir','wow','3 + 5 = 8 = 2³.'),
+    SAY(SCN([ODDROW(1,40),ODDROW(2,80),ODDROW(3,120)],'7 plus 9 plus 11 is 27'),'The next three make 3³','riya','think','7 + 9 + 11 = 27.'),
+    SAY(SCN([ODDROW(1,40),ODDROW(2,80),ODDROW(3,120),ODDROW(4,160)],'13 plus 15 plus 17 plus 19 is 64'),'n³ is the sum of n odd numbers','kabir','cheer','13 + 15 + 17 + 19 = 64.'),
+    SAY(SCN([K.row('a',[1,8,27,64,125],{y:34,w:36,gap:56,col:()=>P.orange}),TX('b',160,80,'7    19    37    61',18,P.teal,.25),TX('c',160,120,'12    18    24',18,P.purple,.45),TX('d',160,160,'6    6',20,P.pink,.65)],'Differences of the cubes'),'Keep subtracting: the differences end in 6','riya','wow','Third differences are always 6!'),
+    SAY(SCN([TX('a',160,44,'2³ = 8      8³ = 512',18,P.ink),TX('b',160,84,'3³ = 27     7³ = 343',18,P.ink,.2),TX('c',160,124,'4³ = 64     9³ = 729',18,P.ink,.4),PILL('d',160,164,'2 ↔ 8 and 3 ↔ 7 swap',P.teal,.6,16)],'Last digits of cubes'),'Cubes can end in any digit','kabir','think','A cube ending in 2 comes from 8.'),
+    SAY(SCN([TX('a',160,48,'10³ = 1000',19,P.purple),TX('b',160,90,'100³ = 1000000',19,P.purple,.2),PILL('c',160,140,'zeros come in threes',P.orange,.4,17)],'Cubes end in 0, 3, 6 … zeros'),'Zeros at the end come in threes','riya','cheer','So 100 and 10000 are not cubes.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Odd number stacks',how:'Slide (or press − and +) to pick the cube.',host:'riya',hello:'Each cube is a run of odd numbers.',slLabel:'Which cube',
+     rounds:[{ask:'Slide to 5³. Which odd numbers make 125?',lo:1,hi:6,n0:2,draw:n=>[K.row('z',odds(n),{y:70,w:Math.min(38,280/n),gap:Math.min(44,290/n),col:(v,i)=>RAINC[i%6]}),TX('s',160,140,`= ${n}³ = ${n**3}`,24,P.teal)],read:n=>`${odds(n).join(' + ')} = ${n**3}`,ok:n=>n===5,then:{ask:'The first odd number in the 5³ group is…',opts:[21,25,19],a:21,hint:'4³ ended at 19.'},why:'21 + 23 + 25 + 27 + 29 = 125 = 5³.'}],end:'Stack star!'},
+    {type:'quiz',title:'Cube clues',how:'Use the patterns. Tap the answer.',
+    qs:[
+    {q:'Cubes: 1, 8, 27, 64, 125, 216. Differences: 7, 19, 37, 61, …?',opts:['91','85','72'],a:0,why:'216 − 125 = 91. (Second differences 12, 18, 24, 30.)',hint:'216 − 125 = ?'},
+    {q:'What is the last digit of 17³?',opts:['3','7','9'],a:0,why:'7³ = 343 ends in 3. (17³ = 4913.)',hint:'Cube just the last digit, 7.'},
+    {q:'What is the last digit of 28³?',opts:['2','8','4'],a:0,why:'8³ = 512 ends in 2. (28³ = 21952.)',hint:'Cube just the last digit, 8.'},
+    {q:'Which one could be a perfect cube?',opts:['27000','2700','270'],a:0,why:'27000 = 30³. 2700 (two zeros) and 270 (one zero) can’t be cubes.',hint:'Count the zeros at the end.'}
+    ]}
+    ]},
+  /* ---------- 9. Cube roots ---------- */
+  { id:'cuberoots', icon:'🌳', short:'Cube roots', title:'Cube roots', color:P.pink, sub:'Triplets of primes, and a quick last-digit trick',
+    scene:{steps:[
+    SAY(SCN([PILL('a',160,60,'3³ = 27',P.pink,0,24),TX('ar',160,104,'⇅',28,P.ink,.2),PILL('b',160,146,'∛27 = 3',P.purple,.4,24)],'Cubing and cube root'),'The cube root undoes cubing','riya','happy','∛27 = 3, as 3 × 3 × 3 = 27.'),
+    SAY(SCN([TX('a',160,46,'3375 = 3×3×3×5×5×5',19,P.ink),PILL('p1',110,104,'3×3×3',P.lime,.2,18),PILL('p2',214,104,'5×5×5',P.lime,.4,18),TX('c',160,156,'groups of three',16,P.ink,.6)],'Prime factors of 3375 in threes'),'Group the prime factors in threes','kabir','think','3375 = (3×3×3)(5×5×5).'),
+    SAY(SCN([PILL('p1',120,60,'3',P.lime,0,20),PILL('p2',200,60,'5',P.lime,.15,20),TX('c',160,118,'∛3375 = 3 × 5 = 15',21,P.purple,.3),TX('d',160,158,'check: 15³ = 3375 ✓',16,P.ink,.5)],'One from each triplet'),'Take one prime from each triplet','riya','cheer','∛3375 = 15.'),
+    SAY(SCN([TX('a',160,46,'500 = 2×2×5×5×5',20,P.ink),PILL('p1',110,104,'2×2',P.red,.2,18),PILL('p2',214,104,'5×5×5',P.lime,.4,18),TX('c',160,156,'the 2s are one short',16,P.red,.6)],'500 has an incomplete group'),'Leftover primes: not a perfect cube','kabir','oops','500 is not a perfect cube.'),
+    SAY(SCN([PILL('a',160,52,'∛4913 = ?',P.pink,0,22),TX('b',160,100,'ends in 3, and only 7³ = 343 ends in 3',15,P.ink,.3),TX('c',160,138,'so the root ends in 7',18,P.purple,.5)],'Last digit of 4913'),'Last digit 3 means the root ends in 7','riya','think','Only 7³ ends in 3.'),
+    SAY(SCN([TX('a',160,46,'4913 → drop 913 → 4',18,P.ink),TX('b',160,84,'1³ = 1 < 4 < 8 = 2³',18,P.ink,.2),TX('c',160,122,'tens digit is 1',18,P.purple,.4),PILL('d',160,162,'∛4913 = 17 ✓',P.lime,.6,18)],'Leading part of 4913'),'Drop three digits: 4 gives tens digit 1','kabir','cheer','∛4913 = 17, and 17³ = 4913.'),
+    SAY(SCN([PILL('a',160,44,'varga = square',P.sky,0,17),PILL('b',160,90,'ghana = cube',P.orange,.25,17),PILL('c',160,136,'mula = root',P.lime,.5,17),TX('d',160,178,'old Indian maths words',14,P.ink,.7)],'Sanskrit words for square, cube and root'),'A pinch of history: varga, ghana, mula','riya','wow','Mula means root, like a plant’s!')
+    ]},
+    widgets:[
+    {type:'pairs',title:'Prime triplets',how:'Tap three equal primes to make a triplet. Leftovers stay red.',host:'kabir',g:3,hello:'Tap three of the same prime.',groupWord:'Triplets made',diffTxt:'A triplet needs the SAME prime three times.',moreTxt:'Keep tapping the same prime.',groupTxt:'A triplet! Find the next.',
+     rounds:[{n:3375,f:[3,3,3,5,5,5],ask:'Is 3375 a perfect cube?',then:{ask:'∛3375 = ?',opts:[15,25,125],a:15,hint:'Multiply one prime from each triplet.'},why:'3 × 5 = 15, and 15³ = 3375.'},
+     {n:500,f:[2,2,5,5,5],ask:'Is 500 a perfect cube?',then:{ask:'Is 500 a perfect cube?',opts:['No','Yes'],a:'No',hint:'Look at the red leftovers.'},why:'The two 2s make no triplet, so 500 is not a cube.'},
+     {n:1323,f:[3,3,3,7,7],ask:'Make 1323 a perfect cube.',then:{ask:'Multiply 1323 by what to get a perfect cube?',opts:[7,3,49],a:7,hint:'How many more 7s make a triplet?'},why:'1323 × 7 = 9261 = 21³. Or divide by 49: 1323 ÷ 49 = 27 = 3³.'}],end:'Triplet titan!'},
+    {type:'order',title:'Cube root shortcut',how:'Tap the steps from first to last.',hello:'Start from the last digit!',
+     rounds:[{ask:'Find ∛10648 (it is a perfect cube).',items:[{t:'Last digit is 8'},{t:'Only 2³ ends in 8: root ends in 2'},{t:'Drop the last 3 digits: 10 is left'},{t:'8 < 10 < 27, so the tens digit is 2'},{t:'∛10648 = 22'}],why:'22³ = 10648 ✓'},
+     {ask:'Find ∛2197 (it is a perfect cube).',items:[{t:'Last digit is 7'},{t:'Only 3³ ends in 7: root ends in 3'},{t:'Drop the last 3 digits: 2 is left'},{t:'1 < 2 < 8, so the tens digit is 1'},{t:'∛2197 = 13'}],why:'13³ = 2197 ✓'}],end:'Shortcut king!'}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Maths Arcade', intro:'60 seconds of squares, cubes and roots. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Squares',f:i=>(i+1)*(i+1),maxStart:6}],
+    gens:(()=>{ const W3=(ans,c)=>[...new Set(c.map(String).filter(x=>x!==ans&&x!=='0'&&x[0]!=='-'))].slice(0,3);
+    const DG=a=>[(+a+1)%10,(+a+2)%10,(+a+3)%10];
+    return [
+    ()=>{ const n=rnd(2,20); return {ask:`${n}² = ?`,ans:String(n*n),wrong:W3(String(n*n),[2*n,(n+1)*(n+1),n*n+n,n*n-1])}; },
+    ()=>{ const n=rnd(2,25); return {ask:`√${n*n} = ?`,ans:String(n),wrong:W3(String(n),[n+1,n-1,2*n])}; },
+    ()=>{ const n=rnd(2,10); return {ask:`${n}³ = ?`,ans:String(n**3),wrong:W3(String(n**3),[3*n,n*n,(n+1)**3,n**3+n])}; },
+    ()=>{ const n=rnd(2,12); return {ask:`∛${n**3} = ?`,ans:String(n),wrong:W3(String(n),[n+1,n-1,3*n])}; },
+    ()=>{ const n=rnd(11,99), a=String(n*n%10); return {ask:`Last digit of ${n}²?`,ans:a,wrong:W3(a,[n%10].concat(DG(a)))}; },
+    ()=>{ const n=rnd(12,59), a=String(n**3%10); return {ask:`Last digit of ${n}³?`,ans:a,wrong:W3(a,[n*n%10].concat(DG(a)))}; },
+    ()=>{ const k=rnd(4,40), sq=Math.random()<.5, v=sq?k*k:k*k+rnd(1,2*k); return {ask:`Is ${v} a perfect square?`,ans:sq?'Yes':'No',wrong:[sq?'No':'Yes']}; },
+    ()=>{ const n=rnd(3,30); return {ask:`How many numbers lie between ${n}² and ${n+1}²?`,ans:String(2*n),wrong:W3(String(2*n),[2*n+1,n,2*n-1])}; },
+    ()=>{ const n=rnd(3,15); return {ask:`1 + 3 + 5 + … + ${2*n-1} = ?`,ans:String(n*n),wrong:W3(String(n*n),[(n-1)*(n-1),(n+1)*(n+1),n*(2*n-1)])}; },
+    ()=>{ const n=rnd(3,12); return {ask:`Add the triangular numbers ${T(n-1)} + ${T(n)}.`,ans:String(n*n),wrong:W3(String(n*n),[n*n+1,n*n-1,(n+1)*(n+1)])}; }
+    ]; })(),
+    badges:[
+    {min:150,name:'Square & Cube Champion',c:P.sun,msg:'Gold! Squares and cubes bow to you.'},
+    {min:80,name:'Root Ranger',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+    {min:0,name:'Tile Explorer',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+    'Locker puzzle: only square-numbered lockers stay open, because only squares have an odd number of factors.',
+    'n² = n × n. Perfect squares: 1, 4, 9, 16, 25, 36, … (a square of side n holds n² tiles).',
+    'Squares end only in 0, 1, 4, 5, 6 or 9 (never 2, 3, 7, 8), and end in an even number of zeros. A good ending alone does not prove a square.',
+    'Sum of the first n odd numbers = n². Next square: (n + 1)² = n² + n + (n + 1).',
+    'Between n² and (n + 1)² there are 2n non-square numbers (8 between 16 and 25).',
+    'Two neighbouring triangular numbers add up to a square: 6 + 10 = 16.',
+    'Square root: √81 = 9. Find it by subtracting odd numbers, by pairing prime factors (√324 = 18), or by estimating (√1936 = 44). A non-square like 250 has a root between 15 and 16, since 15² = 225 and 16² = 256.',
+    'n³ = n × n × n. Cubes: 1, 8, 27, 64, 125, … and 1729 = 1³ + 12³ = 9³ + 10³ (the taxicab number).',
+    'n³ is a sum of n odd numbers in a row: 27 = 7 + 9 + 11. Differences of cubes settle at 6.',
+    'Cubes can end in any digit (2 ↔ 8, 3 ↔ 7 swap); zeros at the end come in threes.',
+    'Cube root: group primes in threes (∛3375 = 15), or use the last digit and the front part (∛4913 = 17).',
+    'Leftover primes show what to multiply or divide by: 9408 × 3 = 168² or 9408 ÷ 3 = 56²; 1323 × 7 = 21³ or 1323 ÷ 49 = 3³. Old words: varga (square), ghana (cube), mula (root).'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+    {marks:'1 mark',q:'Which of these can never be a perfect square: 1089, 2048, 5625, 7921? Give a reason.',a:`<b>2048</b>, because it ends in 8 and no square ends in 2, 3, 7 or 8.<br>(The others are squares: 33² = 1089, 75² = 5625, 89² = 7921.)`},
+    {marks:'2 marks',q:'(a) How many non-square numbers lie between 15² and 16²? (b) Write 1 + 3 + 5 + … + 29 as a square.',fig:K.svg(K.grid('ex',5,{layers:true,box:130,cy:85}),'A 5 by 5 square made of L-shaped layers of 1, 3, 5, 7 and 9 tiles',170),
+     a:`(a) Between n² and (n + 1)² there are 2n numbers, so 2 × 15 = <b>30</b> (226 to 255).<br>(b) 29 is the 15th odd number (2 × 15 − 1 = 29), so the sum is <b>15² = 225</b>.<br>The picture shows the idea for 1 + 3 + 5 + 7 + 9 = 5².`},
+    {marks:'2 marks',q:'13824 is a perfect cube. Find its cube root using the last digit, and check.',a:`Last digit 4: only 4³ = 64 ends in 4, so the root ends in <b>4</b>.<br>Drop the last three digits: 13 is left. 2³ = 8 &lt; 13 &lt; 27 = 3³, so the tens digit is <b>2</b>.<br>∛13824 = <b>24</b>. Check: 24 × 24 × 24 = 576 × 24 = 13824 ✓`},
+    {marks:'3 marks',q:'Show that 1372 is not a perfect cube. Find the smallest number by which it must be multiplied to make a perfect cube, and find the cube root of the product.',a:`1372 = 2 × 2 × 7 × 7 × 7 = 2² × 7³.<br>The 7s form a triplet, but the 2s are one short, so 1372 is <b>not</b> a perfect cube.<br>Multiply by <b>2</b>: 1372 × 2 = 2744 = 2³ × 7³.<br>∛2744 = 2 × 7 = <b>14</b>. Check: 14³ = 2744 ✓`},
+    {marks:'3 marks',q:'In the locker game, 100 lockers start shut and person k toggles every k-th locker, for k = 1 to 100. (a) Which lockers end open? (b) Why? (c) How many times is locker 48 toggled, and how does it end?',a:`(a) Lockers <b>1, 4, 9, 16, 25, 36, 49, 64, 81, 100</b> (10 lockers).<br>(b) Locker n is toggled once for each factor of n. Factors come in pairs, but in a square one pair is a number times itself (like 6 × 6 for 36), so it counts once. Squares have an <b>odd</b> number of factors, so they end open.<br>(c) Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, so <b>10 toggles</b>. Even, so locker 48 ends <b>shut</b>.`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body></html>
