@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://notesflix101.com/notes/viiim8-1.html">
+<link rel="icon" href="../img/icon-192.png">
+<title>Fractions in Disguise · Class 8 Maths · Animated Lesson</title>
+<meta name="claude:search" content="An animated, hands-on lesson for CBSE Class 8 Maths, Ganita Prakash Part 2 Chapter 1 Fractions in Disguise (percentages), with Riya and Kabir. It covers percent as per hundred and fractions as percentages (3/5 = 60%, Nandini's 15 of 25 white marbles, 15 of 80 = 18.75%, 1/3 = 33⅓%), percentage of a quantity with bar models (25% of 160, 16% of 250, 20% is 60 so the whole is 300, 1% of an hour = 36 seconds, 10% of a day against 1% of a week), finding percentages quickly (10%, 5%, 1%, 50%, 25%, x% of y = y% of x), fractions, decimals and percentages and percentages greater than 100 (140% of 40 = 56), comparing proportions with percentages (75% against 70%, halwa ratio 2 : 2 : 1, India's 18% of the world population), percentage increase and decrease (petrol ₹60 to ₹100 = 66⅔%, multipliers 1.05 and 0.8, a number up 20% is 90 so 75), profit, loss and discount (geometry box ₹75 to ₹110 = 46⅔%, chair ₹712.50, shirt 25% off ₹300 = ₹225, buy 1 get 1 free offers), taxes and GST (₹8,250 + 18% = ₹9,735), growth, simple interest, compounding and depreciation (₹20,000 at 10%: ₹24,000 against ₹24,200, doubling in 8 years, Giridhar and Raghava), and tricky percentages (+10% then −10%, 3% then 4% = 7.12%, mark up 35% then 30% off = 5.5% loss, length up 10% so breadth down 9 1/11%), through a hundred grid, bar model, change, price, bill and year sliders, sorting, ordering and tapping games, quizzes, an Arcade, a Remember card and exam questions with answers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===================== JUNIOR ENGINE · STYLES ===================== */
+:root{--sun:#FFD23F;--sky:#33BBFF;--pink:#FF4FA3;--lime:#6CD34B;--orange:#FF8A1F;--purple:#9B5CF6;--red:#FF5A5A;--teal:#1FD1B2;--ink:#2A1A4A;--c:#9B5CF6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:'Baloo 2','Fredoka',system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.35;overflow-x:hidden;background:#FFE45C}
+button{font-family:inherit;color:inherit}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',system-ui,sans-serif}
+/* lively background */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(165deg,#FFE45C 0%,#FFB3D9 45%,#8FDDFF 100%)}
+#bg i{position:absolute;display:block;opacity:.55;animation:float var(--t,14s) ease-in-out infinite alternate;will-change:transform}
+#bg i.c{border-radius:50%}#bg i.s{border-radius:22%}
+#bg i.t{clip-path:polygon(50% 0,100% 100%,0 100%)}
+#bg i.x{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes float{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx,30px),var(--dy,-60px)) rotate(var(--rot,120deg))}}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 0 rgba(42,26,74,.08)}
+.top-row{display:flex;align-items:center;gap:8px;padding:6px 10px;max-width:980px;margin:0 auto}
+.top-t{font-family:Fredoka,sans-serif;font-weight:700;font-size:16px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{border:0;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;background:var(--sun);box-shadow:0 3px 0 #D9A800;cursor:pointer;white-space:nowrap}
+.pill.m{background:#E9E2FF;box-shadow:0 3px 0 #BFB0F5}
+.navchips{display:flex;gap:6px;overflow-x:auto;padding:2px 10px 8px;max-width:980px;margin:0 auto;scrollbar-width:none}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:#fff;border:3px solid var(--c);white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:10px 10px 60px}
+/* hero */
+.hero{border-radius:32px;background:linear-gradient(135deg,#9B5CF6,#FF4FA3 60%,#FF8A1F);color:#fff;padding:18px 14px 14px;text-align:center;box-shadow:0 8px 0 rgba(42,26,74,.18);position:relative;overflow:hidden}
+.hero .kick{display:inline-block;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 12px;font-weight:700;font-size:14px}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,48px);line-height:1.05;text-shadow:0 4px 0 rgba(42,26,74,.25)}
+.hero .duo{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:6px}
+.hero .duo .kid{width:80px;flex:0 0 80px}
+.hero .hb{flex:0 1 auto;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;font-weight:700;max-width:200px;position:relative;margin-bottom:46px}
+.go{margin-top:10px}
+/* sections */
+section.idea{margin-top:26px;scroll-margin-top:96px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sh .num{flex:0 0 auto;width:50px;height:50px;border-radius:18px;background:var(--c);color:#fff;font:700 26px Fredoka,sans-serif;display:grid;place-items:center;box-shadow:0 5px 0 rgba(42,26,74,.25);transform:rotate(-6deg)}
+.sh h2{margin:0;font-size:clamp(22px,6vw,32px);line-height:1.05}
+.sh .sub{font-weight:700;font-size:14px;opacity:.8}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 7px 0 var(--c),0 14px 30px rgba(42,26,74,.12);border:3px solid var(--c)}
+/* scene */
+.scene .cap{font:700 clamp(19px,5.2vw,26px)/1.15 Fredoka,sans-serif;text-align:center;min-height:2.4em;display:flex;align-items:center;justify-content:center;padding:2px 6px;color:var(--ink)}
+.scene .cap span{display:inline-block}
+.scene .cap span.new{animation:capin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes capin{0%{transform:translateY(12px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+.stagebox{background:#fff;background:radial-gradient(circle at 50% 40%,#FFFFFF,color-mix(in srgb,var(--c) 14%,#fff));border-radius:22px;max-width:560px;margin:0 auto;position:relative}
+svg.stage{display:block;width:100%;height:auto}
+svg.stage text{font-family:Fredoka,'Baloo 2',sans-serif}
+.mv{transition:transform .6s cubic-bezier(.35,1.35,.5,1)}
+.in{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both;animation-delay:var(--d,0s)}
+.drop{animation:drop .55s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+.fade{animation:fadein .5s ease both;animation-delay:var(--d,0s)}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-70px);opacity:0}70%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes fadein{0%{opacity:0}100%{opacity:1}}
+.bye{transition:opacity .28s;opacity:0}
+.rise{animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(36px)}40%,60%{transform:translateY(0)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 1.6s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+.wig{animation:wig .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.pulse{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+/* cast */
+.cast{display:grid;grid-template-columns:64px 1fr 64px;gap:6px;align-items:end;margin-top:6px}
+.kid svg{display:block;width:100%;height:auto;overflow:visible}
+.kid{transition:transform .3s,opacity .3s;opacity:.75;transform:scale(.92)}
+.kid.on{opacity:1;transform:scale(1.04)}
+.kid.on.talk svg{animation:talk .55s ease}
+@keyframes talk{30%{transform:translateY(-8px) rotate(-3deg)}60%{transform:translateY(0) rotate(2deg)}}
+.eyes{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bub{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:6px 10px;font-weight:700;font-size:16px;line-height:1.2;position:relative;margin-bottom:28px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(8deg,8deg);border-radius:0 0 6px 0}
+.bub.l::after{left:16px;transform:rotate(80deg) skew(10deg,10deg)}
+.bub.r::after{right:16px}
+.bub .who{font-size:12px;opacity:.6;margin-right:4px}
+/* controls */
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:4px}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 rgba(42,26,74,.3);display:grid;place-items:center}
+.rb.big{width:58px;height:58px;font-size:24px;background:var(--pink)}
+.rb:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(42,26,74,.3)}
+.rb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:8px;width:100%}
+.dots button{width:14px;height:14px;border-radius:50%;border:0;padding:0;background:#E3DDF3;cursor:pointer}
+.dots button.on{background:var(--c);transform:scale(1.25)}
+.stepno{font-size:13px;font-weight:700;opacity:.7;text-align:center;width:100%}
+/* widgets */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.wg{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 0 var(--c);border:3px solid var(--c);position:relative;min-width:0}
+.wg-h{display:flex;gap:8px;align-items:flex-start}
+.wg-ic{flex:0 0 auto;width:40px;height:40px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:21px}
+.wg-h b{font:700 19px/1.1 Fredoka,sans-serif;display:block}
+.wg-h .how{font-size:14px;font-weight:600;opacity:.75}
+.wg-star{margin-left:auto;font-size:26px;color:#D8D2E8;line-height:1;transition:transform .4s}
+.wg.won .wg-star{color:#FFB800;transform:scale(1.3) rotate(20deg)}
+.wg-b{margin-top:8px}
+.fb{display:flex;align-items:center;gap:8px;margin-top:10px;background:#F4F0FF;background:color-mix(in srgb,var(--c) 14%,#fff);border-radius:16px;padding:4px 10px 4px 4px;min-height:52px}
+.fb-face{flex:0 0 46px;width:46px}
+.fb-t{font-weight:700;font-size:15px;line-height:1.2}
+.fb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.04)}}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:17px;background:var(--c);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(42,26,74,.28);transition:transform .1s;touch-action:manipulation}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,26,74,.28)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:3px solid var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.big{font:700 26px/1.1 Fredoka,sans-serif;text-align:center;margin-top:4px;color:var(--ink)}
+.big.bump{animation:bump .4s}
+.stg{background:#FAF8FF;background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:18px}
+input[type=range]{width:100%;accent-color:var(--c);height:34px;margin:6px 0 0}
+.seqrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.ch{min-width:44px;height:44px;padding:0 6px;border-radius:14px;display:inline-grid;place-items:center;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--c);box-shadow:0 4px 0 rgba(42,26,74,.25)}
+.ch.q{background:#fff;color:var(--purple);border:3px dashed var(--purple);box-shadow:none;animation:pulseb 1.1s infinite}
+@keyframes pulseb{50%{transform:scale(1.1)}}
+.ch.got{animation:flip .5s}
+@keyframes flip{0%{transform:rotateY(90deg)}100%{transform:none}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.opt{min-width:72px;border:0;border-radius:18px;padding:8px 14px;font:700 20px Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 5px 0 rgba(42,26,74,.25);touch-action:manipulation}
+.opt:nth-child(3n+1){background:var(--sky)}.opt:nth-child(3n+2){background:var(--orange)}.opt:nth-child(3n){background:var(--pink)}
+.opt.ok{background:var(--lime)!important;transform:scale(1.08)}
+.opt.no{background:#bbb!important;animation:shake .4s}
+.opt.dim{opacity:.35}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .4s}
+.qtext{font-weight:700;font-size:18px;text-align:center}
+.tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:8px;border-radius:18px;background:#F4F0FF;margin-top:8px}
+.drag{z-index:60;cursor:grabbing;transition:none!important;box-shadow:0 12px 20px rgba(42,26,74,.3)!important}
+.back{transition:transform .25s}
+.bins{display:flex;gap:8px;margin-top:10px}
+.bin{flex:1 1 0;min-width:0;min-height:110px;border-radius:20px;border:4px dashed var(--bc);background:#FAF8FF;background:color-mix(in srgb,var(--bc) 12%,#fff);padding:6px;display:flex;flex-direction:column;align-items:center;cursor:pointer;transition:transform .2s}
+.bin.hot{transform:scale(1.05);background:color-mix(in srgb,var(--bc) 30%,#fff)}
+.bin .bl{font:700 16px/1.1 Fredoka,sans-serif;text-align:center;color:var(--ink)}
+.bin .bc{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}
+.chip{min-width:46px;height:46px;border-radius:16px;border:0;font:700 20px Fredoka,sans-serif;color:#fff;background:var(--purple);box-shadow:0 4px 0 rgba(42,26,74,.25);cursor:grab;touch-action:none;position:relative;padding:0 6px}
+.chip.sel{outline:4px solid var(--sun);transform:scale(1.1)}
+.bin .chip{min-width:36px;height:34px;font-size:16px;border-radius:12px;cursor:default;animation:pop .35s cubic-bezier(.3,1.7,.5,1)}
+/* arcade */
+.arc{background:linear-gradient(160deg,#2A1A4A,#4B2A8A 60%,#9B5CF6);color:#fff;border-radius:30px;padding:14px;box-shadow:0 8px 0 #FF4FA3;text-align:center;position:relative;overflow:hidden}
+.arc h2{margin:4px 0;font-size:clamp(26px,7vw,40px);color:var(--sun);text-shadow:0 4px 0 #FF4FA3}
+.arc .hud{display:flex;justify-content:space-between;font:700 18px Fredoka,sans-serif;gap:6px}
+.tbar{height:14px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden;margin:6px 0}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun),var(--pink));width:100%;transition:width .25s linear}
+.arc .qcard{background:rgba(255,255,255,.12);border-radius:22px;padding:10px;margin-top:8px}
+.arc .ch{background:var(--sky)}
+.arc .ch.q{background:#fff}
+.arc .opt{font-size:22px;min-width:84px}
+.streak{color:var(--sun)}
+.badge svg{width:170px;height:auto;display:block;margin:6px auto}
+/* remember + exam */
+.rem li{list-style:none;margin:6px 0;padding:8px 12px;border-radius:16px;font-weight:700;background:color-mix(in srgb,var(--lc) 18%,#fff);border-left:8px solid var(--lc)}
+.rem ul{padding:0;margin:4px 0}
+.exq{border-radius:20px;background:#FFF8E1;padding:10px 12px;margin:10px 0;border:3px solid var(--sun)}
+.exq .mk{float:right;background:var(--sun);border-radius:999px;padding:0 10px;font-weight:800;font-size:14px;margin-left:6px}
+.exq p{margin:0;font-weight:700}
+.exq .ans{display:none;margin-top:8px;background:#fff;border-radius:14px;padding:8px 10px;border:3px dashed var(--lime)}
+.exq.open .ans{display:block;animation:fadein .4s}
+.exq .btn{margin-top:8px;font-size:15px;padding:6px 14px}
+/* confetti + toast */
+.cf{position:fixed;z-index:90;width:10px;height:14px;border-radius:3px;pointer-events:none;animation:cf 1.2s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;box-shadow:0 6px 0 var(--pink);animation:fadein .3s;pointer-events:none;max-width:92vw;text-align:center}
+.foot{text-align:center;font-size:13px;opacity:.75;margin-top:26px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+.chip.tx{font-size:15px;height:auto;min-height:42px;padding:4px 10px;line-height:1.1;max-width:150px}
+.bin .chip.tx{font-size:13px;height:auto;min-height:30px;padding:3px 6px}
+.ordl{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ordp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px;min-height:20px}
+.ordb{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;border:3px solid var(--c);border-radius:16px;padding:6px 10px;font:700 18px/1.2 Fredoka,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 40%,#fff);touch-action:manipulation}
+.ordb .no{flex:0 0 28px;height:28px;border-radius:50%;background:#E3DDF3;color:var(--ink);display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.ordb.dn{background:color-mix(in srgb,var(--c) 16%,#fff);cursor:default;box-shadow:none}.ordb.dn .no{background:var(--c);color:#fff}
+.ordb.bump{animation:bump .4s}
+/* shared read-outs, tool buttons and number taps */
+.rd{min-height:30px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin-top:6px;font:700 17px/1.2 Fredoka,sans-serif}
+.av{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px;background:color-mix(in srgb,var(--ac,#9B5CF6) 22%,#fff);border:2px solid var(--ac,#9B5CF6);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
+.tools .btn{padding:7px 12px;font-size:16px}
+.tools .btn.pk{box-shadow:0 0 0 3px var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:8px}
+.tn{min-height:44px;border:3px solid var(--c);border-radius:14px;background:#fff;font:700 18px Fredoka,sans-serif;color:var(--ink);cursor:pointer;touch-action:manipulation;padding:0;min-width:0}
+.tn.ok{background:var(--lime);border-color:#3C9A2A;color:#fff;animation:pop .35s}
+/* shared additions: wide taps, slider row */
+.tg.wide{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.tg.wide .tn{font-size:17px;padding:4px 6px;min-height:46px}
+.sl{display:flex;align-items:center;gap:8px;margin-top:4px}
+.sl input{flex:1;min-width:0;margin:0}
+.sl .btn{flex:0 0 auto;padding:6px 12px;font-size:18px}
+.rd.big{font-size:21px}
+@media (max-width:380px){ .rd{font-size:15px} .rd.big{font-size:18px} .tools .btn{font-size:15px;padding:6px 10px} .tn{font-size:16px} .ch{min-width:38px;height:40px;font-size:17px} .tg.wide{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))} }
+/* class 8 part 2 chapter 1 additions: hundred grid, arcade pictures */
+.hg{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;width:min(100%,300px);margin:8px auto 0;padding:4px;border-radius:14px;background:#fff;border:3px solid var(--c);touch-action:none;user-select:none;-webkit-user-select:none}
+.hg i{display:block;aspect-ratio:1/1;border-radius:3px;background:#EEE8FA;cursor:pointer}
+.hg i.on{background:var(--c)}
+.calm .hg i.on{background:var(--c)}
+.apic{background:#fff;border-radius:16px;margin:6px auto 0;max-width:340px}
+/* calm (reduced motion): static steps, no moving decoration */
+.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}
+.calm #bg i{display:none}
+@media (min-width:760px){
+  .scene{display:grid;grid-template-columns:1fr 280px;gap:12px;align-items:center}
+  .scene .cap{grid-column:1/-1}
+  .scene .side{display:flex;flex-direction:column;gap:10px}
+  .scene .cast{grid-template-columns:72px 1fr 72px}
+  .hero{padding:26px}
+  .hero .duo .kid{width:120px;flex-basis:120px}
+}
+</style>
+<!--nf-seo--><meta name="description" content="Class 8 Mathematics · Fractions in Disguise: Animated lesson on Ganita Prakash Class 8 Chapter 8: percentages as fractions, converting fractions, decimals and percents, increase and decrease, profit, loss, discount, GST and practice questions."><script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Fractions in Disguise — Percent Power","description":"Class 8 Mathematics · Fractions in Disguise: Animated lesson on Ganita Prakash Class 8 Chapter 8: percentages as fractions, converting fractions, decimals and percents, increase and decrease, profit, loss, discount, GST and practice questions.","url":"https://notesflix101.com/notes/viiim8-1.html","inLanguage":"en-IN","educationalLevel":"Class 8 (CBSE)","learningResourceType":"Interactive notes","isAccessibleForFree":true,"timeRequired":"PT35M","about":"Fractions in Disguise","isPartOf":{"@type":"Course","name":"Class 8 Mathematics notes","url":"https://notesflix101.com/learn/viii-maths.html"},"provider":{"@type":"EducationalOrganization","name":"C&S Classes","url":"https://notesflix101.com/"}}</script><!--/nf-seo-->
+</head>
+<body>
+<a href="../index.html" style="position:fixed;left:10px;top:10px;z-index:9999;background:#1c1240;color:#fff;font:700 14px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)">&larr; Notesflix 101</a>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="app"></div>
+<script>
+/* =====================================================================
+   JUNIOR ENGINE  (reusable: rendering, animation, characters, widgets)
+   Swap the CONTENT object below to make a new chapter.
+   ===================================================================== */
+(function(){
+'use strict';
+const J = window.J = {};
+const NS = 'http://www.w3.org/2000/svg';
+const mm = q => !!(window.matchMedia && window.matchMedia(q).matches);
+J.calm = mm('(prefers-reduced-motion: reduce)');
+const PAL = J.PAL = {sun:'#FFD23F',sky:'#33BBFF',pink:'#FF4FA3',lime:'#6CD34B',orange:'#FF8A1F',purple:'#9B5CF6',red:'#FF5A5A',teal:'#1FD1B2',ink:'#2A1A4A'};
+const RAIN = J.RAIN = [PAL.pink,PAL.orange,PAL.sun,PAL.lime,PAL.sky,PAL.purple,PAL.teal,PAL.red,PAL.pink,PAL.orange];
+const r1 = v => Math.round(v*10)/10;
+function shade(hex,p){const n=parseInt(hex.slice(1),16);const ch=[n>>16,(n>>8)&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(p<0?v*(1+p):v+(255-v)*p))));return '#'+ch.map(v=>v.toString(16).padStart(2,'0')).join('');}
+J.shade = shade;
+function h(tag,props,...kids){const e=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k==='text')e.textContent=v;else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;}
+J.h = h;
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+J.shuffle = shuffle;
+const bump = el => {if(J.calm)return;el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');};
+const shakeIt = el => {if(J.calm)return;el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');};
+
+/* ---------- SVG building blocks (drawn at 0,0 unless given) ---------- */
+const FONT = `font-family="Fredoka,'Baloo 2',sans-serif" font-weight="700"`;
+const S = J.S = {
+  bead:(x,y,r,c)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="${r>6?2.5:1.4}"/>`+(r>4?`<circle cx="${r1(x-r*.32)}" cy="${r1(y-r*.32)}" r="${r1(r*.28)}" fill="#fff" opacity=".7"/>`:''),
+  tile:(x,y,w,c)=>`<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${r1(w)}" height="${r1(w)}" rx="${r1(w*.24)}" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`+(w>12?`<rect x="${r1(x-w/2+w*.16)}" y="${r1(y-w/2+w*.14)}" width="${r1(w*.32)}" height="${r1(w*.14)}" rx="${r1(w*.07)}" fill="#fff" opacity=".6"/>`:''),
+  text:(x,y,t,size,c,anchor)=>`<text x="${r1(x)}" y="${r1(y)}" font-size="${size||20}" ${FONT} text-anchor="${anchor||'middle'}" fill="${c||PAL.ink}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${String(t).replace(/</g,'&lt;')}</text>`,
+  chip:(x,y,v,c,w,tc)=>{w=w||38;const q=v==='?';const fs=String(v).length>2?w*.42:w*.52;return `<rect x="${r1(x-w/2)}" y="${r1(y-w/2)}" width="${w}" height="${w}" rx="${r1(w*.3)}" fill="${q?'#fff':c}" stroke="${q?PAL.purple:shade(c,-.3)}" stroke-width="${q?3:2.5}" ${q?'stroke-dasharray="5 4"':''}/><text x="${r1(x)}" y="${r1(y+fs*.36)}" font-size="${r1(fs)}" ${FONT} text-anchor="middle" fill="${q?PAL.purple:(tc||'#fff')}">${v}</text>`;}
+};
+const lbl = (t,y,size,c) => ({k:'lbl:'+t, s:S.text(160,y||192,t,size||19,c), a:'pop'});
+const D = J.D = {};
+J.draw = (kind,n,o) => D[kind](n,o||{});
+
+/* ---------- STAGE: keyed diff + animation ---------- */
+function Stage(host,opt){ opt=opt||{}; const vb=opt.vb||[320,200];
+  const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('role','img'); host.append(svg);
+  const nodes=new Map();
+  /* tween: redraw a node frame by frame from one value to another (an arm turning, a ray growing) */
+  function tween(nd,from,to,f,ms,delay){ if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); nd._raf=0; const inner=nd.firstChild; nd._tw=to;
+    if(J.calm||from==null||from===to||!window.requestAnimationFrame){ inner.innerHTML=f(to); return; }
+    inner.innerHTML=f(from,from,to); const run=()=>{ const t0=performance.now(); const fr=now=>{ const p=Math.min(1,Math.max(0,(now-t0)/ms)); const e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2; inner.innerHTML=f(from+(to-from)*e,from,to); nd._raf=p<1?requestAnimationFrame(fr):0; }; nd._raf=requestAnimationFrame(fr); };
+    if(delay>0) nd._dl=setTimeout(run,delay*1000); else run(); }
+  function set(items,aria){ const want=new Set(items.map(i=>i.k));
+    for(const [k,nd] of nodes) if(!want.has(k)){ nodes.delete(k); if(nd._raf) cancelAnimationFrame(nd._raf); clearTimeout(nd._dl); if(J.calm) nd.remove(); else { nd.classList.add('bye'); setTimeout(()=>nd.remove(),300);} }
+    const fresh=items.filter(i=>!nodes.has(i.k)).length; const step=Math.min(opt.stagger||.06,1.1/Math.max(1,fresh)); let f=0; let ref=svg.firstChild;
+    items.forEach(it=>{ let nd=nodes.get(it.k); const tf=`translate(${r1(it.x||0)}px, ${r1(it.y||0)}px)`+(it.r!=null?` rotate(${r1(it.r)}deg)`:'');
+      if(!nd){ nd=document.createElementNS(NS,'g'); nd.setAttribute('class','mv'); nd.style.transform=tf; const inner=document.createElementNS(NS,'g');
+        inner.setAttribute('class','in'+(J.calm?'':' '+(it.a||'pop'))); inner.style.setProperty('--d',(it.d!=null?it.d:f*step).toFixed(2)+'s'); f++;
+        nd.append(inner); nd._s=it.s; nodes.set(it.k,nd); inner.addEventListener('animationend',()=>inner.classList.remove('pop','drop','fade'),{once:true});
+        if(it.tw){ const fr=it.tw.from; nd._tw=it.tw.v; inner.innerHTML=it.tw.f(fr!=null&&!J.calm?fr:it.tw.v); if(fr!=null&&fr!==it.tw.v&&!J.calm) tween(nd,fr,it.tw.v,it.tw.f,it.tw.ms||900,(it.d||0)); } else inner.innerHTML=it.s; }
+      else { if(nd.style.transform!==tf) nd.style.transform=tf;
+        if(it.tw){ if(nd._s!==it.s||nd._tw!==it.tw.v){ nd._s=it.s; tween(nd,nd._tw,it.tw.v,it.tw.f,it.tw.ms||900,0); } }
+        else if(nd._s!==it.s){ nd.firstChild.innerHTML=it.s; nd._s=it.s; } }
+      if(nd!==ref) svg.insertBefore(nd,ref); else ref=ref.nextSibling; });
+    if(aria) svg.setAttribute('aria-label',aria); }
+  return {svg,set,count:()=>nodes.size};
+}
+J.Stage = Stage;
+function show(stage,kind,n,o){ const out=J.draw(kind,n,o); stage.set(out.items,out.aria); return out; }
+
+/* ---------- CHARACTERS ---------- */
+const SKIN={riya:'#C68650',kabir:'#8E5A3A'}; const INK=PAL.ink;
+const FACE={
+  happy:`<g class="eyes"><ellipse cx="39" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="61" cy="52" rx="3.6" ry="4.6" fill="${INK}"/><circle cx="40.3" cy="50.3" r="1.3" fill="#fff"/><circle cx="62.3" cy="50.3" r="1.3" fill="#fff"/></g><path d="M40 64 Q50 73 60 64" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  wow:`<path d="M31 40 Q38 34 45 38 M55 38 Q62 34 69 40" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="39" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="61" cy="51" r="6.2" fill="#fff" stroke="${INK}" stroke-width="2"/><circle cx="39.5" cy="52" r="3.3" fill="${INK}"/><circle cx="61.5" cy="52" r="3.3" fill="${INK}"/></g><ellipse cx="50" cy="68" rx="5" ry="6.5" fill="#8A1C3A"/>`,
+  think:`<path d="M32 43 Q39 39 45 42 M55 37 Q62 33 68 36" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><circle cx="41" cy="50" r="3.4" fill="${INK}"/><circle cx="63" cy="50" r="3.4" fill="${INK}"/></g><path d="M43 67 Q50 64 57 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="30" r="2.5" fill="#fff" stroke="${INK}" stroke-width="1.5"/><text x="88" y="22" font-size="20" font-weight="800" fill="${PAL.purple}" font-family="Fredoka,sans-serif">?</text>`,
+  cheer:`<path d="M33 54 Q39 46 45 54 M55 54 Q61 46 67 54" stroke="${INK}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M38 62 Q50 82 62 62 Z" fill="#8A1C3A"/><path d="M44 70 Q50 77 56 70 Q50 67 44 70Z" fill="#FF7A9A"/><path d="M88 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="${PAL.sun}" stroke="${PAL.orange}" stroke-width="1"/><path d="M10 22 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z" fill="${PAL.sun}"/>`,
+  oops:`<path d="M33 41 Q39 43 45 39 M55 39 Q61 43 67 41" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/><g class="eyes"><ellipse cx="39" cy="52" rx="3" ry="3.8" fill="${INK}"/><ellipse cx="61" cy="52" rx="3" ry="3.8" fill="${INK}"/></g><path d="M41 68 q4.5 -4 9 0 t9 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><path d="M76 42 q5 8 0 11 q-5 -3 0 -11z" fill="#7FD3FF" stroke="#3A9AD9" stroke-width="1"/>`
+};
+function kid(who,mood){ mood=FACE[mood]?mood:'happy'; const sk=SKIN[who]||SKIN.riya; let back='',body='',hair='';
+  if(who==='kabir'){ body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.sky}"/><path d="M50 84 L50 114" stroke="${shade(PAL.sky,-.2)}" stroke-width="2"/><circle cx="50" cy="99" r="7" fill="${PAL.sun}"/><text x="50" y="103" font-size="10" font-weight="800" text-anchor="middle" fill="${INK}" font-family="Fredoka,sans-serif">K</text>`;
+    hair=`<path d="M21 46 Q20 30 30 30 L29 48Z M79 46 Q80 30 70 30 L71 48Z" fill="#1E1410"/><path d="M18 36 Q18 6 50 6 Q82 6 82 36 Z" fill="${PAL.orange}"/><path d="M60 28 Q84 22 98 30 Q84 36 62 35 Z" fill="${shade(PAL.orange,-.22)}"/><circle cx="50" cy="8" r="4" fill="${PAL.sun}"/><path d="M30 22 Q50 14 70 22" stroke="${PAL.sun}" stroke-width="3" fill="none"/>`;
+    back=`<circle cx="20" cy="55" r="6" fill="${sk}"/><circle cx="80" cy="55" r="6" fill="${sk}"/>`; }
+  else { back=`<circle cx="19" cy="50" r="12" fill="#3A2216"/><circle cx="81" cy="50" r="12" fill="#3A2216"/><circle cx="15" cy="38" r="5.5" fill="${PAL.pink}"/><circle cx="85" cy="38" r="5.5" fill="${PAL.pink}"/>`;
+    body=`<path d="M20 114 Q20 84 50 82 Q80 84 80 114Z" fill="${PAL.pink}"/><path d="M41 84 L50 95 L59 84" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="104" r="2.5" fill="#fff"/><circle cx="65" cy="104" r="2.5" fill="#fff"/>`;
+    hair=`<path d="M20 50 Q16 17 50 15 Q84 17 80 50 Q76 33 62 29 Q54 38 40 33 Q28 36 20 50Z" fill="#3A2216"/>`; }
+  return `<svg viewBox="0 0 100 114" aria-hidden="true">${back}${body}<circle cx="50" cy="52" r="30" fill="${sk}"/>${FACE[mood]}<ellipse cx="31" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/><ellipse cx="69" cy="61" rx="5" ry="3" fill="#FF6FA8" opacity=".55"/>${hair}</svg>`; }
+J.kid = kid;
+function Cast(host,names){ const L=h('div',{class:'kid',html:kid('riya','happy')}), R=h('div',{class:'kid',html:kid('kabir','happy')}), B=h('div',{class:'bub l','aria-live':'polite'});
+  host.append(h('div',{class:'cast'},L,B,R));
+  return { say(who,text,mood,other){ const isR=who!=='kabir'; const me=isR?L:R, you=isR?R:L;
+    me.innerHTML=kid(isR?'riya':'kabir',mood||'happy'); you.innerHTML=kid(isR?'kabir':'riya',other||'happy');
+    me.classList.add('on'); you.classList.remove('on','talk'); me.classList.remove('talk'); void me.offsetWidth; me.classList.add('talk');
+    B.className='bub '+(isR?'l':'r'); B.innerHTML=''; B.append(h('span',{class:'who'},(isR?names.riya:names.kabir)+':'),h('span',{},text||'')); } }; }
+
+/* ---------- FX: stars, confetti, toast ---------- */
+let STAR=0, STARMAX=0, starEl=null;
+J.addStar = () => { STAR++; if(starEl) starEl.textContent=`⭐ ${STAR}/${STARMAX}`; if(starEl) bump(starEl); };
+J.stars = () => STAR;
+function confetti(el){ if(J.calm){ toast('⭐ Well done!'); return; } const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0,height:0};
+  const x=r.left+r.width/2, y=r.top+Math.min(r.height/2,200); const cols=[PAL.pink,PAL.sun,PAL.sky,PAL.lime,PAL.orange,PAL.purple];
+  for(let i=0;i<26;i++){ const p=h('i',{class:'cf'}); const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    p.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+80}px;--r:${Math.random()*720-360}deg`; document.body.append(p); setTimeout(()=>p.remove(),1300); } }
+J.confetti = confetti;
+let toastT; function toast(t){ const old=document.querySelector('.toast'); if(old) old.remove(); const e=h('div',{class:'toast',role:'status'},t); document.body.append(e); clearTimeout(toastT); toastT=setTimeout(()=>e.remove(),1600); }
+J.toast = toast;
+
+/* ---------- SCENE PLAYER ---------- */
+function Player(host,scene,ui,names,onEnd){
+  const capEl=h('div',{class:'cap','aria-live':'polite'}); const box=h('div',{class:'stagebox'}); const stage=Stage(box);
+  const side=h('div',{class:'side'}); const castHost=h('div',{}); const cast=Cast(castHost,names);
+  const bBack=h('button',{class:'rb','aria-label':ui.back,title:ui.back},'◀'), bPlay=h('button',{class:'rb big','aria-label':ui.play,title:ui.play},'▶'), bNext=h('button',{class:'rb','aria-label':ui.next,title:ui.next},'▶❘'), bRe=h('button',{class:'rb','aria-label':ui.replay,title:ui.replay},'↺');
+  const dots=h('div',{class:'dots'}), no=h('div',{class:'stepno'});
+  const steps=scene.steps; steps.forEach((s,i)=>dots.append(h('button',{'aria-label':ui.step+' '+(i+1),onclick:()=>{pause();go(i);}})));
+  side.append(castHost,h('div',{class:'ctrl'},bRe,bBack,bPlay,bNext,dots,no));
+  host.append(capEl,box,side);
+  let i=-1, playing=false, timer=null, ended=false;
+  function go(k){ i=k; const st=steps[k]; show(stage,st.kind,st.n,st.o); capEl.innerHTML=''; const sp=h('span',{class:J.calm?'':'new'},st.cap); capEl.append(sp);
+    cast.say(st.who,st.say,st.mood,st.other); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k)); no.textContent=`${ui.step} ${k+1} / ${steps.length}`;
+    bBack.disabled=k===0; bNext.disabled=k===steps.length-1; if(k===steps.length-1&&!ended){ ended=true; onEnd&&onEnd(); } }
+  function tick(){ clearTimeout(timer); timer=setTimeout(()=>{ if(!playing)return; if(i<steps.length-1){ go(i+1); tick(); } else pause(); },(steps[i]&&steps[i].t)||3000); }
+  function play(){ if(i>=steps.length-1) go(0); playing=true; bPlay.textContent='❚❚'; bPlay.setAttribute('aria-label',ui.pause); tick(); }
+  function pause(){ playing=false; clearTimeout(timer); bPlay.textContent='▶'; bPlay.setAttribute('aria-label',ui.play); }
+  bPlay.onclick=()=>playing?pause():play(); bNext.onclick=()=>{pause(); if(i<steps.length-1) go(i+1);}; bBack.onclick=()=>{pause(); if(i>0) go(i-1);}; bRe.onclick=()=>{ go(0); if(!J.calm) play(); };
+  go(0);
+  return {play,pause,go,get i(){return i;},get playing(){return playing;},stage};
+}
+
+/* ---------- WIDGETS ---------- */
+const W = J.W = {};
+let WID=0;
+function shell(host,cfg,icon,c,names){ const box=h('div',{class:'wg',style:`--c:${cfg.c||c}`}); const star=h('span',{class:'wg-star','aria-hidden':'true'},'★');
+  box.append(h('div',{class:'wg-h'},h('span',{class:'wg-ic','aria-hidden':'true'},icon),h('div',{},h('b',{},cfg.title),h('div',{class:'how'},cfg.how||'')),star));
+  const body=h('div',{class:'wg-b'}); const face=h('span',{class:'fb-face',html:kid(cfg.host||'riya','happy')}); const ft=h('span',{class:'fb-t','aria-live':'polite'},cfg.hello||''); const fb=h('div',{class:'fb'},face,ft);
+  box.append(body,fb); host.append(box); STARMAX++;
+  const api={box,body,id:++WID,done:false,
+    say(t,mood,who){ face.innerHTML=kid(who||cfg.host||'riya',mood||'happy'); ft.textContent=t; bump(fb); },
+    win(t,mood){ if(t) api.say(t,mood||'cheer'); confetti(box); if(!api.done){ api.done=true; box.classList.add('won'); J.addStar(); } } };
+  box._api=api; return api; }
+const stageIn = body => { const d=h('div',{class:'stg'}); body.append(d); return Stage(d); };
+
+function dragify(el,o){ let st=null;
+  el.addEventListener('pointerdown',e=>{ if(o.can&&!o.can())return; if(e.button>0)return; st={x:e.clientX,y:e.clientY,drag:false}; try{el.setPointerCapture(e.pointerId);}catch(_){} });
+  el.addEventListener('pointermove',e=>{ if(!st)return; const dx=e.clientX-st.x, dy=e.clientY-st.y; if(!st.drag&&Math.hypot(dx,dy)>6){ st.drag=true; el.classList.add('drag'); }
+    if(st.drag){ e.preventDefault(); el.style.transform=`translate(${dx}px,${dy}px) scale(1.15)`; o.hover&&o.hover(e.clientX,e.clientY); } });
+  el.addEventListener('pointerup',e=>{ if(!st)return; const s=st; st=null; el.classList.remove('drag'); el.style.transform=''; o.hover&&o.hover(-1e4,-1e4);
+    if(s.drag){ if(!o.drop(e.clientX,e.clientY)){ el.classList.add('back'); setTimeout(()=>el.classList.remove('back'),300);} } else o.tap(); });
+  el.addEventListener('pointercancel',()=>{ if(st){ st=null; el.classList.remove('drag'); el.style.transform=''; } });
+  el.addEventListener('click',e=>{ if(e.detail===0) o.tap(); }); }
+const near=(el,x,y,pad)=>{ const r=el.getBoundingClientRect(); return x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad; };
+
+W.sortBins = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🗂️',c,names); const tray=h('div',{class:'tray'}); const bins=h('div',{class:'bins'}); let sel=null, left=0;
+  const bx=cfg.bins.map((b,i)=>{ const cont=h('div',{class:'bc'}); const el=h('div',{class:'bin',style:`--bc:${b.c}`,role:'button',tabindex:'0','aria-label':b.label,onclick:()=>{ if(sel) tryIt(sel,i); },onkeydown:e=>{ if((e.key==='Enter'||e.key===' ')&&sel){ e.preventDefault(); tryIt(sel,i);} }},h('div',{class:'bl'},b.label),cont); el._c=cont; bins.append(el); return el; });
+  const re=h('button',{class:'btn ghost',onclick:reset},'↺ '+ui.reset);
+  w.body.append(tray,bins,h('div',{class:'row'},re));
+  function tryIt(ch,i){ const v=ch._v; if(cfg.bin(v)===i){ ch.classList.remove('sel'); bx[i]._c.append(ch); sel=null; left--; w.say(cfg.right?cfg.right(v):ui.yes,'cheer',left%2?'kabir':'riya'); if(left===0) w.win(cfg.end); }
+    else { shakeIt(ch); w.say(cfg.hint(v),'oops','kabir'); } }
+  function reset(){ tray.innerHTML=''; bx.forEach(b=>b._c.innerHTML=''); sel=null; const items=shuffle(cfg.items); left=items.length;
+    items.forEach(v=>{ const ob=typeof v==='object'; const ch=ob?h('button',{class:'chip '+(v.svg?'pic':'tx'),'aria-label':v.label||v.t,html:v.svg||null},v.svg?null:v.t):h('button',{class:'chip','data-v':v},v); ch._v=v; dragify(ch,{can:()=>ch.parentNode===tray, tap:()=>{ if(ch.parentNode!==tray)return; if(sel) sel.classList.remove('sel'); sel=ch; ch.classList.add('sel'); w.say(ui.pickBin,'think'); },
+      drop:(x,y)=>{ const i=bx.findIndex(b=>near(b,x,y,6)); if(i<0) return false; if(sel){ sel.classList.remove('sel'); sel=null; } tryIt(ch,i); return true; }, hover:(x,y)=>bx.forEach(b=>b.classList.toggle('hot',near(b,x,y,6)))}); tray.append(ch); });
+    w.say(cfg.hello,'happy'); }
+  reset(); w.bins=bx; w.tray=tray; return w; };
+
+W.quiz = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'⚡',c,names); let r=0; const q=h('div',{class:'qtext'}), row=h('div',{class:'opts'}), nx=h('button',{class:'btn y',style:'display:none'},ui.next+' ➜'); const sc=h('div',{class:'stepno'});
+  const hasPic=cfg.qs.some(Q=>Q.pic); const pd=h('div',{class:'stg',style:'margin:4px 0 6px'}); const pst=hasPic?Stage(pd):null;
+  w.body.append(sc,hasPic?pd:null,q,row,h('div',{class:'row'},nx));
+  function load(){ const Q=cfg.qs[r]; sc.textContent=`${r+1} / ${cfg.qs.length}`; q.textContent=Q.q; if(hasPic){ pd.style.display=Q.pic?'':'none'; if(Q.pic) show(pst,Q.pic.kind,Q.pic.n,Q.pic.o); } row.innerHTML=''; row.dataset.lock=''; nx.style.display='none';
+    Q.opts.forEach((o,i)=>row.append(h('button',{class:'opt',onclick:e=>pick(i,e.currentTarget)},o))); w.say(cfg.hello||ui.tapAnswer,'think','kabir'); }
+  function pick(i,b){ if(row.dataset.lock)return; const Q=cfg.qs[r]; if(i===Q.a){ row.dataset.lock=1; b.classList.add('ok'); w.say(Q.why,'cheer'); confetti(b); if(r<cfg.qs.length-1) nx.style.display=''; else w.win(); }
+    else { b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); w.say(Q.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load(); w.pick=i=>row.children[i].click(); w.next=()=>nx.click(); return w; };
+
+/* ---------- widget helpers ---------- */
+const mkS = t => document.createElementNS(NS,t);
+function svgBox(body,vb,label){ const d=h('div',{class:'stg jd'}); body.append(d); const svg=mkS('svg'); svg.setAttribute('viewBox',`0 0 ${vb[0]} ${vb[1]}`); svg.setAttribute('class','stage'); svg.setAttribute('aria-label',label||''); d.append(svg); return {d,svg}; }
+const svgLoc = (svg,e) => { const m=svg.getScreenCTM&&svg.getScreenCTM(); if(!m||!svg.createSVGPoint) return null; const pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY; return pt.matrixTransform(m.inverse()); };
+const nextBtn = ui => h('button',{class:'btn y',style:'display:none'},ui.next+' ➜');
+
+/* put things in the right order (steps, or angles from small to big); rounds: {ask, items:[{t,svg}] in the right order, why} */
+W.order = (host,cfg,c,ui,names) => { const w=shell(host,cfg,'🔢',c,names); let r=0, k=0, R=null;
+  const q=h('div',{class:'qtext'}), done=h('div',{}), pool=h('div',{}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,done,pool,h('div',{class:'row'},re,nx));
+  function card(it,i){ const pic=!!it.svg; const b=h('button',{class:'ordb'+(pic?' pic':''),'aria-label':it.label||it.t},h('span',{class:'no','aria-hidden':'true'},'?'),pic?h('span',{class:'ordi',html:it.svg}):null,it.t?h('span',{},it.t):null); b._i=i; b.onclick=()=>tap(b); return b; }
+  function load(){ R=cfg.rounds[r]; k=0; nx.style.display='none'; q.textContent=R.ask; const pic=!!R.items[0].svg; done.className=pic?'ordp':'ordl'; pool.className=pic?'ordp':'ordl'; done.innerHTML=''; pool.innerHTML=''; pool.style.marginTop='8px';
+    let sh=shuffle(R.items.map((it,i)=>i)); if(sh.every((v,i)=>v===i)) sh=sh.reverse(); sh.forEach(i=>pool.append(card(R.items[i],i))); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(b.classList.contains('dn')) return; if(b._i===k){ k++; b.classList.add('dn'); b.querySelector('.no').textContent=k; done.append(b); if(!J.calm){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
+      if(k===R.items.length){ w.say(R.why,'cheer'); confetti(done); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); } else w.say(R.items[b._i].say||ui.keepGoing,'happy','riya'); }
+    else { shakeIt(b); w.say(R.hint||cfg.hint||ui.tryAgain,'oops','kabir'); } }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ for(let i=0;i<R.items.length;i++){ const b=[...pool.children].find(x=>x._i===i); b&&b.click(); } }; w.wrong=()=>{ const b=[...pool.children].find(x=>x._i!==k); if(b){ b.click(); return true; } return false; }; w.next=()=>nx.click(); w.k=()=>k; return w; };
+
+
+const fl = J.fl = (t,y,size,c) => lbl(t,y,Math.min(size||19,Math.floor(545/String(t).length)),c);
+D.sc = (n,o) => { const it=(o.items||[]).flat(Infinity); if(o.lbl) it.push(fl(o.lbl,o.ly||192,o.ls||18,o.lc)); return {items:it,aria:o.aria||o.lbl||'Picture'}; };
+const sayF = (f,v) => typeof f==='function'?f(v):f;
+/* tap every number that fits a rule, then (optionally) answer one question. rounds {ask, nums, good:[…], then:{ask,opts,a,hint}, why, hint} */
+W.tapall = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'👆',c,names); let r=0, R, left=0, ph='tap';
+  const q=h('div',{class:'qtext'}), grid=h('div',{class:'tg'+(cfg.wide?' wide':'')}), rd=h('div',{class:'rd'}), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  w.body.append(q,grid,rd,q2,opts,h('div',{class:'row'},re,nx));
+  const good=v=>R.good.includes(v), cnt=()=>{ rd.textContent=`${cfg.foundWord||'Found'} ${R.good.length-left} / ${R.good.length}`; };
+  function load(){ R=cfg.rounds[r]; ph='tap'; left=R.good.length; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; grid.innerHTML=''; cnt();
+    R.nums.forEach(v=>{ const b=h('button',{class:'tn',onclick:()=>tap(b)},String(v)); b._v=v; grid.append(b); }); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function tap(b){ if(ph!=='tap') return false; if(b.classList.contains('ok')) return true; const v=b._v;
+    if(!good(v)){ shakeIt(b); w.say(sayF(R.hint||cfg.hint,v),'oops','kabir'); return false; }
+    b.classList.add('ok'); left--; cnt(); if(left>0){ w.say(sayF(R.say||cfg.say||ui.keepGoing,v),'happy','riya'); return true; }
+    if(R.then){ ph='then'; q2.textContent=R.then.ask; shuffle(R.then.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget)},String(o)))); w.say(R.then.hello||cfg.thenHello||'All found! Now one question.','wow','riya'); }
+    else finish(); return true; }
+  function pick(o,b){ if(ph!=='then') return false; if(o!==R.then.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(R.then.hint||ui.tryAgain,'oops','kabir'); return false; } if(b) b.classList.add('ok'); finish(); return true; }
+  function finish(){ ph='done'; w.say(R.why,'cheer'); confetti(grid); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.solve=()=>{ [...grid.children].forEach(b=>{ if(good(b._v)) tap(b); }); if(ph==='then') pick(R.then.a,[...opts.children].find(x=>x.textContent===String(R.then.a))); return ph==='done'; };
+  w.wrong=()=>{ const b=[...grid.children].find(x=>!good(x._v)); return !!b&&tap(b)===false; };
+  w.next=()=>nx.click(); w.R=()=>R; return w; };
+
+const K = J.K = {};
+const SUPS='⁰¹²³⁴⁵⁶⁷⁸⁹', SUPX={'⁻':'−','⁺':'+','ⁿ':'n','ᵃ':'a','ᵇ':'b','ᵐ':'m','ᵖ':'p'};
+/* 12 -> "¹²", -3 -> "⁻³" (for captions and buttons) */
+K.up = v => String(v).split('').map(ch=>{ const i='0123456789'.indexOf(ch); return i>=0?SUPS[i]:(ch==='-'||ch==='−')?'⁻':ch==='+'?'⁺':ch==='n'?'ⁿ':ch; }).join('');
+K.dn = s => s.split('').map(ch=>{ const i=SUPS.indexOf(ch); return i>=0?String(i):(SUPX[ch]||ch); }).join('');
+/* SVG text: superscript characters become small raised tspans, so every font shows them well */
+K.sv = (t,size) => { t=String(t); size=size||18; if(!/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿᵃᵇᵐᵖ]/.test(t)) return t; const up=r1(size*.4), fs=r1(size*.64); let out='', raised=false;
+  t.split(/([⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿᵃᵇᵐᵖ]+)/).forEach((seg,i)=>{ if(!seg) return; if(i%2){ out+=`<tspan dy="-${up}" font-size="${fs}">${K.dn(seg)}</tspan>`; raised=true; } else { out+=`<tspan${raised?` dy="${up}"`:''}>${seg}</tspan>`; raised=false; } });
+  return out; };
+K.T = (id,x,y,t,size,c,d,anc) => ({k:'tx'+id+':'+t,x,y,s:S.text(0,0,K.sv(t,size||16),size||16,c||PAL.ink,anc),a:'pop',d});
+K.PILL = (id,x,y,t,c,d,fz) => { fz=fz||15; const w=Math.round(String(t).length*fz*.6+22); return {k:'pl'+id+':'+t,x,y,s:`<rect x="${-w/2}" y="-15" width="${w}" height="30" rx="15" fill="${c}" stroke="#fff" stroke-width="2.5"/><text y="${Math.round(fz*.36)}" font-size="${fz}" ${FONT} text-anchor="middle" fill="#fff">${K.sv(t,fz)}</text>`,a:'pop',d}; };
+/* Indian place-value commas: "149600000000" -> "1,49,60,00,00,000" */
+K.ind = d => { d=String(d); if(d.length<=3) return d; const last=d.slice(-3); let rest=d.slice(0,-3), out=[]; while(rest.length>2){ out.unshift(rest.slice(-2)); rest=rest.slice(0,-2); } if(rest) out.unshift(rest); return out.join(',')+','+last; };
+/* a row of chips with × between: vals ['2','2','2'] (colours per chip optional) */
+K.row = (id,vals,y,c,o) => { o=o||{}; const w=o.w||32, gap=o.gap||14, n=vals.length, tot=n*w+(n-1)*gap, x0=(o.x||160)-tot/2, it=[];
+  vals.forEach((v,i)=>{ const x=r1(x0+i*(w+gap)+w/2); it.push({k:id+i,x,y,s:S.chip(0,0,v,(o.cs&&o.cs[i])||c,w),a:'pop',d:o.d!=null?o.d:i*.08}); if(i<n-1&&o.sep!==false) it.push({k:id+'x'+i,x:r1(x+w/2+gap/2),y:y+5,s:S.text(0,0,o.op||'×',Math.min(16,gap+3),PAL.ink),a:'fade'}); });
+  return it; };
+
+/* ---------- shared widget helpers + slider ----------*/
+function thenQ(w,q2,opts,T,done){ q2.textContent=T.ask; opts.innerHTML=''; shuffle(T.opts).forEach(o=>opts.append(h('button',{class:'opt',onclick:e=>w._pick(o,e.currentTarget)},String(o))));
+  w._pick=(o,b)=>{ if(w._ph!=='then') return false; if(o!==T.a){ if(b){ b.classList.add('no'); setTimeout(()=>b.classList.remove('no'),450); } w.say(T.hint||'Not quite. Look again!','oops','kabir'); return false; } if(b) b.classList.add('ok'); w._ph='done'; done(); return true; }; }
+const pickBy = (w,opts) => o => w._pick?w._pick(o,[...opts.children].find(x=>x.textContent===String(o))):false;
+function ending(w,R,cfg,r,nx,el){ w.say(R.why,'cheer'); confetti(el); if(r<cfg.rounds.length-1) nx.style.display=''; else w.win(cfg.end); }
+
+/* slider: move to the value that fits, then press Check. rounds {lo,hi,v0,goal,pic(v),read(v),ask,up,down,then,why} */
+W.slide = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'🎚️',c,names); let r=0, R, v; w._ph='move';
+  const q=h('div',{class:'qtext'}), d=h('div',{class:'stg'}), st=Stage(d), rd=h('div',{class:'rd big','aria-live':'polite'}), inp=h('input',{type:'range','aria-label':cfg.title}),
+    bm=h('button',{class:'btn ghost','aria-label':'minus 1',onclick:()=>set(v-1)},'−'), bp=h('button',{class:'btn ghost','aria-label':'plus 1',onclick:()=>set(v+1)},'+'),
+    ck=h('button',{class:'btn y',onclick:()=>check()},cfg.checkBtn||'Check ✓'), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  inp.addEventListener('input',()=>set(+inp.value));
+  w.body.append(q,d,rd,h('div',{class:'sl'},bm,inp,bp),h('div',{class:'row'},ck),q2,opts,h('div',{class:'row'},re,nx));
+  function draw(){ st.set(R.pic(v).flat(Infinity),R.read(v)); rd.textContent=R.read(v); }
+  function load(){ R=cfg.rounds[r]; v=R.v0; w._ph='move'; inp.min=R.lo; inp.max=R.hi; inp.step=1; inp.value=v; inp.disabled=bm.disabled=bp.disabled=false; ck.style.display=''; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function set(x){ if(w._ph!=='move') return false; x=Math.max(R.lo,Math.min(R.hi,Math.round(x))); inp.value=x; if(x===v) return true; v=x; draw(); return true; }
+  function check(){ if(w._ph!=='move') return false;
+    if(v!==R.goal){ w.say(sayF(v<R.goal?(R.up||cfg.up||'Not yet. Go higher!'):(R.down||cfg.down||'Too far. Come back a little!'),v),'oops','kabir'); shakeIt(rd); return false; }
+    inp.disabled=bm.disabled=bp.disabled=true; ck.style.display='none';
+    if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>ending(w,R,cfg,r,nx,d)); w.say(cfg.thenHello||'Spot on! One more question.','wow','riya'); } else { w._ph='done'; ending(w,R,cfg,r,nx,d); } return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.check=check; w.R=()=>R; w.v=()=>v; w.pick=pickBy(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph; w.svg=st.svg;
+  w.solve=()=>{ set(R.goal); check(); if(w._ph==='then') w.pick(R.then.a); return w._ph==='done'; };
+  return w; };
+
+/* ---------- CLASS 8 · PART 2 CHAPTER 1 KIT: hundred grids, bars, columns, price tags ---------- */
+/* bottom label that shrinks to fit */
+K.LB = (t,y,c) => { const n=K.dn(t).length; const fz=Math.min(18,Math.floor(500/Math.max(1,n))); return K.T('lb',160,y||190,t,fz,c||PAL.ink,.15); };
+/* a 10 × 10 grid with n squares shaded (n may have a fraction). Same id on the next step = it fills or empties smoothly */
+K.G100 = (id,x,y,z,n,c,o) => { o=o||{}; const g=z-1.5;
+  const f=v=>{ let s=''; const full=Math.floor(v+1e-9), part=v-full; for(let i=0;i<100;i++){ const X=r1((i%10)*z), Y=r1(Math.floor(i/10)*z);
+      s+=`<rect x="${X}" y="${Y}" width="${r1(g)}" height="${r1(g)}" rx="1.5" fill="${i<full?c:'#EEE8FA'}"/>`; if(i===full&&part>.01) s+=`<rect x="${X}" y="${Y}" width="${r1(g*part)}" height="${r1(g)}" rx="1.5" fill="${c}"/>`; }
+    return s+`<rect x="-2" y="-2" width="${r1(10*z+2.5)}" height="${r1(10*z+2.5)}" rx="4" fill="none" stroke="${shade(c,-.35)}" stroke-width="2"/>`; };
+  return {k:'G'+id,x,y,s:'g'+n+'/'+z+c,tw:{v:n,from:o.from!=null?o.from:0,f,ms:o.ms||1100},a:'fade',d:o.d}; };
+/* a bar model: outline = the whole (max), filled up to v, cut into `parts` with dashes. v may pass max (over 100%) */
+K.BAR = (id,x,y,w,h,v,max,c,o) => { o=o||{}; const parts=o.parts||0;
+  const f=t=>{ const fw=Math.max(0,Math.min(w*1.6,w*t/max)); let s=`<rect width="${w}" height="${h}" rx="6" fill="#fff"/><rect width="${r1(fw)}" height="${h}" rx="6" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="1.5"/>`;
+    for(let i=1;i<parts;i++) s+=`<line x1="${r1(w*i/parts)}" y1="0" x2="${r1(w*i/parts)}" y2="${h}" stroke="${PAL.ink}" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+    return s+`<rect width="${w}" height="${h}" rx="6" fill="none" stroke="${PAL.ink}" stroke-width="2.5"/>`; };
+  return {k:'B'+id,x,y,s:'b'+v+'/'+max+w,tw:{v,from:o.from!=null?o.from:0,f,ms:o.ms||900},a:'fade',d:o.d}; };
+/* a column standing on y = yb, height hm × v / max, with a value on top and a name below */
+K.COL = (id,x,yb,w,v,max,hm,c,top,bot,o) => { o=o||{}; const H=t=>Math.max(0,hm*t/max);
+  const f=t=>`<rect x="${r1(-w/2)}" y="${r1(-H(t))}" width="${w}" height="${r1(H(t))}" rx="4" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2"/>`;
+  const it=[{k:'C'+id,x,y:yb,s:'c'+v+'/'+max+hm,tw:{v,from:o.from!=null?o.from:0,f,ms:o.ms||900},a:'fade',d:o.d}];
+  if(top) it.push(K.T('ct'+id,x,r1(yb-H(v)-7),top,o.fz||13,o.tc||PAL.ink,(o.d||0)+.3)); if(bot) it.push(K.T('cb'+id,x,yb+16,bot,o.bz||12,PAL.ink,o.d)); return it; };
+/* a bar cut into coloured pieces: segs [{v,c,t}], labels inside (or below if too thin) */
+K.SEG = (id,x,y,w,h,segs,o) => { o=o||{}; const tot=segs.reduce((a,s)=>a+s.v,0); let s='', cx=0;
+  segs.forEach(g=>{ const gw=w*g.v/tot; s+=`<rect x="${r1(cx)}" y="0" width="${r1(gw)}" height="${h}" fill="${g.c}" stroke="${PAL.ink}" stroke-width="1.5"/>`;
+    if(g.t){ const fz=Math.min(o.fz||13,(gw-4)/(g.t.length*.56)); s+=fz>=9?`<text x="${r1(cx+gw/2)}" y="${r1(h/2+fz*.36)}" font-size="${r1(fz)}" ${FONT} text-anchor="middle" fill="${PAL.ink}">${g.t}</text>`:`<text x="${r1(cx+gw/2)}" y="${h+14}" font-size="12" ${FONT} text-anchor="middle" fill="${PAL.ink}">${g.t}</text>`; } cx+=gw; });
+  return {k:'S'+id+':'+segs.map(g=>g.v+g.t).join('|'),x,y,s:s+`<rect width="${w}" height="${h}" rx="3" fill="none" stroke="${PAL.ink}" stroke-width="2.5"/>`,a:o.a||'fade',d:o.d}; };
+/* a price tag (o.cut draws a line through it) */
+K.TAG = (id,x,y,t,c,o) => { o=o||{}; const fz=o.fz||17, W=Math.round(String(t).length*fz*.6+34);
+  return {k:'tg'+id+':'+t+(o.cut?'x':''),x,y,s:`<path d="M${-W/2} -18 H${W/2-14} L${W/2} 0 L${W/2-14} 18 H${-W/2} Z" fill="${c}" stroke="${shade(c,-.35)}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${W/2-12}" cy="0" r="3.5" fill="#fff" stroke="${shade(c,-.35)}"/><text x="-6" y="${r1(fz*.36)}" font-size="${fz}" ${FONT} text-anchor="middle" fill="${o.tc||PAL.ink}">${t}</text>`+(o.cut?`<line x1="${-W/2+4}" y1="6" x2="${W/2-18}" y2="-6" stroke="${PAL.red}" stroke-width="4" stroke-linecap="round"/>`:''),a:o.a||'pop',d:o.d}; };
+/* n beads in rows of `per`; the first k get colour c1 */
+K.DOTS = (id,x,y,n,per,k,c1,c2,o) => { o=o||{}; const g=o.g||18, r=o.r||7, it=[], rows=Math.ceil(n/per), x0=x-(per-1)*g/2;
+  for(let i=0;i<n;i++) it.push({k:id+i,x:r1(x0+(i%per)*g),y:r1(y+Math.floor(i/per)*g),s:S.bead(0,0,r,i<k?c1:c2),a:'pop',d:o.d!=null?o.d:Math.min(.7,i*.025)});
+  return it; };
+/* an arrow from (x1,y1) to (x2,y2) */
+K.ARR = (id,x1,y1,x2,y2,c,d) => { c=c||PAL.ink; const a=Math.atan2(y2-y1,x2-x1), hx=x2-10*Math.cos(a-.45), hy=y2-10*Math.sin(a-.45), kx=x2-10*Math.cos(a+.45), ky=y2-10*Math.sin(a+.45);
+  return {k:'ar'+id,s:`<path d="M${r1(x1)} ${r1(y1)} L${r1(x2)} ${r1(y2)} M${r1(hx)} ${r1(hy)} L${r1(x2)} ${r1(y2)} L${r1(kx)} ${r1(ky)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`,a:'fade',d}; };
+
+/* ---------- CLASS 8 · PART 2 CHAPTER 1 WIDGETS ---------- */
+/* hundred grid: tap or drag across the squares (or use −10 −1 +1 +10), then press Check. rounds {ask, goal, read(n), hint(n), then, why} */
+W.hund = (host,cfg,c,ui,names) => { const w=shell(host,cfg,cfg.icon||'💯',c,names); let r=0, R, n=0, down=false, pd=false; w._ph='move';
+  const q=h('div',{class:'qtext'}), g=h('div',{class:'hg',role:'group','aria-label':'hundred grid'}), rd=h('div',{class:'rd big','aria-live':'polite'}), tools=h('div',{class:'tools'}),
+    ck=h('button',{class:'btn y',onclick:()=>check()},cfg.checkBtn||'Check ✓'), q2=h('div',{class:'qtext',style:'margin-top:6px'}), opts=h('div',{class:'opts'}), nx=nextBtn(ui), re=h('button',{class:'btn ghost',onclick:()=>load()},'↺ '+ui.reset);
+  const cells=[]; for(let i=0;i<100;i++){ const e=h('i',{}); e._i=i; g.append(e); cells.push(e); }
+  [['−10',-10],['−1',-1],['+1',1],['+10',10]].forEach(([t,dv])=>tools.append(h('button',{class:'btn ghost','aria-label':(dv>0?'shade ':'clear ')+Math.abs(dv),onclick:()=>set(n+dv)},t)));
+  w.body.append(q,g,rd,tools,h('div',{class:'row'},ck),q2,opts,h('div',{class:'row'},re,nx));
+  const at=e=>{ let t=e.target; if(!(t&&t._i!=null)&&document.elementFromPoint) t=document.elementFromPoint(e.clientX,e.clientY); return t&&t._i!=null&&t.parentNode===g?t._i:-1; };
+  const tapAt=i=>set(i===n-1?i:i+1);
+  g.addEventListener('pointerdown',e=>{ const i=at(e); if(i<0) return; pd=true; down=true; try{g.setPointerCapture(e.pointerId);}catch(_){} tapAt(i); e.preventDefault(); });
+  g.addEventListener('pointermove',e=>{ if(!down) return; const t=document.elementFromPoint?document.elementFromPoint(e.clientX,e.clientY):null; if(t&&t._i!=null&&t.parentNode===g) set(t._i+1); });
+  const up=()=>{ down=false; }; g.addEventListener('pointerup',up); g.addEventListener('pointercancel',up);
+  g.addEventListener('click',e=>{ if(pd){ pd=false; return; } const i=at(e); if(i>=0) tapAt(i); });
+  function draw(){ cells.forEach((e,i)=>e.classList.toggle('on',i<n)); rd.textContent=R.read?R.read(n):`${n} out of 100 = ${n}%`; }
+  function load(){ R=cfg.rounds[r]; n=R.n0||0; w._ph='move'; q.textContent=R.ask; q2.textContent=''; opts.innerHTML=''; nx.style.display='none'; ck.style.display=''; draw(); w.say(R.hello||cfg.hello,'think','kabir'); }
+  function set(x){ if(w._ph!=='move') return false; x=Math.max(0,Math.min(100,Math.round(x))); if(x!==n){ n=x; draw(); } return true; }
+  function check(){ if(w._ph!=='move') return false;
+    if(n!==R.goal){ shakeIt(rd); w.say(R.hint?R.hint(n):(n<R.goal?'Shade a few more squares.':'Too many. Clear some squares.'),'oops','kabir'); return false; }
+    ck.style.display='none'; if(R.then){ w._ph='then'; thenQ(w,q2,opts,R.then,()=>ending(w,R,cfg,r,nx,g)); w.say(cfg.thenHello||'Spot on! One more question.','wow','riya'); } else { w._ph='done'; ending(w,R,cfg,r,nx,g); } return true; }
+  nx.onclick=()=>{ r++; load(); }; load();
+  w.set=set; w.check=check; w.n=()=>n; w.cells=cells; w.R=()=>R; w.pick=pickBy(w,opts); w.next=()=>nx.click(); w.ph=()=>w._ph;
+  w.solve=()=>{ set(R.goal); check(); if(w._ph==='then') w.pick(R.then.a); return w._ph==='done'; };
+  return w; };
+
+/* ---------- ARCADE ---------- */
+function Arcade(host,cfg,ui,names){ const box=h('div',{class:'arc'}); host.append(box); STARMAX++; let won=false, best=0;
+  const scr=()=>box.innerHTML='';
+  function badge(score){ const b=cfg.badges.find(b=>score>=b.min)||cfg.badges[cfg.badges.length-1];
+    return {b,svg:`<svg viewBox="0 0 160 190" role="img" aria-label="${b.name} badge"><path d="M50 0 L80 60 L110 0 L130 0 L96 76 L64 76 L30 0Z" fill="${PAL.pink}"/><circle cx="80" cy="118" r="62" fill="${b.c}" stroke="#fff" stroke-width="8"/><circle cx="80" cy="118" r="46" fill="none" stroke="${shade(b.c,-.25)}" stroke-width="4" stroke-dasharray="6 6"/><path d="M80 82 L90 104 L114 106 L96 121 L101 145 L80 132 L59 145 L64 121 L46 106 L70 104Z" fill="#fff"/><text x="80" y="174" font-size="14" ${FONT} text-anchor="middle" fill="${PAL.ink}">${score}</text></svg>`}; }
+  function home(){ scr(); box.append(h('div',{html:kid('kabir','cheer'),style:'width:90px;margin:0 auto'}),h('h2',{},cfg.title),h('div',{},cfg.intro),
+      h('div',{class:'row'},h('button',{class:'btn y',style:'font-size:22px',onclick:start},'▶ '+cfg.startBtn)), best?h('div',{class:'stepno',style:'color:#fff'},`${cfg.bestWord}: ${best}`):''); }
+  let T, left, score, streak, q, lock=false; const SEQ=cfg.seqs;
+  function makeQ(){ if(cfg.gens&&Math.random()<(cfg.genShare||0)){ const g=cfg.gens[Math.floor(Math.random()*cfg.gens.length)]();
+      const okv=v=>v!==g.ans&&(typeof v==='string'||v>0); const mine=(g.wrong||[]).filter(okv); let cand=[...new Set(typeof g.ans==='string'?mine:mine.concat([g.ans+1,g.ans-1,g.ans+2]).filter(okv))]; const wrong=shuffle(cand.slice(0,Math.max(2,mine.length))).slice(0,2);
+      return {terms:g.terms||[],ask:g.ask,ans:g.ans,pic:g.pic,opts:shuffle([g.ans,...wrong])}; }
+    const s=SEQ[Math.floor(Math.random()*SEQ.length)]; if(Math.random()<cfg.nameShare){ const terms=[0,1,2,3,4].map(s.f); const others=shuffle(SEQ.filter(x=>x!==s)).slice(0,2).map(x=>x.name); return {terms,ask:cfg.askName,ans:s.name,opts:shuffle([s.name,...others])}; }
+    const st=Math.floor(Math.random()*(s.maxStart+1)); const terms=[0,1,2,3].map(k=>s.f(st+k)); const ans=s.f(st+4); const a=terms[3], b=terms[2];
+    const cand=[...new Set([ans+1,ans-1,ans+2,ans-2,a+(a-b),a*2,a+b,ans+10].filter(v=>v>0&&v!==ans))]; const wrong=shuffle(cand).slice(0,2); return {terms:[...terms,'?'],ask:cfg.askNext,ans,opts:shuffle([ans,...wrong])}; }
+  function start(){ left=cfg.seconds; score=0; streak=0; scr(); const hud=h('div',{class:'hud'}); const tb=h('div',{class:'tbar'},h('i',{})); const qc=h('div',{class:'qcard'}); box.append(hud,tb,qc);
+    const upd=()=>{ hud.innerHTML=''; hud.append(h('span',{},`⏱ ${left}`),h('span',{class:'streak'},streak>=3?'🔥'.repeat(Math.min(3,streak-2)):''),h('span',{},`${cfg.scoreWord} ${score}`)); tb.firstChild.style.width=(left/cfg.seconds*100)+'%'; };
+    function ask(){ q=makeQ(); lock=false; qc.innerHTML=''; qc.append(h('div',{class:'qtext'},q.ask),q.pic?h('div',{class:'apic',html:q.pic}):null,h('div',{class:'seqrow'},...q.terms.map(v=>h('span',{class:'ch'+(v==='?'?' q':'')},v))));
+      const row=h('div',{class:'opts'}); q.opts.forEach(o=>row.append(h('button',{class:'opt',onclick:e=>pick(o,e.currentTarget,row)},o))); qc.append(row); }
+    function pick(o,b,row){ if(lock)return; lock=true; if(o===q.ans){ streak++; score+=10+(streak>=3?5:0); b.classList.add('ok'); confetti(b); setTimeout(ask,J.calm?200:450); }
+      else { streak=0; b.classList.add('no'); [...row.children].forEach(x=>{ if(x.textContent==String(q.ans)) x.classList.add('ok'); }); setTimeout(ask,J.calm?500:900); } upd(); }
+    box._pick=ok=>{ const row=qc.querySelector('.opts'); const b=[...row.children].find(x=>ok?x.textContent==String(q.ans):x.textContent!=String(q.ans)); b&&b.click(); };
+    upd(); ask(); clearInterval(T); T=setInterval(()=>{ left--; upd(); if(left<=0){ clearInterval(T); end(); } },1000); box._end=()=>{ clearInterval(T); end(); }; }
+  function end(){ best=Math.max(best,score); const {b,svg}=badge(score); scr(); box.append(h('h2',{},cfg.overWord),h('div',{class:'badge',html:svg}),h('div',{style:'font:700 22px Fredoka,sans-serif'},b.name),h('div',{},b.msg),
+      h('div',{class:'row'},h('button',{class:'btn y',onclick:start},'↺ '+cfg.againBtn))); confetti(box); if(!won){ won=true; J.addStar(); } }
+  home(); return box; }
+
+/* ---------- MOUNT ---------- */
+J.mount = (C,root) => { const ui=C.ui, names=C.cast;
+  if(J.calm) document.body.classList.add('calm');
+  // background shapes
+  const bg=document.getElementById('bg'); if(bg&&!bg.children.length){ const sh=['c','s','t','x']; for(let i=0;i<18;i++){ const e=h('i',{class:sh[i%4]}); const z=18+((i*37)%46);
+    e.style.cssText=`left:${(i*53)%100}%;top:${(i*29)%100}%;width:${z}px;height:${z}px;background:${RAIN[i%8]};--t:${10+(i%7)*2}s;--dx:${(i%2?1:-1)*(20+i*3)}px;--dy:${-30-(i%5)*14}px;--rot:${(i%3-1)*160}deg`; bg.append(e); } }
+  // top bar
+  starEl=h('span',{class:'pill',title:ui.stars},'⭐ 0'); const mBtn=h('button',{class:'pill m','aria-pressed':String(J.calm),onclick:()=>{ J.calm=!J.calm; document.body.classList.toggle('calm',J.calm); mBtn.textContent=J.calm?ui.motionOff:ui.motionOn; mBtn.setAttribute('aria-pressed',String(J.calm)); if(J.calm) players.forEach(p=>p.pause()); toast(J.calm?ui.calmOn:ui.calmOff); }},J.calm?ui.motionOff:ui.motionOn);
+  const nav=h('nav',{class:'navchips','aria-label':ui.jump}); C.ideas.forEach((s,i)=>nav.append(h('a',{href:'#'+s.id,style:`--c:${s.color}`},`${s.icon} ${s.short||s.title}`))); C.extras.forEach(x=>nav.append(h('a',{href:'#'+x.id,style:`--c:${x.color}`},x.label)));
+  document.body.insertBefore(h('header',{class:'top'},h('div',{class:'top-row'},h('span',{class:'top-t'},C.meta.short),mBtn,starEl),nav),root);
+  const main=h('main',{}); root.append(main);
+  // hero
+  main.append(h('div',{class:'hero'},h('span',{class:'kick'},C.meta.kicker),h('h1',{},C.meta.title),h('div',{style:'font-weight:700'},C.meta.tag),
+    h('div',{class:'duo'},h('div',{class:'kid',html:kid('riya','cheer')}),h('div',{class:'hb'},C.meta.hello),h('div',{class:'kid',html:kid('kabir','wow')})),
+    h('a',{class:'btn y go',href:'#'+C.ideas[0].id,style:'display:inline-block;text-decoration:none'},C.meta.go)));
+  const players=[];
+  C.ideas.forEach((s,idx)=>{ const sec=h('section',{class:'idea',id:s.id,style:`--c:${s.color}`});
+    sec.append(h('div',{class:'sh'},h('div',{class:'num'},idx+1),h('div',{},h('h2',{},`${s.icon} ${s.title}`),h('div',{class:'sub'},s.sub||ui.watchPlay))));
+    const card=h('div',{class:'card scene'}); sec.append(card); STARMAX++;
+    const p=Player(card,s.scene,ui,names,()=>{ J.addStar(); }); players.push(p); sec._player=p;
+    const grid=h('div',{class:'wgrid'}); sec.append(grid); sec._widgets=s.widgets.map(wc=>W[wc.type](grid,wc,s.color,ui,names)); main.append(sec); });
+  // arcade
+  const ar=h('section',{class:'idea',id:C.arcade.id,style:`--c:${PAL.purple}`}); Arcade(ar,C.arcade,ui,names); main.append(ar);
+  // remember
+  const rm=h('section',{class:'idea',id:C.remember.id,style:`--c:${PAL.lime}`}); rm.append(h('div',{class:'sh'},h('div',{class:'num'},'🧠'),h('h2',{},C.remember.title)));
+  rm.append(h('div',{class:'card rem'},h('ul',{},...C.remember.lines.map((l,i)=>h('li',{style:`--lc:${RAIN[i%8]}`},l))))); main.append(rm);
+  // exam
+  const ex=h('section',{class:'idea',id:C.exam.id,style:`--c:${PAL.orange}`}); ex.append(h('div',{class:'sh'},h('div',{class:'num'},'📝'),h('div',{},h('h2',{},C.exam.title),h('div',{class:'sub'},C.exam.sub))));
+  const ec=h('div',{class:'card'}); C.exam.qs.forEach((q,i)=>{ const d=h('div',{class:'exq'}); const b=h('button',{class:'btn','aria-expanded':'false',onclick:()=>{ const o=d.classList.toggle('open'); b.setAttribute('aria-expanded',String(o)); b.textContent=o?ui.hideAns:ui.showAns; }},ui.showAns);
+    d.append(h('span',{class:'mk'},q.marks),h('p',{},`Q${i+1}. ${q.q}`),q.fig?h('div',{class:'exfig',html:q.fig}):null,b,h('div',{class:'ans',html:q.a})); ec.append(d); }); ex.append(ec); main.append(ex);
+  main.append(h('div',{class:'foot'},C.meta.foot));
+  starEl.textContent=`⭐ 0/${STARMAX}`;
+  // autoplay a scene when it scrolls into view (skipped in calm mode)
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ const p=e.target._player; if(!p)return; if(e.isIntersecting&&e.intersectionRatio>.45){ if(!J.calm&&!e.target._auto){ e.target._auto=1; p.play(); } } else if(!e.isIntersecting) p.pause(); }),{threshold:[0,.5]});
+    main.querySelectorAll('section.idea').forEach(s=>s._player&&io.observe(s)); }
+  J.players=players; return main; };
+})();
+</script>
+
+<script>
+/* =====================================================================
+    CONTENT · Class 8 Maths · Ganita Prakash Part 2 · Chapter 1 · Fractions in Disguise
+    (All wording is original. Only this object changes per chapter.)
+    ===================================================================== */
+const P = J.PAL, S = J.S, K = J.K;
+const shuffle = J.shuffle;
+const rnd = (a,b) => a+Math.floor(Math.random()*(b-a+1));
+const pick1 = a => a[Math.floor(Math.random()*a.length)];
+const SAY = (st,cap,who,mood,say,t) => { Object.assign(st,{cap,who,mood,say},t?{t}:{}); st.o.aria=st.o.aria||(cap+'. '+say); return st; };
+const SCN = (items,lbl,o) => ({kind:'sc',n:0,o:Object.assign({items:items.flat(Infinity).filter(Boolean),lbl},o||{})});
+const TX = (id,x,y,t,size,c,del,anc) => K.T(id,x,y,t,size,c,del,anc);
+const PILL = (id,x,y,t,c,d,fz) => K.PILL(id,x,y,t,c,d,fz);
+const BLUE = '#2F80ED', ROSE = '#E0457B', VIO = '#6C4CD6', GREY = '#D9D3E8';
+/* numbers: 2 decimals at most; money with Indian commas */
+const fm = v => String(+(+v).toFixed(2));
+const M = v => { v=+(+v).toFixed(2); const neg=v<0; v=Math.abs(v); const i=Math.floor(v+1e-9), d=Math.round((v-i)*100); return (neg?'−':'')+'₹'+K.ind(i)+(d?'.'+String(d).padStart(2,'0'):''); };
+const pof = t => { const m=String(t).match(/([\d.]+)% of ([\d.]+)/); return m?(+m[1])*(+m[2])/100:NaN; };
+/* scene bits */
+const G = (n,o) => K.G100('g',12,14,17,n,(o&&o.c)||P.sky,o);
+const RT = (a,b,c,col) => [a?TX('r1',252,60,a,22,P.ink):null,b?TX('r2',252,100,b,20,P.purple,.3):null,c?PILL('r3',252,146,c,col||P.orange,.6,17):null];
+const CLOCK = (x,y,deg) => ({k:'clk'+deg,x,y,s:`<circle r="46" fill="#fff" stroke="${P.ink}" stroke-width="3"/>`+Array.from({length:12},(_,i)=>{ const a=i*Math.PI/6; return `<line x1="${r1(38*Math.sin(a))}" y1="${r1(-38*Math.cos(a))}" x2="${r1(43*Math.sin(a))}" y2="${r1(-43*Math.cos(a))}" stroke="${P.ink}" stroke-width="2"/>`; }).join('')+`<path d="M0 0 L0 -40 A40 40 0 0 1 ${r1(40*Math.sin(deg*Math.PI/180))} ${r1(-40*Math.cos(deg*Math.PI/180))} Z" fill="${P.red}"/><circle r="3" fill="${P.ink}"/>`,a:'pop'});
+function r1(v){ return Math.round(v*10)/10; }
+/* slider pictures */
+const PBAR = (whole,unit) => v => [TX('w',160,34,`whole = ${unit||''}${whole}`,18,P.ink),K.BAR('b',30,58,260,40,v,100,P.orange,{parts:10}),TX('p',160,128,`${v}% of ${unit||''}${whole} = ${unit||''}${fm(v*whole/100)}`,20,P.purple),PILL('f',160,168,`${v}/100 of the whole`,P.sky,0,15)];
+const WHOLE = (part,pc) => v => { const per=part/pc; return [TX('w',160,30,`${pc}% is ${part}`,18,P.ink),K.BAR('b',30,52,260,40,v,100,P.teal,{parts:100/pc}),TX('p',160,124,`${v}% = ${fm(v*per)}`,22,P.purple),PILL('f',160,166,v===100?'that is the whole!':'keep going to 100%',v===100?P.lime:'#A79FBF',0,15)]; };
+const CHG = (old,lab) => v => { const nw=old*(1+v/100); return [K.COL('o',100,160,60,old,old*1.5,120,GREY,M(old),'before',{from:null}),K.COL('n',220,160,60,nw,old*1.5,120,P.red,M(nw),lab||'after',{from:null}),K.ARR('a',140,100,180,100,P.ink),TX('p',160,26,`+${v}%`,20,P.purple)]; };
+const DROP = (old) => v => { const nw=old*(1-v/100); return [K.COL('o',100,160,60,old,old,120,GREY,M(old),'before',{from:null}),K.COL('n',220,160,60,nw,old,120,P.red,M(nw),'after',{from:null}),K.ARR('a',140,100,180,100,P.ink),TX('p',160,26,`−${v}%`,20,P.purple)]; };
+
+window.CONTENT = {
+  meta:{
+    short:'Fractions in Disguise',
+    kicker:'Class 8 · Maths · Part 2 · Chapter 1',
+    title:'Fractions in Disguise',
+    tag:'Percentages: per hundred, fractions and decimals, increase and decrease, profit, loss, discount, GST, growth and tricky percentages!',
+    hello:'A percent is a fraction in a costume. Let’s unmask it!',
+    go:'Start unmasking ➜',
+    foot:'Ganita Prakash · Class 8 · Part 2 · Chapter 1 · Fractions in Disguise · percentages as fractions, percentage of a quantity, quick percentages, fractions, decimals and percentages, comparing proportions, percentage increase and decrease, profit, loss and discount, taxes, growth, compounding and depreciation, tricky percentages'
+  },
+  cast:{riya:'Riya',kabir:'Kabir'},
+  ui:{back:'Back',play:'Play',pause:'Pause',next:'Next',replay:'Replay',step:'Step',reset:'Reset',again:'Try it again!',tryAgain:'Not quite. Look again!',
+    keepGoing:'Nice! Keep going!',yes:'Yes! Right box.',pickBin:'Now tap a box.',tapAnswer:'Tap your answer!',
+    stars:'Stars collected',motionOn:'🎬 Motion on',motionOff:'🧘 Still steps',calmOn:'Still steps: tap ▶❘ to move on',calmOff:'Animations are back!',
+    jump:'Jump to a part',watchPlay:'Watch first, then play',showAns:'Show answer',hideAns:'Hide answer'},
+  ideas:[
+  /* ---------- 1. Per cent = per hundred ---------- */
+  { id:'pct', icon:'💯', short:'Per hundred', title:'Percent means per hundred', color:P.sky, sub:'A fraction with 100 at the bottom',
+    scene:{steps:[
+    SAY(SCN([G(0),RT('per cent','= per 100','cent = 100')]),'Per cent means out of every hundred','riya','happy','Like a century: 100 runs!'),
+    SAY(SCN([G(45),RT('45 of 100','= 45/100','45%',P.sky)]),'45 squares out of 100 is 45%','kabir','wow','45 of every 100 are coloured.'),
+    SAY(SCN([G(60),RT('3/5','= 60/100','60%',P.lime)]),'Make the bottom 100: 3/5 = 60%','riya','think','Multiply top and bottom by 20!'),
+    SAY(SCN([K.DOTS('m',90,48,25,5,15,'#FFFFFF',P.sky,{g:25,r:10}),RT('15/25','= 60/100','60% white',P.lime)]),'Nandini: 15 of her 25 marbles are white','kabir','happy','15/25 = 60/100. So 60% are white!'),
+    SAY(SCN([TX('a',160,56,'15/80 × 100',28,P.ink),TX('b',160,104,'= 1500 ÷ 80',24,P.purple,.3),PILL('c',160,152,'= 18.75%',P.orange,.6,20)],'15 of 80 students walk to school'),'Bottom not friendly? Just multiply by 100','riya','think','15 of 80 walk: 18.75% of them.'),
+    SAY(SCN([G(100/3,{c:P.purple}),RT('1/3','100 ÷ 3','33⅓%',P.purple)]),'Some fractions give a fraction of a percent','kabir','wow','1/3 = 33⅓%. Not a whole number!')
+    ]},
+    widgets:[
+    {type:'hund',title:'Hundred grid',how:'Tap or drag across the squares (or use the buttons), then press Check.',host:'riya',hello:'Make the bottom 100 first!',
+    rounds:[
+    {ask:'Shade 9/20 of the grid.',goal:45,hint:n=>n<45?'9/20 = 45/100. Shade more.':'9/20 = 45/100. Clear some.',why:'9/20 = 45/100 = 45%. (× 5 on top and bottom)'},
+    {ask:'Nandini has 25 marbles. 15 are white. Shade the white percent.',goal:60,hint:n=>`15/25 = ?/100. Multiply by 4. You have ${n}.`,why:'15/25 = 60/100 = 60% white.'},
+    {ask:'72 of 150 students like puzzles. Shade their percent.',goal:48,hint:n=>`72/150 = 24/50 = ?/100. You have ${n}.`,then:{ask:'So 72/150 is…',opts:['48%','72%','150%'],a:'48%',hint:'Shaded squares out of 100.'},why:'72/150 = 24/50 = 48/100 = 48%.'}],end:'Grid master!'},
+    {type:'quiz',title:'Bigger, smaller or equal?',how:'Think first. Calculate only if you must.',
+    qs:[
+    {q:'50% ? 5%',opts:['>','<','='],a:0,why:'50 out of 100 beats 5 out of 100.',hint:'Same 100 at the bottom.'},
+    {q:'5/10 ? 50%',opts:['=','>','<'],a:0,why:'5/10 = 1/2 = 50/100.',hint:'Make the bottom 100.'},
+    {q:'3/11 ? 61%',opts:['<','>','='],a:0,why:'3/11 is about 27%, far below 61%.',hint:'3/11 is less than 1/2.'},
+    {q:'30% ? 1/3',opts:['<','>','='],a:0,why:'1/3 = 33⅓%, which is more than 30%.',hint:'1/3 = 33⅓%.'},
+    {q:'15 of 80 students walk to school. What percent walk?',opts:['18.75%','15%','80%'],a:0,why:'15/80 × 100 = 18.75%.',hint:'Part ÷ whole × 100.'}
+    ]}
+    ]},
+  /* ---------- 2. Percentage of a quantity ---------- */
+  { id:'of', icon:'📏', short:'Percent of', title:'Percentage of a quantity', color:P.orange, sub:'Bar models: cut the whole into 100 pieces',
+    scene:{steps:[
+    SAY(SCN([TX('t',160,40,'160',24,P.ink),K.BAR('b',30,64,260,40,0,160,P.orange,{parts:4}),TX('q',160,150,'25% of 160 = ?',24,P.purple,.3)]),'What is 25% of 160?','riya','think','25% is the same as 1/4.'),
+    SAY(SCN([TX('t',160,40,'160',24,P.ink),K.BAR('b',30,64,260,40,40,160,P.orange,{parts:4}),[0,1,2,3].map(i=>TX('p'+i,62+i*65,124,'40',18,P.ink,.2+i*.1)),PILL('a',160,164,'25% of 160 = 40',P.lime,.7,17)]),'Cut into 4 equal parts: 40 each','kabir','happy','160 ÷ 4 = 40. Easy!'),
+    SAY(SCN([TX('t',160,40,'250',24,P.ink),K.BAR('b',30,64,260,40,40,250,P.orange,{parts:10}),TX('q',160,138,'16/100 × 250',22,P.ink,.2),PILL('a',160,174,'= 40',P.lime,.5,18)]),'16% of 250 is also 40!','riya','wow','16 × 250 ÷ 100 = 40.'),
+    SAY(SCN([K.BAR('b',30,50,260,40,52,260,P.teal,{parts:5}),TX('p0',56,74,'60',18,P.ink),[1,2,3,4].map(i=>TX('p'+i,56+i*52,74,'?',18,P.purple,.2+i*.1)),TX('q',56,112,'20%',16,P.ink),PILL('a',160,158,'100% = 5 × 60 = 300',P.purple,.7,17)]),'20% is 60. So what is 100%?','kabir','think','Five 20% parts make the whole: 300.'),
+    SAY(SCN([CLOCK(70,100,3.6),TX('a',220,62,'1 hour = 3600 s',18,P.ink),TX('b',220,102,'1% = 3600 ÷ 100',18,P.purple,.3),PILL('c',220,146,'36 seconds',P.red,.6,17)]),'1% of an hour is just 36 seconds','riya','wow','3600 seconds ÷ 100 = 36.'),
+    SAY(SCN([TX('a',160,40,'10% of 1 day',20,P.ink),PILL('b',160,74,'2.4 h = 144 min',P.lime,.2,17),TX('c',160,118,'1% of 1 week',20,P.ink,.4),PILL('d',160,152,'1.68 h = 100.8 min',P.orange,.6,17)]),'10% of a day beats 1% of a week','kabir','cheer','144 minutes is more than 100.8!')
+    ]},
+    widgets:[
+    {type:'slide',title:'Bar model slider',how:'Slide the percent until the bar shows the amount. Then press Check.',host:'kabir',hello:'Watch the bar fill up!',up:'Not enough yet. Slide up!',down:'Too much. Slide back!',
+    rounds:[
+    {lo:0,hi:100,v0:0,goal:25,pic:PBAR(200,'₹'),read:v=>`${v}% of ₹200 = ${M(v*2)}`,ask:'₹50 out of ₹200 is what percent? Slide until the bar shows ₹50.',why:'50/200 = 25/100 = 25%.'},
+    {lo:0,hi:100,v0:0,goal:16,pic:PBAR(250),read:v=>`${v}% of 250 = ${fm(v*2.5)}`,ask:'Slide until the bar shows 40 out of 250.',why:'40/250 = 16/100. So 40 is 16% of 250.'},
+    {lo:0,hi:100,v0:20,goal:100,pic:WHOLE(60,20),read:v=>`${v}% = ${fm(v*3)}`,ask:'20% of a number is 60. Slide to 100% to find the number.',then:{ask:'So the number is…',opts:['300','120','600'],a:'300',hint:'100% = 5 × 20%.'},why:'60 is 20%, so 100% is 5 × 60 = 300.'}],end:'Bar model boss!'},
+    {type:'quiz',title:'Percent of anything',how:'Tap the right answer.',
+    qs:[
+    {q:'1% of 1 hour is…',opts:['36 seconds','1 minute','6 minutes'],a:0,why:'1 hour = 3600 s, and 3600 ÷ 100 = 36 s.',hint:'Change the hour to seconds first.'},
+    {q:'7% of 10 kg is…',opts:['700 g','70 g','7 kg'],a:0,why:'0.07 × 10 = 0.7 kg = 700 g.',hint:'1% of 10 kg is 100 g.'},
+    {q:'62% of 360 is…',opts:['223.2','22.32','298'],a:0,why:'0.62 × 360 = 223.2.',hint:'62 × 360 ÷ 100.'},
+    {q:'Is 10% of a day longer than 1% of a week?',opts:['Yes','No','They are equal'],a:0,why:'144 minutes against 100.8 minutes.',hint:'A day has 24 hours, a week 168 hours.'},
+    {q:'Surya’s 60 ml of orange paint is 3/4 red. How much red?',opts:['45 ml','15 ml','40 ml'],a:0,why:'3/4 × 60 = 45 ml, which is 75%.',hint:'60 ÷ 4 = 15, then × 3.'}
+    ]}
+    ]},
+  /* ---------- 3. Finding percentages quickly ---------- */
+  { id:'quick', icon:'⚡', short:'Quick percents', title:'Finding percentages quickly', color:P.pink, sub:'10%, 5%, 1%, 50% and 25% shortcuts',
+    scene:{steps:[
+    SAY(SCN([TX('a',160,50,'10% of 470',26,P.ink),TX('b',160,104,'470 → 47.0',26,P.purple,.3),PILL('c',160,154,'10% = 1/10 = 47',P.pink,.6,17)]),'10%: move the point one place left','riya','happy','10% = 1/10. So 470 becomes 47.'),
+    SAY(SCN([TX('a',160,50,'5% = half of 10%',24,P.ink),TX('b',160,104,'47 ÷ 2',26,P.purple,.3),PILL('c',160,154,'5% of 470 = 23.5',P.pink,.6,17)]),'5% is half of 10%','kabir','think','Half of 47 is 23.5.'),
+    SAY(SCN([TX('a',160,50,'1% of 470',26,P.ink),TX('b',160,104,'470 → 4.70',26,P.purple,.3),PILL('c',160,154,'1% = 1/100 = 4.7',P.pink,.6,17)]),'1%: move the point two places left','riya','wow','1% = 1/100. 470 becomes 4.7.'),
+    SAY(SCN([PILL('a',160,44,'50% = 1/2',P.sky,0,18),PILL('b',160,90,'25% = 1/4',P.orange,.2,18),TX('c',160,144,'25% of 84 = 84 ÷ 4 = 21',20,P.ink,.4)]),'50% is half, 25% is a quarter','kabir','happy','84 ÷ 4 = 21. No long sums!'),
+    SAY(SCN([PILL('a',160,40,'10% of 80 = 8',P.sky,0,17),PILL('b',160,84,'5% of 80 = 4',P.orange,.3,17),PILL('c',160,140,'15% of 80 = 8 + 4 = 12',P.lime,.6,18)]),'Build 15% from 10% and 5%','riya','cheer','8 + 4 = 12. Lego percentages!'),
+    SAY(SCN([TX('a',90,70,'8% of 50',22,P.ink),TX('s',160,70,'⇄',26,P.pink,.2),TX('b',232,70,'50% of 8',22,P.ink,.3),PILL('c',160,130,'both = 8 × 50 ÷ 100 = 4',P.purple,.6,17)]),'Swap trick: x% of y = y% of x','kabir','wow','Half of 8 is 4. So 8% of 50 = 4!')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Spot the twins',how:'Tap every card with the value asked.',host:'riya',wide:true,hello:'Use the shortcuts. No long sums!',
+    say:v=>`Yes! ${v} = ${fm(pof(v))}.`,
+    rounds:[
+    {ask:'Tap every card that equals 12.',nums:['10% of 120','50% of 24','20% of 50','25% of 48','5% of 240','30% of 50','15% of 80','1% of 1200'],good:['10% of 120','50% of 24','25% of 48','5% of 240','15% of 80','1% of 1200'],hint:v=>`${v} = ${fm(pof(v))}, not 12.`,why:'Six ways to make 12! 20% of 50 = 10 and 30% of 50 = 15.'},
+    {ask:'Tap every card that equals 4.',nums:['8% of 50','10% of 4','50% of 8','40% of 10','20% of 40','25% of 16','2% of 200','4% of 1'],good:['8% of 50','50% of 8','40% of 10','25% of 16','2% of 200'],hint:v=>`${v} = ${fm(pof(v))}, not 4.`,
+      then:{ask:'Why is 8% of 50 = 50% of 8?',opts:['Both are 8 × 50 ÷ 100','8 and 50 are even','It is only luck'],a:'Both are 8 × 50 ÷ 100',hint:'Write each one as a multiplication.'},why:'x% of y = x × y ÷ 100 = y% of x.'}],end:'Shortcut star!'},
+    {type:'quiz',title:'Mental maths sprint',how:'Use 10%, 5% and 1%.',
+    qs:[
+    {q:'10% of 650 is…',opts:['65','6.5','650'],a:0,why:'Move the point one place left: 65.',hint:'10% = 1/10.'},
+    {q:'5% of 650 is…',opts:['32.5','65','3.25'],a:0,why:'Half of 10%: 65 ÷ 2 = 32.5.',hint:'Find 10% first.'},
+    {q:'15% of 650 is…',opts:['97.5','95','65'],a:0,why:'65 + 32.5 = 97.5.',hint:'10% + 5%.'},
+    {q:'99% of 200 is…',opts:['198','199','99'],a:0,why:'100% − 1% = 200 − 2 = 198.',hint:'Take 1% away from the whole.'},
+    {q:'4% of 25 is…',opts:['1','4','0.25'],a:0,why:'Swap: 25% of 4 = 1.',hint:'Try the swap trick.'}
+    ]}
+    ]},
+  /* ---------- 4. Fractions, decimals and percentages ---------- */
+  { id:'fdp', icon:'🎭', short:'Three disguises', title:'Fractions, decimals and percentages', color:P.purple, sub:'Same amount, three costumes, and more than 100%',
+    scene:{steps:[
+    SAY(SCN([K.G100('g',14,30,13,25,P.purple),PILL('a',240,50,'1/4',P.sky,.2,20),PILL('b',240,100,'0.25',P.orange,.4,20),PILL('c',240,150,'25%',P.pink,.6,20)]),'One amount, three disguises','riya','happy','Fraction, decimal, percent: all the same!'),
+    SAY(SCN([TX('a',160,46,'45% = 45/100',26,P.ink),TX('b',160,96,'= 0.45',26,P.purple,.3),PILL('c',160,148,'= 9/20',P.orange,.6,20)]),'Percent to decimal: divide by 100','kabir','think','45 ÷ 100 = 0.45 = 9/20.'),
+    SAY(SCN([TX('a',160,56,'0.075 × 100',28,P.ink),PILL('b',160,120,'= 7.5%',P.pink,.4,22)]),'Decimal to percent: multiply by 100','riya','wow','The point jumps two places right.'),
+    SAY(SCN([TX('a',160,56,'3/8 × 100',28,P.ink),TX('b',160,104,'= 300 ÷ 8',24,P.purple,.3),PILL('c',160,152,'= 37.5%',P.orange,.6,22)]),'Fraction to percent: multiply by 100 too','kabir','happy','300 ÷ 8 = 37.5. So 37.5%.'),
+    SAY(SCN([K.G100('g',14,30,13,100,P.purple),K.G100('h',170,30,13,40,P.purple,{d:.6})],'140% = 1.4 = 1 2/5',{ly:186}),'Over 100% means more than one whole','riya','wow','One full grid and 40 more squares.'),
+    SAY(SCN([TX('t',120,40,'100% = 40',18,P.ink),K.BAR('b',30,58,180,40,56,40,P.purple,{parts:5}),PILL('a',160,150,'140% of 40 = 1.4 × 40 = 56',P.pink,.7,16)]),'140% of 40 is 56','kabir','cheer','40 + 16 = 56. Bigger than 40!')
+    ]},
+    widgets:[
+    {type:'sortBins',title:'Costume party',how:'Drag (or tap) each card into the box it matches.',hello:'Unmask each one!',
+    bins:[{label:'= 25%',c:P.sky},{label:'= 50%',c:P.orange},{label:'= 75%',c:P.pink}],
+    items:[{t:'1/4',v:0},{t:'0.25',v:0},{t:'2/8',v:0},{t:'1/2',v:1},{t:'0.5',v:1},{t:'7/14',v:1},{t:'3/4',v:2},{t:'0.75',v:2},{t:'15/20',v:2}],
+    bin:v=>v.v, hint:v=>`${v.t} × 100 = ${[25,50,75][v.v]}%. Try again.`, right:v=>`Yes! ${v.t} = ${[25,50,75][v.v]}%.`, end:'Costume detective!'},
+    {type:'order',title:'Line them up',how:'Tap from the smallest to the biggest.',host:'kabir',hello:'Change them all to percents in your head.',
+    rounds:[
+    {ask:'Smallest to biggest:',items:[{t:'3/11',say:'3/11 ≈ 27%'},{t:'30%',say:'30%'},{t:'1/3',say:'1/3 = 33⅓%'},{t:'0.4',say:'0.4 = 40%'},{t:'45%',say:'45%'}],hint:'Turn each into a percent: 3/11 ≈ 27%, 1/3 ≈ 33%, 0.4 = 40%.',why:'27% < 30% < 33⅓% < 40% < 45%.'},
+    {ask:'Smallest to biggest:',items:[{t:'0.05',say:'0.05 = 5%'},{t:'1/8',say:'1/8 = 12.5%'},{t:'20%',say:'20%'},{t:'3/5',say:'3/5 = 60%'},{t:'1.2',say:'1.2 = 120%'}],hint:'0.05 = 5%, 1/8 = 12.5%, 3/5 = 60%, 1.2 = 120%.',why:'5% < 12.5% < 20% < 60% < 120%.'}],end:'Order expert!'},
+    {type:'quiz',title:'Over 100%',how:'Tap the right answer.',
+    qs:[
+    {q:'140% of 40 is…',opts:['56','14','140'],a:0,why:'1.4 × 40 = 56: the whole 40 plus 40% more (16).',hint:'100% of 40 is 40. Add 40%.'},
+    {q:'250% as a decimal is…',opts:['2.5','0.25','25'],a:0,why:'250 ÷ 100 = 2.5.',hint:'Divide by 100.'},
+    {q:'Which is more than one whole?',opts:['5/4','0.95','99%'],a:0,why:'5/4 = 125%, bigger than 100%.',hint:'Turn each into a percent.'}
+    ]}
+    ]},
+  /* ---------- 5. Comparing proportions ---------- */
+  { id:'cmp', icon:'⚖️', short:'Fair compare', title:'Comparing with percentages', color:P.teal, sub:'Bigger count, smaller share?',
+    scene:{steps:[
+    SAY(SCN([K.DOTS('a',80,40,24,6,18,P.teal,GREY,{g:17,r:7}),K.DOTS('b',240,40,30,6,21,P.orange,GREY,{g:17,r:7}),TX('la',80,150,'8A: 18 of 24',16,P.ink),TX('lb',240,150,'8B: 21 of 30',16,P.ink)]),'Which class reads more? Counts can fool','riya','think','21 is more than 18. But wait!'),
+    SAY(SCN([K.DOTS('a',80,40,24,6,18,P.teal,GREY,{g:17,r:7}),K.DOTS('b',240,40,30,6,21,P.orange,GREY,{g:17,r:7}),TX('la',80,150,'8A: 18 of 24',16,P.ink),TX('lb',240,150,'8B: 21 of 30',16,P.ink),PILL('pa',80,178,'18/24 = 75%',P.teal,.3,15)]),'Class 8A: 18/24 = 75%','kabir','happy','18 ÷ 24 = 0.75.'),
+    SAY(SCN([K.DOTS('a',80,40,24,6,18,P.teal,GREY,{g:17,r:7}),K.DOTS('b',240,40,30,6,21,P.orange,GREY,{g:17,r:7}),TX('la',80,150,'8A: 18 of 24',16,P.ink),TX('lb',240,150,'8B: 21 of 30',16,P.ink),PILL('pa',80,178,'18/24 = 75%',P.teal,0,15),PILL('pb',240,178,'21/30 = 70%',P.orange,.3,15)]),'Class 8B: 21/30 = 70%','riya','cheer','Percent compares fairly. 8A wins!'),
+    SAY(SCN([TX('t',160,36,'rava : sugar : ghee = 2 : 2 : 1',17,P.ink),K.SEG('h',20,60,280,44,[{v:2,c:'#FFE680',t:'rava 40%'},{v:2,c:'#FFFFFF',t:'sugar 40%'},{v:1,c:'#FFCC99',t:'ghee 20%'}]),PILL('p',160,146,'5 parts: each part = 20%',P.teal,.5,16)]),'Recipe ratio 2 : 2 : 1 in percent','kabir','think','5 parts: each part is 20%.'),
+    SAY(SCN([TX('t',160,36,'halwa for 2 kg',18,P.ink),K.SEG('h',20,60,280,44,[{v:2,c:'#FFE680',t:'800 g'},{v:2,c:'#FFFFFF',t:'800 g'},{v:1,c:'#FFCC99',t:'400 g'}]),PILL('p',160,146,'20% of 2 kg = 400 g ghee',P.orange,.5,16)]),'Same percent for any size of batch','riya','happy','For 8 people: still 40%, 40%, 20%.'),
+    SAY(SCN([TX('t',160,36,'world: 8.2 billion people',18,P.ink),K.SEG('w',20,60,280,44,[{v:18,c:P.orange,t:'India'},{v:82,c:GREY,t:'rest of the world'}]),PILL('p',160,146,'1.46 ÷ 8.2 ≈ 0.18 = 18%',P.teal,.5,16)]),'India: about 18% of all people','kabir','wow','1.46 billion of 8.2 billion.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Beat the score',how:'Slide the number of students, then press Check.',host:'kabir',hello:'Turn each count into a percent.',up:'Not enough yet. Slide up!',down:'More than you need. Slide back!',
+    rounds:[
+    {lo:0,hi:30,v0:15,goal:23,pic:v=>[K.DOTS('d',160,30,30,10,v,P.teal,GREY,{g:22,r:8,d:0}),TX('p',160,116,`${v}/30 = ${fm(v/30*100)}%`,22,v/30>.75?P.lime:P.purple),PILL('t',160,160,'8A scored 75%',P.orange,0,15)],read:v=>`${v} of 30 = ${fm(v/30*100)}%`,ask:'Class 8B has 30 students. Fewest readers needed to BEAT 8A’s 75%?',why:'22/30 ≈ 73.3%, but 23/30 ≈ 76.7% beats 75%.'},
+    {lo:0,hi:40,v0:20,goal:14,pic:v=>[K.DOTS('d',160,30,40,10,v,P.teal,GREY,{g:22,r:8,d:0}),TX('p',160,138,`${v}/40 = ${fm(v/40*100)}%`,22,P.purple)],read:v=>`${v} of 40 = ${fm(v/40*100)}%`,ask:'Out of 40 students, how many make exactly 35%?',why:'35% of 40 = 0.35 × 40 = 14.'},
+    {lo:0,hi:20,v0:10,goal:4,pic:v=>[TX('t',160,34,'halwa: 2 kg in all',18,P.ink),K.BAR('b',30,56,260,40,v,20,'#FFCC99',{parts:5}),TX('p',160,130,`ghee = ${v*100} g = ${v*5}%`,22,P.purple)],read:v=>`ghee ${v*100} g = ${v*5}% of 2 kg`,ask:'Ghee is 20% of a 2 kg halwa. Slide to the grams of ghee.',then:{ask:'And rava (40%) is…',opts:['800 g','400 g','1200 g'],a:'800 g',hint:'Twice the ghee.'},why:'20% of 2000 g = 400 g.'}],end:'Fair judge!'},
+    {type:'quiz',title:'Who did better?',how:'Compare the percents, not the counts.',
+    qs:[
+    {q:'Team A won 12 of 16 games. Team B won 15 of 25. Better record?',opts:['Team A','Team B','Same'],a:0,why:'A: 75%. B: 60%.',hint:'12/16 = ? and 15/25 = ?'},
+    {q:'About what percent of the world’s 8.2 billion people live in Germany (83 million)?',opts:['1%','8%','10%'],a:0,why:'83 million ÷ 8200 million ≈ 0.01 = 1%.',hint:'8.2 billion = 8200 million.'},
+    {q:'A halwa for 4 is 20% ghee. For 8 people, ghee is…',opts:['20%','40%','10%'],a:0,why:'Doubling every part keeps every percent the same.',hint:'The ratio does not change.'},
+    {q:'8 squares of an 8 × 8 board are red. Red is…',opts:['12.5%','8%','80%'],a:0,why:'8/64 = 1/8 = 12.5%.',hint:'8 × 8 = 64 squares.'}
+    ]}
+    ]},
+  /* ---------- 6. Percentage increase and decrease ---------- */
+  { id:'chg', icon:'📈', short:'Up and down', title:'Percentage increase and decrease', color:P.red, sub:'Change ÷ starting value × 100',
+    scene:{steps:[
+    SAY(SCN([K.COL('o',100,160,60,60,100,120,GREY,'₹60','2015'),K.COL('n',220,160,60,100,100,120,P.red,'₹100','2025',{d:.3})]),'Petrol: ₹60 in 2015, ₹100 in 2025','riya','think','Up by ₹40. What percent is that?'),
+    SAY(SCN([K.COL('o',100,160,60,60,100,120,GREY,'₹60','2015'),K.COL('n',220,160,60,100,100,120,P.red,'₹100','2025'),PILL('p',160,24,'40/60 × 100 = 66⅔% up',P.purple,.3,16)]),'Change ÷ starting value × 100','kabir','happy','Up 66⅔%. Divide by the old ₹60!'),
+    SAY(SCN([K.COL('o',100,160,60,100,100,120,GREY,'₹100','start'),K.COL('n',220,160,60,60,100,120,P.red,'₹60','end'),PILL('p',160,24,'40/100 × 100 = 40% down',P.purple,.3,16)]),'From ₹100 down to ₹60: only 40%','riya','wow','Same ₹40, but a different start!'),
+    SAY(SCN([TX('a',160,50,'p elephants',24,P.ink),TX('b',160,100,'p + 0.05p = 1.05p',24,P.purple,.3),PILL('c',160,150,'+5% → × 1.05',P.lime,.6,18)]),'Increase by 5%: multiply by 1.05','kabir','think','100% + 5% = 105% = 1.05.'),
+    SAY(SCN([TX('a',160,50,'₹500, then 20% less',22,P.ink),TX('b',160,100,'₹500 × 0.8 = ₹400',24,P.purple,.3),PILL('c',160,150,'−20% → × 0.8',P.red,.6,18)]),'Decrease by 20%: multiply by 0.8','riya','happy','100% − 20% = 80% = 0.8.'),
+    SAY(SCN([TX('a',160,50,'x × 1.2 = 90',26,P.ink),TX('b',160,100,'x = 90 ÷ 1.2',24,P.purple,.3),PILL('c',160,150,'x = 75',P.lime,.6,20)]),'A number up 20% is 90. Find it','kabir','cheer','90 ÷ 1.2 = 75. Check: 75 + 15 = 90.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Change maker',how:'Slide the percent, then press Check.',host:'riya',hello:'Always use the starting value.',up:'Not enough change. Slide up!',down:'Too much. Slide back!',
+    rounds:[
+    {lo:0,hi:50,v0:0,goal:25,pic:CHG(80),read:v=>`${M(80)} + ${v}% = ${M(80*(1+v/100))}`,ask:'A ₹80 book now costs ₹100. Slide to the percent increase.',why:'Increase ₹20. 20/80 × 100 = 25%.'},
+    {lo:0,hi:50,v0:0,goal:20,pic:DROP(250),read:v=>`${M(250)} − ${v}% = ${M(250*(1-v/100))}`,ask:'A ₹250 jacket drops to ₹200. Slide to the percent decrease.',why:'Drop ₹50. 50/250 × 100 = 20%.'},
+    {lo:50,hi:100,v0:50,goal:75,pic:v=>[TX('a',160,40,`${v} + 20% of ${v}`,22,P.ink),TX('b',160,92,`= ${v} × 1.2 = ${fm(v*1.2)}`,24,v*1.2===90?P.lime:P.purple),PILL('t',160,148,'target: 90',P.orange,0,16)],read:v=>`${v} × 1.2 = ${fm(v*1.2)}`,ask:'A number grows by 20% and becomes 90. Slide to the number.',then:{ask:'Increasing by 20% means multiplying by…',opts:['1.2','0.2','20'],a:'1.2',hint:'100% + 20% = 120%.'},why:'75 × 1.2 = 90. (Not 90 − 18 = 72!)'}],end:'Change champion!'},
+    {type:'quiz',title:'Multiplier magic',how:'Tap the right answer.',
+    qs:[
+    {q:'Increase by 18% means multiply by…',opts:['1.18','0.18','18'],a:0,why:'100% + 18% = 118% = 1.18.',hint:'Start from 100%.'},
+    {q:'Decrease by 25% means multiply by…',opts:['0.75','0.25','1.25'],a:0,why:'100% − 25% = 75% = 0.75.',hint:'What is left?'},
+    {q:'Petrol went from ₹60 to ₹100. Increase?',opts:['66⅔%','40%','60%'],a:0,why:'40/60 × 100 = 66⅔%.',hint:'Divide by the starting ₹60.'},
+    {q:'An elephant herd of p grew by 5%. Now it is…',opts:['1.05p','p + 5','0.05p'],a:0,why:'p + 0.05p = 1.05p.',hint:'5% of p is 0.05p.'}
+    ]}
+    ]},
+  /* ---------- 7. Profit, loss and discount ---------- */
+  { id:'pl', icon:'🛍️', short:'Profit and loss', title:'Profit, loss and discount', color:P.lime, sub:'Cost price, selling price and marked price',
+    scene:{steps:[
+    SAY(SCN([TX('t',160,40,'geometry box',20,P.ink),K.TAG('c',80,100,'CP ₹75',P.sun),K.ARR('a',130,100,186,100,P.ink,.2),K.TAG('s',246,100,'SP ₹110',P.lime,{d:.4})]),'Buy for ₹75, sell for ₹110','riya','happy','Cost price ₹75. Selling price ₹110.'),
+    SAY(SCN([K.TAG('c',80,60,'CP ₹75',P.sun),K.TAG('s',246,60,'SP ₹110',P.lime),PILL('p',160,112,'profit = ₹35',P.lime,.2,17),TX('q',160,160,'35/75 × 100 = 46⅔%',22,P.purple,.5)]),'Profit % is always found on cost','kabir','think','Profit ₹35 out of ₹75 = 46⅔%.'),
+    SAY(SCN([K.TAG('c',80,60,'CP ₹500',P.sun),K.TAG('s',246,60,'SP ₹450',P.red),PILL('p',160,112,'loss = ₹50',P.red,.2,17),TX('q',160,160,'50/500 × 100 = 10% loss',20,P.purple,.5)]),'Sell below cost price: that is a loss','riya','oops','50/500 × 100 = 10% loss.'),
+    SAY(SCN([TX('t',160,34,'shirt',20,P.ink),K.TAG('m',80,84,'₹300',P.sun,{cut:true}),PILL('d',160,140,'25% off = ₹75',P.pink,.3,16),K.TAG('s',246,84,'₹225',P.lime,{d:.6})]),'Discount comes off the marked price','kabir','happy','Anwar pays ₹300 − ₹75 = ₹225.'),
+    SAY(SCN([TX('t',160,40,'chair: CP ₹475',20,P.ink),TX('a',160,92,'₹475 × 1.5',24,P.purple,.2),PILL('b',160,144,'SP = ₹712.50',P.lime,.5,18)]),'Want 50% profit on ₹475? Sell at ₹712.50','riya','wow','475 + 237.50 = ₹712.50.'),
+    SAY(SCN([K.TAG('x',80,70,'₹100',P.sky),K.TAG('y',240,70,'FREE',P.pink),TX('t',160,128,'2 items for ₹100',20,P.ink,.3),PILL('p',160,166,'₹50 each = 50% off',P.lime,.6,16)]),'Buy 1 get 1 free is 50% off','kabir','cheer','Pay ₹100 for two: ₹50 each.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Shopkeeper’s slider',how:'Slide the price, then press Check.',host:'kabir',hello:'Percent on the cost price!',up:'Too low. Slide up!',down:'Too high. Slide back!',
+    rounds:[
+    {lo:15,hi:40,v0:25,goal:30,pic:v=>{ const sp=v*10, p=sp-250; return [K.TAG('c',80,50,'CP ₹250',P.sun),K.TAG('s',240,50,'SP '+M(sp),p>=0?P.lime:P.red),TX('p',160,112,p>=0?`profit ${M(p)}`:`loss ${M(-p)}`,22,P.ink),PILL('q',160,158,`${fm(Math.abs(p)/250*100)}% ${p>=0?'profit':'loss'}`,p>=0?P.lime:P.red,0,17)]; },read:v=>`SP ${M(v*10)}`,ask:'Cost ₹250. Slide the selling price to make a 20% profit.',why:'20% of ₹250 = ₹50. SP = ₹300.'},
+    {lo:25,hi:50,v0:40,goal:34,pic:v=>{ const sp=v*10, p=sp-400; return [K.TAG('c',80,50,'CP ₹400',P.sun),K.TAG('s',240,50,'SP '+M(sp),p>=0?P.lime:P.red),TX('p',160,112,p>=0?`profit ${M(p)}`:`loss ${M(-p)}`,22,P.ink),PILL('q',160,158,`${fm(Math.abs(p)/400*100)}% ${p>=0?'profit':'loss'}`,p>=0?P.lime:P.red,0,17)]; },read:v=>`SP ${M(v*10)}`,ask:'Cost ₹400. Slide the selling price to make a 15% loss.',why:'15% of ₹400 = ₹60. SP = ₹340.'},
+    {lo:0,hi:50,v0:0,goal:25,pic:v=>[K.TAG('m',80,50,'₹1,200',P.sun,{cut:v>0}),K.TAG('s',240,50,M(1200*(1-v/100)),P.lime),PILL('d',160,120,`${v}% off = ${M(12*v)}`,P.pink,0,17)],read:v=>`pay ${M(1200*(1-v/100))}`,ask:'A kurta is marked ₹1,200. Slide the discount so you pay ₹900.',then:{ask:'The discount in rupees is…',opts:['₹300','₹900','₹25'],a:'₹300',hint:'Marked price − price paid.'},why:'₹300 off ₹1,200 is 300/1200 = 25%.'}],end:'Smart shopkeeper!'},
+    {type:'sortBins',title:'Profit or loss?',how:'Drag (or tap) each deal into a box.',hello:'Compare the selling price with the cost.',
+    bins:[{label:'Profit',c:P.lime},{label:'Loss',c:P.red}],
+    items:[{t:'CP ₹75, SP ₹110',v:0,w:'₹35 profit'},{t:'CP ₹80,000, SP ₹84,000',v:0,w:'₹4,000 profit'},{t:'Mark up 50%, then 20% off',v:0,w:'100 → 150 → 120'},{t:'CP ₹1,250, SP ₹1,300',v:0,w:'₹50 profit'},
+      {t:'CP ₹500, SP ₹450',v:1,w:'₹50 loss'},{t:'CP ₹120, SP ₹96',v:1,w:'₹24 loss'},{t:'Mark up 35%, then 30% off',v:1,w:'100 → 135 → 94.50'},{t:'Mark up 10%, then 10% off',v:1,w:'100 → 110 → 99'}],
+    bin:v=>v.v, hint:v=>`Check: ${v.w}.`, right:v=>`Yes: ${v.w}.`, end:'Deal detective!'},
+    {type:'quiz',title:'Which offer?',how:'Every item is marked ₹100.',
+    qs:[
+    {q:'Shop B: buy 2, get 1 free. Price per item?',opts:['₹66⅔','₹50','₹75'],a:0,why:'3 items for ₹200: ₹200 ÷ 3 = ₹66⅔.',hint:'How many do you pay for?'},
+    {q:'Shop C: buy 3, get 1 free. Discount?',opts:['25%','33⅓%','50%'],a:0,why:'4 items for ₹300: ₹75 each, 25% off.',hint:'Pay for 3, get 4.'},
+    {q:'You need 4 items. Shop A (buy 1 get 1) costs…',opts:['₹200','₹300','₹400'],a:0,why:'Pay for 2, get 4: ₹200. Cheapest!',hint:'Every second item is free.'}
+    ]}
+    ]},
+  /* ---------- 8. Taxes ---------- */
+  { id:'tax', icon:'🧾', short:'GST', title:'Taxes: GST on a bill', color:BLUE, sub:'A percent added on top of the price',
+    scene:{steps:[
+    SAY(SCN([TX('t',160,40,'mobile phone',20,P.ink),K.TAG('p',120,96,'₹8,250',P.sky),PILL('g',250,96,'+ 18% GST',P.orange,.4,16)]),'GST is a tax added on the price','riya','happy','The government collects this tax.'),
+    SAY(SCN([TX('a',160,56,'18% of ₹8,250',24,P.ink),TX('b',160,104,'0.18 × 8250',22,P.purple,.3),PILL('c',160,152,'= ₹1,485',P.orange,.6,20)]),'18% of ₹8,250 is ₹1,485','kabir','think','10% is 825, 8% is 660. Add!'),
+    SAY(SCN([K.SEG('s',20,60,280,44,[{v:8250,c:'#A8E4FF',t:'₹8,250 price'},{v:1485,c:'#FFCC99',t:'₹1,485'}]),PILL('t',160,150,'total ₹9,735',BLUE,.4,20)]),'Price plus tax is ₹9,735','riya','cheer','₹8,250 + ₹1,485 = ₹9,735.'),
+    SAY(SCN([TX('a',160,60,'₹8,250 × 1.18',26,P.ink),PILL('b',160,120,'= ₹9,735',BLUE,.4,22)]),'One step: multiply by 1.18','kabir','wow','100% + 18% = 118% = 1.18.'),
+    SAY(SCN([TX('a',160,46,'bill ₹1,050 with 5% GST',20,P.ink),TX('b',160,96,'₹1,050 ÷ 1.05',24,P.purple,.3),PILL('c',160,148,'price = ₹1,000',P.lime,.6,18)]),'Bill includes GST? Divide to go back','riya','think','Check: ₹1,000 + 5% = ₹1,050 ✓')
+    ]},
+    widgets:[
+    {type:'tapall',title:'Right ways to add GST',how:'Tap every way that gives the final price.',host:'kabir',wide:true,hello:'Price ₹8,250 with 18% GST.',
+    say:'Yes! That gives price + tax.',hint:v=>`${v} is not price + 18% of price.`,
+    rounds:[
+    {ask:'Which give the final price of ₹8,250 with 18% GST?',nums:['8250 × 1.18','8250 × 0.18','8250 + 18','8250 + 8250 × 0.18','8250 × 18','1.18 × 8250','8250 + 0.18'],good:['8250 × 1.18','8250 + 8250 × 0.18','1.18 × 8250'],
+      then:{ask:'So the final price is…',opts:['₹9,735','₹1,485','₹8,268'],a:'₹9,735',hint:'8250 + 1485.'},why:'8250 × 0.18 is only the tax (₹1,485). Final price ₹9,735.'}],end:'Tax checker!'},
+    {type:'slide',title:'Bill builder',how:'Slide the amount, then press Check.',host:'riya',hello:'Tax is a percent of the price.',up:'Too small. Slide up!',down:'Too big. Slide back!',
+    rounds:[
+    {lo:120,hi:140,v0:120,goal:126,pic:v=>[TX('a',160,40,'₹600 + 5% GST',22,P.ink),K.TAG('t',160,100,M(v*5),v===126?P.lime:P.sky),TX('b',160,160,v===126?'that is the bill ✓':`tax would be ${M(v*5-600)}`,18,P.purple)],read:v=>`bill ${M(v*5)}`,ask:'A ₹600 meal has 5% GST. Slide to the total bill.',why:'5% of ₹600 = ₹30. Bill = ₹630.'},
+    {lo:15,hi:25,v0:15,goal:20,pic:v=>[TX('a',160,40,`price ${M(v*100)}`,22,P.ink),TX('b',160,92,`+ 18% = ${M(v*118)}`,22,v===20?P.lime:P.purple),PILL('t',160,148,'bill: ₹2,360',P.orange,0,16)],read:v=>`${M(v*100)} × 1.18 = ${M(v*118)}`,ask:'A bill of ₹2,360 includes 18% GST. Slide to the price before GST.',then:{ask:'The GST on this bill is…',opts:['₹360','₹424.80','₹2,360'],a:'₹360',hint:'₹2,360 − ₹2,000.'},why:'₹2,360 ÷ 1.18 = ₹2,000.'}],end:'Bill boss!'}
+    ]},
+  /* ---------- 9. Growth and compounding ---------- */
+  { id:'grow', icon:'🌱', short:'Compounding', title:'Growth, compounding and depreciation', color:ROSE, sub:'Interest on interest, and values that shrink',
+    scene:{steps:[
+    SAY(SCN([K.COL('y0',160,160,60,20000,24200,110,GREY,'₹20,000','start'),TX('t',160,26,'10% interest every year',18,P.ink)]),'Put ₹20,000 in a bank at 10%','riya','happy','The bank pays interest each year.'),
+    SAY(SCN([[0,1,2].map(i=>K.COL('s'+i,70+i*90,160,46,20000+2000*i,24200,110,P.sky,M(20000+2000*i),'year '+i,{d:i*.3})),TX('t',160,26,'simple: +₹2,000 each year',18,P.ink)]),'Simple interest: same ₹2,000 every year','kabir','think','After 2 years: ₹24,000.'),
+    SAY(SCN([[0,1,2].map(i=>K.COL('s'+i,52+i*100,160,34,20000+2000*i,24200,110,P.sky,'','year '+i)),[0,1,2].map(i=>K.COL('c'+i,90+i*100,160,34,20000*Math.pow(1.1,i),24200,110,ROSE,'',null,{d:i*.3})),TX('a',160,22,'simple ₹24,000 · compound ₹24,200',15,P.ink,.6)]),'Compounding: interest also earns interest','riya','wow','Year 2: 10% of ₹22,000 = ₹2,200.'),
+    SAY(SCN([TX('a',160,46,'₹20,000 × 1.1 × 1.1',22,P.ink),TX('b',160,94,'= ₹24,200',24,ROSE,.3),PILL('c',160,146,'₹200 more than simple',P.lime,.6,17)]),'Compounding gives ₹200 more in 2 years','kabir','cheer','₹20,000 × 1.21 = ₹24,200.'),
+    SAY(SCN([Array.from({length:9},(_,i)=>K.COL('d'+i,32+i*32,170,22,1000*Math.pow(1.1,i),2200,130,i===8?P.lime:ROSE,i%2===0?fm(Math.round(1000*Math.pow(1.1,i))):'','y'+i,{d:i*.12,fz:11,bz:11})),{k:'two',s:`<line x1="16" y1="${r1(170-130*2000/2200)}" x2="304" y2="${r1(170-130*2000/2200)}" stroke="${P.ink}" stroke-width="2" stroke-dasharray="6 4"/>`,a:'fade',d:1.1},TX('t',60,r1(170-130*2000/2200)-8,'₹2,000',13,P.ink,1.1)]),'₹1,000 at 10% doubles in 8 years','riya','think','Simple interest needs 10 years.'),
+    SAY(SCN([[0,1,2].map(i=>K.COL('v'+i,70+i*90,160,46,80000*Math.pow(.9,i),80000,110,BLUE,M(80000*Math.pow(.9,i)),'year '+i,{d:i*.3})),TX('t',160,26,'scooter loses 10% each year',18,P.ink)]),'Values can shrink too: depreciation','kabir','oops','₹80,000 → ₹72,000 → ₹64,800.')
+    ]},
+    widgets:[
+    {type:'slide',title:'Year slider',how:'Slide the years, then press Check.',host:'kabir',hello:'Each year, multiply by the same number.',up:'Not yet. More years!',down:'Too far. Fewer years!',
+    rounds:[
+    {lo:0,hi:12,v0:0,goal:8,pic:v=>{ const c=1000*Math.pow(1.1,v), s=1000+100*v; return [K.COL('s',100,160,60,s,3200,120,P.sky,M(s),'simple',{from:null}),K.COL('c',220,160,60,c,3200,120,ROSE,M(c),'compound',{from:null}),TX('y',160,24,`after ${v} year${v===1?'':'s'}`,18,P.ink)]; },read:v=>`year ${v}: compound ${M(1000*Math.pow(1.1,v))}`,ask:'₹1,000 grows at 10% a year, compounded. Slide to the first year it passes ₹2,000.',up:'Not doubled yet. More years!',down:'It doubled earlier. Fewer years!',
+      then:{ask:'Without compounding, doubling takes…',opts:['10 years','8 years','20 years'],a:'10 years',hint:'₹100 a year. How long to add ₹1,000?'},why:'1.1⁷ ≈ 1.95 but 1.1⁸ ≈ 2.14. So 8 years.'},
+    {lo:0,hi:8,v0:0,goal:5,pic:v=>{ const c=80000*Math.pow(.9,v); return [K.COL('c',160,170,70,c,80000,130,c<50000?P.lime:BLUE,M(c),'year '+v,{from:null}),{k:'l',s:`<line x1="60" y1="${r1(170-130*50000/80000)}" x2="260" y2="${r1(170-130*50000/80000)}" stroke="${P.red}" stroke-width="2" stroke-dasharray="6 4"/>`,a:'fade'},TX('t',290,r1(170-130*50000/80000)+4,'₹50,000',12,P.red)]; },read:v=>`year ${v}: ${M(80000*Math.pow(.9,v))}`,ask:'A ₹80,000 scooter loses 10% of its value each year. Slide to the first year it is below ₹50,000.',why:'₹52,488 after 4 years, ₹47,239.20 after 5.'}],end:'Growth guru!'},
+    {type:'quiz',title:'Simple or compound?',how:'Tap the right answer.',
+    qs:[
+    {q:'₹20,000 at 10% simple interest for 2 years earns…',opts:['₹4,000','₹4,200','₹2,000'],a:0,why:'₹2,000 each year × 2 = ₹4,000.',hint:'Same interest every year.'},
+    {q:'Giridhar borrows ₹12,500 at 12% simple interest for 3 years. Interest?',opts:['₹4,500','₹1,500','₹4,137.50'],a:0,why:'12,500 × 12 × 3 ÷ 100 = ₹4,500.',hint:'P × R × T ÷ 100.'},
+    {q:'Raghava borrows ₹12,500 at 10% compounded for 3 years. Interest?',opts:['₹4,137.50','₹3,750','₹4,500'],a:0,why:'12,500 × 1.331 = ₹16,637.50, so interest ₹4,137.50.',hint:'1.1 × 1.1 × 1.1 = 1.331.'},
+    {q:'Simple interest grows ___, compounding grows ___.',opts:['linearly, exponentially','exponentially, linearly','both linearly'],a:0,why:'Simple adds the same amount; compound multiplies by the same number.',hint:'Adding vs multiplying.'}
+    ]}
+    ]},
+  /* ---------- 10. Tricky percentages ---------- */
+  { id:'trick', icon:'🧩', short:'Tricky ones', title:'Tricky percentages', color:VIO, sub:'Percent of what? The whole keeps changing',
+    scene:{steps:[
+    SAY(SCN([K.COL('a',70,160,50,100,135,120,GREY,'₹100','start'),K.COL('b',160,160,50,110,135,120,P.lime,'₹110','+10%',{d:.3}),K.COL('c',250,160,50,99,135,120,P.red,'₹99','−10%',{d:.6})]),'+10% then −10%: back to start? No!','riya','oops','10% of 110 is 11. So ₹99.'),
+    SAY(SCN([K.COL('a',70,160,50,100,135,120,GREY,'₹100','start'),K.COL('b',160,160,50,103,135,120,P.lime,'₹103','+3%',{d:.3}),K.COL('c',250,160,50,107.12,135,120,P.lime,'₹107.12','+4%',{d:.6})]),'Bus fare up 3%, then up 4%','kabir','think','103 × 1.04 = 107.12: up 7.12%.'),
+    SAY(SCN([K.COL('a',70,160,50,100,135,120,GREY,'₹100','cost'),K.COL('b',160,160,50,135,135,120,P.lime,'₹135','+35%',{d:.3}),K.COL('c',250,160,50,94.5,135,120,P.red,'₹94.50','−30%',{d:.6})]),'Mark up 35%, then give 30% off','riya','wow','30% of 135 = 40.50. Loss 5.5%!'),
+    SAY(SCN([{k:'r1',x:30,y:40,s:`<rect width="100" height="100" fill="#DCCBFF" stroke="${P.ink}" stroke-width="2.5"/>`+S.text(50,56,'10 × 10',16,P.ink),a:'pop'},{k:'r2',x:170,y:49,s:`<rect width="110" height="91" fill="#C3F0A8" stroke="${P.ink}" stroke-width="2.5"/>`+S.text(55,52,'11 × 9 1/11',15,P.ink),a:'pop',d:.4},PILL('p',160,170,'breadth × 10/11: down 9 1/11%',VIO,.7,15)]),'Length up 10%, same area: breadth?','kabir','think','Breadth falls by 1/11 = 9 1/11%.'),
+    SAY(SCN([TX('a',160,40,'30% off, then 20% off',20,P.ink),TX('b',160,88,'0.7 × 0.8 = 0.56',24,P.purple,.3),PILL('c',160,140,'only 44% off, not 50%!',P.red,.6,17)]),'Spot the mistake: 30% then 20% off','riya','oops','0.7 × 0.8 = 0.56. Only 44% off!'),
+    SAY(SCN([PILL('a',160,50,'Each % is of a NEW whole',VIO,0,17),PILL('b',160,100,'Changes multiply, never just add',P.pink,.3,16),PILL('c',160,150,'Always ask: percent of what?',P.orange,.6,16)]),'Always ask: percent of what?','kabir','cheer','Each change has a new starting value.')
+    ]},
+    widgets:[
+    {type:'sortBins',title:'True or a trap?',how:'Drag (or tap) each claim into a box.',hello:'Test with ₹100!',
+    bins:[{label:'True',c:P.lime},{label:'Trap',c:P.red}],
+    items:[{t:'20% of 50 = 50% of 20',v:0,w:'both are 10'},{t:'Up 3%, then up 4% = up 7.12%',v:0,w:'100 → 103 → 107.12'},{t:'A price that doubles went up 100%',v:0,w:'100 → 200'},{t:'Up 25%, then down 20% = no change',v:0,w:'100 → 125 → 100'},
+      {t:'Up 10%, then down 10% = no change',v:1,w:'100 → 110 → 99'},{t:'₹100 → ₹60 is a 60% drop',v:1,w:'it is a 40% drop'},{t:'30% off, then 20% off = 50% off',v:1,w:'0.7 × 0.8 = 0.56, so 44% off'},{t:'Up 50%, then down 50% = no change',v:1,w:'100 → 150 → 75'}],
+    bin:v=>v.v, hint:v=>`Test with ₹100: ${v.w}.`, right:v=>`Yes: ${v.w}.`, end:'Trap spotter!'},
+    {type:'slide',title:'Undo the change',how:'Slide the percent, then press Check.',host:'kabir',hello:'The second percent is of a new whole!',up:'Not enough. Slide up!',down:'Too much. Slide back!',
+    rounds:[
+    {lo:0,hi:40,v0:0,goal:20,pic:v=>{ const e=125*(1-v/100); return [K.COL('a',70,160,50,100,130,120,GREY,'₹100','start',{from:null}),K.COL('b',160,160,50,125,130,120,P.lime,'₹125','+25%',{from:null}),K.COL('c',250,160,50,e,130,120,e===100?P.lime:P.red,M(e),`−${v}%`,{from:null})]; },read:v=>`₹125 − ${v}% = ${M(125*(1-v/100))}`,ask:'₹100 goes up 25%. What percent drop brings it back to ₹100?',why:'25 is 20% of 125. So a 20% drop, not 25%.'},
+    {lo:0,hi:60,v0:0,goal:50,pic:v=>[TX('a',160,40,'100 × 1.2 × 1.25',22,P.ink),TX('b',160,90,'= 150',26,P.purple),PILL('c',160,140,`you say: up ${v}%`,v===50?P.lime:'#A79FBF',0,17)],read:v=>`overall: up ${v}%?`,ask:'A price rises 20%, then 25%. Slide to the overall increase.',then:{ask:'25% first, then 20%, gives…',opts:['also 50%','45%','55%'],a:'also 50%',hint:'1.25 × 1.2 = ?'},why:'1.2 × 1.25 = 1.5, so up 50% (not 45%).'}],end:'Trick master!'}
+    ]}
+  ],
+  extras:[{id:'arcade',label:'🕹️ Arcade',color:P.purple},{id:'remember',label:'🧠 Remember',color:P.lime},{id:'exam',label:'📝 Exam',color:P.orange}],
+  arcade:{ id:'arcade', title:'Percent Arcade', intro:'60 seconds of percents, prices, GST and interest. Go!', seconds:60, nameShare:0, genShare:1,
+    startBtn:'Start', againBtn:'Play again', overWord:'Time’s up!', scoreWord:'Score', bestWord:'Best', askNext:'What comes next?', askName:'Which is it?',
+    seqs:[{name:'Steps',f:i=>i+1,maxStart:0}],
+    gens:(()=>{ const W3=(ans,c)=>[...new Set(c.map(String).filter(x=>x!==String(ans)))].slice(0,3);
+    const FR=[['1/4','25%'],['3/5','60%'],['7/20','35%'],['1/8','12.5%'],['3/4','75%'],['9/25','36%'],['2/5','40%'],['1/2','50%'],['4/5','80%'],['3/20','15%'],['1/3','33⅓%'],['11/50','22%']];
+    return [
+    ()=>{ const p=pick1([1,5,10,20,25,50,75,15]), y=rnd(2,40)*20, a=p*y/100; return {ask:`${p}% of ${y} = ?`,ans:fm(a),wrong:W3(fm(a),[fm(p*y/10),fm(y-a),fm(a*2),fm(a+1)])}; },
+    ()=>{ const f=pick1(FR); return {ask:`${f[0]} as a percent?`,ans:f[1],wrong:W3(f[1],shuffle(FR.map(x=>x[1])))}; },
+    ()=>{ const o=pick1([40,80,120,160,200,400]), p=pick1([10,20,25,50]), up=Math.random()<.5, n=o*(1+(up?p:-p)/100); return {ask:`₹${o} → ₹${n}. The change?`,ans:`${p}% ${up?'up':'down'}`,wrong:W3(`${p}% ${up?'up':'down'}`,[`${p}% ${up?'down':'up'}`,`${Math.abs(n-o)===p?p*2:Math.abs(n-o)}% ${up?'up':'down'}`,`${p*2}% ${up?'up':'down'}`])}; },
+    ()=>{ const cp=pick1([100,200,400,500,800]), p=pick1([5,10,20,25]), g=Math.random()<.5, sp=cp*(1+(g?p:-p)/100); return {ask:`CP ₹${K.ind(cp)}, SP ₹${K.ind(sp)}. So…`,ans:`${p}% ${g?'profit':'loss'}`,wrong:W3(`${p}% ${g?'profit':'loss'}`,[`${p}% ${g?'loss':'profit'}`,`${p*2}% ${g?'profit':'loss'}`,`${Math.abs(sp-cp)===p?p+5:Math.abs(sp-cp)}% ${g?'profit':'loss'}`])}; },
+    ()=>{ const mp=pick1([200,400,600,800,1000,1200]), d=pick1([10,20,25,50]); const ans=M(mp*(1-d/100)); return {ask:`Marked ${M(mp)}, ${d}% off. You pay?`,ans,wrong:W3(ans,[M(mp*d/100),M(mp-d),M(mp*(1+d/100))])}; },
+    ()=>{ const c=pick1([5,18,20,50,-10,-25,-40]), a=Math.abs(c); const ans=fm(1+c/100); return {ask:`${c>0?'Increase':'Decrease'} by ${a}%: multiply by?`,ans,wrong:W3(ans,[fm(a/100),fm(c>0?1-a/100:1+a/100),String(a)])}; },
+    ()=>{ const p=pick1([100,200,500,1000,2000]), t=pick1([5,18]); const ans=M(p*(1+t/100)); return {ask:`${M(p)} + ${t}% GST = ?`,ans,wrong:W3(ans,[M(p*t/100),M(p+t),M(p*(1+t/10))])}; },
+    ()=>{ const p=pick1([1000,2000,5000,10000]), r=pick1([5,10]), t=pick1([2,3]); const ans=M(p*r*t/100); return {ask:`Simple interest: ${M(p)} at ${r}% for ${t} years?`,ans,wrong:W3(ans,[M(p*r/100),M(p+p*r*t/100),M(p*(Math.pow(1+r/100,t)-1))])}; }
+    ]; })(),
+    badges:[
+    {min:150,name:'Percent Champion',c:P.sun,msg:'Gold! No fraction can hide from you.'},
+    {min:80,name:'Discount Detective',c:'#CFD8E8',msg:'Silver! Play again to go for gold.'},
+    {min:0,name:'Percent Explorer',c:'#E7A26B',msg:'Bronze! Replay a scene or two, then try again.'}
+    ]},
+  remember:{ id:'remember', title:'Remember it',
+    lines:[
+    'Percent means per hundred: 45% = 45/100. To turn a fraction into a percent, multiply by 100: 3/5 = 60%, 15/80 = 18.75%, 1/3 = 33⅓%.',
+    'x% of a quantity = x/100 × quantity: 25% of 160 = 40, 16% of 250 = 40. If 20% is 60, the whole (100%) is 300.',
+    'Quick percents: 10% → move the point one place left, 1% → two places, 5% = half of 10%, 50% = half, 25% = a quarter. x% of y = y% of x.',
+    'Percent ↔ decimal: divide or multiply by 100 (45% = 0.45, 0.075 = 7.5%). More than 100% means more than one whole: 140% of 40 = 56.',
+    'To compare shares, compare percents, not counts: 18 of 24 (75%) beats 21 of 30 (70%). A ratio 2 : 2 : 1 is 40%, 40%, 20%.',
+    'Percentage change = change ÷ starting value × 100. ₹60 → ₹100 is up 66⅔%, but ₹100 → ₹60 is down 40%.',
+    'Multipliers: up 5% → × 1.05, down 20% → × 0.8. If a number up 20% is 90, it was 90 ÷ 1.2 = 75.',
+    'Profit or loss % is on the cost price: CP ₹75, SP ₹110 → profit ₹35 = 46⅔%. Discount % is on the marked price: 25% off ₹300 → pay ₹225.',
+    'GST is a percent added to the price: ₹8,250 + 18% = ₹8,250 × 1.18 = ₹9,735. To undo, divide: ₹1,050 ÷ 1.05 = ₹1,000.',
+    'Simple interest adds the same amount each year; compounding pays interest on interest: ₹20,000 at 10% for 2 years → ₹24,000 simple, ₹24,200 compound. Depreciation shrinks a value by a percent each year.',
+    'Successive changes multiply: +10% then −10% gives 99 (not 100); +3% then +4% gives 7.12%; mark up 35% then 30% off is a 5.5% loss.'
+    ]},
+  exam:{ id:'exam', title:'Exam corner', sub:'School-test style. Try first, then tap.',
+    qs:[
+    {marks:'1 mark',q:'Write 72/150 as a percentage.',a:`72/150 × 100 = 7200 ÷ 150 = 48.<br>Or: 72/150 = 24/50 = 48/100.<br><b>Answer: 48%</b>`},
+    {marks:'2 marks',q:'The price of petrol was ₹60 per litre in 2015 and ₹100 per litre in 2025. Find the percentage increase. If it fell back from ₹100 to ₹60, what would the percentage decrease be?',a:`Change = ₹100 − ₹60 = ₹40.<br>Increase = 40/60 × 100 = <b>66⅔%</b> (on the starting value ₹60).<br>Decrease = 40/100 × 100 = <b>40%</b> (on the starting value ₹100).<br>Same ₹40, different starting value, so different percents.`},
+    {marks:'2 marks',q:'A shopkeeper marks a product 35% above its cost price and then gives a 30% discount on the marked price. Does he make a profit or a loss? Find the percentage.',a:`Let the cost price be ₹100.<br>Marked price = ₹100 + 35% = ₹135.<br>Discount = 30% of ₹135 = ₹40.50, so selling price = ₹135 − ₹40.50 = ₹94.50.<br>₹94.50 &lt; ₹100, so it is a <b>loss of ₹5.50 on ₹100 = 5.5%</b>.`},
+    {marks:'3 marks',q:'Giridhar borrows ₹12,500 at 12% per year simple interest for 3 years. Raghava borrows ₹12,500 at 10% per year compounded annually for 3 years. Who pays more interest, and by how much?',a:`<b>Giridhar:</b> SI = 12,500 × 12 × 3 ÷ 100 = ₹4,500.<br><b>Raghava:</b> Amount = 12,500 × 1.1 × 1.1 × 1.1 = 12,500 × 1.331 = ₹16,637.50, so interest = ₹16,637.50 − ₹12,500 = ₹4,137.50.<br><b>Giridhar pays more, by ₹4,500 − ₹4,137.50 = ₹362.50.</b>`},
+    {marks:'3 marks',q:'A milkman sells two buffaloes for ₹80,000 each. On one he makes a 5% profit and on the other a 10% loss. Find his overall profit or loss.',a:`Buffalo 1: SP = 105% of CP, so CP = 80,000 ÷ 1.05 ≈ ₹76,190.48.<br>Buffalo 2: SP = 90% of CP, so CP = 80,000 ÷ 0.9 ≈ ₹88,888.89.<br>Total CP ≈ ₹1,65,079.37. Total SP = ₹1,60,000.<br><b>Overall loss ≈ ₹5,079.37</b>, which is 5,079.37 ÷ 1,65,079.37 × 100 ≈ <b>3.08%</b>.`}
+    ]}
+};
+J.mount(window.CONTENT, document.getElementById('app'));
+</script>
+<script src="../nf-feedback.js" defer></script>
+</body>
+</html>
